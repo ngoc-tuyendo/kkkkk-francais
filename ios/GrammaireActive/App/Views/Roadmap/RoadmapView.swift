@@ -18,8 +18,12 @@ struct RoadmapView: View {
     private var progressRecords: [UnitProgressRecord] {
         progressStore.progressRecords.sorted { $0.lastStudiedAt > $1.lastStudiedAt }
     }
+    private var evalRecords: [AutoEvaluationRecord] { progressStore.evalRecords }
+    private var srsCards: [SRSCardRecord] { progressStore.srsCards }
     #else
     @Query(sort: \UnitProgressRecord.lastStudiedAt, order: .reverse) private var progressRecords: [UnitProgressRecord]
+    @Query private var evalRecords: [AutoEvaluationRecord]
+    @Query private var srsCards: [SRSCardRecord]
     #endif
 
     @State private var browseMode: BrowseMode = .byLevel
@@ -79,8 +83,8 @@ struct RoadmapView: View {
                             Text("Grammaire Active")
                                 .font(AppTheme.FontStyle.pageTitle)
                                 .foregroundStyle(AppTheme.textPrimary)
-                            Text("CEFR A1 → B2")
-                                .font(AppTheme.FontStyle.micro)
+                            Text("Le français, simplement.")
+                                .font(AppTheme.FontStyle.micro.italic())
                                 .foregroundStyle(AppTheme.textMuted)
                         }
 
@@ -101,7 +105,7 @@ struct RoadmapView: View {
 
                         IconActionButton(
                             systemName: showSearch ? "xmark" : "magnifyingglass",
-                            label: showSearch ? "Đóng tìm kiếm" : "Tìm kiếm xuyên A1–B2",
+                            label: showSearch ? "Close search" : "Search A1–B2",
                             isActive: showSearch,
                             size: 32
                         ) {
@@ -115,17 +119,9 @@ struct RoadmapView: View {
                     if showSearch {
                         ExpandableSearchBar(
                             text: $searchQuery,
-                            placeholder: "Tìm xuyên A1–B2 (vd: être, subjonctif, mạo từ...)"
+                            placeholder: "Search A1–B2 (e.g. être, subjonctif...)"
                         )
                         .transition(.opacity.combined(with: .move(edge: .top)))
-                    } else {
-                        SegmentedPillControl(
-                            selection: $browseMode,
-                            options: [
-                                SegmentedPillOption(value: .byLevel, title: "Level", badge: store.selectedLevel.rawValue),
-                                SegmentedPillOption(value: .bySpiral, title: "Shuffle A1→B2", badge: "\(store.catalog?.concepts.count ?? 0)")
-                            ]
-                        )
                     }
                 }
             }
@@ -135,6 +131,16 @@ struct RoadmapView: View {
                     if !searchQuery.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
                         globalSearchResults
                     } else {
+                        profileStatusCard
+
+                        SegmentedPillControl(
+                            selection: $browseMode,
+                            options: [
+                                SegmentedPillOption(value: .byLevel, title: "Level", badge: store.selectedLevel.rawValue),
+                                SegmentedPillOption(value: .bySpiral, title: "Shuffle A1→B2", badge: "\(store.catalog?.concepts.count ?? 0)")
+                            ]
+                        )
+
                         if browseMode == .byLevel {
                             cefrLevelStrip
                             selectedLevelModules
@@ -151,15 +157,91 @@ struct RoadmapView: View {
         }
     }
 
-    // MARK: - 1. CEFR Level Switcher Strip (A1 · A2 · B1 · B2)
+    // MARK: - 0. Compact Profile Status Summary
+
+    private var profileStatusCard: some View {
+        let level = store.selectedLevel
+        let palette = DomainPalette.forCEFR(level)
+        let criteria = store.manifest(for: level)?.autoEvaluation ?? []
+        let mastered = criteria.filter { evalLevel(for: $0.id) == .toujours }.count
+        let readinessPct: Double = {
+            guard !criteria.isEmpty else { return 0 }
+            let sum = criteria.reduce(0.0) { $0 + evalLevel(for: $1.id).scoreWeight }
+            return (sum / Double(criteria.count)) * 100.0
+        }()
+        let dueCount = srsCards.filter { $0.nextReviewDate <= Date() }.count
+        let stats = levelCompletionStats(for: level)
+
+        return Button {
+            withAnimation(AppTheme.Motion.quick) {
+                settings.selectedTab = .profile
+            }
+        } label: {
+            HStack(spacing: 12) {
+                ProfileAvatarView(
+                    imageData: settings.avatarImageData,
+                    initials: settings.userInitials,
+                    size: 44,
+                    palette: palette
+                )
+
+                VStack(alignment: .leading, spacing: 4) {
+                    HStack(spacing: 6) {
+                        Text(settings.displayName)
+                            .font(AppTheme.FontStyle.sectionTitle)
+                            .foregroundStyle(AppTheme.textPrimary)
+                            .lineLimit(1)
+                        Text("\(level.rawValue) · \(Int(readinessPct.rounded()))% CEFR")
+                            .font(.system(size: 10, weight: .bold).monospacedDigit())
+                            .foregroundStyle(palette.text)
+                            .padding(.horizontal, 6)
+                            .padding(.vertical, 2)
+                            .background(Capsule().fill(palette.softBg))
+                    }
+
+                    HStack(spacing: 10) {
+                        Label("\(stats.doneExercises)/\(stats.totalExercises) ex", systemImage: "checkmark.circle")
+                            .font(.system(size: 11, weight: .semibold).monospacedDigit())
+                            .foregroundStyle(AppTheme.textMuted)
+                        Label("\(mastered)/\(criteria.count) skills", systemImage: "star.fill")
+                            .font(.system(size: 11, weight: .semibold).monospacedDigit())
+                            .foregroundStyle(DomainPalette.emerald.text)
+                        Label("\(dueCount) due", systemImage: "rectangle.stack")
+                            .font(.system(size: 11, weight: .semibold).monospacedDigit())
+                            .foregroundStyle(dueCount > 0 ? DomainPalette.rose.text : AppTheme.textMuted)
+                    }
+                    .lineLimit(1)
+                }
+
+                Spacer(minLength: 4)
+
+                Image(systemName: "chevron.right")
+                    .font(.system(size: 12, weight: .bold))
+                    .foregroundStyle(AppTheme.textSubtle)
+            }
+            .padding(.horizontal, 14)
+            .padding(.vertical, 12)
+            .background(
+                RoundedRectangle(cornerRadius: AppTheme.Radius.lg, style: .continuous)
+                    .fill(AppTheme.cardBg)
+            )
+            .overlay(
+                RoundedRectangle(cornerRadius: AppTheme.Radius.lg, style: .continuous)
+                    .stroke(AppTheme.border, lineWidth: 1)
+            )
+        }
+        .buttonStyle(.plain)
+    }
+
+    // MARK: - 1. CEFR Circular Status Ring Switcher (A1 · A2 · B1 · B2)
 
     private var cefrLevelStrip: some View {
         let levels = store.catalog?.levels ?? []
-        return HStack(spacing: 8) {
+        return HStack(spacing: 10) {
             ForEach(levels) { level in
                 let isSelected = store.selectedLevel == level.cefr
                 let palette = DomainPalette.forCEFR(level.cefr)
-                let readyCount = level.availableUnitIds.count
+                let pct = levelCompletionStats(for: level.cefr).percent
 
                 Button {
                     withAnimation(AppTheme.Motion.spring) {
@@ -167,29 +249,78 @@ struct RoadmapView: View {
                         openModuleId = store.manifest(for: level.cefr)?.modules.first?.id
                     }
                 } label: {
-                    VStack(spacing: 3) {
-                        Text(level.code)
-                            .font(.system(size: 15, weight: .heavy))
-                            .foregroundStyle(isSelected ? .white : (readyCount > 0 ? palette.text : AppTheme.textMuted))
-                        Text(readyCount > 0 ? "\(readyCount) bài sẵn" : "Sẵn sàng")
-                            .font(.system(size: 10, weight: .semibold))
-                            .foregroundStyle(isSelected ? .white.opacity(0.9) : AppTheme.textSubtle)
-                            .lineLimit(1)
+                    ZStack {
+                        Circle()
+                            .fill(isSelected ? palette.softBg : AppTheme.cardBg)
+
+                        Circle()
+                            .stroke(isSelected ? palette.border : AppTheme.border, lineWidth: 5.5)
+
+                        Circle()
+                            .trim(from: 0, to: min(1.0, max(0.0, pct / 100.0)))
+                            .stroke(
+                                palette.solid,
+                                style: StrokeStyle(lineWidth: 5.5, lineCap: .round)
+                            )
+                            .rotationEffect(.degrees(-90))
+                            .animation(AppTheme.Motion.spring, value: pct)
+
+                        if isSelected {
+                            Circle()
+                                .stroke(palette.solid.opacity(0.45), lineWidth: 2)
+                                .padding(-5)
+                        }
+
+                        VStack(spacing: 1) {
+                            Text(level.code)
+                                .font(.system(size: 15, weight: .heavy))
+                                .foregroundStyle(isSelected ? palette.text : AppTheme.textPrimary)
+                            Text("\(Int(pct.rounded()))%")
+                                .font(.system(size: 10.5, weight: .bold).monospacedDigit())
+                                .foregroundStyle(isSelected ? palette.text.opacity(0.9) : AppTheme.textMuted)
+                        }
                     }
+                    .frame(width: 70, height: 70)
+                    .scaleEffect(isSelected ? 1.04 : 1.0)
                     .frame(maxWidth: .infinity)
-                    .padding(.vertical, 10)
-                    .background(
-                        RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
-                            .fill(isSelected ? palette.solid : AppTheme.cardBg)
-                    )
-                    .overlay(
-                        RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
-                            .stroke(isSelected ? palette.solid : AppTheme.border, lineWidth: 1)
-                    )
+                    .padding(.vertical, 6)
+                    .contentShape(Circle())
                 }
                 .buttonStyle(.plain)
+                .accessibilityLabel("\(level.code) \(Int(pct.rounded()))%")
             }
         }
+        .padding(.vertical, 4)
+    }
+
+    private func evalLevel(for criterionId: String) -> SelfEvaluationLevel {
+        evalRecords.first(where: { $0.criterionId == criterionId })?.level ?? .pasEncore
+    }
+
+    private func levelCompletionStats(for level: CEFRLevel) -> (doneExercises: Int, totalExercises: Int, percent: Double) {
+        guard let summary = store.levelSummary(for: level) else {
+            return (0, 0, 0)
+        }
+        let units = summary.availableUnitIds.compactMap { store.unit(for: $0) }
+        guard !units.isEmpty else {
+            return (0, 0, 0)
+        }
+        var totalEx = 0
+        var doneEx = 0
+        var totalSteps = 0
+        var doneSteps = 0
+        for unit in units {
+            let exCount = unit.exercises.count
+            totalEx += exCount
+            totalSteps += 1 + exCount // 1 theory + exercises
+            if let rec = progressRecords.first(where: { $0.unitId == unit.id }) {
+                let unitDoneEx = min(rec.completedExerciseIds.count, exCount)
+                doneEx += unitDoneEx
+                doneSteps += (rec.theoryCompleted ? 1 : 0) + unitDoneEx
+            }
+        }
+        let pct = totalSteps > 0 ? (Double(doneSteps) / Double(totalSteps)) * 100.0 : 0
+        return (doneEx, totalEx, pct)
     }
 
     // MARK: - 3. Selected Level Modules (AccordionCards)
@@ -220,7 +351,7 @@ struct RoadmapView: View {
                         Image(systemName: "doc.badge.plus")
                             .font(.system(size: 13, weight: .semibold))
                             .foregroundStyle(levelPalette.solid)
-                        Text("Khung \(summary.code) đã sẵn sàng. Thêm file vào data/levels/\(summary.id)/units/ và chạy sync_resources.sh để mở khóa ngay.")
+                        Text("\(summary.code) framework ready. Add unit JSONs to data/levels/\(summary.id)/units/ and run sync_resources.sh to unlock.")
                             .font(AppTheme.FontStyle.micro)
                             .foregroundStyle(AppTheme.textBody)
                     }
@@ -264,7 +395,7 @@ struct RoadmapView: View {
                                     .padding(.horizontal, 7)
                                     .padding(.vertical, 2)
                                     .background(Capsule().fill(palette.softBg))
-                                Text("\(units.count) bài")
+                                Text("\(units.count) units")
                                     .font(.system(size: 10.5, weight: .semibold).monospacedDigit())
                                     .foregroundStyle(AppTheme.textMuted)
                             }
@@ -279,7 +410,7 @@ struct RoadmapView: View {
                     },
                     trailing: {
                         if readyInMod > 0 {
-                            Text("\(readyInMod) mở")
+                            Text("\(readyInMod) open")
                                 .font(.system(size: 10.5, weight: .bold))
                                 .foregroundStyle(DomainPalette.emerald.text)
                                 .padding(.horizontal, 7)
@@ -297,7 +428,7 @@ struct RoadmapView: View {
                 )
             }
         } else if let err = store.loadError {
-            ErrorRetryCard(title: "Không tải được danh mục", message: err) {
+            ErrorRetryCard(title: "Failed to load catalog", message: err) {
                 store.loadBundledContent()
             }
         }
@@ -358,16 +489,16 @@ struct RoadmapView: View {
     private var globalSearchResults: some View {
         let hits = store.graph?.search(query: searchQuery) ?? []
         return VStack(alignment: .leading, spacing: 10) {
-            Text("KẾT QUẢ XUYÊN A1–B2 (\(hits.count))")
+            Text("RESULTS A1–B2 (\(hits.count))")
                 .font(AppTheme.FontStyle.microHeader)
                 .foregroundStyle(AppTheme.textMuted)
 
             if hits.isEmpty {
                 EmptyDashedState(
                     icon: "magnifyingglass",
-                    title: "Không tìm thấy chủ điểm « \(searchQuery) »",
-                    subtitle: "Thử tìm bằng tiếng Pháp hoặc tiếng Việt không dấu (vd: etre, subjonctif, mao tu).",
-                    ctaTitle: "Xóa tìm kiếm",
+                    title: "No topic found for « \(searchQuery) »",
+                    subtitle: "Try searching in French or Vietnamese (e.g. etre, subjonctif, mao tu).",
+                    ctaTitle: "Clear search",
                     onCTA: { searchQuery = "" }
                 )
             } else {
@@ -429,7 +560,7 @@ struct RoadmapView: View {
                                 height: 5
                             )
                             .frame(maxWidth: 100)
-                            Text("\(done)/\(unit.exercises.count) bài tập")
+                            Text("\(done)/\(unit.exercises.count) done")
                                 .font(.system(size: 10.5, weight: .semibold).monospacedDigit())
                                 .foregroundStyle(AppTheme.textMuted)
                         }

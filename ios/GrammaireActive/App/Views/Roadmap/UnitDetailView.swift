@@ -48,7 +48,7 @@ struct UnitDetailView: View {
                 subtitle: unit.titleFr,
                 onBack: onBack
             ) {
-                Text("\(unit.estimatedMinutes)p")
+                Text("\(unit.estimatedMinutes)m")
                     .font(.system(size: 11, weight: .bold).monospacedDigit())
                     .foregroundStyle(levelPalette.text)
                     .padding(.horizontal, 8)
@@ -67,8 +67,8 @@ struct UnitDetailView: View {
                     SegmentedPillControl(
                         selection: $segment,
                         options: [
-                            SegmentedPillOption(value: .theory, title: "Lý thuyết"),
-                            SegmentedPillOption(value: .exercises, title: "Bài tập", badge: "\(unit.exercises.count)")
+                            SegmentedPillOption(value: .theory, title: "Theory"),
+                            SegmentedPillOption(value: .exercises, title: "Exercise", badge: "\(unit.exercises.count)")
                         ]
                     )
 
@@ -126,7 +126,7 @@ struct UnitDetailView: View {
 
             if !prerequisites.isEmpty {
                 VStack(alignment: .leading, spacing: 6) {
-                    Text("Kiến thức nền:")
+                    Text("Previous:")
                         .font(AppTheme.FontStyle.micro)
                         .foregroundStyle(AppTheme.textMuted)
                     FlowChipLayout(spacing: 6) {
@@ -139,7 +139,7 @@ struct UnitDetailView: View {
 
             if !nextInSpiral.isEmpty {
                 VStack(alignment: .leading, spacing: 6) {
-                    Text("Mở rộng tiếp theo:")
+                    Text("Next:")
                         .font(AppTheme.FontStyle.micro)
                         .foregroundStyle(AppTheme.textMuted)
                     FlowChipLayout(spacing: 6) {
@@ -207,7 +207,7 @@ struct UnitDetailView: View {
                 grammarRuleCard(rule)
             }
 
-            PrimaryCTAButton(title: "Đã hiểu lý thuyết — Sang luyện tập", icon: "arrow.right") {
+            PrimaryCTAButton(title: "Got it — Start Exercises", icon: "arrow.right") {
                 markTheoryCompleted()
                 withAnimation(AppTheme.Motion.spring) {
                     segment = .exercises
@@ -267,7 +267,7 @@ struct UnitDetailView: View {
                     .stroke(AppTheme.border, lineWidth: 1)
             )
 
-            Text("Chạm vào từng ô tiếng Pháp để nghe phát âm.")
+            Text("Tap any French cell to listen.")
                 .font(AppTheme.FontStyle.micro)
                 .foregroundStyle(AppTheme.textSubtle)
         }
@@ -297,7 +297,7 @@ struct UnitDetailView: View {
                 Image(systemName: rule.kind == .attention ? "exclamationmark.triangle.fill" : (rule.kind == .tipVi ? "lightbulb.fill" : "book.fill"))
                     .font(.system(size: 13, weight: .semibold))
                     .foregroundStyle(palette.solid)
-                Text(rule.titleVi ?? rule.titleFr ?? "Quy tắc")
+                Text(rule.titleVi ?? rule.titleFr ?? "Rule")
                     .font(AppTheme.FontStyle.sectionTitle)
                     .foregroundStyle(palette.text)
             }
@@ -322,7 +322,7 @@ struct UnitDetailView: View {
                                 .foregroundStyle(AppTheme.textMuted)
                         }
                         Spacer()
-                        IconActionButton(systemName: "speaker.wave.2", label: "Nghe câu ví dụ", size: 32) {
+                        IconActionButton(systemName: "speaker.wave.2", label: "Listen to example", size: 32) {
                             speech.speakFrench(ex.fr, slow: settings.slowSpeechDefault)
                         }
                     }
@@ -365,7 +365,7 @@ struct UnitDetailView: View {
 
                         VStack(alignment: .leading, spacing: 3) {
                             HStack(spacing: 6) {
-                                Text(exercise.type.badgeTitleVi)
+                                Text(exercise.type.badgeTitle)
                                     .font(.system(size: 10.5, weight: .bold))
                                     .padding(.horizontal, 7)
                                     .padding(.vertical, 2)

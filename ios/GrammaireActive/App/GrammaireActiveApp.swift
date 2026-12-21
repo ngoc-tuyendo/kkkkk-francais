@@ -20,14 +20,35 @@ struct GrammaireActiveApp: App {
     init() {
         #if os(macOS)
         NSApplication.shared.setActivationPolicy(.regular)
-        DispatchQueue.main.async {
-            NSApplication.shared.activate(ignoringOtherApps: true)
+        let iconURL = URL(fileURLWithPath: #filePath)
+            .deletingLastPathComponent()
+            .appendingPathComponent("Assets.xcassets/AppIcon.appiconset/AppIcon.png")
+        if let rawIcon = NSImage(contentsOf: iconURL) {
+            let canvas = NSSize(width: 512, height: 512)
+            let rounded = NSImage(size: canvas, flipped: false) { rect in
+                let inset = rect.insetBy(dx: 42, dy: 42)
+                let path = NSBezierPath(roundedRect: inset, xRadius: 96, yRadius: 96)
+                NSGraphicsContext.saveGraphicsState()
+                let shadow = NSShadow()
+                shadow.shadowColor = NSColor.black.withAlphaComponent(0.28)
+                shadow.shadowOffset = NSSize(width: 0, height: -8)
+                shadow.shadowBlurRadius = 18
+                shadow.set()
+                NSColor.white.setFill()
+                path.fill()
+                NSGraphicsContext.restoreGraphicsState()
+                path.addClip()
+                rawIcon.draw(in: inset)
+                return true
+            }
+            NSApplication.shared.applicationIconImage = rounded
         }
+        NSApplication.shared.activate(ignoringOtherApps: true)
         #endif
     }
 
     var body: some Scene {
-        WindowGroup("Grammaire Active A1–B2") {
+        WindowGroup("Grammaire Active") {
             #if MAC_PREVIEW
             RootTabView()
                 .environment(store)

@@ -7,13 +7,29 @@ struct ToolboxView: View {
     @Environment(AppSettingsStore.self) private var settings
 
     private enum ToolTab: Hashable { case ipa, conjugaison }
+    private enum VerbGroupFilter: Hashable {
+        case all
+        case group(Int)
+
+        var label: String {
+            switch self {
+            case .all: return "All"
+            case .group(0): return "Auxiliary"
+            case .group(1): return "Group 1"
+            case .group(2): return "Group 2"
+            case .group(3): return "Group 3"
+            case .group(let g): return "Group \(g)"
+            }
+        }
+    }
+
     @State private var selectedTool: ToolTab = .ipa
     @State private var showSearch: Bool = false
     @State private var searchQuery: String = ""
 
     @State private var openIPACategoryId: String?
     @State private var openVerbId: String?
-    @State private var selectedVerbGroup: Int = 0 // 0 = All, 1/2/3 = group
+    @State private var selectedVerbGroup: VerbGroupFilter = .all
 
     var body: some View {
         VStack(spacing: 0) {
@@ -21,13 +37,13 @@ struct ToolboxView: View {
             FrostedHeaderBar {
                 VStack(spacing: 10) {
                     HStack {
-                        Text("Outils A1–B2")
+                        Text("Tools")
                             .font(AppTheme.FontStyle.pageTitle)
                             .foregroundStyle(AppTheme.textPrimary)
                         Spacer()
                         IconActionButton(
                             systemName: showSearch ? "xmark" : "magnifyingglass",
-                            label: showSearch ? "Đóng tìm kiếm" : "Tìm kiếm",
+                            label: showSearch ? "Close search" : "Search",
                             isActive: showSearch,
                             size: 32
                         ) {
@@ -44,7 +60,7 @@ struct ToolboxView: View {
                             SegmentedPillOption(value: .ipa, title: "IPA"),
                             SegmentedPillOption(
                                 value: .conjugaison,
-                                title: "Động từ",
+                                title: "Verbe",
                                 badge: "\(store.conjugationCatalog?.verbs.count ?? 0)"
                             )
                         ]
@@ -53,7 +69,7 @@ struct ToolboxView: View {
                     if showSearch {
                         ExpandableSearchBar(
                             text: $searchQuery,
-                            placeholder: selectedTool == .ipa ? "Tìm âm IPA hoặc từ ví dụ..." : "Tìm động từ (vd: être, aller)..."
+                            placeholder: selectedTool == .ipa ? "Search IPA or examples..." : "Search verb (e.g. être, aller)..."
                         )
                         .transition(.opacity.combined(with: .move(edge: .top)))
                     }
@@ -106,8 +122,8 @@ struct ToolboxView: View {
             if filteredCategories.isEmpty {
                 EmptyDashedState(
                     icon: "waveform",
-                    title: "Không tìm thấy âm IPA",
-                    ctaTitle: "Xóa bộ lọc",
+                    title: "No IPA sound found",
+                    ctaTitle: "Clear filter",
                     onCTA: { searchQuery = "" }
                 )
             } else {
@@ -128,16 +144,10 @@ struct ToolboxView: View {
                                     Circle()
                                         .fill(palette.dot)
                                         .frame(width: 8, height: 8)
-                                    VStack(alignment: .leading, spacing: 2) {
-                                        Text(category.titleFr)
-                                            .font(AppTheme.FontStyle.sectionTitle)
-                                            .foregroundStyle(AppTheme.textPrimary)
-                                            .lineLimit(1)
-                                        Text(category.titleVi)
-                                            .font(AppTheme.FontStyle.caption)
-                                            .foregroundStyle(AppTheme.textMuted)
-                                            .lineLimit(1)
-                                    }
+                                    Text(category.titleFr)
+                                        .font(AppTheme.FontStyle.sectionTitle)
+                                        .foregroundStyle(AppTheme.textPrimary)
+                                        .lineLimit(1)
                                 }
                             },
                             trailing: {
@@ -160,7 +170,7 @@ struct ToolboxView: View {
                 }
             }
         } else {
-            EmptyDashedState(icon: "waveform", title: "Chưa có dữ liệu IPA")
+            EmptyDashedState(icon: "waveform", title: "No IPA data")
         }
     }
 
@@ -183,7 +193,7 @@ struct ToolboxView: View {
 
                 Spacer()
 
-                IconActionButton(systemName: "speaker.wave.2", label: "Nghe mẫu chậm", size: 32) {
+                IconActionButton(systemName: "speaker.wave.2", label: "Listen slowly", size: 32) {
                     speech.speakFrench(sound.examples.joined(separator: ", "), slow: true)
                 }
             }
@@ -232,7 +242,13 @@ struct ToolboxView: View {
         let allVerbs = store.conjugationCatalog?.verbs ?? []
         let isSearching = !searchQuery.trimmingCharacters(in: .whitespaces).isEmpty
         let verbs = allVerbs.filter { verb in
-            let matchesGroup = selectedVerbGroup == 0 || verb.group == selectedVerbGroup
+            let matchesGroup: Bool
+            switch selectedVerbGroup {
+            case .all:
+                matchesGroup = true
+            case .group(let g):
+                matchesGroup = (verb.group == g)
+            }
             let matchesText = !isSearching ||
                 verb.infinitive.matchesQuery(searchQuery) ||
                 verb.meaningVi.matchesQuery(searchQuery)
@@ -240,27 +256,40 @@ struct ToolboxView: View {
         }
 
         let groups = Array(Set(allVerbs.map(\.group))).sorted()
-        let filterItems: [FilterPillItem<Int>] = [
-            FilterPillItem(value: 0, label: "Tất cả", count: allVerbs.count)
+        let filterItems: [FilterPillItem<VerbGroupFilter>] = [
+            FilterPillItem(value: .all, label: VerbGroupFilter.all.label, count: allVerbs.count)
         ] + groups.map { g in
-            FilterPillItem(
-                value: g,
-                label: "Nhóm \(g)",
+            let filter = VerbGroupFilter.group(g)
+            return FilterPillItem(
+                value: filter,
+                label: filter.label,
                 count: allVerbs.filter { $0.group == g }.count
             )
         }
 
         return VStack(alignment: .leading, spacing: 12) {
             FilterPillStrip(selection: $selectedVerbGroup, items: filterItems)
+                .onChange(of: selectedVerbGroup) { _, newValue in
+                    let filtered = allVerbs.filter { verb in
+                        switch newValue {
+                        case .all: return true
+                        case .group(let g): return verb.group == g
+                        }
+                    }
+                    if let current = openVerbId, filtered.contains(where: { $0.id == current }) {
+                        return
+                    }
+                    openVerbId = filtered.first?.id
+                }
 
             if verbs.isEmpty {
                 EmptyDashedState(
                     icon: "text.magnifyingglass",
-                    title: "Không tìm thấy động từ",
-                    ctaTitle: "Đặt lại",
+                    title: "No verbs found",
+                    ctaTitle: "Reset",
                     onCTA: {
                         searchQuery = ""
-                        selectedVerbGroup = 0
+                        selectedVerbGroup = .all
                     }
                 )
             } else {
@@ -297,7 +326,7 @@ struct ToolboxView: View {
                                 }
                             },
                             trailing: {
-                                IconActionButton(systemName: "speaker.wave.2", label: "Nghe bảng chia", size: 30) {
+                                IconActionButton(systemName: "speaker.wave.2", label: "Listen to conjugation", size: 30) {
                                     let spoken = verb.present.orderedRows.map(\.form).joined(separator: ", ")
                                     speech.speakFrench(spoken, slow: settings.slowSpeechDefault)
                                 }

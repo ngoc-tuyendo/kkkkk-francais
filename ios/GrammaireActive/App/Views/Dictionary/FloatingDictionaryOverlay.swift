@@ -127,8 +127,8 @@ struct FloatingDictionaryOverlay: View {
             }
         }
         .buttonStyle(.plain)
-        .accessibilityLabel("Từ điển dịch nhanh Pháp - Việt")
-        .help("Tra từ & dịch nhanh Pháp ↔ Việt (kéo thả bất kỳ đâu)")
+        .accessibilityLabel("Quick Translation (Fr–Vi)")
+        .help("Drag anywhere for quick Fr ↔ Vi lookup")
     }
 
     private func scheduleDimTimer() {
@@ -172,7 +172,7 @@ struct QuickDictionarySheetView: View {
            let saved = DictionaryDirection(rawValue: raw) {
             return saved
         }
-        return .auto
+        return .frToVi
     }()
     @State private var aiResult: DictionaryEntry?
     @State private var showKeyInput: Bool = false
@@ -189,15 +189,13 @@ struct QuickDictionarySheetView: View {
 
     private var searchPlaceholder: String {
         switch direction {
-        case .auto: return "Nhập từ/câu Pháp hoặc tiếng Việt..."
-        case .frToVi: return "Nhập từ, động từ chia hoặc câu tiếng Pháp..."
-        case .viToFr: return "Nhập từ hoặc câu tiếng Việt cần dịch sang Pháp..."
+        case .frToVi: return "Search French word, verb, or sentence..."
+        case .viToFr: return "Search Vietnamese word or sentence..."
         }
     }
 
     private var sampleQueries: [String] {
         switch direction {
-        case .auto: return ["voiture", "boulangerie", "prendrons", "bánh mì", "bệnh viện", "avoir faim"]
         case .frToVi: return ["boulangerie", "prendrons", "chevaux", "gentille", "parapluie", "chocolat"]
         case .viToFr: return ["bánh mì", "ô tô", "bệnh viện", "con ngựa", "cái bàn", "trường học"]
         }
@@ -221,17 +219,17 @@ struct QuickDictionarySheetView: View {
                         .font(.system(size: 14, weight: .bold))
                         .foregroundStyle(AppTheme.accent)
                     VStack(alignment: .leading, spacing: 1) {
-                        Text("Từ điển nhanh Fr ↔ Vi")
+                        Text("Translation")
                             .font(AppTheme.FontStyle.cardTitle)
                             .foregroundStyle(AppTheme.textPrimary)
-                        Text("\(dictionary.offlineEntryCount.formatted()) từ Fr–Vi offline · \(dictionary.cachedAIEntries.count) cache AI")
+                        Text("\(dictionary.offlineEntryCount.formatted()) offline words · \(dictionary.cachedAIEntries.count) AI cached")
                             .font(AppTheme.FontStyle.micro)
                             .foregroundStyle(AppTheme.textMuted)
                             .monospacedDigit()
                     }
                 }
                 Spacer()
-                IconActionButton(systemName: "xmark", label: "Đóng từ điển", size: 30) {
+                IconActionButton(systemName: "xmark", label: "Close", size: 30) {
                     dismiss()
                 }
             }
@@ -339,7 +337,7 @@ struct QuickDictionarySheetView: View {
 
                         if let aiEntry = aiResult {
                             VStack(alignment: .leading, spacing: 6) {
-                                Text("KẾT QUẢ GEMINI AI (ĐÃ LƯU OFFLINE)")
+                                Text("GEMINI AI (CACHED)")
                                     .font(AppTheme.FontStyle.microHeader)
                                     .foregroundStyle(DomainPalette.violet.text)
                                 entryCard(aiEntry, isHighlightedAI: true)
@@ -353,7 +351,7 @@ struct QuickDictionarySheetView: View {
 
                         if !filteredLocal.isEmpty {
                             VStack(alignment: .leading, spacing: 8) {
-                                Text("TRA NHANH OFFLINE (\(filteredLocal.count))")
+                                Text("OFFLINE (\(filteredLocal.count))")
                                     .font(AppTheme.FontStyle.microHeader)
                                     .foregroundStyle(AppTheme.textMuted)
                                 ForEach(filteredLocal) { entry in
@@ -362,10 +360,10 @@ struct QuickDictionarySheetView: View {
                             }
                         } else if aiResult == nil && !dictionary.isTranslatingAI {
                             VStack(spacing: 8) {
-                                Text("Chưa có « \(trimmedQuery) » trong từ điển offline.")
+                                Text("No offline match for « \(trimmedQuery) ».")
                                     .font(AppTheme.FontStyle.bodyMedium)
                                     .foregroundStyle(AppTheme.textMuted)
-                                Text("Bấm nút « Dịch bằng Gemini AI » ở trên để dịch câu, phân tích giống/động từ và tự động lưu offline.")
+                                Text("Tap « Translate with Gemini » above to translate and save offline.")
                                     .font(AppTheme.FontStyle.caption)
                                     .foregroundStyle(AppTheme.textSubtle)
                                     .multilineTextAlignment(.center)
@@ -396,7 +394,7 @@ struct QuickDictionarySheetView: View {
         VStack(alignment: .leading, spacing: 14) {
             if !dictionary.recentQueries.isEmpty {
                 VStack(alignment: .leading, spacing: 8) {
-                    Text("TRA GẦN ĐÂY")
+                    Text("RECENT")
                         .font(AppTheme.FontStyle.microHeader)
                         .foregroundStyle(AppTheme.textMuted)
 
@@ -421,7 +419,7 @@ struct QuickDictionarySheetView: View {
             }
 
             VStack(alignment: .leading, spacing: 8) {
-                Text("GỢI Ý TRA NHANH A1")
+                Text("QUICK A1")
                     .font(AppTheme.FontStyle.microHeader)
                     .foregroundStyle(AppTheme.textMuted)
 
@@ -464,7 +462,7 @@ struct QuickDictionarySheetView: View {
                         Image(systemName: "sparkles")
                             .font(.system(size: 12, weight: .bold))
                     }
-                    Text(dictionary.isTranslatingAI ? "Đang dịch bằng Gemini..." : "Dịch & giải thích bằng Gemini AI")
+                    Text(dictionary.isTranslatingAI ? "Translating..." : "Translate with Gemini")
                         .font(.system(size: 12.5, weight: .semibold))
                         .lineLimit(1)
                 }
@@ -480,7 +478,7 @@ struct QuickDictionarySheetView: View {
             .disabled(dictionary.isTranslatingAI)
 
             if resolvedKey == nil {
-                IconActionButton(systemName: "key.fill", label: "Nhập Gemini API Key", isActive: showKeyInput, size: 36) {
+                IconActionButton(systemName: "key.fill", label: "Set Gemini API Key", isActive: showKeyInput, size: 36) {
                     tempApiKey = settings.geminiApiKey
                     showKeyInput.toggle()
                 }
@@ -494,11 +492,11 @@ struct QuickDictionarySheetView: View {
                 .font(.system(size: 14, weight: .semibold))
                 .foregroundStyle(DomainPalette.violet.solid)
             VStack(alignment: .leading, spacing: 2) {
-                Text("Bật dịch câu thông minh Gemini AI")
+                Text("Enable Gemini AI")
                     .font(AppTheme.FontStyle.caption)
                     .fontWeight(.bold)
                     .foregroundStyle(AppTheme.textPrimary)
-                Text("Từ điển offline đang sẵn sàng. Thêm Gemini API Key để dịch câu dài & giải thích ngữ pháp.")
+                Text("Offline dictionary is ready. Add a Gemini API Key for full sentences & grammar notes.")
                     .font(AppTheme.FontStyle.micro)
                     .foregroundStyle(AppTheme.textMuted)
             }
@@ -507,7 +505,7 @@ struct QuickDictionarySheetView: View {
                 tempApiKey = settings.geminiApiKey
                 showKeyInput.toggle()
             } label: {
-                Text("Nhập Key")
+                Text("Set Key")
                     .font(.system(size: 11, weight: .bold))
                     .foregroundStyle(DomainPalette.violet.text)
                     .padding(.horizontal, 9)
@@ -529,11 +527,11 @@ struct QuickDictionarySheetView: View {
 
     private var inlineApiKeySetupCard: some View {
         VStack(alignment: .leading, spacing: 8) {
-            Text("GEMINI API KEY (LƯU TRÊN MÁY CÁ NHÂN)")
+            Text("GEMINI API KEY (SAVED LOCALLY)")
                 .font(AppTheme.FontStyle.microHeader)
                 .foregroundStyle(DomainPalette.violet.text)
 
-            SecureField("Dán GEMINI_API_KEY...", text: $tempApiKey)
+            SecureField("Paste GEMINI_API_KEY...", text: $tempApiKey)
                 .font(AppTheme.FontStyle.body)
                 .textFieldStyle(.plain)
                 .padding(.horizontal, 10)
@@ -548,10 +546,10 @@ struct QuickDictionarySheetView: View {
                 )
 
             HStack(spacing: 8) {
-                OutlineButton(title: "Hủy", compact: true) {
+                OutlineButton(title: "Cancel", compact: true) {
                     showKeyInput = false
                 }
-                PrimaryCTAButton(title: "Lưu Key & Dịch", icon: "checkmark", tint: DomainPalette.violet.solid, compact: true) {
+                PrimaryCTAButton(title: "Save & Translate", icon: "checkmark", tint: DomainPalette.violet.solid, compact: true) {
                     settings.geminiApiKey = tempApiKey.trimmingCharacters(in: .whitespacesAndNewlines)
                     showKeyInput = false
                     if !trimmedQuery.isEmpty {
@@ -622,13 +620,13 @@ struct QuickDictionarySheetView: View {
                 Spacer()
 
                 HStack(spacing: 6) {
-                    IconActionButton(systemName: "speaker.wave.2", label: "Nghe phát âm", size: 32) {
+                    IconActionButton(systemName: "speaker.wave.2", label: "Listen", size: 32) {
                         speech.speakFrench(entry.displayFrench, slow: settings.slowSpeechDefault)
                     }
 
                     IconActionButton(
                         systemName: alreadyInSRS ? "checkmark.circle.fill" : "plus.circle",
-                        label: alreadyInSRS ? "Đã lưu trong Révision" : "Lưu vào Révision (SRS)",
+                        label: alreadyInSRS ? "Saved to Review" : "Save to Review (SRS)",
                         isActive: alreadyInSRS,
                         size: 32
                     ) {
@@ -721,7 +719,7 @@ struct QuickDictionarySheetView: View {
 
     private func saveEntryToSRS(_ entry: DictionaryEntry, srsId: String) {
         if srsCards.contains(where: { $0.itemId == srsId }) {
-            toast.show("« \(entry.displayFrench) » đã có trong Révision")
+            toast.show("« \(entry.displayFrench) » already in Review")
             return
         }
         let explanation = [entry.meaningVi, entry.formsNote].compactMap { $0 }.joined(separator: " · ")
@@ -738,6 +736,6 @@ struct QuickDictionarySheetView: View {
         )
         modelContext.insert(card)
         try? modelContext.save()
-        toast.show("Đã thêm « \(entry.displayFrench) » vào Révision (SRS)")
+        toast.show("Added « \(entry.displayFrench) » to Review")
     }
 }

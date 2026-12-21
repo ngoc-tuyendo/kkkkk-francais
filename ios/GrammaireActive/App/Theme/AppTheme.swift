@@ -246,10 +246,10 @@ enum AppTab: String, CaseIterable, Identifiable, Sendable {
 
     var label: String {
         switch self {
-        case .roadmap: return "Parcours"
-        case .review: return "Révision"
-        case .toolbox: return "Outils"
-        case .profile: return "Profil"
+        case .roadmap: return "Roadmap"
+        case .review: return "Review"
+        case .toolbox: return "Tools"
+        case .profile: return "Profile"
         }
     }
 
@@ -275,7 +275,6 @@ enum AppTab: String, CaseIterable, Identifiable, Sendable {
 // MARK: - Theme & App Preferences Manager
 
 enum ThemePreference: String, CaseIterable, Identifiable {
-    case system
     case light
     case dark
 
@@ -283,17 +282,33 @@ enum ThemePreference: String, CaseIterable, Identifiable {
 
     var label: String {
         switch self {
-        case .system: return "Auto"
-        case .light: return "Sáng"
-        case .dark: return "Tối"
+        case .light: return "Light"
+        case .dark: return "Dark"
         }
     }
 
     var colorScheme: ColorScheme? {
         switch self {
-        case .system: return nil
         case .light: return .light
         case .dark: return .dark
+        }
+    }
+}
+
+enum SpeechSpeedPreset: Double, CaseIterable, Identifiable, Hashable {
+    case slow = 0.75
+    case relaxed = 0.90
+    case normal = 1.00
+    case fast = 1.15
+
+    var id: Double { rawValue }
+
+    var label: String {
+        switch self {
+        case .slow: return "0.75x"
+        case .relaxed: return "0.9x"
+        case .normal: return "1.0x"
+        case .fast: return "1.15x"
         }
     }
 }
@@ -304,8 +319,18 @@ final class AppSettingsStore {
     var theme: ThemePreference {
         didSet { UserDefaults.standard.set(theme.rawValue, forKey: "app_theme_pref") }
     }
+    var speechSpeed: SpeechSpeedPreset {
+        didSet {
+            UserDefaults.standard.set(speechSpeed.rawValue, forKey: "app_speech_speed")
+            UserDefaults.standard.set(speechSpeed == .slow, forKey: "app_slow_speech")
+        }
+    }
+    var preferredVoiceId: String {
+        didSet { UserDefaults.standard.set(preferredVoiceId, forKey: "app_voice_id") }
+    }
     var slowSpeechDefault: Bool {
-        didSet { UserDefaults.standard.set(slowSpeechDefault, forKey: "app_slow_speech") }
+        get { speechSpeed == .slow }
+        set { speechSpeed = newValue ? .slow : .normal }
     }
     var showFloatingDictionary: Bool {
         didSet { UserDefaults.standard.set(showFloatingDictionary, forKey: "app_show_floating_dict") }
@@ -313,23 +338,130 @@ final class AppSettingsStore {
     var geminiApiKey: String {
         didSet { UserDefaults.standard.set(geminiApiKey, forKey: "app_gemini_api_key") }
     }
+    var userName: String {
+        didSet { UserDefaults.standard.set(userName, forKey: "app_user_name") }
+    }
+    var avatarImageData: Data?
     var selectedTab: AppTab = .roadmap
     var showSettingsSheet: Bool = false
+
+    var displayName: String {
+        let trimmed = userName.trimmingCharacters(in: .whitespacesAndNewlines)
+        return trimmed.isEmpty ? "Profile" : trimmed
+    }
+
+    var userInitials: String? {
+        let parts = userName
+            .trimmingCharacters(in: .whitespacesAndNewlines)
+            .split(whereSeparator: { $0.isWhitespace })
+        guard !parts.isEmpty else { return nil }
+        if parts.count == 1 {
+            return String(parts[0].prefix(1)).uppercased()
+        }
+        let first = String(parts.first!.prefix(1))
+        let last = String(parts.last!.prefix(1))
+        return (first + last).uppercased()
+    }
+
+    private static var avatarFileURL: URL? {
+        guard let base = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask).first else {
+            return nil
+        }
+        let dir = base.appendingPathComponent("GrammaireActive", isDirectory: true)
+        try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+        return dir.appendingPathComponent("profile_avatar.jpg")
+    }
 
     init() {
         if let raw = UserDefaults.standard.string(forKey: "app_theme_pref"),
            let pref = ThemePreference(rawValue: raw) {
             self.theme = pref
         } else {
-            self.theme = .system
+            self.theme = .light
         }
-        self.slowSpeechDefault = UserDefaults.standard.bool(forKey: "app_slow_speech")
+        let savedSpeed = UserDefaults.standard.double(forKey: "app_speech_speed")
+        if let preset = SpeechSpeedPreset(rawValue: savedSpeed) {
+            self.speechSpeed = preset
+        } else if UserDefaults.standard.bool(forKey: "app_slow_speech") {
+            self.speechSpeed = .slow
+        } else {
+            self.speechSpeed = .normal
+        }
+        self.preferredVoiceId = UserDefaults.standard.string(forKey: "app_voice_id") ?? ""
         if UserDefaults.standard.object(forKey: "app_show_floating_dict") == nil {
             self.showFloatingDictionary = true
         } else {
             self.showFloatingDictionary = UserDefaults.standard.bool(forKey: "app_show_floating_dict")
         }
         self.geminiApiKey = UserDefaults.standard.string(forKey: "app_gemini_api_key") ?? ""
+        self.userName = UserDefaults.standard.string(forKey: "app_user_name") ?? ""
+        if let url = Self.avatarFileURL, let data = try? Data(contentsOf: url) {
+            self.avatarImageData = data
+        } else {
+            self.avatarImageData = nil
+        }
+    }
+
+    func setAvatarImageData(_ rawData: Data) {
+        let processed = Self.compressedAvatarJPEG(from: rawData, maxDimension: 400) ?? rawData
+        self.avatarImageData = processed
+        if let url = Self.avatarFileURL {
+            try? processed.write(to: url, options: .atomic)
+        }
+    }
+
+    func removeAvatar() {
+        self.avatarImageData = nil
+        if let url = Self.avatarFileURL {
+            try? FileManager.default.removeItem(at: url)
+        }
+    }
+
+    private static func compressedAvatarJPEG(from rawData: Data, maxDimension: CGFloat) -> Data? {
+        #if canImport(UIKit)
+        guard let image = UIImage(data: rawData) else { return nil }
+        let size = image.size
+        let maxSide = max(size.width, size.height)
+        let scale = maxSide > maxDimension ? (maxDimension / maxSide) : 1.0
+        let targetSize = CGSize(width: max(1, size.width * scale), height: max(1, size.height * scale))
+        let renderer = UIGraphicsImageRenderer(size: targetSize)
+        let resized = renderer.image { _ in
+            image.draw(in: CGRect(origin: .zero, size: targetSize))
+        }
+        return resized.jpegData(compressionQuality: 0.82)
+        #elseif canImport(AppKit)
+        guard let image = NSImage(data: rawData) else { return nil }
+        let size = image.size
+        guard size.width > 0, size.height > 0 else { return nil }
+        let maxSide = max(size.width, size.height)
+        let scale = maxSide > maxDimension ? (maxDimension / maxSide) : 1.0
+        let targetSize = NSSize(width: max(1, round(size.width * scale)), height: max(1, round(size.height * scale)))
+        let rep = NSBitmapImageRep(
+            bitmapDataPlanes: nil,
+            pixelsWide: Int(targetSize.width),
+            pixelsHigh: Int(targetSize.height),
+            bitsPerSample: 8,
+            samplesPerPixel: 4,
+            hasAlpha: true,
+            isPlanar: false,
+            colorSpaceName: .deviceRGB,
+            bytesPerRow: 0,
+            bitsPerPixel: 0
+        )
+        guard let rep else { return nil }
+        NSGraphicsContext.saveGraphicsState()
+        NSGraphicsContext.current = NSGraphicsContext(bitmapImageRep: rep)
+        image.draw(
+            in: NSRect(origin: .zero, size: targetSize),
+            from: NSRect(origin: .zero, size: size),
+            operation: .copy,
+            fraction: 1.0
+        )
+        NSGraphicsContext.restoreGraphicsState()
+        return rep.representation(using: .jpeg, properties: [.compressionFactor: 0.82])
+        #else
+        return rawData
+        #endif
     }
 }
 

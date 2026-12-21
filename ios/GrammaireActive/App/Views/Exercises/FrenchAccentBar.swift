@@ -25,7 +25,7 @@ struct FrenchAccentBar: View {
                             .foregroundStyle(AppTheme.textPrimary)
                     }
                     .buttonStyle(.plain)
-                    .accessibilityLabel("Chèn \(char)")
+                    .accessibilityLabel("Insert \(char)")
                 }
             }
             .padding(.vertical, 1)

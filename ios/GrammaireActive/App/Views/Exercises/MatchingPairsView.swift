@@ -29,7 +29,7 @@ struct MatchingPairsView: View {
 
                 HStack(alignment: .top, spacing: 12) {
                     VStack(spacing: 8) {
-                        Text("ĐẠI TỪ")
+                        Text("PRONOUN")
                             .font(AppTheme.FontStyle.microHeader)
                             .foregroundStyle(AppTheme.textMuted)
                             .frame(maxWidth: .infinity, alignment: .leading)
@@ -49,7 +49,7 @@ struct MatchingPairsView: View {
                     }
 
                     VStack(spacing: 8) {
-                        Text("ĐỘNG TỪ")
+                        Text("VERB")
                             .font(AppTheme.FontStyle.microHeader)
                             .foregroundStyle(AppTheme.textMuted)
                             .frame(maxWidth: .infinity, alignment: .leading)

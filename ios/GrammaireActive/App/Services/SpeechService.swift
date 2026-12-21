@@ -2,6 +2,22 @@ import Foundation
 import AVFoundation
 import Observation
 
+struct FrenchVoiceOption: Identifiable, Hashable {
+    let id: String
+    let name: String
+    let language: String
+    let qualityRank: Int
+    let qualityLabel: String
+
+    var displayLabel: String {
+        let region = language.split(separator: "-").last.map(String.init) ?? language
+        if qualityLabel.isEmpty {
+            return "\(name) (\(region))"
+        }
+        return "\(name) (\(region) · \(qualityLabel))"
+    }
+}
+
 @MainActor
 @Observable
 final class SpeechService: NSObject, AVSpeechSynthesizerDelegate, AVAudioPlayerDelegate {
@@ -13,11 +29,68 @@ final class SpeechService: NSObject, AVSpeechSynthesizerDelegate, AVAudioPlayerD
     var isPlayingCD: Bool = false
     var activeText: String?
     var activeAudioFile: String?
+    var availableFrenchVoices: [FrenchVoiceOption] = []
 
     override init() {
         super.init()
         synthesizer.delegate = self
         configureAudioSession()
+        loadAvailableFrenchVoices()
+    }
+
+    func loadAvailableFrenchVoices() {
+        let voices = AVSpeechSynthesisVoice.speechVoices()
+            .filter { $0.language.lowercased().hasPrefix("fr") }
+            .map { v -> FrenchVoiceOption in
+                let rank: Int
+                let qLabel: String
+                switch v.quality {
+                case .premium:
+                    rank = 3
+                    qLabel = "Premium"
+                case .enhanced:
+                    rank = 2
+                    qLabel = "Enhanced"
+                default:
+                    rank = 1
+                    qLabel = ""
+                }
+                return FrenchVoiceOption(
+                    id: v.identifier,
+                    name: v.name,
+                    language: v.language,
+                    qualityRank: rank,
+                    qualityLabel: qLabel
+                )
+            }
+            .sorted { lhs, rhs in
+                let lhsFR = lhs.language.lowercased() == "fr-fr"
+                let rhsFR = rhs.language.lowercased() == "fr-fr"
+                if lhsFR != rhsFR { return lhsFR }
+                if lhs.qualityRank != rhs.qualityRank { return lhs.qualityRank > rhs.qualityRank }
+                return lhs.name < rhs.name
+            }
+        self.availableFrenchVoices = voices
+    }
+
+    private func preferredSpeedMultiplier(slowOverride: Bool) -> Float {
+        if slowOverride { return 0.75 }
+        let saved = UserDefaults.standard.double(forKey: "app_speech_speed")
+        if saved >= 0.5 && saved <= 1.5 {
+            return Float(saved)
+        }
+        return 1.0
+    }
+
+    private func resolveFrenchVoice() -> AVSpeechSynthesisVoice? {
+        let preferredId = UserDefaults.standard.string(forKey: "app_voice_id") ?? ""
+        if !preferredId.isEmpty, let chosen = AVSpeechSynthesisVoice(identifier: preferredId) {
+            return chosen
+        }
+        if let best = availableFrenchVoices.first, let voice = AVSpeechSynthesisVoice(identifier: best.id) {
+            return voice
+        }
+        return AVSpeechSynthesisVoice(language: "fr-FR")
     }
 
     private func configureAudioSession() {
@@ -92,7 +165,7 @@ final class SpeechService: NSObject, AVSpeechSynthesizerDelegate, AVAudioPlayerD
             let player = try AVAudioPlayer(contentsOf: url)
             player.delegate = self
             player.enableRate = true
-            let playbackRate: Float = slow ? 0.78 : 1.0
+            let playbackRate = preferredSpeedMultiplier(slowOverride: slow)
             player.rate = playbackRate
 
             let clampedStart = max(0, min(startSec ?? 0, max(0, player.duration - 0.05)))
@@ -124,8 +197,14 @@ final class SpeechService: NSObject, AVSpeechSynthesizerDelegate, AVAudioPlayerD
     func speakFrench(_ text: String, slow: Bool = false) {
         stop()
         let utterance = AVSpeechUtterance(string: text)
-        utterance.voice = AVSpeechSynthesisVoice(language: "fr-FR")
-        utterance.rate = slow ? 0.36 : 0.48
+        utterance.voice = resolveFrenchVoice()
+        let multiplier = preferredSpeedMultiplier(slowOverride: slow)
+        let baseRate: Float = 0.48
+        let computedRate = baseRate * multiplier
+        utterance.rate = min(
+            AVSpeechUtteranceMaximumSpeechRate,
+            max(AVSpeechUtteranceMinimumSpeechRate, computedRate)
+        )
         utterance.pitchMultiplier = 1.0
         activeText = text
         isSpeaking = true

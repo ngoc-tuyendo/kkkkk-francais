@@ -202,14 +202,22 @@ public struct VerbConjugation: Codable, Identifiable, Sendable {
         public let ils: String
 
         public var orderedRows: [(pronoun: String, form: String)] {
-            [
+            let isImpersonal = je.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+                && tu.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+                && nous.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+                && vous.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+                && ils.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+            if isImpersonal && !il.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
+                return [("il", il)]
+            }
+            return [
                 ("je / j'", je),
                 ("tu", tu),
                 ("il / elle / on", il),
                 ("nous", nous),
                 ("vous", vous),
                 ("ils / elles", ils)
-            ]
+            ].filter { !$0.1.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }
         }
     }
 }

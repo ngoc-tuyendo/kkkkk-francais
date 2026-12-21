@@ -35,7 +35,7 @@ struct WordOrderView: View {
                 // Live Output Builder Card (Blueprint 4)
                 VStack(alignment: .leading, spacing: 10) {
                     HStack {
-                        Text("CÂU CỦA BẠN")
+                        Text("YOUR SENTENCE")
                             .font(AppTheme.FontStyle.microHeader)
                             .foregroundStyle(AppTheme.textMuted)
                         Spacer()
@@ -45,7 +45,7 @@ struct WordOrderView: View {
                                     selectedIndices.removeAll()
                                 }
                             } label: {
-                                Text("Xóa")
+                                Text("Clear")
                                     .font(AppTheme.FontStyle.control)
                                     .foregroundStyle(AppTheme.danger)
                             }
@@ -54,7 +54,7 @@ struct WordOrderView: View {
                     }
 
                     if selectedIndices.isEmpty {
-                        Text("Chọn từ bên dưới")
+                        Text("Tap words below")
                             .font(AppTheme.FontStyle.caption)
                             .foregroundStyle(AppTheme.textSubtle)
                             .frame(maxWidth: .infinity, minHeight: 56)
@@ -113,7 +113,7 @@ struct WordOrderView: View {
 
                 // Word Bank
                 VStack(alignment: .leading, spacing: 10) {
-                    Text("TỪ VỰNG")
+                    Text("WORD BANK")
                         .font(AppTheme.FontStyle.microHeader)
                         .foregroundStyle(AppTheme.textMuted)
 
@@ -158,7 +158,7 @@ struct WordOrderView: View {
 
                 if evaluation == nil {
                     PrimaryCTAButton(
-                        title: "Kiểm tra",
+                        title: "Check",
                         isDisabled: selectedIndices.count != currentItem.tokens.count
                     ) {
                         checkOrder()
@@ -173,7 +173,7 @@ struct WordOrderView: View {
                         audioStartSec: currentItem.audioStartSec,
                         audioEndSec: currentItem.audioEndSec,
                         onNext: advance,
-                        nextLabel: index + 1 < payload.items.count ? "Tiếp" : "Kết quả"
+                        nextLabel: index + 1 < payload.items.count ? "Next" : "Results"
                     )
                 }
             }

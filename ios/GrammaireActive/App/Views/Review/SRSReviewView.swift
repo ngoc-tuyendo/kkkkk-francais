@@ -38,15 +38,15 @@ struct SRSReviewView: View {
                 VStack(spacing: 10) {
                     HStack {
                         VStack(alignment: .leading, spacing: 1) {
-                            Text("Révision (SRS)")
+                            Text("Review (SRS)")
                                 .font(AppTheme.FontStyle.pageTitle)
                                 .foregroundStyle(AppTheme.textPrimary)
-                            Text("Ôn tập ngắt quãng SM-2 xuyên A1–B2")
+                            Text("SM-2 spaced repetition")
                                 .font(AppTheme.FontStyle.micro)
                                 .foregroundStyle(AppTheme.textMuted)
                         }
                         Spacer()
-                        Text("\(dueCards.count) đến hạn")
+                        Text("\(dueCards.count) due")
                             .font(.system(size: 11, weight: .bold).monospacedDigit())
                             .foregroundStyle(dueCards.isEmpty ? DomainPalette.emerald.text : DomainPalette.rose.text)
                             .padding(.horizontal, 9)
@@ -57,7 +57,7 @@ struct SRSReviewView: View {
                     FilterPillStrip(
                         selection: $selectedLevelFilter,
                         items: [
-                            FilterPillItem(value: "all", label: "Tất cả", count: countDue(for: nil)),
+                            FilterPillItem(value: "all", label: "All", count: countDue(for: nil)),
                             FilterPillItem(value: "a1", label: "A1", count: countDue(for: "a1")),
                             FilterPillItem(value: "a2", label: "A2", count: countDue(for: "a2")),
                             FilterPillItem(value: "b1", label: "B1", count: countDue(for: "b1")),
@@ -74,8 +74,8 @@ struct SRSReviewView: View {
                     } else {
                         EmptyDashedState(
                             icon: "sparkles",
-                            title: "Không có thẻ đến hạn!",
-                            subtitle: "Khi bạn làm sai hoặc thiếu dấu trong bất kỳ bài A1–B2 nào, hệ thống SM-2 sẽ tự động xếp lịch ôn tại đây.\nTổng thẻ đang theo dõi: \(allCards.count)"
+                            title: "No cards due!",
+                            subtitle: "Missed or accent-warning answers are automatically scheduled here via SM-2.\nTracked cards: \(allCards.count)"
                         )
                     }
                 }
@@ -120,7 +120,7 @@ struct SRSReviewView: View {
             }
 
             VStack(spacing: 14) {
-                Text("CÂU CẦN GHI NHỚ")
+                Text("RECALL")
                     .font(AppTheme.FontStyle.microHeader)
                     .foregroundStyle(AppTheme.textMuted)
 
@@ -143,18 +143,18 @@ struct SRSReviewView: View {
                             .multilineTextAlignment(.center)
 
                         HStack(spacing: 8) {
-                            OutlineButton(title: "Nghe phát âm", icon: "speaker.wave.2", compact: true) {
+                            OutlineButton(title: "Listen", icon: "speaker.wave.2", compact: true) {
                                 speech.speakFrench(card.expectedAnswer, slow: settings.slowSpeechDefault)
                             }
                             if let sourceUnit = store.unit(for: card.unitId) {
-                                OutlineButton(title: "Xem lại lý thuyết", icon: "book", compact: true) {
+                                OutlineButton(title: "Theory", icon: "book", compact: true) {
                                     inspectTheoryUnit = sourceUnit
                                 }
                             }
                         }
                     }
                 } else {
-                    PrimaryCTAButton(title: "Hiện đáp án & giải thích", icon: "eye") {
+                    PrimaryCTAButton(title: "Show Answer", icon: "eye") {
                         withAnimation(AppTheme.Motion.spring) {
                             showAnswer = true
                         }
@@ -174,18 +174,18 @@ struct SRSReviewView: View {
 
             if showAnswer {
                 VStack(spacing: 8) {
-                    Text("Bạn nhớ câu này ở mức nào?")
+                    Text("HOW WELL DID YOU RECALL?")
                         .font(AppTheme.FontStyle.microHeader)
                         .foregroundStyle(AppTheme.textMuted)
 
                     HStack(spacing: 8) {
-                        qualityButton(title: "Quên", subtitle: "1 ngày", palette: .rose) {
+                        qualityButton(title: "Again", subtitle: "1 day", palette: .rose) {
                             grade(card, quality: .again)
                         }
-                        qualityButton(title: "Khó", subtitle: "Ôn sớm", palette: .amber) {
+                        qualityButton(title: "Hard", subtitle: "Soon", palette: .amber) {
                             grade(card, quality: .hard)
                         }
-                        qualityButton(title: "Nhớ tốt", subtitle: "SM-2", palette: .emerald) {
+                        qualityButton(title: "Good", subtitle: "SM-2", palette: .emerald) {
                             grade(card, quality: .good)
                         }
                     }

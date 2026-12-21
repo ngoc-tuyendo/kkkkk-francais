@@ -26,7 +26,7 @@ struct CategorizeView: View {
                 )
 
                 VStack(spacing: 8) {
-                    Text("PHÂN LOẠI")
+                    Text("CATEGORIZE")
                         .font(AppTheme.FontStyle.microHeader)
                         .foregroundStyle(AppTheme.textMuted)
                     Text(currentItem.text)
@@ -91,7 +91,7 @@ struct CategorizeView: View {
                         result: evaluation,
                         audioTranscript: currentItem.text,
                         onNext: advance,
-                        nextLabel: index + 1 < payload.items.count ? "Tiếp" : "Kết quả"
+                        nextLabel: index + 1 < payload.items.count ? "Next" : "Results"
                     )
                 }
             }

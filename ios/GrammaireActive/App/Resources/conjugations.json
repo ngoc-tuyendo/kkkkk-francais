@@ -1,40 +1,8 @@
 {
   "sourcePages": [90, 91],
   "titleFr": "Tableau des conjugaisons",
-  "titleVi": "Bảng chia động từ thiết yếu A1",
+  "titleVi": "Bảng chia động từ A1 (21 động từ)",
   "verbs": [
-    {
-      "infinitive": "être",
-      "group": 0,
-      "meaningVi": "thì, là, ở",
-      "unitRef": 1,
-      "present": {
-        "je": "je suis",
-        "tu": "tu es",
-        "il": "il / elle / on est",
-        "nous": "nous sommes",
-        "vous": "vous êtes",
-        "ils": "ils / elles sont"
-      },
-      "imperatif": ["Sois !", "Soyons !", "Soyez !"],
-      "notesVi": "Trợ động từ cốt lõi, bất quy tắc hoàn toàn."
-    },
-    {
-      "infinitive": "avoir",
-      "group": 0,
-      "meaningVi": "có (cũng dùng chỉ tuổi, đói, khát, nóng, lạnh)",
-      "unitRef": 6,
-      "present": {
-        "je": "j'ai",
-        "tu": "tu as",
-        "il": "il / elle / on a",
-        "nous": "nous avons",
-        "vous": "vous avez",
-        "ils": "ils / elles ont"
-      },
-      "imperatif": ["Aie !", "Ayons !", "Ayez !"],
-      "notesVi": "Chú ý lược âm j'ai và nối âm nous avons [nuzavɔ̃]."
-    },
     {
       "infinitive": "aller",
       "group": 3,
@@ -52,22 +20,6 @@
       "notesVi": "Tuy kết thúc bằng -er nhưng là động từ bất quy tắc nhóm 3."
     },
     {
-      "infinitive": "faire",
-      "group": 3,
-      "meaningVi": "làm",
-      "unitRef": 19,
-      "present": {
-        "je": "je fais",
-        "tu": "tu fais",
-        "il": "il / elle / on fait",
-        "nous": "nous faisons",
-        "vous": "vous faites",
-        "ils": "ils / elles font"
-      },
-      "imperatif": ["Fais !", "Faisons !", "Faites !"],
-      "notesVi": "Ngôi vous là 'vous faites' (không phải faisez!)."
-    },
-    {
       "infinitive": "appeler",
       "group": 1,
       "meaningVi": "gọi (s'appeler: tên là)",
@@ -81,7 +33,23 @@
         "ils": "ils / elles appellent"
       },
       "imperatif": ["Appelle !", "Appelons !", "Appelez !"],
-      "notesVi": "Gấp đôi chữ 'l' ở các ngôi je, tu, il, ils."
+      "notesVi": "Gấp đôi chữ 'l' ở các ngôi je, tu, il/elle/on, ils/elles."
+    },
+    {
+      "infinitive": "avoir",
+      "group": 0,
+      "meaningVi": "có (cũng dùng chỉ tuổi, đói, khát, nóng, lạnh)",
+      "unitRef": 6,
+      "present": {
+        "je": "j'ai",
+        "tu": "tu as",
+        "il": "il / elle / on a",
+        "nous": "nous avons",
+        "vous": "vous avez",
+        "ils": "ils / elles ont"
+      },
+      "imperatif": ["Aie !", "Ayons !", "Ayez !"],
+      "notesVi": "Trợ động từ cốt lõi. Chú ý lược âm j'ai và nối âm nous avons [nuzavɔ̃]."
     },
     {
       "infinitive": "commencer",
@@ -113,7 +81,7 @@
         "ils": "ils / elles doivent"
       },
       "imperatif": [],
-      "notesVi": "Động từ khiếm khuyết thường đi kèm động từ nguyên mẫu."
+      "notesVi": "Động từ khiếm khuyết, thường đi kèm động từ nguyên mẫu."
     },
     {
       "infinitive": "écrire",
@@ -129,7 +97,247 @@
         "ils": "ils / elles écrivent"
       },
       "imperatif": ["Écris !", "Écrivons !", "Écrivez !"],
-      "notesVi": "Số nhiều thêm âm 'v' (écriv-)."
+      "notesVi": "Số nhiều thêm phụ âm 'v' (écriv-)."
+    },
+    {
+      "infinitive": "être",
+      "group": 0,
+      "meaningVi": "thì, là, ở",
+      "unitRef": 1,
+      "present": {
+        "je": "je suis",
+        "tu": "tu es",
+        "il": "il / elle / on est",
+        "nous": "nous sommes",
+        "vous": "vous êtes",
+        "ils": "ils / elles sont"
+      },
+      "imperatif": ["Sois !", "Soyons !", "Soyez !"],
+      "notesVi": "Trợ động từ cốt lõi, bất quy tắc hoàn toàn."
+    },
+    {
+      "infinitive": "faire",
+      "group": 3,
+      "meaningVi": "làm",
+      "unitRef": 19,
+      "present": {
+        "je": "je fais",
+        "tu": "tu fais",
+        "il": "il / elle / on fait",
+        "nous": "nous faisons",
+        "vous": "vous faites",
+        "ils": "ils / elles font"
+      },
+      "imperatif": ["Fais !", "Faisons !", "Faites !"],
+      "notesVi": "Ngôi vous là 'vous faites' (không phải faisez!), ngôi ils/elles là 'font'."
+    },
+    {
+      "infinitive": "jeter",
+      "group": 1,
+      "meaningVi": "ném, vứt",
+      "unitRef": 33,
+      "present": {
+        "je": "je jette",
+        "tu": "tu jettes",
+        "il": "il / elle / on jette",
+        "nous": "nous jetons",
+        "vous": "vous jetez",
+        "ils": "ils / elles jettent"
+      },
+      "imperatif": ["Jette !", "Jetons !", "Jetez !"],
+      "notesVi": "Gấp đôi chữ 't' ở các ngôi je, tu, il/elle/on, ils/elles."
+    },
+    {
+      "infinitive": "lire",
+      "group": 3,
+      "meaningVi": "đọc",
+      "unitRef": 27,
+      "present": {
+        "je": "je lis",
+        "tu": "tu lis",
+        "il": "il / elle / on lit",
+        "nous": "nous lisons",
+        "vous": "vous lisez",
+        "ils": "ils / elles lisent"
+      },
+      "imperatif": ["Lis !", "Lisons !", "Lisez !"],
+      "notesVi": "Số nhiều thêm âm 's' đọc là [z] (lisons, lisez, lisent)."
+    },
+    {
+      "infinitive": "manger",
+      "group": 1,
+      "meaningVi": "ăn",
+      "unitRef": 32,
+      "present": {
+        "je": "je mange",
+        "tu": "tu manges",
+        "il": "il / elle / on mange",
+        "nous": "nous mangeons",
+        "vous": "vous mangez",
+        "ils": "ils / elles mangent"
+      },
+      "imperatif": ["Mange !", "Mangeons !", "Mangez !"],
+      "notesVi": "Thêm chữ 'e' ở ngôi nous (mangeons) để giữ âm [ʒ]."
+    },
+    {
+      "infinitive": "mettre",
+      "group": 3,
+      "meaningVi": "đặt, để, mặc (quần áo)",
+      "unitRef": 27,
+      "present": {
+        "je": "je mets",
+        "tu": "tu mets",
+        "il": "il / elle / on met",
+        "nous": "nous mettons",
+        "vous": "vous mettez",
+        "ils": "ils / elles mettent"
+      },
+      "imperatif": ["Mets !", "Mettons !", "Mettez !"],
+      "notesVi": "Số ít bỏ một chữ 't' (mets, met); số nhiều giữ hai chữ 'tt'."
+    },
+    {
+      "infinitive": "parler",
+      "group": 1,
+      "meaningVi": "nói, nói chuyện",
+      "unitRef": 8,
+      "present": {
+        "je": "je parle",
+        "tu": "tu parles",
+        "il": "il / elle / on parle",
+        "nous": "nous parlons",
+        "vous": "vous parlez",
+        "ils": "ils / elles parlent"
+      },
+      "imperatif": ["Parle !", "Parlons !", "Parlez !"],
+      "notesVi": "Mẫu chuẩn của động từ nhóm 1 (-er): -e, -es, -e, -ons, -ez, -ent."
+    },
+    {
+      "infinitive": "partir",
+      "group": 3,
+      "meaningVi": "rời đi, khởi hành",
+      "unitRef": 27,
+      "present": {
+        "je": "je pars",
+        "tu": "tu pars",
+        "il": "il / elle / on part",
+        "nous": "nous partons",
+        "vous": "vous partez",
+        "ils": "ils / elles partent"
+      },
+      "imperatif": ["Pars !", "Partons !", "Partez !"],
+      "notesVi": "Động từ nhóm 3 kết thúc -ir (không chia theo -issons): số ít bỏ 't'."
+    },
+    {
+      "infinitive": "pleuvoir",
+      "group": 3,
+      "meaningVi": "mưa (trời mưa)",
+      "unitRef": 20,
+      "present": {
+        "je": "",
+        "tu": "",
+        "il": "il pleut",
+        "nous": "",
+        "vous": "",
+        "ils": ""
+      },
+      "imperatif": [],
+      "notesVi": "Động từ vô nhân xưng, chỉ chia ở ngôi 'il' (il pleut)."
+    },
+    {
+      "infinitive": "pouvoir",
+      "group": 3,
+      "meaningVi": "có thể",
+      "unitRef": 24,
+      "present": {
+        "je": "je peux",
+        "tu": "tu peux",
+        "il": "il / elle / on peut",
+        "nous": "nous pouvons",
+        "vous": "vous pouvez",
+        "ils": "ils / elles peuvent"
+      },
+      "imperatif": [],
+      "notesVi": "Động từ khiếm khuyết: je/tu kết thúc bằng -x (peux)."
+    },
+    {
+      "infinitive": "savoir",
+      "group": 3,
+      "meaningVi": "biết",
+      "unitRef": 27,
+      "present": {
+        "je": "je sais",
+        "tu": "tu sais",
+        "il": "il / elle / on sait",
+        "nous": "nous savons",
+        "vous": "vous savez",
+        "ils": "ils / elles savent"
+      },
+      "imperatif": ["Sache !", "Sachons !", "Sachez !"],
+      "notesVi": "Chú ý thức mệnh lệnh bất quy tắc: Sache, Sachons, Sachez."
+    },
+    {
+      "infinitive": "sortir",
+      "group": 3,
+      "meaningVi": "đi ra ngoài",
+      "unitRef": 27,
+      "present": {
+        "je": "je sors",
+        "tu": "tu sors",
+        "il": "il / elle / on sort",
+        "nous": "nous sortons",
+        "vous": "vous sortez",
+        "ils": "ils / elles sortent"
+      },
+      "imperatif": ["Sors !", "Sortons !", "Sortez !"],
+      "notesVi": "Chia tương tự 'partir': số ít bỏ 't' (sors), số nhiều giữ 't'."
+    },
+    {
+      "infinitive": "traduire",
+      "group": 3,
+      "meaningVi": "dịch (ngôn ngữ)",
+      "unitRef": 27,
+      "present": {
+        "je": "je traduis",
+        "tu": "tu traduis",
+        "il": "il / elle / on traduit",
+        "nous": "nous traduisons",
+        "vous": "vous traduisez",
+        "ils": "ils / elles traduisent"
+      },
+      "imperatif": ["Traduis !", "Traduisons !", "Traduisez !"],
+      "notesVi": "Số nhiều thêm âm 's' đọc là [z] (traduisons, traduisez, traduisent)."
+    },
+    {
+      "infinitive": "venir",
+      "group": 3,
+      "meaningVi": "đến (cũng dùng tạo quá khứ gần: venir de + V)",
+      "unitRef": 19,
+      "present": {
+        "je": "je viens",
+        "tu": "tu viens",
+        "il": "il / elle / on vient",
+        "nous": "nous venons",
+        "vous": "vous venez",
+        "ils": "ils / elles viennent"
+      },
+      "imperatif": ["Viens !", "Venons !", "Venez !"],
+      "notesVi": "Đổi gốc thành 'vien-' ở số ít và 'vienn-' ở ngôi ils/elles."
+    },
+    {
+      "infinitive": "vouloir",
+      "group": 3,
+      "meaningVi": "muốn",
+      "unitRef": 24,
+      "present": {
+        "je": "je veux",
+        "tu": "tu veux",
+        "il": "il / elle / on veut",
+        "nous": "nous voulons",
+        "vous": "vous voulez",
+        "ils": "ils / elles veulent"
+      },
+      "imperatif": [],
+      "notesVi": "Động từ khiếm khuyết: je/tu kết thúc bằng -x (veux)."
     }
   ]
 }

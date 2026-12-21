@@ -28,7 +28,7 @@ public final class SQLiteDictionaryStore: @unchecked Sendable {
 
     public func search(
         query rawQuery: String,
-        direction: DictionaryDirection = .auto,
+        direction: DictionaryDirection = .frToVi,
         limit: Int = 20
     ) -> [DictionaryEntry] {
         guard let db else { return [] }
@@ -70,33 +70,6 @@ public final class SQLiteDictionaryStore: @unchecked Sendable {
             }
             if results.count < limit && q.count >= 2 {
                 appendUnique(queryFTS(db: db, norm: q, columnFilter: "meaning_vi_norm", limit: limit - results.count))
-            }
-
-        case .auto:
-            // 1. Exact French headword match (with or without leading article)
-            appendUnique(queryExactHeadword(db: db, norm: stripped, limit: limit))
-            if stripped != q {
-                appendUnique(queryExactHeadword(db: db, norm: q, limit: limit))
-            }
-
-            // 2. Exact Lexique 3.83 inflected form match
-            if results.count < limit {
-                appendUnique(queryInflection(db: db, formNorm: stripped, limit: max(4, limit - results.count)))
-            }
-
-            // 3. French headword prefix match via B-tree range scan
-            if results.count < limit && stripped.count >= 2 {
-                appendUnique(queryPrefixHeadword(db: db, prefix: stripped, limit: limit - results.count))
-            }
-
-            // 4. Vietnamese exact/prefix meaning match
-            if results.count < limit && q.count >= 2 {
-                appendUnique(queryVietnamesePrefix(db: db, norm: q, limit: limit - results.count))
-            }
-
-            // 5. FTS5 full-text reverse search
-            if results.count < limit && q.count >= 2 {
-                appendUnique(queryFTS(db: db, norm: q, columnFilter: nil, limit: limit - results.count))
             }
         }
 

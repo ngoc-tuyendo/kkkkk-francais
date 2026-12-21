@@ -35,7 +35,7 @@ struct ExerciseSessionView: View {
                 // Sticky Frosted Session Header
                 FrostedHeaderBar {
                     HStack(spacing: 10) {
-                        IconActionButton(systemName: "xmark", label: "Đóng", size: 32) {
+                        IconActionButton(systemName: "xmark", label: "Close", size: 32) {
                             dismiss()
                         }
 
@@ -44,12 +44,12 @@ struct ExerciseSessionView: View {
                             .frame(width: 1, height: 18)
 
                         VStack(alignment: .leading, spacing: 1) {
-                            Text("Bài \(exercise.exerciseNumber) · Unité \(unit.unitNumber)")
+                            Text("Exercise \(exercise.exerciseNumber) · Unité \(unit.unitNumber)")
                                 .font(AppTheme.FontStyle.cardTitle)
                                 .foregroundStyle(AppTheme.textPrimary)
                                 .monospacedDigit()
                                 .lineLimit(1)
-                            Text(exercise.type.badgeTitleVi)
+                            Text(exercise.type.badgeTitle)
                                 .font(AppTheme.FontStyle.micro)
                                 .foregroundStyle(AppTheme.textMuted)
                                 .lineLimit(1)
@@ -135,9 +135,9 @@ struct ExerciseSessionView: View {
             VStack {
                 EmptyDashedState(
                     icon: "wrench.and.screwdriver",
-                    title: "Sắp hỗ trợ",
-                    subtitle: exercise.type.badgeTitleVi,
-                    ctaTitle: "Đóng",
+                    title: "Coming Soon",
+                    subtitle: exercise.type.badgeTitle,
+                    ctaTitle: "Close",
                     onCTA: { dismiss() }
                 )
                 .padding(20)
@@ -157,11 +157,11 @@ struct ExerciseSessionView: View {
                         percent: accuracyPct,
                         size: 92,
                         lineWidth: 8,
-                        subtitle: "ĐIỂM"
+                        subtitle: "SCORE"
                     )
 
                     VStack(spacing: 4) {
-                        Text("Hoàn thành Bài \(exercise.exerciseNumber)")
+                        Text("Exercise \(exercise.exerciseNumber) Complete")
                             .font(AppTheme.FontStyle.hero)
                             .foregroundStyle(AppTheme.textPrimary)
                             .monospacedDigit()
@@ -172,9 +172,9 @@ struct ExerciseSessionView: View {
                     }
 
                     HStack(spacing: 10) {
-                        statBox(label: "CHÍNH XÁC", value: "\(Int(accuracyPct.rounded()))%", palette: scorePalette)
-                        statBox(label: "ĐÚNG", value: "\(finalCorrect)/\(finalTotal)", palette: .blue)
-                        statBox(label: "THƯỞNG", value: "+\(earnedXP) XP", palette: .amber)
+                        statBox(label: "ACCURACY", value: "\(Int(accuracyPct.rounded()))%", palette: scorePalette)
+                        statBox(label: "CORRECT", value: "\(finalCorrect)/\(finalTotal)", palette: .blue)
+                        statBox(label: "REWARD", value: "+\(earnedXP) XP", palette: .amber)
                     }
 
                     if finalCorrect < finalTotal {
@@ -182,7 +182,7 @@ struct ExerciseSessionView: View {
                             Image(systemName: "rectangle.stack.badge.plus")
                                 .font(.system(size: 13, weight: .semibold))
                                 .foregroundStyle(DomainPalette.blue.solid)
-                            Text("Câu sai đã thêm vào Révision.")
+                            Text("Missed items added to Review.")
                                 .font(AppTheme.FontStyle.caption)
                                 .foregroundStyle(DomainPalette.blue.text)
                         }
@@ -210,15 +210,15 @@ struct ExerciseSessionView: View {
                 )
 
                 HStack(spacing: 10) {
-                    OutlineButton(title: "Làm lại", icon: "arrow.counterclockwise", fullWidth: true) {
+                    OutlineButton(title: "Retry", icon: "arrow.counterclockwise", fullWidth: true) {
                         withAnimation(AppTheme.Motion.spring) {
                             sessionRunId = UUID()
                             isFinished = false
                         }
                     }
 
-                    PrimaryCTAButton(title: "Hoàn tất", icon: "checkmark") {
-                        toast.show("Hoàn thành Bài \(exercise.exerciseNumber) · +\(earnedXP) XP")
+                    PrimaryCTAButton(title: "Done", icon: "checkmark") {
+                        toast.show("Completed Exercise \(exercise.exerciseNumber) · +\(earnedXP) XP")
                         dismiss()
                     }
                 }
@@ -376,7 +376,7 @@ struct ExerciseHeaderBanner: View {
 
             if let ex = exercise.example, let p = ex.promptFr, let a = ex.answerFr {
                 HStack(spacing: 6) {
-                    Text("MẪU")
+                    Text("EXAMPLE")
                         .font(.system(size: 10, weight: .bold))
                         .foregroundStyle(DomainPalette.blue.text)
                         .padding(.horizontal, 6)
@@ -435,9 +435,9 @@ struct FeedbackCardView: View {
 
     private var heading: String {
         switch result.status {
-        case .correct: return "Chính xác"
-        case .accentWarning: return "Chú ý dấu"
-        case .incorrect: return "Chưa đúng"
+        case .correct: return "Correct"
+        case .accentWarning: return "Check Accents"
+        case .incorrect: return "Incorrect"
         }
     }
 
@@ -457,7 +457,7 @@ struct FeedbackCardView: View {
                 if audioFile != nil || audioTranscript != nil {
                     IconActionButton(
                         systemName: audioFile != nil ? "headphones" : "speaker.wave.2",
-                        label: audioFile != nil ? "Nghe audio CD" : "Nghe câu chuẩn",
+                        label: audioFile != nil ? "Play CD audio" : "Listen",
                         size: 32
                     ) {
                         speech.playExerciseAudio(

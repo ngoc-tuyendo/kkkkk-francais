@@ -1,13 +1,11 @@
 import Foundation
 
 public enum DictionaryDirection: String, Codable, CaseIterable, Sendable, Hashable {
-    case auto
     case frToVi = "fr_vi"
     case viToFr = "vi_fr"
 
     public var label: String {
         switch self {
-        case .auto: return "Tự động"
         case .frToVi: return "Fr → Vi"
         case .viToFr: return "Vi → Fr"
         }
@@ -93,19 +91,19 @@ public enum DictionaryMatcher {
         return normalized
     }
 
-    /// Ranks offline + cached entries matching French, Vietnamese, or both depending on `direction`.
+    /// Ranks offline + cached entries matching French or Vietnamese depending on `direction`.
     public static func search(
         query: String,
         in entries: [DictionaryEntry],
-        direction: DictionaryDirection = .auto,
+        direction: DictionaryDirection = .frToVi,
         limit: Int = 20
     ) -> [DictionaryEntry] {
         let q = normalize(query)
         guard !q.isEmpty else { return [] }
         let stripped = stripLeadingArticle(q)
 
-        let searchFrench = direction != .viToFr
-        let searchVietnamese = direction != .frToVi
+        let searchFrench = direction == .frToVi
+        let searchVietnamese = direction == .viToFr
 
         var scored: [(DictionaryEntry, Int)] = []
         for entry in entries {

@@ -56,7 +56,7 @@ struct FillInBlankView: View {
                        (exercise.audioFile != nil || currentItem.audioTranscriptFr != nil) {
                         HStack(spacing: 8) {
                             PrimaryCTAButton(
-                                title: exercise.audioFile != nil ? "Nghe CD" : "Nghe",
+                                title: exercise.audioFile != nil ? "Play CD" : "Listen",
                                 icon: exercise.audioFile != nil ? "headphones" : "speaker.wave.2.fill",
                                 compact: true
                             ) {
@@ -69,7 +69,7 @@ struct FillInBlankView: View {
                                 )
                             }
 
-                            OutlineButton(title: "Chậm", icon: "tortoise.fill", compact: true) {
+                            OutlineButton(title: "Slow", icon: "tortoise.fill", compact: true) {
                                 speech.playExerciseAudio(
                                     audioFile: exercise.audioFile,
                                     startSec: currentItem.audioStartSec,
@@ -99,7 +99,7 @@ struct FillInBlankView: View {
                                         .frame(width: 24)
                                 }
                                 TextField(
-                                    "Nhập đáp án...",
+                                    "Type answer...",
                                     text: Binding(
                                         get: { bIdx < blankInputs.count ? blankInputs[bIdx] : "" },
                                         set: { newVal in
@@ -142,7 +142,7 @@ struct FillInBlankView: View {
                         }
 
                         PrimaryCTAButton(
-                            title: "Kiểm tra",
+                            title: "Check",
                             isDisabled: blankInputs.allSatisfy { $0.trimmingCharacters(in: .whitespaces).isEmpty }
                         ) {
                             checkAnswers()
@@ -167,7 +167,7 @@ struct FillInBlankView: View {
                         audioStartSec: currentItem.audioStartSec,
                         audioEndSec: currentItem.audioEndSec,
                         onNext: advance,
-                        nextLabel: index + 1 < payload.items.count ? "Tiếp" : "Kết quả"
+                        nextLabel: index + 1 < payload.items.count ? "Next" : "Results"
                     )
                 }
             }

@@ -35,7 +35,7 @@ let package = Package(
             name: "GrammairePreview",
             dependencies: ["GrammaireCore"],
             path: "GrammaireActive/App",
-            exclude: ["Info.plist"],
+            exclude: ["Info.plist", "Assets.xcassets"],
             resources: [
                 .copy("Resources")
             ],

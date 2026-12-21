@@ -1,7 +1,159 @@
 import SwiftUI
+import GrammaireCore
 #if !MAC_PREVIEW
 import SwiftData
 #endif
+#if os(iOS)
+import PhotosUI
+import UIKit
+import UniformTypeIdentifiers
+#elseif os(macOS)
+import AppKit
+import UniformTypeIdentifiers
+#endif
+
+// MARK: - Backup JSON FileDocument (for iOS Files / iCloud Drive Export)
+
+struct BackupJSONDocument: FileDocument {
+    static var readableContentTypes: [UTType] { [.json] }
+    var data: Data
+
+    init(data: Data = Data()) {
+        self.data = data
+    }
+
+    init(configuration: ReadConfiguration) throws {
+        self.data = configuration.file.regularFileContents ?? Data()
+    }
+
+    func fileWrapper(configuration: WriteConfiguration) throws -> FileWrapper {
+        FileWrapper(regularFileWithContents: data)
+    }
+}
+
+// MARK: - App Brand Icon View (iOS Assets.xcassets + macOS Preview)
+
+struct AppBrandIconView: View {
+    var size: CGFloat = 32
+
+    var body: some View {
+        brandImage
+            .resizable()
+            .scaledToFill()
+            .frame(width: size, height: size)
+            .clipShape(RoundedRectangle(cornerRadius: size * 0.225, style: .continuous))
+            .overlay(
+                RoundedRectangle(cornerRadius: size * 0.225, style: .continuous)
+                    .stroke(AppTheme.border, lineWidth: 0.75)
+            )
+            .shadow(color: .black.opacity(0.08), radius: 3, y: 1)
+    }
+
+    private var brandImage: Image {
+        #if MAC_PREVIEW
+        let url = URL(fileURLWithPath: #filePath)
+            .deletingLastPathComponent() // Theme
+            .deletingLastPathComponent() // App
+            .appendingPathComponent("Assets.xcassets/BrandIcon.imageset/BrandIcon.png")
+        if let ns = NSImage(contentsOf: url) {
+            return Image(nsImage: ns)
+        }
+        return Image(systemName: "book.closed.fill")
+        #else
+        return Image("BrandIcon")
+        #endif
+    }
+}
+
+// MARK: - Profile Avatar View
+
+struct ProfileAvatarView: View {
+    let imageData: Data?
+    let initials: String?
+    var size: CGFloat = 42
+    var palette: DomainPalette = .blue
+
+    var body: some View {
+        ZStack {
+            if let avatarImage = decodedImage {
+                avatarImage
+                    .resizable()
+                    .scaledToFill()
+                    .frame(width: size, height: size)
+                    .clipShape(Circle())
+            } else {
+                Circle()
+                    .fill(palette.softBg)
+                    .frame(width: size, height: size)
+                if let initials, !initials.isEmpty {
+                    Text(initials)
+                        .font(.system(size: size * 0.38, weight: .heavy))
+                        .foregroundStyle(palette.text)
+                } else {
+                    Image(systemName: "person.crop.circle.fill")
+                        .font(.system(size: size * 0.52, weight: .semibold))
+                        .foregroundStyle(palette.solid)
+                }
+            }
+        }
+        .overlay(
+            Circle()
+                .stroke(palette.border.opacity(0.8), lineWidth: 1)
+        )
+    }
+
+    private var decodedImage: Image? {
+        guard let imageData else { return nil }
+        #if canImport(UIKit)
+        if let ui = UIImage(data: imageData) {
+            return Image(uiImage: ui)
+        }
+        #elseif canImport(AppKit)
+        if let ns = NSImage(data: imageData) {
+            return Image(nsImage: ns)
+        }
+        #endif
+        return nil
+    }
+}
+
+// MARK: - Subtle Press-Feedback Pill Button Style
+
+private struct SubtlePressPillButtonStyle: ButtonStyle {
+    enum PressTone { case neutral, danger }
+    var tone: PressTone = .neutral
+
+    func makeBody(configuration: Configuration) -> some View {
+        let pressed = configuration.isPressed
+        let bg: Color = {
+            guard pressed else { return AppTheme.cardBg }
+            return tone == .danger ? DomainPalette.rose.softBg : AppTheme.subtleBg
+        }()
+        let border: Color = {
+            guard pressed else { return AppTheme.border }
+            return tone == .danger ? DomainPalette.rose.border : AppTheme.activeBorder
+        }()
+        let fg: Color = {
+            guard pressed else { return tone == .danger ? AppTheme.textMuted : AppTheme.textBody }
+            return tone == .danger ? AppTheme.danger : AppTheme.textPrimary
+        }()
+
+        configuration.label
+            .foregroundStyle(fg)
+            .padding(.horizontal, 10)
+            .frame(height: 28)
+            .background(
+                RoundedRectangle(cornerRadius: AppTheme.Radius.sm, style: .continuous)
+                    .fill(bg)
+            )
+            .overlay(
+                RoundedRectangle(cornerRadius: AppTheme.Radius.sm, style: .continuous)
+                    .stroke(border, lineWidth: 1)
+            )
+            .contentShape(RoundedRectangle(cornerRadius: AppTheme.Radius.sm, style: .continuous))
+            .animation(.easeOut(duration: 0.12), value: pressed)
+    }
+}
 
 // MARK: - Buttons (Section 2.2 & 5.1)
 
@@ -133,7 +285,7 @@ struct FlatProgressBar: View {
         }
         .frame(height: height)
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("Tiến độ")
+        .accessibilityLabel("Progress")
         .accessibilityValue("\(Int((clamped * 100).rounded()))%")
     }
 }
@@ -207,7 +359,7 @@ struct CircularScoreGauge: View {
         }
         .frame(width: size, height: size)
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel(subtitle ?? "Điểm số")
+        .accessibilityLabel(subtitle ?? "Score")
         .accessibilityValue("\(Int(clamped.rounded()))%")
     }
 }
@@ -380,7 +532,7 @@ struct AccordionCard<Header: View, Trailing: View, Content: View>: View {
                         .contentShape(Rectangle())
                 }
                 .buttonStyle(.plain)
-                .accessibilityLabel(isOpen ? "Thu gọn" : "Mở rộng")
+                .accessibilityLabel(isOpen ? "Collapse" : "Expand")
             }
             .padding(.horizontal, 14)
             .padding(.vertical, 12)
@@ -437,7 +589,7 @@ struct ExpandableSearchBar: View {
                         .foregroundStyle(AppTheme.textSubtle)
                 }
                 .buttonStyle(.plain)
-                .accessibilityLabel("Xóa tìm kiếm")
+                .accessibilityLabel("Clear search")
             }
         }
         .padding(.horizontal, 12)
@@ -491,7 +643,7 @@ struct SubPageHeaderBar<Trailing: View>: View {
                         )
                 }
                 .buttonStyle(.plain)
-                .accessibilityLabel("Quay lại")
+                .accessibilityLabel("Back")
 
                 Rectangle()
                     .fill(AppTheme.border)
@@ -584,8 +736,8 @@ struct UnifiedBottomBar: View {
                     .contentShape(Rectangle())
             }
             .buttonStyle(.plain)
-            .accessibilityLabel("Cài đặt")
-            .help("Cài đặt")
+            .accessibilityLabel("Settings")
+            .help("Settings")
         }
         .padding(.horizontal, 6)
     }
@@ -630,7 +782,7 @@ struct UnifiedBottomBar: View {
                 HStack(spacing: 6) {
                     Image(systemName: "gearshape")
                         .font(.system(size: 13, weight: .semibold))
-                    Text("Cài đặt")
+                    Text("Settings")
                         .font(.system(size: 13, weight: .semibold))
                 }
                 .foregroundStyle(AppTheme.textBody)
@@ -739,7 +891,7 @@ struct ErrorRetryCard: View {
             }
 
             Button(action: onRetry) {
-                Text("Thử lại")
+                Text("Retry")
                     .font(AppTheme.FontStyle.control)
                     .foregroundStyle(.white)
                     .frame(maxWidth: .infinity, minHeight: 44)
@@ -817,12 +969,16 @@ struct SettingsSheetView: View {
     @Environment(AppSettingsStore.self) private var settings
     @Environment(ToastCenter.self) private var toast
     @Environment(SpeechService.self) private var speech
+    @Environment(DictionaryService.self) private var dictionary
 
     #if MAC_PREVIEW
     @Environment(LocalProgressStore.self) private var modelContext
-    private var progressCount: Int { modelContext.progressRecords.count }
-    private var srsCount: Int { modelContext.srsCards.count }
-    private var evalCount: Int { modelContext.evalRecords.count }
+    private var progressRecords: [UnitProgressRecord] { modelContext.progressRecords }
+    private var srsCards: [SRSCardRecord] { modelContext.srsCards }
+    private var evalRecords: [AutoEvaluationRecord] { modelContext.evalRecords }
+    private var progressCount: Int { progressRecords.count }
+    private var srsCount: Int { srsCards.count }
+    private var evalCount: Int { evalRecords.count }
     #else
     @Environment(\.modelContext) private var modelContext
     @Query private var progressRecords: [UnitProgressRecord]
@@ -836,6 +992,12 @@ struct SettingsSheetView: View {
     private enum ModalPage { case main, data }
     @State private var page: ModalPage = .main
     @State private var confirmingReset: Bool = false
+    #if os(iOS)
+    @State private var selectedPhotoItem: PhotosPickerItem?
+    @State private var isExportingBackup: Bool = false
+    @State private var isImportingBackup: Bool = false
+    @State private var exportDocument: BackupJSONDocument = BackupJSONDocument()
+    #endif
 
     var body: some View {
         @Bindable var settings = settings
@@ -850,7 +1012,7 @@ struct SettingsSheetView: View {
             // Modal Header (supports In-Modal Sub-View with < Back)
             HStack(spacing: 10) {
                 if page == .data {
-                    IconActionButton(systemName: "chevron.left", label: "Quay lại", size: 32) {
+                    IconActionButton(systemName: "chevron.left", label: "Back", size: 32) {
                         withAnimation(AppTheme.Motion.flip) {
                             confirmingReset = false
                             page = .main
@@ -858,13 +1020,29 @@ struct SettingsSheetView: View {
                     }
                 }
 
-                Text(page == .main ? "Cài đặt" : "Dữ liệu học tập")
-                    .font(AppTheme.FontStyle.cardTitle)
-                    .foregroundStyle(AppTheme.textPrimary)
+                if page == .main {
+                    HStack(spacing: 10) {
+                        AppBrandIconView(size: 34)
+                        VStack(alignment: .leading, spacing: 1) {
+                            Text("Grammaire Active")
+                                .font(AppTheme.FontStyle.cardTitle)
+                                .foregroundStyle(AppTheme.textPrimary)
+                                .lineLimit(1)
+                            Text("Le français, simplement.")
+                                .font(AppTheme.FontStyle.micro.italic())
+                                .foregroundStyle(AppTheme.textMuted)
+                                .lineLimit(1)
+                        }
+                    }
+                } else {
+                    Text("Learning Data")
+                        .font(AppTheme.FontStyle.cardTitle)
+                        .foregroundStyle(AppTheme.textPrimary)
+                }
 
                 Spacer()
 
-                IconActionButton(systemName: "xmark", label: "Đóng", size: 32) {
+                IconActionButton(systemName: "xmark", label: "Close", size: 32) {
                     dismiss()
                 }
             }
@@ -899,7 +1077,7 @@ struct SettingsSheetView: View {
                 Button {
                     dismiss()
                 } label: {
-                    Text("Xong")
+                    Text("Done")
                         .font(AppTheme.FontStyle.control)
                         .foregroundStyle(AppTheme.primaryCtaText)
                         .padding(.horizontal, 18)
@@ -917,13 +1095,145 @@ struct SettingsSheetView: View {
         }
         .background(AppTheme.cardBg)
         .preferredColorScheme(settings.theme.colorScheme)
+        #if os(iOS)
+        .fileExporter(
+            isPresented: $isExportingBackup,
+            document: exportDocument,
+            contentType: .json,
+            defaultFilename: AppBackupPayload.defaultFilename()
+        ) { result in
+            switch result {
+            case .success:
+                toast.show("Backup exported")
+            case .failure(let error):
+                toast.show("Export failed: \(error.localizedDescription)", isError: true)
+            }
+        }
+        .fileImporter(
+            isPresented: $isImportingBackup,
+            allowedContentTypes: [.json],
+            allowsMultipleSelection: false
+        ) { result in
+            switch result {
+            case .success(let urls):
+                guard let url = urls.first else { return }
+                let didStart = url.startAccessingSecurityScopedResource()
+                defer {
+                    if didStart { url.stopAccessingSecurityScopedResource() }
+                }
+                do {
+                    let data = try Data(contentsOf: url)
+                    try restoreBackup(from: data)
+                    toast.show("Backup restored")
+                } catch {
+                    toast.show("Invalid backup file", isError: true)
+                }
+            case .failure(let error):
+                toast.show("Import failed: \(error.localizedDescription)", isError: true)
+            }
+        }
+        #endif
     }
 
     private func mainSettingsContent(settings: Bindable<AppSettingsStore>) -> some View {
         VStack(alignment: .leading, spacing: 18) {
+            // Profile (Name & Avatar Photo)
+            VStack(alignment: .leading, spacing: 8) {
+                Text("PROFILE")
+                    .font(AppTheme.FontStyle.microHeader)
+                    .foregroundStyle(AppTheme.textMuted)
+
+                HStack(spacing: 12) {
+                    ProfileAvatarView(
+                        imageData: settings.wrappedValue.avatarImageData,
+                        initials: settings.wrappedValue.userInitials,
+                        size: 56,
+                        palette: .blue
+                    )
+
+                    VStack(alignment: .leading, spacing: 8) {
+                        TextField("Your name...", text: settings.userName)
+                            .font(AppTheme.FontStyle.bodyMedium)
+                            .textFieldStyle(.plain)
+                            .padding(.horizontal, 10)
+                            .frame(height: 36)
+                            .background(
+                                RoundedRectangle(cornerRadius: AppTheme.Radius.sm, style: .continuous)
+                                    .fill(AppTheme.inputBg)
+                            )
+                            .overlay(
+                                RoundedRectangle(cornerRadius: AppTheme.Radius.sm, style: .continuous)
+                                    .stroke(AppTheme.inputBorder, lineWidth: 1)
+                            )
+
+                        HStack(spacing: 8) {
+                            #if os(iOS)
+                            PhotosPicker(selection: $selectedPhotoItem, matching: .images) {
+                                HStack(spacing: 5) {
+                                    Image(systemName: "photo.badge.plus")
+                                        .font(.system(size: 11, weight: .semibold))
+                                    Text(settings.wrappedValue.avatarImageData == nil ? "Upload Photo" : "Change Photo")
+                                        .font(.system(size: 11.5, weight: .semibold))
+                                }
+                            }
+                            .buttonStyle(SubtlePressPillButtonStyle(tone: .neutral))
+                            .onChange(of: selectedPhotoItem) { _, newItem in
+                                guard let newItem else { return }
+                                let appSettings = settings.wrappedValue
+                                Task {
+                                    if let data = try? await newItem.loadTransferable(type: Data.self) {
+                                        await MainActor.run {
+                                            appSettings.setAvatarImageData(data)
+                                            toast.show("Photo updated")
+                                        }
+                                    }
+                                    await MainActor.run {
+                                        selectedPhotoItem = nil
+                                    }
+                                }
+                            }
+                            #elseif os(macOS)
+                            Button {
+                                pickMacAvatarPhoto(settings: settings.wrappedValue)
+                            } label: {
+                                HStack(spacing: 5) {
+                                    Image(systemName: "photo.badge.plus")
+                                        .font(.system(size: 11, weight: .semibold))
+                                    Text(settings.wrappedValue.avatarImageData == nil ? "Upload Photo" : "Change Photo")
+                                        .font(.system(size: 11.5, weight: .semibold))
+                                }
+                            }
+                            .buttonStyle(SubtlePressPillButtonStyle(tone: .neutral))
+                            #endif
+
+                            if settings.wrappedValue.avatarImageData != nil {
+                                Button {
+                                    withAnimation(AppTheme.Motion.quick) {
+                                        settings.wrappedValue.removeAvatar()
+                                    }
+                                } label: {
+                                    Text("Remove")
+                                        .font(.system(size: 11.5, weight: .semibold))
+                                }
+                                .buttonStyle(SubtlePressPillButtonStyle(tone: .danger))
+                            }
+                        }
+                    }
+                }
+                .padding(12)
+                .background(
+                    RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                        .fill(AppTheme.nestedBg)
+                )
+                .overlay(
+                    RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                        .stroke(AppTheme.border, lineWidth: 1)
+                )
+            }
+
             // Theme Selector
             VStack(alignment: .leading, spacing: 8) {
-                Text("GIAO DIỆN")
+                Text("APPEARANCE")
                     .font(AppTheme.FontStyle.microHeader)
                     .foregroundStyle(AppTheme.textMuted)
                 SegmentedPillControl(
@@ -934,26 +1244,35 @@ struct SettingsSheetView: View {
                 )
             }
 
-            // Speech Rate
-            VStack(alignment: .leading, spacing: 8) {
-                Text("PHÁT ÂM (FR-FR)")
+            // Speech Voice & Speed (FR)
+            VStack(alignment: .leading, spacing: 10) {
+                Text("SPEECH (FR)")
                     .font(AppTheme.FontStyle.microHeader)
                     .foregroundStyle(AppTheme.textMuted)
 
-                HStack {
+                // Voice Picker
+                HStack(spacing: 10) {
                     VStack(alignment: .leading, spacing: 2) {
-                        Text("Tốc độ đọc chậm mặc định")
+                        Text("Voice")
                             .font(AppTheme.FontStyle.sectionTitle)
                             .foregroundStyle(AppTheme.textPrimary)
-                        Text(settings.wrappedValue.slowSpeechDefault ? "0.75x · Dễ nghe từng âm tiết" : "1.0x · Tốc độ tự nhiên")
+                        Text(selectedVoiceSummary(id: settings.wrappedValue.preferredVoiceId))
                             .font(AppTheme.FontStyle.caption)
                             .foregroundStyle(AppTheme.textMuted)
-                            .monospacedDigit()
+                            .lineLimit(1)
                     }
+
                     Spacer()
-                    Toggle("", isOn: settings.slowSpeechDefault)
-                        .labelsHidden()
-                        .tint(AppTheme.accent)
+
+                    Picker("Voice", selection: settings.preferredVoiceId) {
+                        Text("Auto (Best fr-FR)").tag("")
+                        ForEach(speech.availableFrenchVoices) { voice in
+                            Text(voice.displayLabel).tag(voice.id)
+                        }
+                    }
+                    .labelsHidden()
+                    .pickerStyle(.menu)
+                    .tint(AppTheme.accent)
                 }
                 .padding(12)
                 .background(
@@ -965,23 +1284,53 @@ struct SettingsSheetView: View {
                         .stroke(AppTheme.border, lineWidth: 1)
                 )
 
-                OutlineButton(title: "Nghe thử giọng Pháp", icon: "speaker.wave.2", compact: true, fullWidth: true) {
-                    speech.speakFrench("Bonjour ! Bienvenue dans Grammaire Active.", slow: settings.wrappedValue.slowSpeechDefault)
+                // Speed Selector (applies to both CD audio & TTS)
+                VStack(alignment: .leading, spacing: 8) {
+                    HStack {
+                        Text("Speed")
+                            .font(AppTheme.FontStyle.sectionTitle)
+                            .foregroundStyle(AppTheme.textPrimary)
+                        Spacer()
+                        Text("CD & TTS · \(settings.wrappedValue.speechSpeed.label)")
+                            .font(AppTheme.FontStyle.caption)
+                            .foregroundStyle(AppTheme.textMuted)
+                            .monospacedDigit()
+                    }
+
+                    SegmentedPillControl(
+                        selection: settings.speechSpeed,
+                        options: SpeechSpeedPreset.allCases.map {
+                            SegmentedPillOption(value: $0, title: $0.label)
+                        }
+                    )
+                }
+                .padding(12)
+                .background(
+                    RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                        .fill(AppTheme.nestedBg)
+                )
+                .overlay(
+                    RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                        .stroke(AppTheme.border, lineWidth: 1)
+                )
+
+                OutlineButton(title: "Test Voice", icon: "speaker.wave.2", compact: true, fullWidth: true) {
+                    speech.speakFrench("Bonjour ! Le français, simplement.", slow: false)
                 }
             }
 
             // Floating Quick Dictionary (Hybrid Offline + Gemini AI)
             VStack(alignment: .leading, spacing: 8) {
-                Text("TỪ ĐIỂN NHANH (OFFLINE + GEMINI AI)")
+                Text("TRANSLATION (OFFLINE + GEMINI)")
                     .font(AppTheme.FontStyle.microHeader)
                     .foregroundStyle(AppTheme.textMuted)
 
                 HStack {
                     VStack(alignment: .leading, spacing: 2) {
-                        Text("Nút từ điển nổi (Fr·Vi)")
+                        Text("Floating Button (Fr·Vi)")
                             .font(AppTheme.FontStyle.sectionTitle)
                             .foregroundStyle(AppTheme.textPrimary)
-                        Text("Kéo thả tự do mọi màn hình để tra từ nhanh")
+                        Text("Drag anywhere for quick lookup")
                             .font(AppTheme.FontStyle.caption)
                             .foregroundStyle(AppTheme.textMuted)
                     }
@@ -1002,13 +1351,13 @@ struct SettingsSheetView: View {
 
                 VStack(alignment: .leading, spacing: 6) {
                     HStack {
-                        Text("Gemini API Key (dịch câu & ngữ cảnh)")
+                        Text("Gemini API Key")
                             .font(AppTheme.FontStyle.caption)
                             .fontWeight(.semibold)
                             .foregroundStyle(AppTheme.textBody)
                         Spacer()
                         if !settings.wrappedValue.geminiApiKey.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
-                            Text("ĐÃ LƯU")
+                            Text("SAVED")
                                 .font(.system(size: 9.5, weight: .heavy))
                                 .foregroundStyle(DomainPalette.emerald.text)
                                 .padding(.horizontal, 6)
@@ -1017,7 +1366,7 @@ struct SettingsSheetView: View {
                         }
                     }
 
-                    SecureField("Dán GEMINI_API_KEY cho iPhone...", text: settings.geminiApiKey)
+                    SecureField("Paste GEMINI_API_KEY...", text: settings.geminiApiKey)
                         .font(AppTheme.FontStyle.body)
                         .textFieldStyle(.plain)
                         .padding(.horizontal, 10)
@@ -1044,7 +1393,7 @@ struct SettingsSheetView: View {
 
             // In-Modal Drill-Down to Data Sub-view
             VStack(alignment: .leading, spacing: 8) {
-                Text("DỮ LIỆU")
+                Text("DATA")
                     .font(AppTheme.FontStyle.microHeader)
                     .foregroundStyle(AppTheme.textMuted)
 
@@ -1055,10 +1404,10 @@ struct SettingsSheetView: View {
                 } label: {
                     HStack {
                         VStack(alignment: .leading, spacing: 2) {
-                            Text("Tiến độ & Thẻ SRS")
+                            Text("Progress & SRS")
                                 .font(AppTheme.FontStyle.sectionTitle)
                                 .foregroundStyle(AppTheme.textPrimary)
-                            Text("\(progressCount) bài học · \(srsCount) thẻ SRS · \(evalCount) đánh giá")
+                            Text("\(progressCount) units · \(srsCount) SRS · \(evalCount) eval")
                                 .font(AppTheme.FontStyle.caption)
                                 .foregroundStyle(AppTheme.textMuted)
                                 .monospacedDigit()
@@ -1083,28 +1432,79 @@ struct SettingsSheetView: View {
         }
     }
 
+    #if os(macOS)
+    private func pickMacAvatarPhoto(settings: AppSettingsStore) {
+        let panel = NSOpenPanel()
+        panel.allowedContentTypes = [.image]
+        panel.allowsMultipleSelection = false
+        panel.canChooseDirectories = false
+        if panel.runModal() == .OK, let url = panel.url, let data = try? Data(contentsOf: url) {
+            settings.setAvatarImageData(data)
+            toast.show("Photo updated")
+        }
+    }
+    #endif
+
+    private func selectedVoiceSummary(id: String) -> String {
+        if id.isEmpty {
+            if let best = speech.availableFrenchVoices.first {
+                return "Auto · \(best.displayLabel)"
+            }
+            return "Auto (fr-FR)"
+        }
+        return speech.availableFrenchVoices.first(where: { $0.id == id })?.displayLabel ?? "Custom voice"
+    }
+
     private var dataManagementSubView: some View {
         VStack(alignment: .leading, spacing: 14) {
             HStack(spacing: 10) {
-                miniStatTile(label: "UNITÉS", value: "\(progressCount)")
-                miniStatTile(label: "THẺ SRS", value: "\(srsCount)")
+                miniStatTile(label: "UNITS", value: "\(progressCount)")
+                miniStatTile(label: "SRS", value: "\(srsCount)")
                 miniStatTile(label: "CEFR", value: "\(evalCount)")
             }
 
             VStack(alignment: .leading, spacing: 10) {
-                Text("ĐẶT LẠI TIẾN ĐỘ")
+                Text("BACKUP (.JSON)")
+                    .font(AppTheme.FontStyle.microHeader)
+                    .foregroundStyle(AppTheme.textMuted)
+
+                HStack(spacing: 8) {
+                    OutlineButton(title: "Export", icon: "square.and.arrow.up", compact: true, fullWidth: true) {
+                        triggerExportBackup()
+                    }
+                    OutlineButton(title: "Import", icon: "square.and.arrow.down", compact: true, fullWidth: true) {
+                        triggerImportBackup()
+                    }
+                }
+
+                Text("Includes progress, SRS, CEFR, profile name, photo & AI dictionary cache.")
+                    .font(AppTheme.FontStyle.micro)
+                    .foregroundStyle(AppTheme.textSubtle)
+            }
+            .padding(12)
+            .background(
+                RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                    .fill(AppTheme.nestedBg)
+            )
+            .overlay(
+                RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                    .stroke(AppTheme.border, lineWidth: 1)
+            )
+
+            VStack(alignment: .leading, spacing: 10) {
+                Text("RESET PROGRESS")
                     .font(AppTheme.FontStyle.microHeader)
                     .foregroundStyle(DomainPalette.rose.text)
 
                 if confirmingReset {
                     // Inline Confirmation (Section 5.5 — never window.confirm / alert)
                     VStack(alignment: .leading, spacing: 10) {
-                        Text("Xóa toàn bộ XP, tiến độ bài tập và thẻ SRS?")
+                        Text("Delete all XP, exercise progress, and SRS cards?")
                             .font(AppTheme.FontStyle.bodyMedium)
                             .foregroundStyle(AppTheme.textPrimary)
 
                         HStack(spacing: 8) {
-                            OutlineButton(title: "Hủy", compact: true, fullWidth: true) {
+                            OutlineButton(title: "Cancel", compact: true, fullWidth: true) {
                                 withAnimation(AppTheme.Motion.quick) {
                                     confirmingReset = false
                                 }
@@ -1113,7 +1513,7 @@ struct SettingsSheetView: View {
                             Button {
                                 performReset()
                             } label: {
-                                Text("Xác nhận")
+                                Text("Confirm")
                                     .font(AppTheme.FontStyle.control)
                                     .foregroundStyle(.white)
                                     .frame(maxWidth: .infinity)
@@ -1144,7 +1544,7 @@ struct SettingsSheetView: View {
                         HStack(spacing: 6) {
                             Image(systemName: "trash")
                                 .font(.system(size: 12, weight: .semibold))
-                            Text("Xóa dữ liệu học tập")
+                            Text("Reset Learning Data")
                                 .font(AppTheme.FontStyle.control)
                         }
                         .foregroundStyle(AppTheme.danger)
@@ -1186,13 +1586,193 @@ struct SettingsSheetView: View {
         )
     }
 
+    private func buildBackupData() throws -> Data {
+        let profile = AppBackupPayload.ProfileSnapshot(
+            userName: settings.userName,
+            avatarBase64: settings.avatarImageData?.base64EncodedString(),
+            themeRaw: settings.theme.rawValue,
+            speechSpeed: settings.speechSpeed.rawValue,
+            preferredVoiceId: settings.preferredVoiceId,
+            showFloatingDictionary: settings.showFloatingDictionary
+        )
+
+        let progressSnaps = progressRecords.map {
+            AppBackupPayload.UnitProgressSnapshot(
+                unitId: $0.unitId,
+                levelId: $0.levelId,
+                theoryCompleted: $0.theoryCompleted,
+                completedExerciseIds: $0.completedExerciseIds,
+                totalExercises: $0.totalExercises,
+                bestAccuracy: $0.bestAccuracy,
+                xpEarned: $0.xpEarned,
+                lastStudiedAt: $0.lastStudiedAt
+            )
+        }
+
+        let srsSnaps = srsCards.map {
+            AppBackupPayload.SRSCardSnapshot(
+                itemId: $0.itemId,
+                levelId: $0.levelId,
+                unitId: $0.unitId,
+                exerciseId: $0.exerciseId,
+                grammarTag: $0.grammarTag,
+                promptFr: $0.promptFr,
+                expectedAnswer: $0.expectedAnswer,
+                explanationVi: $0.explanationVi,
+                easeFactor: $0.easeFactor,
+                intervalDays: $0.intervalDays,
+                repetitions: $0.repetitions,
+                lapses: $0.lapses,
+                nextReviewDate: $0.nextReviewDate,
+                lastReviewedAt: $0.lastReviewedAt
+            )
+        }
+
+        let evalSnaps = evalRecords.map {
+            AppBackupPayload.AutoEvalSnapshot(
+                criterionId: $0.criterionId,
+                levelId: $0.levelId,
+                levelRaw: $0.levelRaw,
+                updatedAt: $0.updatedAt
+            )
+        }
+
+        let payload = AppBackupPayload(
+            schemaVersion: 1,
+            exportedAt: Date(),
+            profile: profile,
+            progressRecords: progressSnaps,
+            srsCards: srsSnaps,
+            evalRecords: evalSnaps,
+            cachedDictionary: dictionary.cachedAIEntries
+        )
+        return try AppBackupPayload.encode(payload)
+    }
+
+    private func restoreBackup(from data: Data) throws {
+        let payload = try AppBackupPayload.decode(from: data)
+
+        // 1. Profile & Preferences
+        settings.userName = payload.profile.userName
+        if let b64 = payload.profile.avatarBase64, let imgData = Data(base64Encoded: b64) {
+            settings.setAvatarImageData(imgData)
+        } else {
+            settings.removeAvatar()
+        }
+        if let theme = ThemePreference(rawValue: payload.profile.themeRaw) {
+            settings.theme = theme
+        }
+        if let speed = SpeechSpeedPreset(rawValue: payload.profile.speechSpeed) {
+            settings.speechSpeed = speed
+        }
+        settings.preferredVoiceId = payload.profile.preferredVoiceId
+        settings.showFloatingDictionary = payload.profile.showFloatingDictionary
+
+        // 2. Learning Records
+        #if MAC_PREVIEW
+        modelContext.resetAll()
+        #else
+        for r in progressRecords { modelContext.delete(r) }
+        for c in srsCards { modelContext.delete(c) }
+        for e in evalRecords { modelContext.delete(e) }
+        #endif
+
+        for snap in payload.progressRecords {
+            let rec = UnitProgressRecord(
+                unitId: snap.unitId,
+                levelId: snap.levelId,
+                theoryCompleted: snap.theoryCompleted,
+                completedExerciseIds: snap.completedExerciseIds,
+                totalExercises: snap.totalExercises,
+                bestAccuracy: snap.bestAccuracy,
+                xpEarned: snap.xpEarned,
+                lastStudiedAt: snap.lastStudiedAt
+            )
+            modelContext.insert(rec)
+        }
+
+        for snap in payload.srsCards {
+            let card = SRSCardRecord(
+                itemId: snap.itemId,
+                levelId: snap.levelId,
+                unitId: snap.unitId,
+                exerciseId: snap.exerciseId,
+                grammarTag: snap.grammarTag,
+                promptFr: snap.promptFr,
+                expectedAnswer: snap.expectedAnswer,
+                explanationVi: snap.explanationVi,
+                nextReviewDate: snap.nextReviewDate
+            )
+            card.easeFactor = snap.easeFactor
+            card.intervalDays = snap.intervalDays
+            card.repetitions = snap.repetitions
+            card.lapses = snap.lapses
+            card.lastReviewedAt = snap.lastReviewedAt
+            modelContext.insert(card)
+        }
+
+        for snap in payload.evalRecords {
+            let eval = AutoEvaluationRecord(
+                criterionId: snap.criterionId,
+                levelId: snap.levelId,
+                level: SelfEvaluationLevel(rawValue: snap.levelRaw) ?? .pasEncore,
+                updatedAt: snap.updatedAt
+            )
+            modelContext.insert(eval)
+        }
+        try? modelContext.save()
+
+        // 3. Cached Gemini AI Dictionary
+        dictionary.replaceCachedAIEntries(payload.cachedDictionary)
+    }
+
+    private func triggerExportBackup() {
+        do {
+            let data = try buildBackupData()
+            #if os(iOS)
+            exportDocument = BackupJSONDocument(data: data)
+            isExportingBackup = true
+            #elseif os(macOS)
+            let panel = NSSavePanel()
+            panel.allowedContentTypes = [.json]
+            panel.nameFieldStringValue = AppBackupPayload.defaultFilename()
+            if panel.runModal() == .OK, let url = panel.url {
+                try data.write(to: url, options: .atomic)
+                toast.show("Backup exported")
+            }
+            #endif
+        } catch {
+            toast.show("Export failed", isError: true)
+        }
+    }
+
+    private func triggerImportBackup() {
+        #if os(iOS)
+        isImportingBackup = true
+        #elseif os(macOS)
+        let panel = NSOpenPanel()
+        panel.allowedContentTypes = [.json]
+        panel.allowsMultipleSelection = false
+        panel.canChooseDirectories = false
+        if panel.runModal() == .OK, let url = panel.url {
+            do {
+                let data = try Data(contentsOf: url)
+                try restoreBackup(from: data)
+                toast.show("Backup restored")
+            } catch {
+                toast.show("Invalid backup file", isError: true)
+            }
+        }
+        #endif
+    }
+
     private func performReset() {
         #if MAC_PREVIEW
         let backup = modelContext.captureBackup()
         modelContext.resetAll()
         confirmingReset = false
         dismiss()
-        toast.show("Đã đặt lại dữ liệu", undoLabel: "Hoàn tác") {
+        toast.show("Data reset", undoLabel: "Undo") {
             modelContext.restoreBackup(backup)
         }
         #else
@@ -1202,7 +1782,7 @@ struct SettingsSheetView: View {
         try? modelContext.save()
         confirmingReset = false
         dismiss()
-        toast.show("Đã đặt lại dữ liệu")
+        toast.show("Data reset")
         #endif
     }
 }

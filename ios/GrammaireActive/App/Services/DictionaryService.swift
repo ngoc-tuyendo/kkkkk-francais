@@ -85,6 +85,11 @@ final class DictionaryService {
         }
     }
 
+    func replaceCachedAIEntries(_ entries: [DictionaryEntry]) {
+        self.cachedAIEntries = Array(entries.prefix(300))
+        saveCachedAIEntries()
+    }
+
     func recordRecentQuery(_ raw: String) {
         let trimmed = raw.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !trimmed.isEmpty else { return }
@@ -97,7 +102,7 @@ final class DictionaryService {
     }
 
     /// Searches persistent AI cache + 50,000+ Kaikki/Lexique3 SQLite offline dictionary (<3ms).
-    func searchLocal(query: String, direction: DictionaryDirection = .auto, limit: Int = 20) -> [DictionaryEntry] {
+    func searchLocal(query: String, direction: DictionaryDirection = .frToVi, limit: Int = 20) -> [DictionaryEntry] {
         let aiHits = DictionaryMatcher.search(query: query, in: cachedAIEntries, direction: direction, limit: min(6, limit))
         let offlineHits: [DictionaryEntry]
         if let sqliteStore {
@@ -168,7 +173,7 @@ final class DictionaryService {
     /// and caches the result locally for future offline use.
     func translateWithGemini(
         query: String,
-        direction: DictionaryDirection = .auto,
+        direction: DictionaryDirection = .frToVi,
         apiKey: String
     ) async -> DictionaryEntry? {
         let cleaned = query.trimmingCharacters(in: .whitespacesAndNewlines)
@@ -203,12 +208,10 @@ final class DictionaryService {
             ]
         ]
 
-        var lastErrorText = "Không thể kết nối Gemini AI."
+        var lastErrorText = "Could not connect to Gemini AI."
 
         let directionPromptPrefix: String
         switch direction {
-        case .auto:
-            directionPromptPrefix = "Tra từ hoặc dịch nhanh Pháp ↔ Việt (tự nhận diện ngôn ngữ đầu vào)"
         case .frToVi:
             directionPromptPrefix = "Dịch và giải thích từ/câu tiếng Pháp sang tiếng Việt"
         case .viToFr:
@@ -262,7 +265,7 @@ final class DictionaryService {
         schema: [String: Any]
     ) async throws -> DictionaryEntry {
         guard let url = URL(string: "https://generativelanguage.googleapis.com/v1beta/interactions") else {
-            throw GeminiLookupError(message: "URL API không hợp lệ.", isTransient: false)
+            throw GeminiLookupError(message: "Invalid API URL.", isTransient: false)
         }
 
         var request = URLRequest(url: url)
@@ -290,23 +293,23 @@ final class DictionaryService {
 
         let (data, response) = try await URLSession.shared.data(for: request)
         guard let http = response as? HTTPURLResponse else {
-            throw GeminiLookupError(message: "Phản hồi mạng không hợp lệ.", isTransient: true)
+            throw GeminiLookupError(message: "Invalid network response.", isTransient: true)
         }
 
         if http.statusCode == 429 || http.statusCode == 503 || http.statusCode == 504 {
-            throw GeminiLookupError(message: "Model \(model) tạm quá tải (\(http.statusCode)).", isTransient: true)
+            throw GeminiLookupError(message: "Model \(model) temporarily busy (\(http.statusCode)).", isTransient: true)
         }
         if http.statusCode == 401 || http.statusCode == 403 {
-            throw GeminiLookupError(message: "API Key Gemini không hợp lệ hoặc bị từ chối (\(http.statusCode)). Kiểm tra lại trong Cài đặt.", isTransient: false)
+            throw GeminiLookupError(message: "Invalid or rejected Gemini API key (\(http.statusCode)). Check Settings.", isTransient: false)
         }
         guard (200...299).contains(http.statusCode) else {
             let errBody = String(data: data, encoding: .utf8) ?? ""
-            throw GeminiLookupError(message: "Lỗi Gemini (\(http.statusCode)): \(errBody.prefix(140))", isTransient: false)
+            throw GeminiLookupError(message: "Gemini error (\(http.statusCode)): \(errBody.prefix(140))", isTransient: false)
         }
 
         guard let outputText = extractOutputText(from: data),
               let jsonData = outputText.data(using: .utf8) else {
-            throw GeminiLookupError(message: "Không đọc được nội dung JSON trả về từ Gemini.", isTransient: true)
+            throw GeminiLookupError(message: "Could not parse JSON response from Gemini.", isTransient: true)
         }
 
         struct RawPayload: Decodable {

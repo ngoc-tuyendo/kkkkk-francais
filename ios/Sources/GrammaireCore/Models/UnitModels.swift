@@ -81,25 +81,27 @@ public enum ExerciseType: String, Codable, Sendable, CaseIterable {
     case connectorCloze = "connector_cloze"
     case freeWriting = "free_writing"
 
-    public var badgeTitleVi: String {
+    public var badgeTitle: String {
         switch self {
-        case .matchingPairs: return "Nối cặp"
-        case .inlineChoice: return "Chọn đáp án"
-        case .fillInBlank: return "Điền từ"
-        case .dialogueFillBlank: return "Hội thoại"
-        case .wordOrder: return "Xếp câu"
-        case .crosswordGrid: return "Ô chữ"
-        case .imagePromptFill: return "Nhìn hình điền"
-        case .listeningFillBlank: return "Nghe & điền"
-        case .categorize: return "Phân loại"
-        case .sentenceTransform: return "Viết lại câu"
-        case .listeningLiaison: return "Nối âm"
-        case .listeningClozePassage: return "Nghe đoạn văn"
-        case .errorCorrection: return "Sửa lỗi sai"
-        case .connectorCloze: return "Liên từ logic"
-        case .freeWriting: return "Viết tự do"
+        case .matchingPairs: return "Matching"
+        case .inlineChoice: return "Choice"
+        case .fillInBlank: return "Fill in Blank"
+        case .dialogueFillBlank: return "Dialogue"
+        case .wordOrder: return "Word Order"
+        case .crosswordGrid: return "Crossword"
+        case .imagePromptFill: return "Picture Fill"
+        case .listeningFillBlank: return "Listen & Fill"
+        case .categorize: return "Categorize"
+        case .sentenceTransform: return "Rewrite"
+        case .listeningLiaison: return "Liaison"
+        case .listeningClozePassage: return "Listening Cloze"
+        case .errorCorrection: return "Correction"
+        case .connectorCloze: return "Connectors"
+        case .freeWriting: return "Writing"
         }
     }
+
+    public var badgeTitleVi: String { badgeTitle }
 }
 
 public struct ExerciseExample: Codable, Sendable {

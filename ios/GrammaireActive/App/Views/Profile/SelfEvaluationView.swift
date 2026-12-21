@@ -6,6 +6,7 @@ import GrammaireCore
 
 struct SelfEvaluationView: View {
     @Environment(CurriculumStore.self) private var store
+    @Environment(AppSettingsStore.self) private var settings
 
     #if MAC_PREVIEW
     @Environment(LocalProgressStore.self) private var modelContext
@@ -45,12 +46,19 @@ struct SelfEvaluationView: View {
         VStack(spacing: 0) {
             FrostedHeaderBar {
                 VStack(spacing: 10) {
-                    HStack {
+                    HStack(spacing: 10) {
+                        ProfileAvatarView(
+                            imageData: settings.avatarImageData,
+                            initials: settings.userInitials,
+                            size: 38,
+                            palette: DomainPalette.forCEFR(selectedLevel)
+                        )
                         VStack(alignment: .leading, spacing: 1) {
-                            Text("Profil CEFR A1–B2")
+                            Text(settings.displayName)
                                 .font(AppTheme.FontStyle.pageTitle)
                                 .foregroundStyle(AppTheme.textPrimary)
-                            Text("Auto-évaluation theo từng cấp độ")
+                                .lineLimit(1)
+                            Text("Auto-évaluation · Self-Assessment")
                                 .font(AppTheme.FontStyle.micro)
                                 .foregroundStyle(AppTheme.textMuted)
                         }
@@ -77,7 +85,7 @@ struct SelfEvaluationView: View {
                 VStack(alignment: .leading, spacing: 14) {
                     readinessSummaryCard
 
-                    Text("TIÊU CHÍ CEFR \(selectedLevel.rawValue) (\(criteria.count))")
+                    Text("CEFR \(selectedLevel.rawValue) CRITERIA (\(criteria.count))")
                         .font(AppTheme.FontStyle.microHeader)
                         .foregroundStyle(AppTheme.textMuted)
 
@@ -99,7 +107,7 @@ struct SelfEvaluationView: View {
             CircularScoreGauge(percent: readinessPercent, size: 78, lineWidth: 7, subtitle: selectedLevel.rawValue)
 
             VStack(alignment: .leading, spacing: 8) {
-                Text("Mức độ sẵn sàng \(selectedLevel.rawValue)")
+                Text("\(selectedLevel.rawValue) Readiness")
                     .font(AppTheme.FontStyle.cardTitle)
                     .foregroundStyle(AppTheme.textPrimary)
 
@@ -110,10 +118,10 @@ struct SelfEvaluationView: View {
                 )
 
                 HStack(spacing: 12) {
-                    Label("\(masteredCount) Thành thạo", systemImage: "circle.fill")
+                    Label("\(masteredCount) Mastered", systemImage: "circle.fill")
                         .font(.system(size: 11, weight: .semibold))
                         .foregroundStyle(DomainPalette.emerald.text)
-                    Label("\(familiarCount) Khá ổn", systemImage: "circle.fill")
+                    Label("\(familiarCount) Familiar", systemImage: "circle.fill")
                         .font(.system(size: 11, weight: .semibold))
                         .foregroundStyle(DomainPalette.amber.text)
                 }

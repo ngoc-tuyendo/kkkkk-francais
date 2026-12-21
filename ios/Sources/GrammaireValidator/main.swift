@@ -74,14 +74,20 @@ struct GrammaireValidator {
         let ipa = try ContentLoader.load(IPASoundsCatalog.self, from: dataRoot.appendingPathComponent("reference/ipa_sounds.json"))
         check(ipa.categories.count == 3, "IPA catalog has 3 categories")
         let verbs = try ContentLoader.load(ConjugationCatalog.self, from: dataRoot.appendingPathComponent("reference/conjugations.json"))
-        check(verbs.verbs.count >= 8, "Conjugation table has \(verbs.verbs.count) core verbs")
+        check(verbs.verbs.count == 21, "Conjugation table has all \(verbs.verbs.count) A1 Tableau des conjugaisons verbs")
+        if let pleuvoir = verbs.verbs.first(where: { $0.infinitive == "pleuvoir" }) {
+            check(pleuvoir.present.orderedRows.count == 1 && pleuvoir.present.orderedRows[0].form == "il pleut",
+                  "Impersonal verb 'pleuvoir' exposes only 'il pleut' row")
+        } else {
+            check(false, "Missing impersonal verb 'pleuvoir' from Tableau des conjugaisons")
+        }
         let dict = try ContentLoader.load(DictionaryCatalog.self, from: dataRoot.appendingPathComponent("reference/dictionary_a1.json"))
         check(dict.entries.count >= 200, "Offline A1 dictionary loaded cleanly (\(dict.entries.count) entries)")
         check(DictionaryMatcher.search(query: "la voiture", in: dict.entries).first?.headword == "voiture",
               "DictionaryMatcher resolves French noun with article ('la voiture' -> 'voiture')")
         check(DictionaryMatcher.search(query: "sommes", in: dict.entries).first?.headword == "être",
               "DictionaryMatcher resolves conjugated verb form ('sommes' -> 'être')")
-        check(DictionaryMatcher.search(query: "o to", in: dict.entries).first?.headword == "voiture",
+        check(DictionaryMatcher.search(query: "o to", in: dict.entries, direction: .viToFr).first?.headword == "voiture",
               "DictionaryMatcher resolves Vietnamese diacritic-insensitive query ('o to' -> 'voiture')")
 
         let sqliteURL = dataRoot.appendingPathComponent("reference/dictionary_fr_vi.sqlite")

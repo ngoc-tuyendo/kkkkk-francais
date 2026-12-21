@@ -387,3 +387,78 @@ final class AutoEvaluationRecord {
 }
 
 #endif
+
+// MARK: - Portable JSON Backup Payload (iOS & macOS)
+
+struct AppBackupPayload: Codable {
+    struct ProfileSnapshot: Codable {
+        let userName: String
+        let avatarBase64: String?
+        let themeRaw: String
+        let speechSpeed: Double
+        let preferredVoiceId: String
+        let showFloatingDictionary: Bool
+    }
+
+    struct UnitProgressSnapshot: Codable {
+        let unitId: String
+        let levelId: String
+        let theoryCompleted: Bool
+        let completedExerciseIds: [String]
+        let totalExercises: Int
+        let bestAccuracy: Double
+        let xpEarned: Int
+        let lastStudiedAt: Date
+    }
+
+    struct SRSCardSnapshot: Codable {
+        let itemId: String
+        let levelId: String
+        let unitId: String
+        let exerciseId: String
+        let grammarTag: String
+        let promptFr: String
+        let expectedAnswer: String
+        let explanationVi: String
+        let easeFactor: Double
+        let intervalDays: Int
+        let repetitions: Int
+        let lapses: Int
+        let nextReviewDate: Date
+        let lastReviewedAt: Date?
+    }
+
+    struct AutoEvalSnapshot: Codable {
+        let criterionId: String
+        let levelId: String
+        let levelRaw: String
+        let updatedAt: Date
+    }
+
+    let schemaVersion: Int
+    let exportedAt: Date
+    let profile: ProfileSnapshot
+    let progressRecords: [UnitProgressSnapshot]
+    let srsCards: [SRSCardSnapshot]
+    let evalRecords: [AutoEvalSnapshot]
+    let cachedDictionary: [DictionaryEntry]
+
+    static func encode(_ payload: AppBackupPayload) throws -> Data {
+        let encoder = JSONEncoder()
+        encoder.dateEncodingStrategy = .iso8601
+        encoder.outputFormatting = [.prettyPrinted, .sortedKeys]
+        return try encoder.encode(payload)
+    }
+
+    static func decode(from data: Data) throws -> AppBackupPayload {
+        let decoder = JSONDecoder()
+        decoder.dateDecodingStrategy = .iso8601
+        return try decoder.decode(AppBackupPayload.self, from: data)
+    }
+
+    static func defaultFilename(date: Date = Date()) -> String {
+        let fmt = DateFormatter()
+        fmt.dateFormat = "yyyy-MM-dd"
+        return "grammaire-active-backup-\(fmt.string(from: date)).json"
+    }
+}

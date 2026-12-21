@@ -65,7 +65,7 @@ struct CrosswordGridView: View {
 
                 // Clues
                 VStack(alignment: .leading, spacing: 8) {
-                    Text("GỢI Ý")
+                    Text("CLUES")
                         .font(AppTheme.FontStyle.microHeader)
                         .foregroundStyle(AppTheme.textMuted)
                     FlowChipLayout(spacing: 6) {
@@ -121,7 +121,7 @@ struct CrosswordGridView: View {
                             }
                         }
 
-                        PrimaryCTAButton(title: "Kiểm tra") {
+                        PrimaryCTAButton(title: "Check") {
                             checkGrid()
                         }
                         .padding(.top, 4)
@@ -144,7 +144,7 @@ struct CrosswordGridView: View {
                         onNext: {
                             onFinished(evaluation.status == .incorrect ? 0 : 1, 1)
                         },
-                        nextLabel: "Kết quả"
+                        nextLabel: "Results"
                     )
                 }
             }
