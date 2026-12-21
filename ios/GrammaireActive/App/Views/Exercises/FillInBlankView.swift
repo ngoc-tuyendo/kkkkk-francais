@@ -15,6 +15,7 @@ struct FillInBlankView: View {
     @State private var activeBlankIndex: Int = 0
     @State private var evaluation: EvaluationResult?
     @State private var correctCount: Int = 0
+    @State private var hasAttemptedCurrentItem: Bool = false
 
     private var currentItem: FillInBlankPayload.Item {
         payload.items[index]
@@ -167,7 +168,8 @@ struct FillInBlankView: View {
                         audioStartSec: currentItem.audioStartSec,
                         audioEndSec: currentItem.audioEndSec,
                         onNext: advance,
-                        nextLabel: index + 1 < payload.items.count ? "Next" : "Results"
+                        nextLabel: index + 1 < payload.items.count ? "Next" : "Results",
+                        onRetry: retryCurrentItem
                     )
                 }
             }
@@ -192,6 +194,7 @@ struct FillInBlankView: View {
         blankInputs = Array(repeating: "", count: currentItem.blanks.count)
         activeBlankIndex = 0
         evaluation = nil
+        hasAttemptedCurrentItem = false
         if exercise.type == .listeningFillBlank,
            (exercise.audioFile != nil || currentItem.audioTranscriptFr != nil) {
             speech.playExerciseAudio(
@@ -219,10 +222,8 @@ struct FillInBlankView: View {
         let combinedStatus: GradeStatus
         if results.allSatisfy({ $0.status == .correct }) {
             combinedStatus = .correct
-            correctCount += 1
         } else if results.allSatisfy({ $0.status != .incorrect }) {
             combinedStatus = .accentWarning
-            correctCount += 1
         } else {
             combinedStatus = .incorrect
         }
@@ -247,7 +248,24 @@ struct FillInBlankView: View {
         withAnimation(AppTheme.Motion.flip) {
             evaluation = finalResult
         }
-        onItemEvaluated(currentItem.id, currentItem.template, userCombined, finalResult)
+        if !hasAttemptedCurrentItem {
+            hasAttemptedCurrentItem = true
+            if combinedStatus != .incorrect {
+                correctCount += 1
+            }
+            onItemEvaluated(currentItem.id, currentItem.template, userCombined, finalResult)
+        }
+    }
+
+    private func retryCurrentItem() {
+        let wasAccentWarning = (evaluation?.status == .accentWarning)
+        withAnimation(AppTheme.Motion.quick) {
+            if !wasAccentWarning {
+                blankInputs = Array(repeating: "", count: currentItem.blanks.count)
+            }
+            activeBlankIndex = 0
+            evaluation = nil
+        }
     }
 
     private func filledSentenceForSpeech() -> String {

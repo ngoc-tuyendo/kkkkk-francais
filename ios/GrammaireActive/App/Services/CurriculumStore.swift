@@ -9,6 +9,7 @@ final class CurriculumStore {
     var manifestsByLevel: [String: LevelManifest] = [:]
     var graph: CurriculumGraph?
     var loadedUnits: [String: GrammarUnit] = [:]
+    var cdCatalogsByLevel: [String: CDTranscriptCatalog] = [:]
     var ipaCatalog: IPASoundsCatalog?
     var conjugationCatalog: ConjugationCatalog?
     var selectedLevel: CEFRLevel = .a1
@@ -52,6 +53,15 @@ final class CurriculumStore {
                     loadedManifests.append(manifest)
                 }
 
+                if let cdCatalog = try? ContentLoader.load(
+                    CDTranscriptCatalog.self,
+                    resourceName: "cd_transcripts_\(level.id)",
+                    subdirectory: "Resources",
+                    bundle: bundle
+                ) {
+                    cdCatalogsByLevel[level.id] = cdCatalog
+                }
+
                 for unitId in level.availableUnitIds {
                     if let unit = try? ContentLoader.load(
                         GrammarUnit.self,
@@ -92,5 +102,9 @@ final class CurriculumStore {
 
     func unit(for id: String) -> GrammarUnit? {
         loadedUnits[id]
+    }
+
+    func cdCatalog(for level: CEFRLevel) -> CDTranscriptCatalog? {
+        cdCatalogsByLevel[level.levelId]
     }
 }

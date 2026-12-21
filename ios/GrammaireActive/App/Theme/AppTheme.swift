@@ -159,13 +159,13 @@ struct DomainPalette: Sendable {
 // MARK: - Universal Design System Tokens (UI_UX_GUIDE.md)
 
 enum AppTheme {
-    // 2.1 Neutral Surfaces
-    static let pageBg = Color.adaptive(light: 0xF8FAFC, dark: 0x020617)           // slate-50 / slate-950
-    static let cardBg = Color.adaptive(light: 0xFFFFFF, dark: 0x0F172A)           // white / slate-900
-    static let barBg = Color.adaptive(light: 0xFFFFFF, lightAlpha: 0.95, dark: 0x0F172A, darkAlpha: 0.95)
-    static let subtleBg = Color.adaptive(light: 0xF1F5F9, dark: 0x1E293B)         // slate-100 / slate-800
-    static let nestedBg = Color.adaptive(light: 0xF8FAFC, lightAlpha: 0.85, dark: 0x1E293B, darkAlpha: 0.45)
-    static let inputBg = Color.adaptive(light: 0xFFFFFF, dark: 0x020617)          // white / slate-950
+    // 2.1 Neutral Surfaces (subtle translucency so the AppBackground photo shines through cleanly)
+    static let pageBg = Color.adaptive(light: 0xF8FAFC, dark: 0x020617)           // slate-50 / slate-950 (opaque for sheets)
+    static let cardBg = Color.adaptive(light: 0xFFFFFF, lightAlpha: 0.84, dark: 0x0F172A, darkAlpha: 0.80)
+    static let barBg = Color.adaptive(light: 0xFFFFFF, lightAlpha: 0.86, dark: 0x0F172A, darkAlpha: 0.84)
+    static let subtleBg = Color.adaptive(light: 0xF1F5F9, lightAlpha: 0.84, dark: 0x1E293B, darkAlpha: 0.78)
+    static let nestedBg = Color.adaptive(light: 0xF8FAFC, lightAlpha: 0.76, dark: 0x1E293B, darkAlpha: 0.52)
+    static let inputBg = Color.adaptive(light: 0xFFFFFF, lightAlpha: 0.90, dark: 0x020617, darkAlpha: 0.84)
     static let backdrop = Color.hex(0x020617, alpha: 0.50)                        // slate-950/50
 
     // 2.1 Borders & Dividers
@@ -272,6 +272,14 @@ enum AppTab: String, CaseIterable, Identifiable, Sendable {
     }
 }
 
+enum ToolboxTab: String, CaseIterable, Identifiable, Hashable, Sendable {
+    case audio
+    case ipa
+    case conjugaison
+
+    var id: String { rawValue }
+}
+
 // MARK: - Theme & App Preferences Manager
 
 enum ThemePreference: String, CaseIterable, Identifiable {
@@ -313,6 +321,53 @@ enum SpeechSpeedPreset: Double, CaseIterable, Identifiable, Hashable {
     }
 }
 
+enum SpeechEngineMode: String, CaseIterable, Identifiable, Hashable, Sendable {
+    case gemini = "gemini"
+    case offline = "offline"
+    case apple = "apple"
+
+    var id: String { rawValue }
+
+    var label: String {
+        switch self {
+        case .gemini: return "Gemini"
+        case .offline: return "Cache+Apple"
+        case .apple: return "Apple"
+        }
+    }
+
+    var descriptionText: String {
+        switch self {
+        case .gemini:
+            return "Gemini 3.8 TTS + offline cache. Auto-falls back to Apple if offline or quota exceeded."
+        case .offline:
+            return "Plays cached Gemini audio first, Apple voice for new phrases (0 API calls)."
+        case .apple:
+            return "Always uses Apple built-in voice (100% offline, 0 API calls)."
+        }
+    }
+}
+
+struct GeminiVoicePreset: Identifiable, Hashable, Sendable {
+    let id: String
+    let label: String
+    let tone: String
+
+    var displayLabel: String { "\(label) (\(tone))" }
+
+    static let curatedFrench: [GeminiVoicePreset] = [
+        GeminiVoicePreset(id: "Kore", label: "Kore", tone: "Female · Clear"),
+        GeminiVoicePreset(id: "Aoede", label: "Aoede", tone: "Female · Natural"),
+        GeminiVoicePreset(id: "Leda", label: "Leda", tone: "Female · Youthful"),
+        GeminiVoicePreset(id: "Sulafat", label: "Sulafat", tone: "Female · Warm"),
+        GeminiVoicePreset(id: "Zephyr", label: "Zephyr", tone: "Female · Bright"),
+        GeminiVoicePreset(id: "Puck", label: "Puck", tone: "Male · Friendly"),
+        GeminiVoicePreset(id: "Charon", label: "Charon", tone: "Male · Clear"),
+        GeminiVoicePreset(id: "Orus", label: "Orus", tone: "Male · Firm"),
+        GeminiVoicePreset(id: "Achird", label: "Achird", tone: "Male · Warm")
+    ]
+}
+
 @MainActor
 @Observable
 final class AppSettingsStore {
@@ -324,6 +379,12 @@ final class AppSettingsStore {
             UserDefaults.standard.set(speechSpeed.rawValue, forKey: "app_speech_speed")
             UserDefaults.standard.set(speechSpeed == .slow, forKey: "app_slow_speech")
         }
+    }
+    var speechEngine: SpeechEngineMode {
+        didSet { UserDefaults.standard.set(speechEngine.rawValue, forKey: "app_speech_engine") }
+    }
+    var geminiVoiceName: String {
+        didSet { UserDefaults.standard.set(geminiVoiceName, forKey: "app_gemini_voice") }
     }
     var preferredVoiceId: String {
         didSet { UserDefaults.standard.set(preferredVoiceId, forKey: "app_voice_id") }
@@ -343,6 +404,10 @@ final class AppSettingsStore {
     }
     var avatarImageData: Data?
     var selectedTab: AppTab = .roadmap
+    var selectedToolboxTab: ToolboxTab = .audio
+    var selectedAudioLevel: CEFRLevel {
+        didSet { UserDefaults.standard.set(selectedAudioLevel.rawValue, forKey: "app_selected_audio_level") }
+    }
     var showSettingsSheet: Bool = false
 
     var displayName: String {
@@ -388,6 +453,14 @@ final class AppSettingsStore {
             self.speechSpeed = .normal
         }
         self.preferredVoiceId = UserDefaults.standard.string(forKey: "app_voice_id") ?? ""
+        if let rawEngine = UserDefaults.standard.string(forKey: "app_speech_engine"),
+           let mode = SpeechEngineMode(rawValue: rawEngine) {
+            self.speechEngine = mode
+        } else {
+            self.speechEngine = .gemini
+        }
+        let savedGeminiVoice = UserDefaults.standard.string(forKey: "app_gemini_voice") ?? ""
+        self.geminiVoiceName = savedGeminiVoice.isEmpty ? "Kore" : savedGeminiVoice
         if UserDefaults.standard.object(forKey: "app_show_floating_dict") == nil {
             self.showFloatingDictionary = true
         } else {
@@ -395,6 +468,12 @@ final class AppSettingsStore {
         }
         self.geminiApiKey = UserDefaults.standard.string(forKey: "app_gemini_api_key") ?? ""
         self.userName = UserDefaults.standard.string(forKey: "app_user_name") ?? ""
+        if let rawAudioLevel = UserDefaults.standard.string(forKey: "app_selected_audio_level"),
+           let lvl = CEFRLevel(rawValue: rawAudioLevel) {
+            self.selectedAudioLevel = lvl
+        } else {
+            self.selectedAudioLevel = .a1
+        }
         if let url = Self.avatarFileURL, let data = try? Data(contentsOf: url) {
             self.avatarImageData = data
         } else {

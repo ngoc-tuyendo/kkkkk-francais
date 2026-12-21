@@ -82,8 +82,9 @@ struct UnitDetailView: View {
                 .frame(maxWidth: 960)
                 .frame(maxWidth: .infinity)
             }
-            .background(AppTheme.pageBg)
+            .background(Color.clear)
         }
+        .background(AppBackgroundView())
         .presentExercise(item: $activeExercise) { exercise in
             ExerciseSessionView(unit: unit, exercise: exercise)
         }

@@ -372,6 +372,16 @@ def validate_unit_dict(unit: dict[str, Any], expected_id: str | None = None) -> 
     return issues
 
 
+def summarize_verification_report(report: dict[str, Any]) -> tuple[bool, int, int, int]:
+    """Returns (has_blocking_issues, critical_count, major_count, minor_count)."""
+    findings = report.get("findings", []) or []
+    crit = sum(1 for f in findings if f.get("severity") == "critical")
+    maj = sum(1 for f in findings if f.get("severity") == "major")
+    minor = sum(1 for f in findings if f.get("severity") == "minor")
+    has_blocking = (crit > 0) or (maj > 0) or (report.get("verdict") == "needs_fix" and (crit + maj) > 0)
+    return has_blocking, crit, maj, minor
+
+
 def register_unit_in_manifests(level_id: str, unit_id: str) -> None:
     """Marks unit as available in data/levels/<lvl>/level.json and data/catalog.json."""
     book = get_book_config(level_id)

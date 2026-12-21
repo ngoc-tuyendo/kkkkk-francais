@@ -10,6 +10,7 @@ import AppKit
 struct GrammaireActiveApp: App {
     @State private var store = CurriculumStore()
     @State private var speech = SpeechService()
+    @State private var bookAudio = BookAudioPlayerService()
     @State private var dictionary = DictionaryService()
     @State private var settings = AppSettingsStore()
     @State private var toast = ToastCenter()
@@ -53,6 +54,7 @@ struct GrammaireActiveApp: App {
             RootTabView()
                 .environment(store)
                 .environment(speech)
+                .environment(bookAudio)
                 .environment(dictionary)
                 .environment(settings)
                 .environment(toast)
@@ -60,15 +62,18 @@ struct GrammaireActiveApp: App {
                 .tint(AppTheme.accent)
                 .preferredColorScheme(settings.theme.colorScheme)
                 .frame(minWidth: 390, minHeight: 720)
+                .onAppear { wireAudioExclusivity() }
             #else
             RootTabView()
                 .environment(store)
                 .environment(speech)
+                .environment(bookAudio)
                 .environment(dictionary)
                 .environment(settings)
                 .environment(toast)
                 .tint(AppTheme.accent)
                 .preferredColorScheme(settings.theme.colorScheme)
+                .onAppear { wireAudioExclusivity() }
             #endif
         }
         #if os(macOS)
@@ -82,5 +87,16 @@ struct GrammaireActiveApp: App {
             AutoEvaluationRecord.self
         ])
         #endif
+    }
+
+    private func wireAudioExclusivity() {
+        let speechService = speech
+        let deckService = bookAudio
+        deckService.onWillStartPlayback = { [weak speechService] in
+            speechService?.stop()
+        }
+        speechService.onWillStartPlayback = { [weak deckService] in
+            deckService?.pause()
+        }
     }
 }

@@ -1,0 +1,1356 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u09",
+  "unitNumber": 9,
+  "moduleId": "a1_m02",
+  "titleFr": "Verbe aller (à, au, aux, chez, en)",
+  "titleVi": "Động từ aller và giới từ chỉ nơi chốn",
+  "subtitleVi": "Học cách chia động từ bất quy tắc aller ở thì hiện tại và cách chọn giới từ chỉ địa điểm, con người và quốc gia (à la, au, à l', chez, en, aux).",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    23,
+    24,
+    25,
+    92,
+    93
+  ],
+  "estimatedMinutes": 25,
+  "conceptIds": [
+    "concept_prepositions",
+    "concept_tenses"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u02"
+  ],
+  "nextInSpiralUnitIds": [
+    "a1_u31",
+    "a2_u03"
+  ],
+  "autoEvaluationIds": [
+    "a1_ae_19"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Aller (đi) là động từ bất quy tắc thiết yếu trong tiếng Pháp. Nắm vững 6 dạng chia ở thì hiện tại cùng hệ thống giới từ chỉ nơi chốn: à la / au / à l' (địa điểm), chez (người/nghề nghiệp) và en / au / aux (tên quốc gia).",
+    "tables": [
+      {
+        "id": "a1_u09_tbl_01",
+        "titleFr": "Le verbe aller au présent",
+        "titleVi": "Bảng chia động từ aller ở thì hiện tại",
+        "headers": [
+          "Personne",
+          "Singulier",
+          "Pluriel"
+        ],
+        "rows": [
+          [
+            "1ère pers.",
+            "Je vais",
+            "Nous allons"
+          ],
+          [
+            "2ème pers.",
+            "Tu vas",
+            "Vous allez"
+          ],
+          [
+            "3ème pers.",
+            "Il/Elle/On va",
+            "Ils/Elles vont"
+          ]
+        ]
+      },
+      {
+        "id": "a1_u09_tbl_02",
+        "titleFr": "Aller + prépositions (à la, au, à l', chez, en, aux)",
+        "titleVi": "Bảng tổng hợp giới từ đi với động từ aller",
+        "headers": [
+          "Catégorie",
+          "Préposition",
+          "Exemple"
+        ],
+        "rows": [
+          [
+            "Lieu (nom féminin + consonne)",
+            "à la",
+            "Je vais à la piscine."
+          ],
+          [
+            "Lieu (nom masculin + consonne)",
+            "au",
+            "Je vais au cinéma."
+          ],
+          [
+            "Lieu (voyelle ou h muet)",
+            "à l'",
+            "Je vais à l'hôpital."
+          ],
+          [
+            "Lieu (nom pluriel)",
+            "aux",
+            "Je vais aux toilettes."
+          ],
+          [
+            "Ville",
+            "à",
+            "Je vais à Paris."
+          ],
+          [
+            "Personne (prénom, métier, pronom)",
+            "chez",
+            "Je vais chez Pierre / chez le dentiste / chez elle."
+          ],
+          [
+            "Pays (féminin, ou masculin + voyelle / h muet)",
+            "en",
+            "Je vais en France / en Iran."
+          ],
+          [
+            "Pays (masculin singulier + consonne)",
+            "au",
+            "Je vais au Mexique / au Vietnam."
+          ],
+          [
+            "Pays (nom pluriel)",
+            "aux",
+            "Je vais aux États-Unis."
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a1_u09_rule_01",
+        "kind": "rule",
+        "titleFr": "Le verbe aller est irrégulier",
+        "titleVi": "Động từ aller là động từ bất quy tắc",
+        "bodyFr": "Le verbe aller est irrégulier : je vais, tu vas, il/elle/on va, nous allons, vous allez, ils/elles vont.",
+        "bodyVi": "Dù có đuôi -er, động từ aller (đi) là động từ bất quy tắc hoàn toàn và cần học thuộc cả 6 dạng chia ở thì hiện tại.",
+        "examples": [
+          {
+            "fr": "Je vais à la boulangerie.",
+            "vi": "Tôi đi đến tiệm bánh mì.",
+            "highlight": "vais"
+          },
+          {
+            "fr": "Nous allons en ville.",
+            "vi": "Chúng tôi đi vào thành phố.",
+            "highlight": "allons"
+          },
+          {
+            "fr": "Les enfants vont bien.",
+            "vi": "Các bé đều khỏe.",
+            "highlight": "vont"
+          }
+        ]
+      },
+      {
+        "id": "a1_u09_rule_02",
+        "kind": "rule",
+        "titleFr": "Pour indiquer un lieu ou une ville : aller à la / au / à l' / aux / à",
+        "titleVi": "Chỉ nơi chốn & thành phố: aller à la / au / à l' / aux / à",
+        "bodyFr": "Pour indiquer un lieu, on dit aller à la (nom féminin + consonne), aller au (nom masculin + consonne, contraction de à + le), aller à l' (nom masculin ou féminin commençant par une voyelle ou un h muet) ou aller aux (nom pluriel, contraction de à + les). Devant une ville, on utilise « à » (à Paris, à Lyon), sauf les villes comportant un article intégré (au Havre, au Mans, au Caire).",
+        "bodyVi": "Để chỉ địa điểm, dùng 'aller à la' (danh từ giống cái mở đầu bằng phụ âm), 'aller au' (rút gọn của à + le, giống đực mở đầu bằng phụ âm), 'aller à l'' (giống đực/cái mở đầu bằng nguyên âm hoặc âm h câm) và 'aller aux' (rút gọn của à + les, danh từ số nhiều). Trước tên thành phố dùng 'à' (à Paris, à Lyon), trừ các thành phố có mạo từ cố định đi kèm (au Havre, au Mans, au Caire).",
+        "examples": [
+          {
+            "fr": "Je vais à la piscine.",
+            "vi": "Tôi đi hồ bơi. (la piscine — danh từ giống cái)",
+            "highlight": "à la"
+          },
+          {
+            "fr": "Je vais au cinéma.",
+            "vi": "Tôi đi rạp chiếu phim. (le cinéma — danh từ giống đực)",
+            "highlight": "au"
+          },
+          {
+            "fr": "Je vais à l'hôpital.",
+            "vi": "Tôi đi bệnh viện. (l'hôpital — h câm)",
+            "highlight": "à l'"
+          }
+        ]
+      },
+      {
+        "id": "a1_u09_rule_03",
+        "kind": "rule",
+        "titleFr": "Pour indiquer une personne : aller chez quelqu'un",
+        "titleVi": "Chỉ đến chỗ một người: aller chez quelqu'un",
+        "bodyFr": "Pour indiquer une personne (un prénom, une profession ou un pronom tonique), on dit aller chez quelqu'un.",
+        "bodyVi": "Khi nói đi đến nhà ai đó hoặc đến cửa hàng/phòng khám của một người làm nghề cụ thể, luôn dùng 'aller chez' + tên riêng / nghề nghiệp / đại từ nhấn mạnh (moi, toi, lui, elle, nous, vous, eux, elles).",
+        "examples": [
+          {
+            "fr": "Je vais chez Pierre.",
+            "vi": "Tôi đến nhà Pierre.",
+            "highlight": "chez"
+          },
+          {
+            "fr": "Je vais chez le dentiste.",
+            "vi": "Tôi đi khám nha sĩ.",
+            "highlight": "chez"
+          },
+          {
+            "fr": "Je vais chez elle.",
+            "vi": "Tôi đến nhà cô ấy.",
+            "highlight": "chez"
+          }
+        ]
+      },
+      {
+        "id": "a1_u09_rule_04",
+        "kind": "rule",
+        "titleFr": "Avec un nom de pays : aller en / au / aux",
+        "titleVi": "Với tên quốc gia: aller en / au / aux",
+        "bodyFr": "Avec un nom de pays, on dit aller en (pays féminin, mais aussi pays masculin singulier commençant par une voyelle ou un h muet : en Iran, en Irak, en Israël, en Équateur), aller au (pays masculin singulier commençant par une consonne), aller aux (pays au pluriel).",
+        "bodyVi": "Trước tên quốc gia: dùng 'en' cho nước giống cái VÀ cả nước giống đực số ít bắt đầu bằng nguyên âm hoặc h câm (en Iran, en Irak, en Israël, en Équateur — không bao giờ dùng *au Iran), 'au' cho nước giống đực số ít bắt đầu bằng phụ âm, và 'aux' cho nước ở số nhiều.",
+        "examples": [
+          {
+            "fr": "Je vais en France et en Iran.",
+            "vi": "Tôi đi Pháp (giống cái) và đi Iran (giống đực mở đầu bằng nguyên âm → vẫn dùng en).",
+            "highlight": "en"
+          },
+          {
+            "fr": "Je vais au Mexique.",
+            "vi": "Tôi đi Mexico. (le Mexique — giống đực)",
+            "highlight": "au"
+          },
+          {
+            "fr": "Je vais aux États-Unis.",
+            "vi": "Tôi đi Mỹ. (les États-Unis — số nhiều)",
+            "highlight": "aux"
+          }
+        ]
+      },
+      {
+        "id": "a1_u09_rule_05",
+        "kind": "tip_vi",
+        "titleFr": "Astuce : chez le médecin, genre des pays & moyens de transport",
+        "titleVi": "Mẹo cho người Việt",
+        "bodyFr": "Devant une personne ou un métier, utilisez toujours 'chez' (chez le médecin, chez le coiffeur, chez le boucher) et jamais 'au'. Pour les pays, presque tous ceux qui se terminent par -e sont féminins (en France, en Chine, en Russie), à l'exception de quelques pays masculins comme le Mexique et le Cambodge (au Mexique, au Cambodge). Pour les transports : 'en' pour un moyen fermé (en voiture, en bus, en train, en avion, en bateau) et 'à' pour un moyen ouvert ou à pied (à pied, à vélo, à cheval).",
+        "bodyVi": "1) Hễ chỉ người hoặc nghề nghiệp (bác sĩ, nha sĩ, thợ cắt tóc, người bán thịt...) luôn dùng 'chez' (chez le médecin, chez le coiffeur), KHÔNG dùng *au. 2) Với tên quốc gia, các nước kết thúc bằng -e hầu hết đều giống cái → dùng 'en' (ngoại lệ giống đực hay gặp: le Mexique → au Mexique, le Cambodge → au Cambodge). Nước số nhiều luôn dùng 'aux' (aux États-Unis, aux Pays-Bas). 3) Với phương tiện di chuyển: dùng 'en' khi ngồi bên trong (en voiture, en bus, en train, en avion, en bateau) và 'à' khi đi bộ hoặc ngồi trên (à pied, à vélo, à cheval).",
+        "examples": [
+          {
+            "fr": "Je vais chez le coiffeur et chez le boucher.",
+            "vi": "Tôi đi cắt tóc và đi mua thịt ở hàng thịt.",
+            "highlight": "chez"
+          },
+          {
+            "fr": "Il va en Italie, au Japon et aux Pays-Bas.",
+            "vi": "Anh ấy đi Ý, đi Nhật và đi Hà Lan.",
+            "highlight": "en / au / aux"
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u09_ex01",
+      "exerciseNumber": 1,
+      "type": "matching_pairs",
+      "instructionFr": "Relie par une flèche.",
+      "instructionVi": "Nối mỗi chủ ngữ với dạng chia đúng của động từ aller.",
+      "sourcePage": 23,
+      "grammarTag": "aller_conjugation_matching",
+      "difficulty": 1,
+      "points": 6,
+      "hasAudio": false,
+      "example": {
+        "promptFr": "nous",
+        "answerFr": "allons",
+        "noteVi": "Ví dụ mẫu trong sách: nous → allons."
+      },
+      "payload": {
+        "pairs": [
+          {
+            "id": "a1_u09_ex01_p1",
+            "left": "je",
+            "right": "vais",
+            "explanationVi": "Ngôi 1 số ít: je vais."
+          },
+          {
+            "id": "a1_u09_ex01_p2",
+            "left": "tu",
+            "right": "vas",
+            "explanationVi": "Ngôi 2 số ít: tu vas."
+          },
+          {
+            "id": "a1_u09_ex01_p3",
+            "left": "il / Anne",
+            "right": "va",
+            "explanationVi": "Ngôi 3 số ít (il, elle, Anne): va."
+          },
+          {
+            "id": "a1_u09_ex01_p4",
+            "left": "nous",
+            "right": "allons",
+            "explanationVi": "Ngôi 1 số nhiều: nous allons."
+          },
+          {
+            "id": "a1_u09_ex01_p5",
+            "left": "vous",
+            "right": "allez",
+            "explanationVi": "Ngôi 2 số nhiều / lịch sự: vous allez."
+          },
+          {
+            "id": "a1_u09_ex01_p6",
+            "left": "Marc et Pierre",
+            "right": "vont",
+            "explanationVi": "Marc et Pierre là ngôi 3 số nhiều (ils) → vont."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u09_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Conjugue le verbe aller.",
+      "instructionVi": "Chia động từ aller ở thì hiện tại.",
+      "sourcePage": 23,
+      "grammarTag": "aller_conjugation",
+      "difficulty": 1,
+      "points": 6,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u09_ex02_i01",
+            "template": "Nous ___ en ville.",
+            "blanks": [
+              {
+                "accepted": [
+                  "allons"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Nous' (ngôi 1 số nhiều) → allons."
+          },
+          {
+            "id": "a1_u09_ex02_i02",
+            "template": "Tu ___ à l'école.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vas"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Tu' (ngôi 2 số ít) → vas."
+          },
+          {
+            "id": "a1_u09_ex02_i03",
+            "template": "Julien ___ en Italie.",
+            "blanks": [
+              {
+                "accepted": [
+                  "va"
+                ]
+              }
+            ],
+            "explanationVi": "Julien là ngôi 3 số ít (Il) → va."
+          },
+          {
+            "id": "a1_u09_ex02_i04",
+            "template": "Les filles ___ à la piscine.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vont"
+                ]
+              }
+            ],
+            "explanationVi": "'Les filles' là ngôi 3 số nhiều (Elles) → vont."
+          },
+          {
+            "id": "a1_u09_ex02_i05",
+            "template": "Alain et Pierre ___ à la plage.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vont"
+                ]
+              }
+            ],
+            "explanationVi": "'Alain et Pierre' là ngôi 3 số nhiều (Ils) → vont."
+          },
+          {
+            "id": "a1_u09_ex02_i06",
+            "template": "Je ___ à la boulangerie.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vais"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Je' (ngôi 1 số ít) → vais."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u09_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec aller à la / au / à l'.",
+      "instructionVi": "Hoàn thành câu với động từ aller đã chia kết hợp giới từ à la / au / à l'.",
+      "sourcePage": 24,
+      "grammarTag": "aller_lieu_prepositions",
+      "difficulty": 2,
+      "points": 8,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u09_ex03_i01",
+            "template": "Je ___ cinéma voir un film en 3D.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vais au"
+                ]
+              }
+            ],
+            "explanationVi": "Je vais + le cinéma (giống đực) → vais au."
+          },
+          {
+            "id": "a1_u09_ex03_i02",
+            "template": "Nous ___ fête d'Antoine.",
+            "blanks": [
+              {
+                "accepted": [
+                  "allons à la"
+                ]
+              }
+            ],
+            "explanationVi": "Nous allons + la fête (giống cái) → allons à la."
+          },
+          {
+            "id": "a1_u09_ex03_i03",
+            "template": "Ils ___ école le samedi matin.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vont à l'",
+                  "vont à l’"
+                ]
+              }
+            ],
+            "explanationVi": "Ils vont + l'école (bắt đầu bằng nguyên âm é) → vont à l'."
+          },
+          {
+            "id": "a1_u09_ex03_i04",
+            "template": "Marina ___ gymnase pour faire du sport.",
+            "blanks": [
+              {
+                "accepted": [
+                  "va au"
+                ]
+              }
+            ],
+            "explanationVi": "Marina (elle) va + le gymnase (giống đực) → va au."
+          },
+          {
+            "id": "a1_u09_ex03_i05",
+            "template": "Vous ___ supermarché.",
+            "blanks": [
+              {
+                "accepted": [
+                  "allez au"
+                ]
+              }
+            ],
+            "explanationVi": "Vous allez + le supermarché (giống đực) → allez au."
+          },
+          {
+            "id": "a1_u09_ex03_i06",
+            "template": "Tu ___ maison en bus.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vas à la"
+                ]
+              }
+            ],
+            "explanationVi": "Tu vas + la maison (giống cái) → vas à la."
+          },
+          {
+            "id": "a1_u09_ex03_i07",
+            "template": "Luc et Stéphane ___ Université.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vont à l'",
+                  "vont à l’"
+                ]
+              }
+            ],
+            "explanationVi": "Luc et Stéphane (ils) vont + l'Université (bắt đầu bằng nguyên âm U) → vont à l'."
+          },
+          {
+            "id": "a1_u09_ex03_i08",
+            "template": "Dimanche, toute la famille ___ parc d'attractions.",
+            "blanks": [
+              {
+                "accepted": [
+                  "va au"
+                ]
+              }
+            ],
+            "explanationVi": "'Toute la famille' chia số ít (elle → va) + le parc d'attractions (giống đực) → va au."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u09_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec aller chez / au.",
+      "instructionVi": "Hoàn thành câu với động từ aller đã chia cùng giới từ chez (người) hoặc au (nơi chốn giống đực).",
+      "sourcePage": 24,
+      "grammarTag": "aller_chez_vs_au",
+      "difficulty": 2,
+      "points": 8,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u09_ex04_i01",
+            "template": "Tu ___ ta grand-mère.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vas chez"
+                ]
+              }
+            ],
+            "explanationVi": "'Ta grand-mère' là người → dùng chez (tu vas chez)."
+          },
+          {
+            "id": "a1_u09_ex04_i02",
+            "template": "Elles sont malades et ___ le médecin demain.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vont chez",
+                  "elles vont chez"
+                ]
+              }
+            ],
+            "explanationVi": "'Le médecin' là nghề nghiệp/người → dùng chez (elles vont chez)."
+          },
+          {
+            "id": "a1_u09_ex04_i03",
+            "template": "Les enfants ___ centre de vacances dès le mois de juillet.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vont au"
+                ]
+              }
+            ],
+            "explanationVi": "'Le centre de vacances' là địa điểm giống đực → dùng au (vont au)."
+          },
+          {
+            "id": "a1_u09_ex04_i04",
+            "template": "Ma sœur ___ théâtre voir une pièce moderne.",
+            "blanks": [
+              {
+                "accepted": [
+                  "va au"
+                ]
+              }
+            ],
+            "explanationVi": "'Le théâtre' là địa điểm giống đực → dùng au (ma sœur va au)."
+          },
+          {
+            "id": "a1_u09_ex04_i05",
+            "template": "Nous ___ le coiffeur.",
+            "blanks": [
+              {
+                "accepted": [
+                  "allons chez"
+                ]
+              }
+            ],
+            "explanationVi": "'Le coiffeur' (thợ cắt tóc) là người/nghề nghiệp → dùng chez (allons chez)."
+          },
+          {
+            "id": "a1_u09_ex04_i06",
+            "template": "Je ___ le professeur pour mes cours particuliers.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vais chez"
+                ]
+              }
+            ],
+            "explanationVi": "'Le professeur' là người → dùng chez (vais chez)."
+          },
+          {
+            "id": "a1_u09_ex04_i07",
+            "template": "Vous ___ lui avec un cadeau pour sa fille.",
+            "blanks": [
+              {
+                "accepted": [
+                  "allez chez"
+                ]
+              }
+            ],
+            "explanationVi": "Trước đại từ nhấn mạnh chỉ người 'lui' → luôn dùng chez (allez chez)."
+          },
+          {
+            "id": "a1_u09_ex04_i08",
+            "template": "Les filles ___ leur amie pour passer un moment ensemble.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vont chez"
+                ]
+              }
+            ],
+            "explanationVi": "'Leur amie' là người → dùng chez (les filles vont chez)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u09_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec en / au / aux.",
+      "instructionVi": "Điền giới từ chỉ quốc gia thích hợp: en, au hoặc aux.",
+      "sourcePage": 24,
+      "grammarTag": "country_prepositions",
+      "difficulty": 2,
+      "points": 14,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u09_ex05_i01",
+            "template": "Marc va ___ Lituanie pendant les vacances.",
+            "blanks": [
+              {
+                "accepted": [
+                  "en"
+                ]
+              }
+            ],
+            "explanationVi": "La Lituanie là quốc gia giống cái (kết thúc bằng -e) → en Lituanie."
+          },
+          {
+            "id": "a1_u09_ex05_i02",
+            "template": "Il aime aller ___ Norvège.",
+            "blanks": [
+              {
+                "accepted": [
+                  "en"
+                ]
+              }
+            ],
+            "explanationVi": "La Norvège là quốc gia giống cái → en Norvège."
+          },
+          {
+            "id": "a1_u09_ex05_i03",
+            "template": "Il va ___ Canada voir ses cousins.",
+            "blanks": [
+              {
+                "accepted": [
+                  "au"
+                ]
+              }
+            ],
+            "explanationVi": "Le Canada là quốc gia giống đực số ít → au Canada."
+          },
+          {
+            "id": "a1_u09_ex05_i04",
+            "template": "Nous allons ___ Russie l'été prochain.",
+            "blanks": [
+              {
+                "accepted": [
+                  "en"
+                ]
+              }
+            ],
+            "explanationVi": "La Russie là quốc gia giống cái → en Russie."
+          },
+          {
+            "id": "a1_u09_ex05_i05",
+            "template": "Aller ___ Japon est un rêve pour lui.",
+            "blanks": [
+              {
+                "accepted": [
+                  "au"
+                ]
+              }
+            ],
+            "explanationVi": "Le Japon là quốc gia giống đực số ít → au Japon."
+          },
+          {
+            "id": "a1_u09_ex05_i06",
+            "template": "Mes voisins préparent un voyage ___ Chine.",
+            "blanks": [
+              {
+                "accepted": [
+                  "en"
+                ]
+              }
+            ],
+            "explanationVi": "La Chine là quốc gia giống cái → en Chine."
+          },
+          {
+            "id": "a1_u09_ex05_i07",
+            "template": "Il est ingénieur ___ Maroc.",
+            "blanks": [
+              {
+                "accepted": [
+                  "au"
+                ]
+              }
+            ],
+            "explanationVi": "Le Maroc là quốc gia giống đực số ít → au Maroc."
+          },
+          {
+            "id": "a1_u09_ex05_i08",
+            "template": "Elle va ___ Corse en bateau.",
+            "blanks": [
+              {
+                "accepted": [
+                  "en"
+                ]
+              }
+            ],
+            "explanationVi": "La Corse (đảo Corse) giống cái → en Corse."
+          },
+          {
+            "id": "a1_u09_ex05_i09",
+            "template": "Il va faire un an d'étude ___ Portugal.",
+            "blanks": [
+              {
+                "accepted": [
+                  "au"
+                ]
+              }
+            ],
+            "explanationVi": "Le Portugal là quốc gia giống đực số ít → au Portugal."
+          },
+          {
+            "id": "a1_u09_ex05_i10",
+            "template": "___ Espagne, on dit qu'il fait toujours beau.",
+            "blanks": [
+              {
+                "accepted": [
+                  "En",
+                  "en"
+                ]
+              }
+            ],
+            "explanationVi": "L'Espagne là quốc gia giống cái (bắt đầu bằng nguyên âm) → En Espagne."
+          },
+          {
+            "id": "a1_u09_ex05_i11",
+            "template": "Il y a des choses magnifiques à visiter ___ Italie.",
+            "blanks": [
+              {
+                "accepted": [
+                  "en"
+                ]
+              }
+            ],
+            "explanationVi": "L'Italie là quốc gia giống cái (bắt đầu bằng nguyên âm) → en Italie."
+          },
+          {
+            "id": "a1_u09_ex05_i12",
+            "template": "Il doit aller ___ Angleterre pour son travail.",
+            "blanks": [
+              {
+                "accepted": [
+                  "en"
+                ]
+              }
+            ],
+            "explanationVi": "L'Angleterre là quốc gia giống cái (bắt đầu bằng nguyên âm) → en Angleterre."
+          },
+          {
+            "id": "a1_u09_ex05_i13",
+            "template": "La famille Blanc habite ___ Belgique.",
+            "blanks": [
+              {
+                "accepted": [
+                  "en"
+                ]
+              }
+            ],
+            "explanationVi": "La Belgique là quốc gia giống cái → en Belgique."
+          },
+          {
+            "id": "a1_u09_ex05_i14",
+            "template": "Je vais ___ Pays-Bas pour la première fois.",
+            "blanks": [
+              {
+                "accepted": [
+                  "aux"
+                ]
+              }
+            ],
+            "explanationVi": "Les Pays-Bas (Hà Lan) là tên quốc gia số nhiều → aux Pays-Bas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u09_ex06",
+      "exerciseNumber": 6,
+      "type": "inline_choice",
+      "instructionFr": "Complète les phrases à l'aide des mots ci-dessous.",
+      "instructionVi": "Chọn danh từ phù hợp với giới từ chỉ nơi chốn trong mỗi câu.",
+      "sourcePage": 24,
+      "grammarTag": "preposition_noun_agreement",
+      "difficulty": 2,
+      "points": 8,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u09_ex06_i01",
+            "beforeBlank": "Les filles vont à la",
+            "options": [
+              "mer",
+              "parc",
+              "boulangère"
+            ],
+            "correctOption": "mer",
+            "afterBlank": "ce matin.",
+            "explanationVi": "'À la' đi với địa điểm giống cái: la mer → à la mer. ('le parc' dùng au; 'la boulangère' là người nên dùng chez)."
+          },
+          {
+            "id": "a1_u09_ex06_i02",
+            "beforeBlank": "Julien et Thomas veulent aller au",
+            "options": [
+              "supermarché",
+              "salle de sport",
+              "dentiste"
+            ],
+            "correctOption": "supermarché",
+            "afterBlank": "avant la fermeture.",
+            "explanationVi": "'Au' đi với địa điểm giống đực: le supermarché → au supermarché. ('la salle de sport' dùng à la; 'le dentiste' là người nên dùng chez)."
+          },
+          {
+            "id": "a1_u09_ex06_i03",
+            "beforeBlank": "Je vais à l'",
+            "options": [
+              "école",
+              "piscine",
+              "Angleterre"
+            ],
+            "correctOption": "école",
+            "afterBlank": ".",
+            "explanationVi": "'À l'' đi với địa điểm bắt đầu bằng nguyên âm: l'école → à l'école. ('la piscine' dùng à la; 'Angleterre' là quốc gia nên dùng en)."
+          },
+          {
+            "id": "a1_u09_ex06_i04",
+            "beforeBlank": "Nous devons aller chez",
+            "options": [
+              "le parc",
+              "l'hôpital",
+              "les garçons"
+            ],
+            "correctOption": "les garçons",
+            "afterBlank": ".",
+            "explanationVi": "'Chez' chỉ đi với người: chez les garçons (đến nhà các cậu bé)."
+          },
+          {
+            "id": "a1_u09_ex06_i05",
+            "beforeBlank": "Ils préparent un voyage en",
+            "options": [
+              "Turquie",
+              "Malte",
+              "Japon"
+            ],
+            "correctOption": "Turquie",
+            "afterBlank": ".",
+            "explanationVi": "'En' đi với quốc gia giống cái: la Turquie → en Turquie. ('Malte' là đảo quốc nhỏ dùng à Malte; 'le Japon' giống đực dùng au Japon)."
+          },
+          {
+            "id": "a1_u09_ex06_i06",
+            "beforeBlank": "Les élèves de cette classe vont à la",
+            "options": [
+              "France",
+              "Grèce",
+              "montagne"
+            ],
+            "correctOption": "montagne",
+            "afterBlank": "une semaine.",
+            "explanationVi": "'À la' đi với địa điểm giống cái: la montagne → à la montagne. ('France' và 'Grèce' là quốc gia nên dùng en)."
+          },
+          {
+            "id": "a1_u09_ex06_i07",
+            "beforeBlank": "Vous ne pouvez pas aller aux",
+            "options": [
+              "hôpital",
+              "magasin",
+              "États-Unis"
+            ],
+            "correctOption": "États-Unis",
+            "afterBlank": ".",
+            "explanationVi": "'Aux' đi với danh từ số nhiều: les États-Unis → aux États-Unis."
+          },
+          {
+            "id": "a1_u09_ex06_i08",
+            "beforeBlank": "C'est l'heure d'aller au",
+            "options": [
+              "jeux",
+              "travail",
+              "Université"
+            ],
+            "correctOption": "travail",
+            "afterBlank": ".",
+            "explanationVi": "'Au' đi với địa điểm giống đực số ít: le travail → au travail. ('jeux' số nhiều; 'Université' bắt đầu bằng nguyên âm dùng à l')."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u09_ex07",
+      "exerciseNumber": 7,
+      "type": "fill_in_blank",
+      "instructionFr": "Relie les éléments pour former des phrases.",
+      "instructionVi": "Kết hợp các thành phần (chủ ngữ + động từ aller + giới từ en/au/aux/chez + địa điểm) để tạo câu hoàn chỉnh.",
+      "sourcePage": 25,
+      "grammarTag": "aller_full_construction",
+      "difficulty": 2,
+      "points": 6,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u09_ex07_i01",
+            "template": "Je ___ le dentiste.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vais chez"
+                ]
+              }
+            ],
+            "explanationVi": "Je vais + chez le dentiste (người/nghề nghiệp → chez)."
+          },
+          {
+            "id": "a1_u09_ex07_i02",
+            "template": "Elle ___ Italie (fém.).",
+            "blanks": [
+              {
+                "accepted": [
+                  "va en"
+                ]
+              }
+            ],
+            "explanationVi": "Elle va + en Italie (quốc gia giống cái → en)."
+          },
+          {
+            "id": "a1_u09_ex07_i03",
+            "template": "Tu ___ Portugal (masc.).",
+            "blanks": [
+              {
+                "accepted": [
+                  "vas au"
+                ]
+              }
+            ],
+            "explanationVi": "Tu vas + au Portugal (quốc gia giống đực → au)."
+          },
+          {
+            "id": "a1_u09_ex07_i04",
+            "template": "Nous ___ Marie.",
+            "blanks": [
+              {
+                "accepted": [
+                  "allons chez"
+                ]
+              }
+            ],
+            "explanationVi": "Nous allons + chez Marie (tên người → chez)."
+          },
+          {
+            "id": "a1_u09_ex07_i05",
+            "template": "Ils ___ États-Unis.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vont aux"
+                ]
+              }
+            ],
+            "explanationVi": "Ils vont + aux États-Unis (quốc gia số nhiều → aux)."
+          },
+          {
+            "id": "a1_u09_ex07_i06",
+            "template": "Vous ___ Suisse (fém.).",
+            "blanks": [
+              {
+                "accepted": [
+                  "allez en"
+                ]
+              }
+            ],
+            "explanationVi": "Vous allez + en Suisse (quốc gia giống cái → en)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u09_ex08",
+      "exerciseNumber": 8,
+      "type": "word_order",
+      "instructionFr": "Remets les mots dans le bon ordre puis écoute le CD pour vérifier.",
+      "instructionVi": "Sắp xếp các từ theo đúng trật tự câu rồi nghe đĩa CD để kiểm tra.",
+      "sourcePage": 25,
+      "grammarTag": "word_order_aller",
+      "difficulty": 3,
+      "points": 10,
+      "hasAudio": true,
+      "cdTrackNumber": 13,
+      "audioFile": "a1_cd_13.mp3",
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u09_ex08_i01",
+            "tokens": [
+              "mercredi",
+              "Pierre",
+              "le",
+              "et",
+              "à",
+              "Justine",
+              "vont",
+              "la",
+              "piscine"
+            ],
+            "acceptedSentences": [
+              "Pierre et Justine vont à la piscine le mercredi.",
+              "Le mercredi, Pierre et Justine vont à la piscine.",
+              "Le mercredi Pierre et Justine vont à la piscine.",
+              "Justine et Pierre vont à la piscine le mercredi.",
+              "Le mercredi, Justine et Pierre vont à la piscine.",
+              "Le mercredi Justine et Pierre vont à la piscine.",
+              "Pierre et Justine vont le mercredi à la piscine."
+            ],
+            "audioTranscriptFr": "Pierre et Justine vont à la piscine le mercredi.",
+            "audioStartSec": 6.88,
+            "audioEndSec": 8.68,
+            "explanationVi": "Trật tự chuẩn: Chủ ngữ (Pierre et Justine) + động từ (vont) + nơi chốn (à la piscine) + thời gian (le mercredi)."
+          },
+          {
+            "id": "a1_u09_ex08_i02",
+            "tokens": [
+              "allons",
+              "avec",
+              "une",
+              "nous",
+              "filles",
+              "manger",
+              "les",
+              "glace"
+            ],
+            "acceptedSentences": [
+              "Nous allons manger une glace avec les filles.",
+              "Avec les filles, nous allons manger une glace.",
+              "Avec les filles nous allons manger une glace."
+            ],
+            "audioTranscriptFr": "Nous allons manger une glace avec les filles.",
+            "audioStartSec": 14.18,
+            "audioEndSec": 18.02,
+            "explanationVi": "Cấu trúc thì tương lai gần (aller + động từ nguyên mẫu): Nous allons manger une glace avec les filles."
+          },
+          {
+            "id": "a1_u09_ex08_i03",
+            "tokens": [
+              "chez",
+              "tu",
+              "le",
+              "vas",
+              "boucher"
+            ],
+            "acceptedSentences": [
+              "Tu vas chez le boucher ?",
+              "Vas-tu chez le boucher ?",
+              "Vas tu chez le boucher ?"
+            ],
+            "audioTranscriptFr": "Tu vas chez le boucher ?",
+            "audioStartSec": 21.86,
+            "audioEndSec": 23.3,
+            "explanationVi": "Câu hỏi lên giọng: Tu vas chez le boucher ? (chez + nghề nghiệp 'le boucher')."
+          },
+          {
+            "id": "a1_u09_ex08_i04",
+            "tokens": [
+              "le",
+              "visiter",
+              "nous",
+              "château",
+              "allons",
+              "Versailles",
+              "de"
+            ],
+            "acceptedSentences": [
+              "Nous allons visiter le château de Versailles."
+            ],
+            "audioTranscriptFr": "Nous allons visiter le château de Versailles.",
+            "audioStartSec": 26.56,
+            "audioEndSec": 29.68,
+            "explanationVi": "Nous allons + visiter (động từ nguyên mẫu) + le château de Versailles."
+          },
+          {
+            "id": "a1_u09_ex08_i05",
+            "tokens": [
+              "dimanche",
+              "la",
+              "pique-nique",
+              "à",
+              "vont",
+              "campagne",
+              "ils",
+              "faire",
+              "un"
+            ],
+            "acceptedSentences": [
+              "Dimanche ils vont faire un pique-nique à la campagne.",
+              "Dimanche, ils vont faire un pique-nique à la campagne.",
+              "Ils vont faire un pique-nique à la campagne dimanche."
+            ],
+            "audioTranscriptFr": "Dimanche ils vont faire un pique-nique à la campagne.",
+            "audioStartSec": 33.56,
+            "audioEndSec": 37.46,
+            "explanationVi": "Trạng ngữ thời gian (Dimanche) + ils vont faire un pique-nique + nơi chốn (à la campagne)."
+          },
+          {
+            "id": "a1_u09_ex08_i06",
+            "tokens": [
+              "elles",
+              "aujourd'hui",
+              "où",
+              "vont"
+            ],
+            "acceptedSentences": [
+              "Où vont-elles aujourd'hui ?",
+              "Où vont elles aujourd'hui ?",
+              "Aujourd'hui, où vont-elles ?",
+              "Aujourd'hui où vont-elles ?",
+              "Aujourd'hui où vont elles ?",
+              "Où elles vont aujourd'hui ?",
+              "Elles vont où aujourd'hui ?"
+            ],
+            "audioTranscriptFr": "Où vont-elles aujourd'hui ?",
+            "audioStartSec": 41.22,
+            "audioEndSec": 42.8,
+            "explanationVi": "Câu hỏi đảo ngữ với từ để hỏi Où: Où vont-elles aujourd'hui ?"
+          },
+          {
+            "id": "a1_u09_ex08_i07",
+            "tokens": [
+              "supermarché",
+              "ma",
+              "les",
+              "au",
+              "courses",
+              "faire",
+              "maman",
+              "va"
+            ],
+            "acceptedSentences": [
+              "Ma maman va faire les courses au supermarché.",
+              "Ma maman va au supermarché faire les courses."
+            ],
+            "audioTranscriptFr": "Ma maman va faire les courses au supermarché.",
+            "audioStartSec": 46.28,
+            "audioEndSec": 49.62,
+            "explanationVi": "Chủ ngữ (Ma maman) + va faire les courses (đi mua sắm) + au supermarché."
+          },
+          {
+            "id": "a1_u09_ex08_i08",
+            "tokens": [
+              "cinéma",
+              "les",
+              "au",
+              "Delacroix",
+              "vont"
+            ],
+            "acceptedSentences": [
+              "Les Delacroix vont au cinéma."
+            ],
+            "audioTranscriptFr": "Les Delacroix vont au cinéma.",
+            "audioStartSec": 53.22,
+            "audioEndSec": 55.7,
+            "explanationVi": "'Les Delacroix' (gia đình Delacroix, ngôi 3 số nhiều) + vont au cinéma."
+          },
+          {
+            "id": "a1_u09_ex08_i09",
+            "tokens": [
+              "enfants",
+              "bien",
+              "vont",
+              "les"
+            ],
+            "acceptedSentences": [
+              "Les enfants vont bien."
+            ],
+            "audioTranscriptFr": "Les enfants vont bien.",
+            "audioStartSec": 59.1,
+            "audioEndSec": 60.5,
+            "explanationVi": "Cụm 'aller bien' (khỏe mạnh): Les enfants vont bien."
+          },
+          {
+            "id": "a1_u09_ex08_i10",
+            "tokens": [
+              "au",
+              "Jean",
+              "en",
+              "travail",
+              "va",
+              "voiture"
+            ],
+            "acceptedSentences": [
+              "Jean va au travail en voiture.",
+              "Jean va en voiture au travail."
+            ],
+            "audioTranscriptFr": "Jean va au travail en voiture.",
+            "audioStartSec": 64.58,
+            "audioEndSec": 67.34,
+            "explanationVi": "Chủ ngữ (Jean) + va au travail + phương tiện (en voiture)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u09_ex09",
+      "exerciseNumber": 9,
+      "type": "crossword_grid",
+      "instructionFr": "Complète la grille avec le verbe aller.",
+      "instructionVi": "Hoàn thành ô chữ với các dạng chia ở thì hiện tại của động từ aller.",
+      "sourcePage": 25,
+      "grammarTag": "aller_crossword",
+      "difficulty": 2,
+      "points": 6,
+      "hasAudio": false,
+      "payload": {
+        "rows": 6,
+        "cols": 6,
+        "words": [
+          {
+            "id": "w1",
+            "direction": "across",
+            "row": 0,
+            "col": 1,
+            "answer": "VAIS",
+            "clueVi": "Hàng ngang 1: aller ngôi 1 số ít (Je ___)"
+          },
+          {
+            "id": "w2",
+            "direction": "across",
+            "row": 1,
+            "col": 1,
+            "answer": "ALLEZ",
+            "clueVi": "Hàng ngang 2: aller ngôi 2 số nhiều (Vous ___)"
+          },
+          {
+            "id": "w3",
+            "direction": "across",
+            "row": 4,
+            "col": 0,
+            "answer": "VONT",
+            "clueVi": "Hàng ngang 3: aller ngôi 3 số nhiều (Ils/Elles ___)"
+          },
+          {
+            "id": "w4",
+            "direction": "down",
+            "row": 0,
+            "col": 1,
+            "answer": "VAS",
+            "clueVi": "Hàng dọc 1: aller ngôi 2 số ít (Tu ___)"
+          },
+          {
+            "id": "w5",
+            "direction": "down",
+            "row": 0,
+            "col": 2,
+            "answer": "ALLONS",
+            "clueVi": "Hàng dọc 2: aller ngôi 1 số nhiều (Nous ___)"
+          },
+          {
+            "id": "w6",
+            "direction": "down",
+            "row": 4,
+            "col": 0,
+            "answer": "VA",
+            "clueVi": "Hàng dọc 3: aller ngôi 3 số ít (Il/Elle/On ___)"
+          }
+        ],
+        "prefilledCells": [
+          {
+            "row": 0,
+            "col": 4,
+            "letter": "S"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "letter": "L"
+          },
+          {
+            "row": 1,
+            "col": 5,
+            "letter": "Z"
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "letter": "O"
+          },
+          {
+            "row": 5,
+            "col": 2,
+            "letter": "S"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u09_ex10",
+      "exerciseNumber": 10,
+      "type": "free_writing",
+      "instructionFr": "Cette semaine tu as beaucoup de choses à faire. Regarde ton agenda et explique ce que tu dois faire. Fais des phrases avec le verbe aller.",
+      "instructionVi": "Tuần này bạn có rất nhiều việc phải làm. Hãy xem lịch trình và viết các câu diễn tả những nơi bạn sẽ đi bằng động từ aller.",
+      "sourcePage": 25,
+      "grammarTag": "aller_free_writing_agenda",
+      "difficulty": 3,
+      "points": 7,
+      "hasAudio": false,
+      "example": {
+        "promptFr": "Lundi",
+        "answerFr": "Lundi, je vais à la piscine.",
+        "noteVi": "Mẫu câu: Ngày trong tuần + je vais + à la / au / à l' / chez + nơi chốn hoặc người."
+      },
+      "payload": {
+        "promptsFr": [
+          "Lundi, ...",
+          "Mardi, ...",
+          "Mercredi, ...",
+          "Jeudi, ...",
+          "Vendredi, ...",
+          "Samedi, ...",
+          "Dimanche, ..."
+        ],
+        "referenceAnswersFr": [
+          "Lundi, je vais à la piscine.",
+          "Mardi, je vais chez le dentiste.",
+          "Mercredi, je vais au cinéma.",
+          "Jeudi, je vais à la bibliothèque.",
+          "Vendredi, je vais au supermarché.",
+          "Samedi, je vais chez mes grands-parents.",
+          "Dimanche, je vais à la campagne."
+        ],
+        "rubricVi": "Kiểm tra mỗi câu có đầy đủ: ngày trong tuần, dạng chia đúng 'je vais', và giới từ chỉ nơi chốn chính xác (à la + giống cái, au + giống đực, à l' + nguyên âm/h câm, chez + người/nghề nghiệp)."
+      }
+    }
+  ]
+}

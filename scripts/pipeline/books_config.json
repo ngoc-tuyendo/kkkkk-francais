@@ -1,6 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "defaultModel": "gemini-3.8-flash",
+  "verifyModel": "gemini-3.1-pro-preview",
   "fallbackModels": ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite"],
   "complexModel": "gemini-3.1-pro-preview",
   "defaultDpi": 200,

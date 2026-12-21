@@ -1,0 +1,1250 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u10",
+  "unitNumber": 10,
+  "moduleId": "a1_m02",
+  "titleFr": "La forme interrogative",
+  "titleVi": "Câu nghi vấn (3 cách đặt câu hỏi)",
+  "subtitleVi": "Học 3 cách đặt câu hỏi trong tiếng Pháp (lên giọng, Est-ce que, đảo ngữ), quy tắc chèn -t- và đảo ngữ khi chủ ngữ là danh từ, cùng các từ để hỏi Où, Quand, Comment, Pourquoi, Combien.",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    26,
+    27,
+    93
+  ],
+  "estimatedMinutes": 20,
+  "conceptIds": [
+    "concept_sentences"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u08"
+  ],
+  "nextInSpiralUnitIds": [
+    "a1_u12",
+    "b1_u04"
+  ],
+  "autoEvaluationIds": [
+    "a1_ae_07",
+    "a1_ae_08"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Tiếng Pháp có 3 cách đặt câu hỏi tương ứng với 3 mức độ trang trọng: lên giọng (thân mật), dùng Est-ce que (chuẩn thông dụng) và đảo ngữ (trang trọng). Khi đảo ngữ cần lưu ý quy tắc thêm -t- với il/elle/on và lặp lại đại từ khi chủ ngữ là danh từ.",
+    "tables": [
+      {
+        "id": "a1_u10_tbl_01",
+        "titleFr": "Les 3 façons de former une phrase interrogative",
+        "titleVi": "3 cách đặt câu hỏi trong tiếng Pháp",
+        "headers": [
+          "Méthode",
+          "Structure",
+          "Exemple",
+          "Registre"
+        ],
+        "rows": [
+          [
+            "Intonation",
+            "Sujet + Verbe + ... ?",
+            "Tu es français ?",
+            "Thân mật / nói hằng ngày"
+          ],
+          [
+            "Est-ce que",
+            "Est-ce que + Sujet + Verbe + ... ?",
+            "Est-ce que tu es français ?",
+            "Chuẩn / thông dụng"
+          ],
+          [
+            "Inversion",
+            "Verbe-Pronom + ... ?",
+            "Es-tu français ?",
+            "Trang trọng / văn viết"
+          ]
+        ]
+      },
+      {
+        "id": "a1_u10_tbl_02",
+        "titleFr": "Les mots interrogatifs en début de phrase",
+        "titleVi": "Các từ để hỏi đặt ở đầu câu",
+        "headers": [
+          "Mot interrogatif",
+          "Nghĩa tiếng Việt",
+          "Exemple"
+        ],
+        "rows": [
+          [
+            "Où ?",
+            "Ở đâu?",
+            "Où tu travailles ? / Où est-ce que tu travailles ? / Où travailles-tu ?"
+          ],
+          [
+            "Quand ?",
+            "Khi nào?",
+            "Quand passez-vous chez nous ?"
+          ],
+          [
+            "Comment ?",
+            "Như thế nào / Bằng cách nào?",
+            "Comment rentre-t-il chez lui ?"
+          ],
+          [
+            "Pourquoi ?",
+            "Tại sao?",
+            "Pourquoi rentrez-vous à la maison ?"
+          ],
+          [
+            "Combien ?",
+            "Bao nhiêu?",
+            "Combien de frères as-tu ?"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a1_u10_rule_01",
+        "kind": "rule",
+        "titleFr": "Les 3 façons de poser une question",
+        "titleVi": "3 cách tạo câu nghi vấn",
+        "bodyFr": "Il existe 3 façons de former une phrase interrogative : l'intonation (Tu es français ?), Est-ce que (Est-ce que tu es français ?) et l'inversion (Es-tu français ?).",
+        "bodyVi": "Có 3 cách đặt câu hỏi: (1) Lên giọng cuối câu và giữ nguyên trật tự câu khẳng định; (2) Đặt 'Est-ce que' (hoặc 'Est-ce qu'' trước nguyên âm/h câm) ở đầu câu; (3) Đảo ngữ: đưa đại từ chủ ngữ ra sau động từ, nối bằng dấu gạch ngang (-).",
+        "examples": [
+          {
+            "fr": "Tu es français ?",
+            "vi": "Bạn là người Pháp à? (Intonation)",
+            "highlight": "?"
+          },
+          {
+            "fr": "Est-ce que tu es français ?",
+            "vi": "Bạn có phải là người Pháp không? (Est-ce que)",
+            "highlight": "Est-ce que"
+          },
+          {
+            "fr": "Es-tu français ?",
+            "vi": "Bạn có phải là người Pháp không? (Inversion)",
+            "highlight": "Es-tu"
+          }
+        ]
+      },
+      {
+        "id": "a1_u10_rule_02",
+        "kind": "attention",
+        "titleFr": "Attention : le -t- à l'inversion avec il/elle/on",
+        "titleVi": "Chú ý: Thêm -t- khi đảo ngữ với il/elle/on",
+        "bodyFr": "À l'inversion, uniquement avec il / elle / on, si le verbe se termine par une voyelle (-e ou -a : aime, mange, va, a, étudie...), on ajoute -t- entre le verbe et le pronom. On n'ajoute JAMAIS -t- si le verbe se termine déjà par -t ou -d (est-il, vient-il, prend-elle, vont-ils).",
+        "bodyVi": "Khi đảo ngữ, CHỈ với ngôi 3 số ít (il/elle/on), nếu động từ kết thúc bằng nguyên âm (-e hoặc -a như aime, mange, va, a, étudie...), BẮT BUỘC chèn '-t-' vào giữa để tránh hai nguyên âm liền nhau. KHÔNG BAO GIỜ thêm -t- nếu động từ đã kết thúc bằng -t hoặc -d (est-il, vient-il, prend-elle, vont-ils).",
+        "examples": [
+          {
+            "fr": "Aime-t-elle la musique ?",
+            "vi": "Cô ấy có thích âm nhạc không?",
+            "highlight": "-t-"
+          },
+          {
+            "fr": "Va-t-il en ville ?",
+            "vi": "Anh ấy có đi vào thành phố không?",
+            "highlight": "-t-"
+          }
+        ]
+      },
+      {
+        "id": "a1_u10_rule_03",
+        "kind": "attention",
+        "titleFr": "Attention : inversion quand le sujet est un nom",
+        "titleVi": "Chú ý: Đảo ngữ khi chủ ngữ là danh từ",
+        "bodyFr": "Quand le sujet est un nom (commun ou propre), on garde le nom en début de phrase et on ajoute le pronom correspondant après le verbe pour former la question.",
+        "bodyVi": "Khi chủ ngữ là danh từ riêng hoặc danh từ chung (Pierre, Marie, les chats...), KHÔNG đưa danh từ ra sau động từ. Ta giữ danh từ ở đầu câu rồi lặp lại đại từ tương ứng (il/elle/ils/elles) sau động từ bằng dấu gạch ngang.",
+        "examples": [
+          {
+            "fr": "Pierre aime-t-il la musique ?",
+            "vi": "Pierre có thích âm nhạc không?",
+            "highlight": "aime-t-il"
+          },
+          {
+            "fr": "Marie mange-t-elle du pain ?",
+            "vi": "Marie có ăn bánh mì không?",
+            "highlight": "mange-t-elle"
+          },
+          {
+            "fr": "Les chats aiment-ils dormir ?",
+            "vi": "Mèo có thích ngủ không?",
+            "highlight": "aiment-ils"
+          }
+        ]
+      },
+      {
+        "id": "a1_u10_rule_04",
+        "kind": "rule",
+        "titleFr": "Les mots interrogatifs : Où, Quand, Comment, Pourquoi, Combien",
+        "titleVi": "Vị trí các từ để hỏi",
+        "bodyFr": "Les mots interrogatifs (Où, Quand, Comment, Pourquoi, Combien — ainsi que Qui, Que, Quel/Quelle) se placent en début de phrase et s'emploient avec les 3 formes interrogatives. Avec « est-ce que », le mot interrogatif se place toujours AVANT « est-ce que » (Où est-ce que tu travailles ? — jamais *Est-ce que où...).",
+        "bodyVi": "Các từ để hỏi Où (ở đâu), Quand (khi nào), Comment (như thế nào), Pourquoi (tại sao), Combien (bao nhiêu) — cũng như Qui, Que, Quel/Quelle — được đặt ở đầu câu và kết hợp được với cả 3 cách hỏi. Đặc biệt, với « est-ce que », từ để hỏi LUÔN đứng TRƯỚC « est-ce que » (Où est-ce que tu travailles ?, không bao giờ viết *Est-ce que où...).",
+        "examples": [
+          {
+            "fr": "Où tu travailles ?",
+            "vi": "Bạn làm việc ở đâu? (lên giọng)",
+            "highlight": "Où"
+          },
+          {
+            "fr": "Où est-ce que tu travailles ?",
+            "vi": "Bạn làm việc ở đâu? (est-ce que)",
+            "highlight": "Où est-ce que"
+          },
+          {
+            "fr": "Où travailles-tu ?",
+            "vi": "Bạn làm việc ở đâu? (đảo ngữ)",
+            "highlight": "Où travailles-tu"
+          }
+        ]
+      },
+      {
+        "id": "a1_u10_rule_05",
+        "kind": "tip_vi",
+        "titleFr": "Astuce : Est-ce qu' & ne pas combiner Est-ce que + inversion",
+        "titleVi": "Mẹo cho người Việt",
+        "bodyFr": "Élidez toujours 'Est-ce que' en 'Est-ce qu'' devant une voyelle ou un h muet (il, elle, ils, elles, on, mais aussi un nom comme Alain ou Hélène). Ne combinez jamais 'est-ce que' et l'inversion dans la même question. Rappel : à 'Pourquoi ?', on répond souvent par 'Parce que / Parce qu''.",
+        "bodyVi": "1) Nhớ lược âm 'Est-ce que' thành 'Est-ce qu'' trước mọi từ bắt đầu bằng nguyên âm hoặc h câm (il/elle/ils/elles/on, hay tên riêng như Alain, Hélène: Est-ce qu'elle va en ville ?, Est-ce qu'Alain vient ?). 2) KHÔNG BAO GIỜ dùng cả 'Est-ce que' lẫn đảo ngữ trong cùng một câu (không nói *'Est-ce que vas-tu ?'). 3) Khi động từ kết thúc bằng chữ -t hoặc -d sẵn (như est, vient, prend), KHÔNG thêm -t- nữa (Est-il... ?, Vient-il... ?, Prend-elle... ?). 4) Câu hỏi 'Pourquoi ?' thường đi cặp với câu trả lời 'Parce que / Parce qu'' (bởi vì).",
+        "examples": [
+          {
+            "fr": "Est-ce qu'ils ont un petit frère ?",
+            "vi": "Họ có một em trai không?",
+            "highlight": "Est-ce qu'"
+          },
+          {
+            "fr": "Vient-il avec des amis ?",
+            "vi": "Anh ấy có đến cùng bạn bè không? (vient đã có -t ở cuối)",
+            "highlight": "Vient-il"
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u10_ex01",
+      "exerciseNumber": 1,
+      "type": "sentence_transform",
+      "instructionFr": "Reformule la question en utilisant est-ce que.",
+      "instructionVi": "Viết lại các câu hỏi sau bằng cách sử dụng cấu trúc Est-ce que / Est-ce qu'.",
+      "sourcePage": 26,
+      "grammarTag": "interrogative_est_ce_que",
+      "difficulty": 1,
+      "points": 12,
+      "hasAudio": false,
+      "example": {
+        "promptFr": "Elle va en ville ?",
+        "answerFr": "Est-ce qu'elle va en ville ?",
+        "noteVi": "Đặt 'Est-ce que' ở đầu câu và lược âm thành 'Est-ce qu'' trước nguyên âm hoặc h câm (elle, il, ils, elles, on...)."
+      },
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u10_ex01_i01",
+            "template": "Tu aimes le sport ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Est-ce que tu aimes le sport ?",
+                  "Est-ce que tu aimes le sport?",
+                  "Est-ce que tu aimes le sport"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'tu' bắt đầu bằng phụ âm → thêm 'Est-ce que' ở đầu câu."
+          },
+          {
+            "id": "a1_u10_ex01_i02",
+            "template": "Nous allons à la patinoire ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Est-ce que nous allons à la patinoire ?",
+                  "Est-ce que nous allons à la patinoire?",
+                  "Est-ce que nous allons à la patinoire"
+                ]
+              }
+            ],
+            "explanationVi": "Thêm 'Est-ce que' trước 'nous allons à la patinoire ?'."
+          },
+          {
+            "id": "a1_u10_ex01_i03",
+            "template": "Tu as faim ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Est-ce que tu as faim ?",
+                  "Est-ce que tu as faim?",
+                  "Est-ce que tu as faim"
+                ]
+              }
+            ],
+            "explanationVi": "Thêm 'Est-ce que' ở đầu câu giữ nguyên trật tự chủ ngữ + động từ."
+          },
+          {
+            "id": "a1_u10_ex01_i04",
+            "template": "Vous marchez beaucoup ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Est-ce que vous marchez beaucoup ?",
+                  "Est-ce que vous marchez beaucoup?",
+                  "Est-ce que vous marchez beaucoup"
+                ]
+              }
+            ],
+            "explanationVi": "Thêm 'Est-ce que' trước 'vous marchez beaucoup ?'."
+          },
+          {
+            "id": "a1_u10_ex01_i05",
+            "template": "Papa travaille samedi ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Est-ce que Papa travaille samedi ?",
+                  "Est-ce que papa travaille samedi ?",
+                  "Est-ce que Papa travaille samedi?",
+                  "Est-ce que papa travaille samedi"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ là danh từ 'Papa' bắt đầu bằng phụ âm → Est-ce que Papa travaille samedi ?"
+          },
+          {
+            "id": "a1_u10_ex01_i06",
+            "template": "Elles habitent en Bretagne ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Est-ce qu'elles habitent en Bretagne ?",
+                  "Est-ce qu’elles habitent en Bretagne ?",
+                  "Est-ce qu'elles habitent en Bretagne?",
+                  "Est-ce qu'elles habitent en Bretagne"
+                ]
+              }
+            ],
+            "explanationVi": "'Elles' bắt đầu bằng nguyên âm e → phải lược âm thành 'Est-ce qu'elles'."
+          },
+          {
+            "id": "a1_u10_ex01_i07",
+            "template": "Ils ont un petit frère ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Est-ce qu'ils ont un petit frère ?",
+                  "Est-ce qu’ils ont un petit frère ?",
+                  "Est-ce qu'ils ont un petit frère?",
+                  "Est-ce qu'ils ont un petit frère"
+                ]
+              }
+            ],
+            "explanationVi": "'Ils' bắt đầu bằng nguyên âm i → phải lược âm thành 'Est-ce qu'ils'."
+          },
+          {
+            "id": "a1_u10_ex01_i08",
+            "template": "Vous regardez un film ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Est-ce que vous regardez un film ?",
+                  "Est-ce que vous regardez un film?",
+                  "Est-ce que vous regardez un film"
+                ]
+              }
+            ],
+            "explanationVi": "Thêm 'Est-ce que' trước 'vous regardez un film ?'."
+          },
+          {
+            "id": "a1_u10_ex01_i09",
+            "template": "Vous savez cuisiner ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Est-ce que vous savez cuisiner ?",
+                  "Est-ce que vous savez cuisiner?",
+                  "Est-ce que vous savez cuisiner"
+                ]
+              }
+            ],
+            "explanationVi": "Thêm 'Est-ce que' trước 'vous savez cuisiner ?'."
+          },
+          {
+            "id": "a1_u10_ex01_i10",
+            "template": "Nous partons en juillet ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Est-ce que nous partons en juillet ?",
+                  "Est-ce que nous partons en juillet?",
+                  "Est-ce que nous partons en juillet"
+                ]
+              }
+            ],
+            "explanationVi": "Thêm 'Est-ce que' trước 'nous partons en juillet ?'."
+          },
+          {
+            "id": "a1_u10_ex01_i11",
+            "template": "Julie est enseignante ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Est-ce que Julie est enseignante ?",
+                  "Est-ce que Julie est enseignante?",
+                  "Est-ce que Julie est enseignante"
+                ]
+              }
+            ],
+            "explanationVi": "Tên riêng 'Julie' bắt đầu bằng phụ âm J → Est-ce que Julie est enseignante ?"
+          },
+          {
+            "id": "a1_u10_ex01_i12",
+            "template": "Vous aimez la montagne ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Est-ce que vous aimez la montagne ?",
+                  "Est-ce que vous aimez la montagne?",
+                  "Est-ce que vous aimez la montagne"
+                ]
+              }
+            ],
+            "explanationVi": "Thêm 'Est-ce que' trước 'vous aimez la montagne ?'."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u10_ex02",
+      "exerciseNumber": 2,
+      "type": "sentence_transform",
+      "instructionFr": "Reformule la question en utilisant l'inversion.",
+      "instructionVi": "Viết lại các câu hỏi sau bằng cách đảo ngữ (chú ý dấu gạch ngang và -t- khi cần).",
+      "sourcePage": 26,
+      "grammarTag": "interrogative_inversion_pronoun",
+      "difficulty": 2,
+      "points": 12,
+      "hasAudio": false,
+      "example": {
+        "promptFr": "Il est à la maison ?",
+        "answerFr": "Est-il à la maison ?",
+        "noteVi": "Đảo động từ lên trước đại từ chủ ngữ và nối bằng dấu gạch ngang (-); thêm -t- nếu động từ ngôi il/elle/on kết thúc bằng nguyên âm."
+      },
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u10_ex02_i01",
+            "template": "Vous voyagez en train ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Voyagez-vous en train ?",
+                  "Voyagez-vous en train?",
+                  "Voyagez-vous en train"
+                ]
+              }
+            ],
+            "explanationVi": "Đảo 'Vous voyagez' → 'Voyagez-vous'."
+          },
+          {
+            "id": "a1_u10_ex02_i02",
+            "template": "Ils écoutent le concert à la radio ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Écoutent-ils le concert à la radio ?",
+                  "Écoutent-ils le concert à la radio?",
+                  "Écoutent-ils le concert à la radio"
+                ]
+              }
+            ],
+            "explanationVi": "Đảo 'Ils écoutent' → 'Écoutent-ils' (động từ kết thúc bằng -t nên không thêm -t-)."
+          },
+          {
+            "id": "a1_u10_ex02_i03",
+            "template": "Nous invitons les Dupré ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Invitons-nous les Dupré ?",
+                  "Invitons-nous les Dupré?",
+                  "Invitons-nous les Dupré"
+                ]
+              }
+            ],
+            "explanationVi": "Đảo 'Nous invitons' → 'Invitons-nous'."
+          },
+          {
+            "id": "a1_u10_ex02_i04",
+            "template": "Tu achètes le pull bleu ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Achètes-tu le pull bleu ?",
+                  "Achètes-tu le pull bleu?",
+                  "Achètes-tu le pull bleu"
+                ]
+              }
+            ],
+            "explanationVi": "Đảo 'Tu achètes' → 'Achètes-tu'."
+          },
+          {
+            "id": "a1_u10_ex02_i05",
+            "template": "Elles chantent dans ce groupe ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Chantent-elles dans ce groupe ?",
+                  "Chantent-elles dans ce groupe?",
+                  "Chantent-elles dans ce groupe"
+                ]
+              }
+            ],
+            "explanationVi": "Đảo 'Elles chantent' → 'Chantent-elles'."
+          },
+          {
+            "id": "a1_u10_ex02_i06",
+            "template": "Elle aime ce livre ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Aime-t-elle ce livre ?",
+                  "Aime-t-elle ce livre?",
+                  "Aime-t-elle ce livre"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'aime' kết thúc bằng nguyên âm -e trước 'elle' → bắt buộc thêm -t-: 'Aime-t-elle'."
+          },
+          {
+            "id": "a1_u10_ex02_i07",
+            "template": "Il va en ville ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Va-t-il en ville ?",
+                  "Va-t-il en ville?",
+                  "Va-t-il en ville"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'va' kết thúc bằng nguyên âm -a trước 'il' → bắt buộc thêm -t-: 'Va-t-il'."
+          },
+          {
+            "id": "a1_u10_ex02_i08",
+            "template": "Il étudie dans sa chambre ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Étudie-t-il dans sa chambre ?",
+                  "Étudie-t-il dans sa chambre?",
+                  "Étudie-t-il dans sa chambre"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'étudie' kết thúc bằng nguyên âm -e trước 'il' → bắt buộc thêm -t-: 'Étudie-t-il'."
+          },
+          {
+            "id": "a1_u10_ex02_i09",
+            "template": "Je suis dans ta classe ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Suis-je dans ta classe ?",
+                  "Suis-je dans ta classe?",
+                  "Suis-je dans ta classe"
+                ]
+              }
+            ],
+            "explanationVi": "Đảo 'Je suis' → 'Suis-je' (một trong số ít động từ hay đảo ngữ với 'je')."
+          },
+          {
+            "id": "a1_u10_ex02_i10",
+            "template": "Il vient avec des amis ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vient-il avec des amis ?",
+                  "Vient-il avec des amis?",
+                  "Vient-il avec des amis"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'vient' đã kết thúc bằng phụ âm -t nên chỉ cần nối gạch ngang: 'Vient-il'."
+          },
+          {
+            "id": "a1_u10_ex02_i11",
+            "template": "Nous partons avec vous ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Partons-nous avec vous ?",
+                  "Partons-nous avec vous?",
+                  "Partons-nous avec vous"
+                ]
+              }
+            ],
+            "explanationVi": "Đảo 'Nous partons' → 'Partons-nous'."
+          },
+          {
+            "id": "a1_u10_ex02_i12",
+            "template": "Tu as peur des chiens ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "As-tu peur des chiens ?",
+                  "As-tu peur des chiens?",
+                  "As-tu peur des chiens"
+                ]
+              }
+            ],
+            "explanationVi": "Đảo 'Tu as' → 'As-tu'."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u10_ex03",
+      "exerciseNumber": 3,
+      "type": "sentence_transform",
+      "instructionFr": "Reformule la question en utilisant l'inversion. Attention, le sujet est un nom.",
+      "instructionVi": "Chuyển các câu sau thành câu hỏi đảo ngữ. Chú ý: chủ ngữ là danh từ nên phải giữ danh từ ở đầu câu và thêm đại từ tương ứng sau động từ.",
+      "sourcePage": 27,
+      "grammarTag": "interrogative_complex_inversion",
+      "difficulty": 3,
+      "points": 8,
+      "hasAudio": false,
+      "example": {
+        "promptFr": "Marie mange de la glace.",
+        "answerFr": "Marie mange-t-elle de la glace ?",
+        "noteVi": "Giữ nguyên 'Marie' ở đầu câu, rồi lặp lại đại từ 'elle' sau động từ (có -t- vì 'mange' kết thúc bằng nguyên âm)."
+      },
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u10_ex03_i01",
+            "template": "M. Dubois rentre demain.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "M. Dubois rentre-t-il demain ?",
+                  "M. Dubois rentre-t-il demain?",
+                  "M. Dubois rentre-t-il demain",
+                  "Monsieur Dubois rentre-t-il demain ?",
+                  "Monsieur Dubois rentre-t-il demain?",
+                  "Monsieur Dubois rentre-t-il demain"
+                ]
+              }
+            ],
+            "explanationVi": "M. Dubois (giống đực số ít → il) + 'rentre' kết thúc bằng nguyên âm -e → 'M. Dubois rentre-t-il demain ?'."
+          },
+          {
+            "id": "a1_u10_ex03_i02",
+            "template": "André est au Brésil.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "André est-il au Brésil ?",
+                  "André est-il au Brésil?",
+                  "André est-il au Brésil"
+                ]
+              }
+            ],
+            "explanationVi": "André (→ il) + 'est' đã kết thúc bằng -t → 'André est-il au Brésil ?'."
+          },
+          {
+            "id": "a1_u10_ex03_i03",
+            "template": "Marthe a envie de sortir.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Marthe a-t-elle envie de sortir ?",
+                  "Marthe a-t-elle envie de sortir?",
+                  "Marthe a-t-elle envie de sortir"
+                ]
+              }
+            ],
+            "explanationVi": "Marthe (→ elle) + động từ 'a' kết thúc bằng nguyên âm → thêm -t-: 'Marthe a-t-elle envie de sortir ?'."
+          },
+          {
+            "id": "a1_u10_ex03_i04",
+            "template": "Claire et Marine regardent un dessin animé.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Claire et Marine regardent-elles un dessin animé ?",
+                  "Claire et Marine regardent-elles un dessin animé?",
+                  "Claire et Marine regardent-elles un dessin animé"
+                ]
+              }
+            ],
+            "explanationVi": "Claire et Marine (2 bạn nữ → elles) → 'Claire et Marine regardent-elles un dessin animé ?'."
+          },
+          {
+            "id": "a1_u10_ex03_i05",
+            "template": "Alain joue avec ses amis.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Alain joue-t-il avec ses amis ?",
+                  "Alain joue-t-il avec ses amis?",
+                  "Alain joue-t-il avec ses amis"
+                ]
+              }
+            ],
+            "explanationVi": "Alain (→ il) + 'joue' kết thúc bằng nguyên âm -e → 'Alain joue-t-il avec ses amis ?'."
+          },
+          {
+            "id": "a1_u10_ex03_i06",
+            "template": "Les enfants sont au lit.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les enfants sont-ils au lit ?",
+                  "Les enfants sont-ils au lit?",
+                  "Les enfants sont-ils au lit"
+                ]
+              }
+            ],
+            "explanationVi": "Les enfants (ngôi 3 số nhiều → ils) → 'Les enfants sont-ils au lit ?'."
+          },
+          {
+            "id": "a1_u10_ex03_i07",
+            "template": "Pauline déménage.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Pauline déménage-t-elle ?",
+                  "Pauline déménage-t-elle?",
+                  "Pauline déménage-t-elle"
+                ]
+              }
+            ],
+            "explanationVi": "Pauline (→ elle) + 'déménage' kết thúc bằng nguyên âm -e → 'Pauline déménage-t-elle ?'."
+          },
+          {
+            "id": "a1_u10_ex03_i08",
+            "template": "Luc écoute un nouveau cd.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Luc écoute-t-il un nouveau cd ?",
+                  "Luc écoute-t-il un nouveau CD ?",
+                  "Luc écoute-t-il un nouveau cd?",
+                  "Luc écoute-t-il un nouveau CD?",
+                  "Luc écoute-t-il un nouveau cd",
+                  "Luc écoute-t-il un nouveau CD"
+                ]
+              }
+            ],
+            "explanationVi": "Luc (→ il) + 'écoute' kết thúc bằng nguyên âm -e → 'Luc écoute-t-il un nouveau cd ?'."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u10_ex04",
+      "exerciseNumber": 4,
+      "type": "dialogue_fill_blank",
+      "instructionFr": "Complète les questions avec : où, comment, quand, pourquoi.",
+      "instructionVi": "Hoàn thành các câu hỏi với từ để hỏi thích hợp: où, comment, quand hoặc pourquoi.",
+      "sourcePage": 27,
+      "grammarTag": "interrogative_words",
+      "difficulty": 2,
+      "points": 10,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u10_ex04_i01",
+            "template": "« ___ tu vas ? »\n« À Marseille. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Où",
+                  "où"
+                ]
+              }
+            ],
+            "explanationVi": "Câu trả lời chỉ địa điểm (À Marseille) → dùng 'Où' (ở đâu)."
+          },
+          {
+            "id": "a1_u10_ex04_i02",
+            "template": "« ___ est-elle ? »\n« Elle est petite et ronde. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Comment",
+                  "comment"
+                ]
+              }
+            ],
+            "explanationVi": "Câu trả lời miêu tả ngoại hình (petite et ronde) → dùng 'Comment' (như thế nào)."
+          },
+          {
+            "id": "a1_u10_ex04_i03",
+            "template": "« ___ ils arrivent ? »\n« Demain, à neuf heures. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Quand",
+                  "quand"
+                ]
+              }
+            ],
+            "explanationVi": "Câu trả lời chỉ thời gian (Demain, à neuf heures) → dùng 'Quand' (khi nào)."
+          },
+          {
+            "id": "a1_u10_ex04_i04",
+            "template": "« ___ ils habitent ? »\n« 10, rue du Lac, à Genève. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Où",
+                  "où"
+                ]
+              }
+            ],
+            "explanationVi": "Câu trả lời là địa chỉ nơi ở → dùng 'Où' (ở đâu)."
+          },
+          {
+            "id": "a1_u10_ex04_i05",
+            "template": "« ___ mange-t-elle tous ces gâteaux ? »\n« Parce qu'elle est gourmande. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Pourquoi",
+                  "pourquoi"
+                ]
+              }
+            ],
+            "explanationVi": "Câu trả lời bắt đầu bằng 'Parce qu'' (bởi vì) → dùng 'Pourquoi' (tại sao)."
+          },
+          {
+            "id": "a1_u10_ex04_i06",
+            "template": "« ___ venez-vous ? »\n« Nous venons en train. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Comment",
+                  "comment"
+                ]
+              }
+            ],
+            "explanationVi": "Câu trả lời chỉ phương tiện di chuyển (en train) → dùng 'Comment' (bằng cách nào)."
+          },
+          {
+            "id": "a1_u10_ex04_i07",
+            "template": "« ___ est-ce qu'elle a rendez-vous chez le dentiste ? »\n« Mercredi à deux heures. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Quand",
+                  "quand"
+                ]
+              }
+            ],
+            "explanationVi": "Câu trả lời chỉ ngày giờ (Mercredi à deux heures) → dùng 'Quand' (khi nào)."
+          },
+          {
+            "id": "a1_u10_ex04_i08",
+            "template": "« ___ aimes-tu Pierre ? »\n« Parce qu'il a le sens de l'humour. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Pourquoi",
+                  "pourquoi"
+                ]
+              }
+            ],
+            "explanationVi": "Câu trả lời giải thích lý do bằng 'Parce qu'' → dùng 'Pourquoi' (tại sao)."
+          },
+          {
+            "id": "a1_u10_ex04_i09",
+            "template": "« ___ allez-vous, Monsieur Lacoste ? »\n« Très bien, merci, et vous ? »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Comment",
+                  "comment"
+                ]
+              }
+            ],
+            "explanationVi": "Câu hỏi thăm sức khỏe lịch sự: 'Comment allez-vous ?'."
+          },
+          {
+            "id": "a1_u10_ex04_i10",
+            "template": "« ___ regardez-vous ce film ? »\n« Parce que j'aime beaucoup Daniel Auteuil. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Pourquoi",
+                  "pourquoi"
+                ]
+              }
+            ],
+            "explanationVi": "Câu trả lời dùng 'Parce que' (bởi vì) → dùng 'Pourquoi' (tại sao)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u10_ex05",
+      "exerciseNumber": 5,
+      "type": "word_order",
+      "instructionFr": "Remets les mots dans le bon ordre, puis écoute le CD pour vérifier.",
+      "instructionVi": "Sắp xếp các từ theo đúng trật tự câu hỏi, sau đó nghe CD để kiểm tra.",
+      "sourcePage": 27,
+      "grammarTag": "word_order_interrogative",
+      "difficulty": 3,
+      "points": 10,
+      "hasAudio": true,
+      "cdTrackNumber": 14,
+      "audioFile": "a1_cd_14.mp3",
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u10_ex05_i01",
+            "tokens": [
+              "la",
+              "est-ce que",
+              "cuisine",
+              "aimes",
+              "italienne",
+              "tu"
+            ],
+            "acceptedSentences": [
+              "Est-ce que tu aimes la cuisine italienne ?"
+            ],
+            "audioTranscriptFr": "Est-ce que tu aimes la cuisine italienne ?",
+            "audioStartSec": 7.86,
+            "audioEndSec": 10.38,
+            "explanationVi": "Cấu trúc Est-ce que + chủ ngữ (tu) + động từ (aimes) + tân ngữ (la cuisine italienne)."
+          },
+          {
+            "id": "a1_u10_ex05_i02",
+            "tokens": [
+              "à",
+              "rentrez",
+              "maison",
+              "la",
+              "vous",
+              "pourquoi"
+            ],
+            "acceptedSentences": [
+              "Pourquoi rentrez-vous à la maison ?",
+              "Pourquoi rentrez vous à la maison ?",
+              "Pourquoi vous rentrez à la maison ?"
+            ],
+            "audioTranscriptFr": "Pourquoi rentrez-vous à la maison ?",
+            "audioStartSec": 14.32,
+            "audioEndSec": 16.08,
+            "explanationVi": "Từ để hỏi (Pourquoi) + đảo ngữ (rentrez-vous) + bổ ngữ nơi chốn (à la maison)."
+          },
+          {
+            "id": "a1_u10_ex05_i03",
+            "tokens": [
+              "gare",
+              "où",
+              "la",
+              "est"
+            ],
+            "acceptedSentences": [
+              "Où est la gare ?",
+              "La gare est où ?"
+            ],
+            "audioTranscriptFr": "Où est la gare ?",
+            "audioStartSec": 20.2,
+            "audioEndSec": 21.28,
+            "explanationVi": "Câu hỏi vị trí ngắn gọn: Où est + danh từ (la gare) ?"
+          },
+          {
+            "id": "a1_u10_ex05_i04",
+            "tokens": [
+              "Manon",
+              "au",
+              "amis",
+              "a",
+              "des",
+              "t",
+              "elle",
+              "Croisic"
+            ],
+            "acceptedSentences": [
+              "Manon a-t-elle des amis au Croisic ?",
+              "Manon a t elle des amis au Croisic ?"
+            ],
+            "audioTranscriptFr": "Manon a-t-elle des amis au Croisic ?",
+            "audioStartSec": 25.48,
+            "audioEndSec": 28.2,
+            "explanationVi": "Đảo ngữ phức với tên riêng Manon: Manon + a-t-elle + des amis au Croisic ?"
+          },
+          {
+            "id": "a1_u10_ex05_i05",
+            "tokens": [
+              "est-ce que",
+              "où",
+              "rendez-vous",
+              "avons",
+              "nous"
+            ],
+            "acceptedSentences": [
+              "Où est-ce que nous avons rendez-vous ?"
+            ],
+            "audioTranscriptFr": "Où est-ce que nous avons rendez-vous ?",
+            "audioStartSec": 32.5,
+            "audioEndSec": 34.36,
+            "explanationVi": "Từ để hỏi (Où) + est-ce que + nous avons rendez-vous ?"
+          },
+          {
+            "id": "a1_u10_ex05_i06",
+            "tokens": [
+              "tu",
+              "comment",
+              "prépares",
+              "est-ce que",
+              "recette",
+              "cette"
+            ],
+            "acceptedSentences": [
+              "Comment est-ce que tu prépares cette recette ?"
+            ],
+            "audioTranscriptFr": "Comment est-ce que tu prépares cette recette ?",
+            "audioStartSec": 38.98,
+            "audioEndSec": 41.5,
+            "explanationVi": "Từ để hỏi (Comment) + est-ce que + tu prépares cette recette ?"
+          },
+          {
+            "id": "a1_u10_ex05_i07",
+            "tokens": [
+              "Les",
+              "parlent",
+              "comment",
+              "anglais",
+              "ils",
+              "enfants"
+            ],
+            "acceptedSentences": [
+              "Les enfants, comment parlent-ils anglais ?",
+              "Les enfants comment parlent-ils anglais ?",
+              "Les enfants comment parlent ils anglais ?",
+              "Comment les enfants parlent-ils anglais ?",
+              "Comment les enfants parlent ils anglais ?"
+            ],
+            "audioTranscriptFr": "Les enfants, comment parlent-ils anglais ?",
+            "audioStartSec": 45.9,
+            "audioEndSec": 48.64,
+            "explanationVi": "Chủ ngữ danh từ 'Les enfants' được lặp lại bằng đại từ đảo ngữ 'parlent-ils': Les enfants, comment parlent-ils anglais ?"
+          },
+          {
+            "id": "a1_u10_ex05_i08",
+            "tokens": [
+              "Pourquoi",
+              "Marie",
+              "vous",
+              "est-ce que",
+              "aidez"
+            ],
+            "acceptedSentences": [
+              "Pourquoi est-ce que vous aidez Marie ?"
+            ],
+            "audioTranscriptFr": "Pourquoi est-ce que vous aidez Marie ?",
+            "audioStartSec": 52.16,
+            "audioEndSec": 54.24,
+            "explanationVi": "Từ để hỏi (Pourquoi) + est-ce que + vous aidez Marie ?"
+          },
+          {
+            "id": "a1_u10_ex05_i09",
+            "tokens": [
+              "chez",
+              "passez",
+              "quand",
+              "vous",
+              "nous"
+            ],
+            "acceptedSentences": [
+              "Quand passez-vous chez nous ?",
+              "Quand passez vous chez nous ?",
+              "Quand vous passez chez nous ?"
+            ],
+            "audioTranscriptFr": "Quand passez-vous chez nous ?",
+            "audioStartSec": 58.58,
+            "audioEndSec": 60,
+            "explanationVi": "Từ để hỏi (Quand) + đảo ngữ (passez-vous) + chez nous ?"
+          },
+          {
+            "id": "a1_u10_ex05_i10",
+            "tokens": [
+              "Comment",
+              "t",
+              "il",
+              "rentre",
+              "lui",
+              "chez"
+            ],
+            "acceptedSentences": [
+              "Comment rentre-t-il chez lui ?",
+              "Comment rentre t il chez lui ?"
+            ],
+            "audioTranscriptFr": "Comment rentre-t-il chez lui ?",
+            "audioStartSec": 63.82,
+            "audioEndSec": 65.22,
+            "explanationVi": "Từ để hỏi (Comment) + đảo ngữ có -t- (rentre-t-il) + chez lui ?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u10_ex06",
+      "exerciseNumber": 6,
+      "type": "listening_fill_blank",
+      "instructionFr": "Écoute le CD et réponds aux questions.",
+      "instructionVi": "Nghe đoạn hội thoại trên đĩa CD và trả lời các câu hỏi sau.",
+      "sourcePage": 27,
+      "grammarTag": "listening_comprehension_interrogative",
+      "difficulty": 3,
+      "points": 10,
+      "hasAudio": true,
+      "cdTrackNumber": 15,
+      "audioFile": "a1_cd_15.mp3",
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u10_ex06_i01",
+            "template": "Comment s'appellent les deux copains ?\n___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils s'appellent Luc et Chloé",
+                  "Ils s'appellent Chloé et Luc",
+                  "Ils s’appellent Luc et Chloé",
+                  "Ils s’appellent Chloé et Luc",
+                  "Luc et Chloé",
+                  "Chloé et Luc",
+                  "Les deux copains s'appellent Luc et Chloé",
+                  "Les deux copains s'appellent Chloé et Luc",
+                  "Ils s'appellent Luc et Chloé.",
+                  "Ils s'appellent Chloé et Luc.",
+                  "Luc et Chloé.",
+                  "Chloé et Luc.",
+                  "Les deux copains s'appellent Luc et Chloé.",
+                  "Les deux copains s'appellent Chloé et Luc."
+                ]
+              }
+            ],
+            "audioTranscriptFr": "« Salut, Luc ! — Salut, Chloé. Tu vas bien ? »",
+            "audioStartSec": 6.88,
+            "audioEndSec": 10.28,
+            "explanationVi": "Hai người bạn chào nhau ngay đầu đoạn hội thoại: « Salut, Luc ! » — « Salut, Chloé. » → Họ tên là Luc và Chloé."
+          },
+          {
+            "id": "a1_u10_ex06_i02",
+            "template": "Où va Luc ?\n___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il va à la piscine",
+                  "Luc va à la piscine",
+                  "À la piscine",
+                  "à la piscine",
+                  "Il va à la piscine.",
+                  "Luc va à la piscine.",
+                  "À la piscine."
+                ]
+              }
+            ],
+            "audioTranscriptFr": "Ouais, ça va. Tu vas à la bibliothèque ? — Non, je vais à la piscine. Il fait beau !",
+            "audioStartSec": 10.66,
+            "audioEndSec": 16.02,
+            "explanationVi": "Luc trả lời Chloé: « Non, je vais à la piscine. » → Anh ấy đi đến hồ bơi."
+          },
+          {
+            "id": "a1_u10_ex06_i03",
+            "template": "Comment se déplace Luc ?\n___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il se déplace en bus",
+                  "Il y va en bus",
+                  "Il va en bus",
+                  "Il va à la piscine en bus",
+                  "Luc se déplace en bus",
+                  "Luc va en bus",
+                  "En bus",
+                  "en bus",
+                  "Il se déplace en bus.",
+                  "Il y va en bus.",
+                  "Il va en bus.",
+                  "Il va à la piscine en bus.",
+                  "Luc se déplace en bus.",
+                  "Luc va en bus.",
+                  "En bus."
+                ]
+              }
+            ],
+            "audioTranscriptFr": "Ton père t'accompagne ? — Non j'y vais en bus. Tu as envie de venir avec moi ?",
+            "audioStartSec": 16.58,
+            "audioEndSec": 20.92,
+            "explanationVi": "Luc nói: « Non j'y vais en bus. » → Anh ấy đi bằng xe buýt (en bus)."
+          },
+          {
+            "id": "a1_u10_ex06_i04",
+            "template": "Pourquoi Chloé remonte-t-elle à la maison ?\n___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Pour chercher ses affaires et demander la permission à sa mère",
+                  "Pour chercher ses affaires et pour demander la permission à sa mère",
+                  "Elle remonte chercher ses affaires et demander la permission à sa mère",
+                  "Elle remonte pour chercher ses affaires et demander la permission à sa mère",
+                  "Elle remonte à la maison pour chercher ses affaires et demander la permission à sa mère",
+                  "Parce qu'elle doit chercher ses affaires et demander la permission à sa mère",
+                  "Parce qu’elle doit chercher ses affaires et demander la permission à sa mère",
+                  "Parce qu'elle veut chercher ses affaires et demander la permission à sa mère",
+                  "Chercher ses affaires et demander la permission à sa mère",
+                  "Pour chercher ses affaires",
+                  "Pour demander la permission à sa mère",
+                  "Pour chercher ses affaires et demander la permission à sa mère.",
+                  "Pour chercher ses affaires et pour demander la permission à sa mère.",
+                  "Elle remonte chercher ses affaires et demander la permission à sa mère.",
+                  "Elle remonte pour chercher ses affaires et demander la permission à sa mère.",
+                  "Elle remonte à la maison pour chercher ses affaires et demander la permission à sa mère.",
+                  "Parce qu'elle doit chercher ses affaires et demander la permission à sa mère.",
+                  "Parce qu'elle veut chercher ses affaires et demander la permission à sa mère.",
+                  "Chercher ses affaires et demander la permission à sa mère.",
+                  "Pour chercher ses affaires.",
+                  "Pour demander la permission à sa mère."
+                ]
+              }
+            ],
+            "audioTranscriptFr": "Oui, je remonte chercher mes affaires et demander la permission à ma mère.",
+            "audioStartSec": 21.32,
+            "audioEndSec": 25.4,
+            "explanationVi": "Chloé nói: « Oui, je remonte chercher mes affaires et demander la permission à ma mère » → Để lấy đồ và xin phép mẹ."
+          },
+          {
+            "id": "a1_u10_ex06_i05",
+            "template": "Pourquoi Luc va-t-il se baigner ?\n___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Parce qu'il fait beau",
+                  "Parce qu’il fait beau",
+                  "Il fait beau",
+                  "Car il fait beau",
+                  "Il va se baigner parce qu'il fait beau",
+                  "Luc va se baigner parce qu'il fait beau",
+                  "Parce qu'il fait beau.",
+                  "Il fait beau.",
+                  "Car il fait beau.",
+                  "Il va se baigner parce qu'il fait beau.",
+                  "Luc va se baigner parce qu'il fait beau."
+                ]
+              }
+            ],
+            "audioTranscriptFr": "Non, je vais à la piscine. Il fait beau !",
+            "audioStartSec": 13.62,
+            "audioEndSec": 16.02,
+            "explanationVi": "Luc giải thích: « Il fait beau ! » → Bởi vì trời đẹp (Parce qu'il fait beau)."
+          }
+        ]
+      }
+    }
+  ]
+}

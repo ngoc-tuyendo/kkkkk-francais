@@ -1,0 +1,1098 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u12",
+  "unitNumber": 12,
+  "moduleId": "a1_m02",
+  "titleFr": "Oui, Non, Si / La forme interro-négative",
+  "titleVi": "Oui, Non, Si và câu hỏi phủ định",
+  "subtitleVi": "Phân biệt cách trả lời với 'Oui', 'Non', 'Si', cách đặt câu hỏi phủ định (forme interro-négative) và quy tắc biến đổi mạo từ sang 'de'.",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    30,
+    31
+  ],
+  "estimatedMinutes": 18,
+  "conceptIds": [
+    "concept_sentences"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u10",
+    "a1_u11"
+  ],
+  "nextInSpiralUnitIds": [],
+  "autoEvaluationIds": [
+    "a1_ae_10"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Tìm hiểu cách dùng 'Oui' (trả lời khẳng định câu hỏi thường), 'Non' (trả lời phủ định) và 'Si' (trả lời khẳng định cho câu hỏi phủ định), cùng quy tắc biến đổi mạo từ không xác định và bộ phận sang 'de' trong câu hỏi phủ định.",
+    "tables": [
+      {
+        "id": "a1_u12_tbl_01",
+        "titleFr": "Forme interrogative et forme interro-négative",
+        "titleVi": "So sánh câu hỏi khẳng định và câu hỏi phủ định (biến đổi mạo từ)",
+        "headers": [
+          "FORME INTERROGATIVE (un, une, des, du, de la, de l')",
+          "FORME INTERRO-NÉGATIVE (ne ... pas de / d')"
+        ],
+        "rows": [
+          [
+            "Tu as un stylo ?",
+            "Tu n'as pas de stylo ?"
+          ],
+          [
+            "Tu veux une limonade ?",
+            "Tu ne veux pas de limonade ?"
+          ],
+          [
+            "Tu as des amis à Paris ?",
+            "Tu n'as pas d'amis à Paris ?"
+          ],
+          [
+            "Tu veux du café ?",
+            "Tu ne veux pas de café ?"
+          ],
+          [
+            "Tu as de la farine ?",
+            "Tu n'as pas de farine ?"
+          ],
+          [
+            "Tu as de l'eau ?",
+            "Tu n'as pas d'eau ?"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a1_u12_rule_01",
+        "kind": "rule",
+        "titleFr": "Oui",
+        "titleVi": "Trả lời khẳng định với Oui",
+        "bodyFr": "On utilise « oui » pour répondre affirmativement à une question affirmative.",
+        "bodyVi": "Ta dùng 'oui' (có / vâng) để trả lời khẳng định cho một câu hỏi ở thể khẳng định.",
+        "examples": [
+          {
+            "fr": "« Tu viens avec nous ? » « Oui, j'arrive. »",
+            "vi": "« Cậu đi cùng bọn mình chứ? » « Ừ, mình tới ngay. »",
+            "highlight": "Oui"
+          }
+        ]
+      },
+      {
+        "id": "a1_u12_rule_02",
+        "kind": "rule",
+        "titleFr": "Non",
+        "titleVi": "Trả lời phủ định với Non",
+        "bodyFr": "On utilise « non » pour répondre négativement à une question (qu'elle soit affirmative ou interro-négative).",
+        "bodyVi": "Ta dùng 'non' (không) để trả lời phủ định cho cả câu hỏi khẳng định lẫn câu hỏi phủ định (xác nhận lại ý phủ định).",
+        "examples": [
+          {
+            "fr": "« Tu viens avec nous ? » « Non. »",
+            "vi": "« Cậu đi cùng bọn mình chứ? » « Không. »",
+            "highlight": "Non"
+          },
+          {
+            "fr": "« Tu ne viens pas avec nous ? » « Non, je ne viens pas. »",
+            "vi": "« Cậu không đi cùng bọn mình à? » « Không, mình không đi. »",
+            "highlight": "Non"
+          }
+        ]
+      },
+      {
+        "id": "a1_u12_rule_03",
+        "kind": "rule",
+        "titleFr": "Si / La forme interro-négative",
+        "titleVi": "Trả lời khẳng định câu hỏi phủ định với Si",
+        "bodyFr": "On utilise « si » pour répondre affirmativement à une question qui est à la forme négative. On appelle cette forme la forme interro-négative.",
+        "bodyVi": "Ta dùng 'si' (có chứ!) để trả lời khẳng định cho một câu hỏi ở thể phủ định. Dạng câu hỏi phủ định này gọi là 'forme interro-négative'.",
+        "examples": [
+          {
+            "fr": "« Tu ne viens pas avec nous ? » « Si, je viens. »",
+            "vi": "« Cậu không đi cùng bọn mình à? » « Có chứ, mình đi. »",
+            "highlight": "Si"
+          }
+        ]
+      },
+      {
+        "id": "a1_u12_rule_04",
+        "kind": "attention",
+        "titleFr": "Attention !",
+        "titleVi": "Chú ý biến đổi mạo từ!",
+        "bodyFr": "Les phrases avec un article partitif ou indéfini changent : un, une, des, du, de la, de l' deviennent « de » (ou « d' ») à la forme interro-négative, puis réapparaissent dans la réponse affirmative avec « Si ». Exception : après le verbe « être » (c'est / ce sont), un, une, des ne changent jamais.",
+        "bodyVi": "Trong câu hỏi phủ định, các mạo từ bộ phận (du, de la, de l') và mạo từ không xác định (un, une, des) đều đổi thành 'de' (hoặc 'd'' trước nguyên âm/h câm). Khi trả lời khẳng định bằng 'Si', mạo từ gốc quay trở lại. Ngoại lệ quan trọng: sau động từ 'être' (như Ce n'est pas un stylo ? → Si, c'est un stylo.), mạo từ un/une/des KHÔNG đổi thành 'de'.",
+        "examples": [
+          {
+            "fr": "« Tu ne veux pas de sel ? » « Si, je veux du sel. »",
+            "vi": "« Cậu không muốn muối à? » « Có chứ, mình muốn muối. »",
+            "highlight": "de sel / du sel"
+          },
+          {
+            "fr": "« Tu n'as pas d'amis à Paris ? » « Si, j'ai des amis à Paris. »",
+            "vi": "« Cậu không có bạn ở Paris à? » « Có chứ, mình có bạn ở Paris. »",
+            "highlight": "d'amis / des amis"
+          },
+          {
+            "fr": "« Ce n'est pas un film ? » « Si, c'est un film. »",
+            "vi": "« Đây không phải là một bộ phim à? » « Phải chứ, đây là một bộ phim. »",
+            "highlight": "un film"
+          }
+        ]
+      },
+      {
+        "id": "a1_u12_rule_05",
+        "kind": "tip_vi",
+        "titleFr": "Astuce pour les apprenants vietnamiens",
+        "titleVi": "Mẹo học tập: Tránh nhầm 'Oui' với 'Si'",
+        "bodyFr": "Contrairement au vietnamien où l'on répond souvent « Có » à toute question, en français il faut toujours répondre « Si » (et jamais « Oui ») pour contredire une question contenant « ne ... pas ». Avec un pronom complément ou au passé composé, « ne » se place avant le pronom et « pas » juste après le verbe conjugué / l'auxiliaire (Tu ne lui as pas téléphoné ? Tu ne le trouves pas beau ?).",
+        "bodyVi": "Người Việt rất dễ nhầm dùng 'Oui' khi trả lời khẳng định cho câu hỏi phủ định vì tiếng Việt đều nói 'Có'. Mẹo nhớ nhanh: cứ thấy câu hỏi có 'ne ... pas' (hoặc 'n' ... pas') mà muốn trả lời CÓ/ĐÚNG VẬY thì bắt buộc dùng 'Si' (tuyệt đối không dùng 'Oui'). Ngoài ra: (1) Mạo từ xác định (le, la, l', les), tính từ chỉ định (ce, cet, cette, ces) và tính từ sở hữu (mon, nos, ses...) KHÔNG đổi thành 'de' trong câu phủ định. (2) Khi có đại từ tân ngữ (le, la, l', lui) hoặc thì passé composé, 'ne' đứng TRƯỚC đại từ tân ngữ còn 'pas' đứng ngay SAU động từ đã chia / trợ động từ (Tu ne lui as pas téléphoné ?; Vous ne l'avez pas étudié ?; Tu ne le trouves pas beau ?)."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u12_ex01",
+      "exerciseNumber": 1,
+      "type": "sentence_transform",
+      "instructionFr": "Transforme ces phrases interrogatives en phrases interro-négatives.",
+      "instructionVi": "Chuyển các câu hỏi sau sang thể câu hỏi phủ định (forme interro-négative).",
+      "sourcePage": 30,
+      "grammarTag": "interro_negative_transform",
+      "difficulty": 1,
+      "points": 10,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u12_ex01_i01",
+            "template": "Tu prends le bus ? → ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu ne prends pas le bus",
+                  "Tu ne prends pas le bus ?",
+                  "Tu ne prends pas le bus?",
+                  "tu ne prends pas le bus",
+                  "Est-ce que tu ne prends pas le bus",
+                  "Est-ce que tu ne prends pas le bus ?",
+                  "Est-ce que tu ne prends pas le bus?",
+                  "Ne prends-tu pas le bus",
+                  "Ne prends-tu pas le bus ?",
+                  "Ne prends-tu pas le bus?"
+                ]
+              }
+            ],
+            "explanationVi": "Đặt 'ne ... pas' kẹp quanh động từ 'prends'. Mạo từ xác định 'le' giữ nguyên → Tu ne prends pas le bus ?"
+          },
+          {
+            "id": "a1_u12_ex01_i02",
+            "template": "Tu vas au cinéma ? → ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu ne vas pas au cinéma",
+                  "Tu ne vas pas au cinéma ?",
+                  "Tu ne vas pas au cinéma?",
+                  "tu ne vas pas au cinéma",
+                  "Est-ce que tu ne vas pas au cinéma",
+                  "Est-ce que tu ne vas pas au cinéma ?",
+                  "Est-ce que tu ne vas pas au cinéma?",
+                  "Ne vas-tu pas au cinéma",
+                  "Ne vas-tu pas au cinéma ?",
+                  "Ne vas-tu pas au cinéma?"
+                ]
+              }
+            ],
+            "explanationVi": "Đặt 'ne ... pas' kẹp quanh động từ 'vas', giữ nguyên 'au cinéma' → Tu ne vas pas au cinéma ?"
+          },
+          {
+            "id": "a1_u12_ex01_i03",
+            "template": "On fait les devoirs ensemble ? → ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "On ne fait pas les devoirs ensemble",
+                  "On ne fait pas les devoirs ensemble ?",
+                  "On ne fait pas les devoirs ensemble?",
+                  "on ne fait pas les devoirs ensemble",
+                  "Est-ce qu'on ne fait pas les devoirs ensemble",
+                  "Est-ce qu'on ne fait pas les devoirs ensemble ?",
+                  "Est-ce qu'on ne fait pas les devoirs ensemble?",
+                  "Est-ce qu’on ne fait pas les devoirs ensemble",
+                  "Ne fait-on pas les devoirs ensemble",
+                  "Ne fait-on pas les devoirs ensemble ?",
+                  "Ne fait-on pas les devoirs ensemble?"
+                ]
+              }
+            ],
+            "explanationVi": "Đặt 'ne ... pas' quanh 'fait'. Mạo từ xác định 'les' không đổi → On ne fait pas les devoirs ensemble ?"
+          },
+          {
+            "id": "a1_u12_ex01_i04",
+            "template": "Il aime ces pantalons ? → ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il n'aime pas ces pantalons",
+                  "Il n'aime pas ces pantalons ?",
+                  "Il n'aime pas ces pantalons?",
+                  "Il n’aime pas ces pantalons",
+                  "il n'aime pas ces pantalons",
+                  "il n’aime pas ces pantalons",
+                  "Est-ce qu'il n'aime pas ces pantalons",
+                  "Est-ce qu'il n'aime pas ces pantalons ?",
+                  "Est-ce qu'il n'aime pas ces pantalons?",
+                  "Est-ce qu’il n’aime pas ces pantalons",
+                  "N'aime-t-il pas ces pantalons",
+                  "N'aime-t-il pas ces pantalons ?",
+                  "N'aime-t-il pas ces pantalons?",
+                  "N’aime-t-il pas ces pantalons"
+                ]
+              }
+            ],
+            "explanationVi": "Trước nguyên âm 'a' của 'aime', 'ne' tỉnh lược thành 'n''. Tính từ chỉ định 'ces' giữ nguyên → Il n'aime pas ces pantalons ?"
+          },
+          {
+            "id": "a1_u12_ex01_i05",
+            "template": "Il suit ce programme ? → ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il ne suit pas ce programme",
+                  "Il ne suit pas ce programme ?",
+                  "Il ne suit pas ce programme?",
+                  "il ne suit pas ce programme",
+                  "Est-ce qu'il ne suit pas ce programme",
+                  "Est-ce qu'il ne suit pas ce programme ?",
+                  "Est-ce qu'il ne suit pas ce programme?",
+                  "Est-ce qu’il ne suit pas ce programme",
+                  "Ne suit-il pas ce programme",
+                  "Ne suit-il pas ce programme ?",
+                  "Ne suit-il pas ce programme?"
+                ]
+              }
+            ],
+            "explanationVi": "Đặt 'ne ... pas' quanh động từ 'suit', giữ nguyên tính từ chỉ định 'ce' → Il ne suit pas ce programme ?"
+          },
+          {
+            "id": "a1_u12_ex01_i06",
+            "template": "Marie met la table ? → ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Marie ne met pas la table",
+                  "Marie ne met pas la table ?",
+                  "Marie ne met pas la table?",
+                  "Est-ce que Marie ne met pas la table",
+                  "Est-ce que Marie ne met pas la table ?",
+                  "Est-ce que Marie ne met pas la table?",
+                  "Marie ne met-elle pas la table",
+                  "Marie ne met-elle pas la table ?",
+                  "Marie ne met-elle pas la table?"
+                ]
+              }
+            ],
+            "explanationVi": "Đặt 'ne ... pas' quanh 'met', giữ nguyên mạo từ xác định 'la' → Marie ne met pas la table ?"
+          },
+          {
+            "id": "a1_u12_ex01_i07",
+            "template": "Vous faites la vaisselle ? → ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous ne faites pas la vaisselle",
+                  "Vous ne faites pas la vaisselle ?",
+                  "Vous ne faites pas la vaisselle?",
+                  "vous ne faites pas la vaisselle",
+                  "Est-ce que vous ne faites pas la vaisselle",
+                  "Est-ce que vous ne faites pas la vaisselle ?",
+                  "Est-ce que vous ne faites pas la vaisselle?",
+                  "Ne faites-vous pas la vaisselle",
+                  "Ne faites-vous pas la vaisselle ?",
+                  "Ne faites-vous pas la vaisselle?"
+                ]
+              }
+            ],
+            "explanationVi": "Đặt 'ne ... pas' quanh 'faites', giữ nguyên 'la vaisselle' → Vous ne faites pas la vaisselle ?"
+          },
+          {
+            "id": "a1_u12_ex01_i08",
+            "template": "Nous faisons nos bagages seuls ? → ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous ne faisons pas nos bagages seuls",
+                  "Nous ne faisons pas nos bagages seuls ?",
+                  "Nous ne faisons pas nos bagages seuls?",
+                  "nous ne faisons pas nos bagages seuls",
+                  "Est-ce que nous ne faisons pas nos bagages seuls",
+                  "Est-ce que nous ne faisons pas nos bagages seuls ?",
+                  "Est-ce que nous ne faisons pas nos bagages seuls?",
+                  "Ne faisons-nous pas nos bagages seuls",
+                  "Ne faisons-nous pas nos bagages seuls ?",
+                  "Ne faisons-nous pas nos bagages seuls?"
+                ]
+              }
+            ],
+            "explanationVi": "Đặt 'ne ... pas' quanh 'faisons', giữ nguyên tính từ sở hữu 'nos' → Nous ne faisons pas nos bagages seuls ?"
+          },
+          {
+            "id": "a1_u12_ex01_i09",
+            "template": "Vous prenez cet ordinateur ? → ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous ne prenez pas cet ordinateur",
+                  "Vous ne prenez pas cet ordinateur ?",
+                  "Vous ne prenez pas cet ordinateur?",
+                  "vous ne prenez pas cet ordinateur",
+                  "Est-ce que vous ne prenez pas cet ordinateur",
+                  "Est-ce que vous ne prenez pas cet ordinateur ?",
+                  "Est-ce que vous ne prenez pas cet ordinateur?",
+                  "Ne prenez-vous pas cet ordinateur",
+                  "Ne prenez-vous pas cet ordinateur ?",
+                  "Ne prenez-vous pas cet ordinateur?"
+                ]
+              }
+            ],
+            "explanationVi": "Đặt 'ne ... pas' quanh 'prenez', giữ nguyên tính từ chỉ định 'cet' → Vous ne prenez pas cet ordinateur ?"
+          },
+          {
+            "id": "a1_u12_ex01_i10",
+            "template": "Tu lis ces journaux ? → ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu ne lis pas ces journaux",
+                  "Tu ne lis pas ces journaux ?",
+                  "Tu ne lis pas ces journaux?",
+                  "tu ne lis pas ces journaux",
+                  "Est-ce que tu ne lis pas ces journaux",
+                  "Est-ce que tu ne lis pas ces journaux ?",
+                  "Est-ce que tu ne lis pas ces journaux?",
+                  "Ne lis-tu pas ces journaux",
+                  "Ne lis-tu pas ces journaux ?",
+                  "Ne lis-tu pas ces journaux?"
+                ]
+              }
+            ],
+            "explanationVi": "Đặt 'ne ... pas' quanh 'lis', giữ nguyên tính từ chỉ định 'ces' → Tu ne lis pas ces journaux ?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u12_ex02",
+      "exerciseNumber": 2,
+      "type": "sentence_transform",
+      "instructionFr": "Transforme ces phrases interrogatives en phrases interro-négatives. Attention aux articles !",
+      "instructionVi": "Chuyển các câu hỏi sau sang thể câu hỏi phủ định. Chú ý đổi mạo từ không xác định / bộ phận sang 'de'!",
+      "sourcePage": 30,
+      "grammarTag": "interro_negative_articles",
+      "difficulty": 2,
+      "points": 6,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u12_ex02_i01",
+            "template": "Tu prends un thé froid ? → ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu ne prends pas de thé froid",
+                  "Tu ne prends pas de thé froid ?",
+                  "Tu ne prends pas de thé froid?",
+                  "tu ne prends pas de thé froid",
+                  "Est-ce que tu ne prends pas de thé froid",
+                  "Est-ce que tu ne prends pas de thé froid ?",
+                  "Est-ce que tu ne prends pas de thé froid?",
+                  "Ne prends-tu pas de thé froid",
+                  "Ne prends-tu pas de thé froid ?",
+                  "Ne prends-tu pas de thé froid?"
+                ]
+              }
+            ],
+            "explanationVi": "Mạo từ không xác định 'un' đổi thành 'de' sau 'ne ... pas' → Tu ne prends pas de thé froid ?"
+          },
+          {
+            "id": "a1_u12_ex02_i02",
+            "template": "Tu manges des céréales ? → ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu ne manges pas de céréales",
+                  "Tu ne manges pas de céréales ?",
+                  "Tu ne manges pas de céréales?",
+                  "tu ne manges pas de céréales",
+                  "Est-ce que tu ne manges pas de céréales",
+                  "Est-ce que tu ne manges pas de céréales ?",
+                  "Est-ce que tu ne manges pas de céréales?",
+                  "Ne manges-tu pas de céréales",
+                  "Ne manges-tu pas de céréales ?",
+                  "Ne manges-tu pas de céréales?"
+                ]
+              }
+            ],
+            "explanationVi": "Mạo từ không xác định số nhiều 'des' đổi thành 'de' sau 'ne ... pas' → Tu ne manges pas de céréales ?"
+          },
+          {
+            "id": "a1_u12_ex02_i03",
+            "template": "Tu bois du lait ? → ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu ne bois pas de lait",
+                  "Tu ne bois pas de lait ?",
+                  "Tu ne bois pas de lait?",
+                  "tu ne bois pas de lait",
+                  "Est-ce que tu ne bois pas de lait",
+                  "Est-ce que tu ne bois pas de lait ?",
+                  "Est-ce que tu ne bois pas de lait?",
+                  "Ne bois-tu pas de lait",
+                  "Ne bois-tu pas de lait ?",
+                  "Ne bois-tu pas de lait?"
+                ]
+              }
+            ],
+            "explanationVi": "Mạo từ bộ phận 'du' đổi thành 'de' sau 'ne ... pas' → Tu ne bois pas de lait ?"
+          },
+          {
+            "id": "a1_u12_ex02_i04",
+            "template": "Vous avez des devoirs ? → ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous n'avez pas de devoirs",
+                  "Vous n'avez pas de devoirs ?",
+                  "Vous n'avez pas de devoirs?",
+                  "Vous n’avez pas de devoirs",
+                  "vous n'avez pas de devoirs",
+                  "vous n’avez pas de devoirs",
+                  "Est-ce que vous n'avez pas de devoirs",
+                  "Est-ce que vous n'avez pas de devoirs ?",
+                  "Est-ce que vous n'avez pas de devoirs?",
+                  "Est-ce que vous n’avez pas de devoirs",
+                  "N'avez-vous pas de devoirs",
+                  "N'avez-vous pas de devoirs ?",
+                  "N'avez-vous pas de devoirs?",
+                  "N’avez-vous pas de devoirs"
+                ]
+              }
+            ],
+            "explanationVi": "'ne' tỉnh lược thành 'n'' trước 'avez' và 'des' đổi thành 'de' → Vous n'avez pas de devoirs ?"
+          },
+          {
+            "id": "a1_u12_ex02_i05",
+            "template": "Elle veut du pain ? → ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle ne veut pas de pain",
+                  "Elle ne veut pas de pain ?",
+                  "Elle ne veut pas de pain?",
+                  "elle ne veut pas de pain",
+                  "Est-ce qu'elle ne veut pas de pain",
+                  "Est-ce qu'elle ne veut pas de pain ?",
+                  "Est-ce qu'elle ne veut pas de pain?",
+                  "Est-ce qu’elle ne veut pas de pain",
+                  "Ne veut-elle pas de pain",
+                  "Ne veut-elle pas de pain ?",
+                  "Ne veut-elle pas de pain?"
+                ]
+              }
+            ],
+            "explanationVi": "Mạo từ bộ phận 'du' đổi thành 'de' sau 'ne ... pas' → Elle ne veut pas de pain ?"
+          },
+          {
+            "id": "a1_u12_ex02_i06",
+            "template": "Il prend de la viande ? → ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il ne prend pas de viande",
+                  "Il ne prend pas de viande ?",
+                  "Il ne prend pas de viande?",
+                  "il ne prend pas de viande",
+                  "Est-ce qu'il ne prend pas de viande",
+                  "Est-ce qu'il ne prend pas de viande ?",
+                  "Est-ce qu'il ne prend pas de viande?",
+                  "Est-ce qu’il ne prend pas de viande",
+                  "Ne prend-il pas de viande",
+                  "Ne prend-il pas de viande ?",
+                  "Ne prend-il pas de viande?"
+                ]
+              }
+            ],
+            "explanationVi": "Mạo từ bộ phận 'de la' đổi thành 'de' sau 'ne ... pas' → Il ne prend pas de viande ?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u12_ex03",
+      "exerciseNumber": 3,
+      "type": "sentence_transform",
+      "instructionFr": "Réponds affirmativement aux questions.",
+      "instructionVi": "Trả lời khẳng định cho các câu hỏi phủ định sau bằng 'Si' (chú ý khôi phục mạo từ bộ phận / không xác định nếu cần).",
+      "sourcePage": 31,
+      "grammarTag": "si_affirmative_response",
+      "difficulty": 2,
+      "points": 12,
+      "hasAudio": false,
+      "example": {
+        "promptFr": "« Tu n'aimes pas le sport ? »",
+        "answerFr": "« Si, j'aime le sport. »",
+        "noteVi": "Trả lời khẳng định câu hỏi phủ định bằng 'Si', chuyển ngôi 'tu' → 'je'."
+      },
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u12_ex03_i01",
+            "template": "« Tu ne bois pas de lait ? » → « ___. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Si, je bois du lait",
+                  "Si, je bois du lait.",
+                  "si, je bois du lait"
+                ]
+              }
+            ],
+            "explanationVi": "Trả lời khẳng định câu hỏi phủ định bằng 'Si', đổi 'tu bois' → 'je bois', và khôi phục mạo từ bộ phận giống đực 'du lait'."
+          },
+          {
+            "id": "a1_u12_ex03_i02",
+            "template": "« Tu ne regardes pas ce film ? » → « ___. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Si, je regarde ce film",
+                  "Si, je regarde ce film.",
+                  "si, je regarde ce film"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'Si', đổi 'tu regardes' → 'je regarde', giữ nguyên tính từ chỉ định 'ce film'."
+          },
+          {
+            "id": "a1_u12_ex03_i03",
+            "template": "« Elle ne veut pas de coca ? » → « ___. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Si, elle veut du coca",
+                  "Si, elle veut du coca.",
+                  "si, elle veut du coca",
+                  "Si, elle veut un coca",
+                  "Si, elle veut un coca.",
+                  "si, elle veut un coca"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'Si' và khôi phục mạo từ bộ phận giống đực 'du coca' (hoặc 'un coca')."
+          },
+          {
+            "id": "a1_u12_ex03_i04",
+            "template": "« Ils ne vont pas en Angleterre ? » → « ___. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Si, ils vont en Angleterre",
+                  "Si, ils vont en Angleterre.",
+                  "si, ils vont en Angleterre"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'Si' để phản bác câu hỏi phủ định, giữ nguyên chủ ngữ 'ils' và 'en Angleterre'."
+          },
+          {
+            "id": "a1_u12_ex03_i05",
+            "template": "« Elle ne mange pas de légumes ? » → « ___. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Si, elle mange des légumes",
+                  "Si, elle mange des légumes.",
+                  "si, elle mange des légumes"
+                ]
+              }
+            ],
+            "explanationVi": "'légumes' ở số nhiều nên 'de légumes' ở câu phủ định quay lại thành 'des légumes' trong câu khẳng định với 'Si'."
+          },
+          {
+            "id": "a1_u12_ex03_i06",
+            "template": "« Elle n'a pas d'argent ? » → « ___. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Si, elle a de l'argent",
+                  "Si, elle a de l'argent.",
+                  "Si, elle a de l’argent",
+                  "si, elle a de l'argent",
+                  "si, elle a de l’argent"
+                ]
+              }
+            ],
+            "explanationVi": "'argent' là danh từ không đếm được bắt đầu bằng nguyên âm → khôi phục mạo từ bộ phận 'de l'argent'."
+          },
+          {
+            "id": "a1_u12_ex03_i07",
+            "template": "« Il ne prend pas ses vitamines ? » → « ___. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Si, il prend ses vitamines",
+                  "Si, il prend ses vitamines.",
+                  "si, il prend ses vitamines"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'Si' và giữ nguyên tính từ sở hữu 'ses vitamines'."
+          },
+          {
+            "id": "a1_u12_ex03_i08",
+            "template": "« Il ne fait pas de ski ? » → « ___. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Si, il fait du ski",
+                  "Si, il fait du ski.",
+                  "si, il fait du ski"
+                ]
+              }
+            ],
+            "explanationVi": "Cấu trúc 'faire du ski' (môn thể thao giống đực): 'de ski' trở lại thành 'du ski'."
+          },
+          {
+            "id": "a1_u12_ex03_i09",
+            "template": "« Il n'a pas d'amis ? » → « ___. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Si, il a des amis",
+                  "Si, il a des amis.",
+                  "si, il a des amis"
+                ]
+              }
+            ],
+            "explanationVi": "'amis' là danh từ số nhiều → 'd'amis' trong câu phủ định quay lại thành 'des amis'."
+          },
+          {
+            "id": "a1_u12_ex03_i10",
+            "template": "« Il ne fait pas de gymnastique ? » → « ___. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Si, il fait de la gymnastique",
+                  "Si, il fait de la gymnastique.",
+                  "si, il fait de la gymnastique"
+                ]
+              }
+            ],
+            "explanationVi": "'gymnastique' là danh từ giống cái → 'faire de la gymnastique'."
+          },
+          {
+            "id": "a1_u12_ex03_i11",
+            "template": "« Il ne met pas de sel ? » → « ___. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Si, il met du sel",
+                  "Si, il met du sel.",
+                  "si, il met du sel"
+                ]
+              }
+            ],
+            "explanationVi": "'sel' là danh từ giống đực không đếm được → 'de sel' trở lại thành 'du sel'."
+          },
+          {
+            "id": "a1_u12_ex03_i12",
+            "template": "« Vous n'allez pas à la piscine ? » → « ___. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Si, nous allons à la piscine",
+                  "Si, nous allons à la piscine.",
+                  "si, nous allons à la piscine",
+                  "Si, je vais à la piscine",
+                  "Si, je vais à la piscine.",
+                  "si, je vais à la piscine",
+                  "Si, on va à la piscine",
+                  "Si, on va à la piscine."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'Si' và đổi 'vous allez' → 'nous allons' (số nhiều) hoặc 'je vais' (xưng hô lịch sự 1 người)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u12_ex04",
+      "exerciseNumber": 4,
+      "type": "sentence_transform",
+      "instructionFr": "Trouve la question.",
+      "instructionVi": "Tìm câu hỏi tương ứng cho mỗi câu trả lời (thấy 'Si' → đặt câu hỏi phủ định; thấy 'Oui' → đặt câu hỏi khẳng định).",
+      "sourcePage": 31,
+      "grammarTag": "find_question_oui_si",
+      "difficulty": 3,
+      "points": 10,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u12_ex04_i01",
+            "template": "___ ?\n— Si, je lui ai téléphoné hier soir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu ne lui as pas téléphoné hier soir",
+                  "Tu ne lui as pas téléphoné hier soir ?",
+                  "Tu ne lui as pas téléphoné hier soir?",
+                  "tu ne lui as pas téléphoné hier soir",
+                  "Vous ne lui avez pas téléphoné hier soir",
+                  "Vous ne lui avez pas téléphoné hier soir ?",
+                  "Vous ne lui avez pas téléphoné hier soir?",
+                  "Est-ce que tu ne lui as pas téléphoné hier soir",
+                  "Est-ce que tu ne lui as pas téléphoné hier soir ?",
+                  "Est-ce que tu ne lui as pas téléphoné hier soir?",
+                  "Est-ce que vous ne lui avez pas téléphoné hier soir",
+                  "Est-ce que vous ne lui avez pas téléphoné hier soir ?",
+                  "Est-ce que vous ne lui avez pas téléphoné hier soir?",
+                  "Ne lui as-tu pas téléphoné hier soir",
+                  "Ne lui as-tu pas téléphoné hier soir ?",
+                  "Ne lui as-tu pas téléphoné hier soir?",
+                  "Ne lui avez-vous pas téléphoné hier soir",
+                  "Ne lui avez-vous pas téléphoné hier soir ?",
+                  "Ne lui avez-vous pas téléphoné hier soir?"
+                ]
+              }
+            ],
+            "explanationVi": "Câu trả lời dùng 'Si' nên câu hỏi phải ở thể phủ định (interro-négative) với ngôi 'tu' (hoặc 'vous'); ở thì passé composé có đại từ 'lui', 'ne' đứng trước 'lui' và 'pas' đứng sau trợ động từ 'as/avez': Tu ne lui as pas téléphoné hier soir ?"
+          },
+          {
+            "id": "a1_u12_ex04_i02",
+            "template": "___ ?\n— Oui, il l'a acheté.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il l'a acheté",
+                  "Il l'a acheté ?",
+                  "Il l'a acheté?",
+                  "Il l’a acheté",
+                  "il l'a acheté",
+                  "il l’a acheté",
+                  "Est-ce qu'il l'a acheté",
+                  "Est-ce qu'il l'a acheté ?",
+                  "Est-ce qu'il l'a acheté?",
+                  "Est-ce qu’il l’a acheté",
+                  "L'a-t-il acheté",
+                  "L'a-t-il acheté ?",
+                  "L'a-t-il acheté?",
+                  "L’a-t-il acheté"
+                ]
+              }
+            ],
+            "explanationVi": "Câu trả lời dùng 'Oui' nên câu hỏi ở thể khẳng định: Il l'a acheté ? (hoặc Est-ce qu'il l'a acheté ?)."
+          },
+          {
+            "id": "a1_u12_ex04_i03",
+            "template": "___ ?\n— Si, nous l'avons étudié.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous ne l'avez pas étudié",
+                  "Vous ne l'avez pas étudié ?",
+                  "Vous ne l'avez pas étudié?",
+                  "Vous ne l’avez pas étudié",
+                  "vous ne l'avez pas étudié",
+                  "vous ne l’avez pas étudié",
+                  "Est-ce que vous ne l'avez pas étudié",
+                  "Est-ce que vous ne l'avez pas étudié ?",
+                  "Est-ce que vous ne l'avez pas étudié?",
+                  "Est-ce que vous ne l’avez pas étudié",
+                  "Ne l'avez-vous pas étudié",
+                  "Ne l'avez-vous pas étudié ?",
+                  "Ne l'avez-vous pas étudié?",
+                  "Ne l’avez-vous pas étudié"
+                ]
+              }
+            ],
+            "explanationVi": "Câu trả lời dùng 'Si' và chủ ngữ 'nous' → câu hỏi phủ định với ngôi 'vous' ('ne' đứng trước đại từ 'l'', 'pas' đứng sau trợ động từ 'avez'): Vous ne l'avez pas étudié ?"
+          },
+          {
+            "id": "a1_u12_ex04_i04",
+            "template": "___ ?\n— Oui, vous pouvez venir à 5 heures.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous pouvons venir à 5 heures",
+                  "Nous pouvons venir à 5 heures ?",
+                  "Nous pouvons venir à 5 heures?",
+                  "nous pouvons venir à 5 heures",
+                  "Je peux venir à 5 heures",
+                  "Je peux venir à 5 heures ?",
+                  "Je peux venir à 5 heures?",
+                  "je peux venir à 5 heures",
+                  "On peut venir à 5 heures",
+                  "On peut venir à 5 heures ?",
+                  "On peut venir à 5 heures?",
+                  "Est-ce que nous pouvons venir à 5 heures",
+                  "Est-ce que nous pouvons venir à 5 heures ?",
+                  "Est-ce que nous pouvons venir à 5 heures?",
+                  "Est-ce que je peux venir à 5 heures",
+                  "Est-ce que je peux venir à 5 heures ?",
+                  "Est-ce que je peux venir à 5 heures?",
+                  "Est-ce qu'on peut venir à 5 heures",
+                  "Est-ce qu'on peut venir à 5 heures ?",
+                  "Est-ce qu'on peut venir à 5 heures?",
+                  "Est-ce qu’on peut venir à 5 heures",
+                  "Pouvons-nous venir à 5 heures",
+                  "Pouvons-nous venir à 5 heures ?",
+                  "Pouvons-nous venir à 5 heures?",
+                  "Puis-je venir à 5 heures",
+                  "Puis-je venir à 5 heures ?",
+                  "Puis-je venir à 5 heures?",
+                  "Peut-on venir à 5 heures",
+                  "Peut-on venir à 5 heures ?",
+                  "Peut-on venir à 5 heures?",
+                  "Nous pouvons venir à cinq heures",
+                  "Nous pouvons venir à cinq heures ?",
+                  "Nous pouvons venir à cinq heures?",
+                  "Je peux venir à cinq heures",
+                  "Je peux venir à cinq heures ?",
+                  "Je peux venir à cinq heures?",
+                  "On peut venir à cinq heures",
+                  "On peut venir à cinq heures ?",
+                  "On peut venir à cinq heures?",
+                  "Est-ce que nous pouvons venir à cinq heures",
+                  "Est-ce que nous pouvons venir à cinq heures ?",
+                  "Est-ce que nous pouvons venir à cinq heures?",
+                  "Est-ce que je peux venir à cinq heures",
+                  "Est-ce que je peux venir à cinq heures ?",
+                  "Est-ce que je peux venir à cinq heures?",
+                  "Est-ce qu'on peut venir à cinq heures",
+                  "Est-ce qu'on peut venir à cinq heures ?",
+                  "Est-ce qu'on peut venir à cinq heures?",
+                  "Pouvons-nous venir à cinq heures",
+                  "Pouvons-nous venir à cinq heures ?",
+                  "Pouvons-nous venir à cinq heures?",
+                  "Puis-je venir à cinq heures",
+                  "Puis-je venir à cinq heures ?",
+                  "Puis-je venir à cinq heures?",
+                  "Peut-on venir à cinq heures",
+                  "Peut-on venir à cinq heures ?",
+                  "Peut-on venir à cinq heures?"
+                ]
+              }
+            ],
+            "explanationVi": "Câu trả lời dùng 'Oui' và 'vous pouvez' → câu hỏi khẳng định với 'Nous pouvons...' hoặc 'Je peux...': Nous pouvons venir à 5 heures ?"
+          },
+          {
+            "id": "a1_u12_ex04_i05",
+            "template": "___ ?\n— Si, elles sont allées en discothèque.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elles ne sont pas allées en discothèque",
+                  "Elles ne sont pas allées en discothèque ?",
+                  "Elles ne sont pas allées en discothèque?",
+                  "elles ne sont pas allées en discothèque",
+                  "Est-ce qu'elles ne sont pas allées en discothèque",
+                  "Est-ce qu'elles ne sont pas allées en discothèque ?",
+                  "Est-ce qu'elles ne sont pas allées en discothèque?",
+                  "Est-ce qu’elles ne sont pas allées en discothèque",
+                  "Ne sont-elles pas allées en discothèque",
+                  "Ne sont-elles pas allées en discothèque ?",
+                  "Ne sont-elles pas allées en discothèque?"
+                ]
+              }
+            ],
+            "explanationVi": "Câu trả lời bắt đầu bằng 'Si' → câu hỏi ở thể phủ định: Elles ne sont pas allées en discothèque ?"
+          },
+          {
+            "id": "a1_u12_ex04_i06",
+            "template": "___ ?\n— Si, je le trouve beau.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu ne le trouves pas beau",
+                  "Tu ne le trouves pas beau ?",
+                  "Tu ne le trouves pas beau?",
+                  "tu ne le trouves pas beau",
+                  "Vous ne le trouvez pas beau",
+                  "Vous ne le trouvez pas beau ?",
+                  "Vous ne le trouvez pas beau?",
+                  "Est-ce que tu ne le trouves pas beau",
+                  "Est-ce que tu ne le trouves pas beau ?",
+                  "Est-ce que tu ne le trouves pas beau?",
+                  "Est-ce que vous ne le trouvez pas beau",
+                  "Est-ce que vous ne le trouvez pas beau ?",
+                  "Est-ce que vous ne le trouvez pas beau?",
+                  "Ne le trouves-tu pas beau",
+                  "Ne le trouves-tu pas beau ?",
+                  "Ne le trouves-tu pas beau?",
+                  "Ne le trouvez-vous pas beau",
+                  "Ne le trouvez-vous pas beau ?",
+                  "Ne le trouvez-vous pas beau?"
+                ]
+              }
+            ],
+            "explanationVi": "Câu trả lời dùng 'Si' và 'je' → câu hỏi phủ định với 'tu' (hoặc 'vous'): Tu ne le trouves pas beau ?"
+          },
+          {
+            "id": "a1_u12_ex04_i07",
+            "template": "___ ?\n— Si, j'ai faim.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu n'as pas faim",
+                  "Tu n'as pas faim ?",
+                  "Tu n'as pas faim?",
+                  "Tu n’as pas faim",
+                  "tu n'as pas faim",
+                  "tu n’as pas faim",
+                  "Vous n'avez pas faim",
+                  "Vous n'avez pas faim ?",
+                  "Vous n'avez pas faim?",
+                  "Vous n’avez pas faim",
+                  "Est-ce que tu n'as pas faim",
+                  "Est-ce que tu n'as pas faim ?",
+                  "Est-ce que tu n'as pas faim?",
+                  "Est-ce que tu n’as pas faim",
+                  "Est-ce que vous n'avez pas faim",
+                  "Est-ce que vous n'avez pas faim ?",
+                  "Est-ce que vous n'avez pas faim?",
+                  "Est-ce que vous n’avez pas faim",
+                  "N'as-tu pas faim",
+                  "N'as-tu pas faim ?",
+                  "N'as-tu pas faim?",
+                  "N’as-tu pas faim",
+                  "N'avez-vous pas faim",
+                  "N'avez-vous pas faim ?",
+                  "N'avez-vous pas faim?",
+                  "N’avez-vous pas faim"
+                ]
+              }
+            ],
+            "explanationVi": "Câu trả lời dùng 'Si' và 'j'ai faim' → câu hỏi phủ định: Tu n'as pas faim ? (hoặc Vous n'avez pas faim ?)."
+          },
+          {
+            "id": "a1_u12_ex04_i08",
+            "template": "___ ?\n— Si, je trouve ce match formidable.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu ne trouves pas ce match formidable",
+                  "Tu ne trouves pas ce match formidable ?",
+                  "Tu ne trouves pas ce match formidable?",
+                  "tu ne trouves pas ce match formidable",
+                  "Vous ne trouvez pas ce match formidable",
+                  "Vous ne trouvez pas ce match formidable ?",
+                  "Vous ne trouvez pas ce match formidable?",
+                  "Est-ce que tu ne trouves pas ce match formidable",
+                  "Est-ce que tu ne trouves pas ce match formidable ?",
+                  "Est-ce que tu ne trouves pas ce match formidable?",
+                  "Est-ce que vous ne trouvez pas ce match formidable",
+                  "Est-ce que vous ne trouvez pas ce match formidable ?",
+                  "Est-ce que vous ne trouvez pas ce match formidable?",
+                  "Ne trouves-tu pas ce match formidable",
+                  "Ne trouves-tu pas ce match formidable ?",
+                  "Ne trouves-tu pas ce match formidable?",
+                  "Ne trouvez-vous pas ce match formidable",
+                  "Ne trouvez-vous pas ce match formidable ?",
+                  "Ne trouvez-vous pas ce match formidable?"
+                ]
+              }
+            ],
+            "explanationVi": "Câu trả lời dùng 'Si' → câu hỏi ở thể phủ định: Tu ne trouves pas ce match formidable ?"
+          },
+          {
+            "id": "a1_u12_ex04_i09",
+            "template": "___ ?\n— Oui, il est mon meilleur ami.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il est ton meilleur ami",
+                  "Il est ton meilleur ami ?",
+                  "Il est ton meilleur ami?",
+                  "il est ton meilleur ami",
+                  "Il est votre meilleur ami",
+                  "Il est votre meilleur ami ?",
+                  "Il est votre meilleur ami?",
+                  "C'est ton meilleur ami",
+                  "C'est ton meilleur ami ?",
+                  "C'est ton meilleur ami?",
+                  "C’est ton meilleur ami",
+                  "C'est votre meilleur ami",
+                  "C'est votre meilleur ami ?",
+                  "C'est votre meilleur ami?",
+                  "C’est votre meilleur ami",
+                  "Est-ce qu'il est ton meilleur ami",
+                  "Est-ce qu'il est ton meilleur ami ?",
+                  "Est-ce qu'il est ton meilleur ami?",
+                  "Est-ce qu’il est ton meilleur ami",
+                  "Est-ce qu'il est votre meilleur ami",
+                  "Est-ce qu'il est votre meilleur ami ?",
+                  "Est-ce qu'il est votre meilleur ami?",
+                  "Est-ce qu’il est votre meilleur ami",
+                  "Est-ce que c'est ton meilleur ami",
+                  "Est-ce que c'est ton meilleur ami ?",
+                  "Est-ce que c'est ton meilleur ami?",
+                  "Est-ce que c’est ton meilleur ami",
+                  "Est-ce que c'est votre meilleur ami",
+                  "Est-ce que c'est votre meilleur ami ?",
+                  "Est-ce que c'est votre meilleur ami?",
+                  "Est-ce que c’est votre meilleur ami",
+                  "Est-ce ton meilleur ami",
+                  "Est-ce ton meilleur ami ?",
+                  "Est-ce ton meilleur ami?",
+                  "Est-ce votre meilleur ami",
+                  "Est-ce votre meilleur ami ?",
+                  "Est-ce votre meilleur ami?",
+                  "Est-il ton meilleur ami",
+                  "Est-il ton meilleur ami ?",
+                  "Est-il ton meilleur ami?",
+                  "Est-il votre meilleur ami",
+                  "Est-il votre meilleur ami ?",
+                  "Est-il votre meilleur ami?"
+                ]
+              }
+            ],
+            "explanationVi": "Câu trả lời dùng 'Oui' và 'mon meilleur ami' → câu hỏi khẳng định đổi tính từ sở hữu thành 'ton' (hoặc 'votre'): Il est ton meilleur ami ? (Lưu ý: trong tiếng Pháp giao tiếp tự nhiên, trước danh từ có tính từ sở hữu như 'mon/ton meilleur ami', người bản xứ thường dùng 'C'est ton meilleur ami ? — Oui, c'est mon meilleur ami.' hơn là 'il est'.)"
+          },
+          {
+            "id": "a1_u12_ex04_i10",
+            "template": "___ ?\n— Oui, je le trouve génial.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu le trouves génial",
+                  "Tu le trouves génial ?",
+                  "Tu le trouves génial?",
+                  "tu le trouves génial",
+                  "Vous le trouvez génial",
+                  "Vous le trouvez génial ?",
+                  "Vous le trouvez génial?",
+                  "Est-ce que tu le trouves génial",
+                  "Est-ce que tu le trouves génial ?",
+                  "Est-ce que tu le trouves génial?",
+                  "Est-ce que vous le trouvez génial",
+                  "Est-ce que vous le trouvez génial ?",
+                  "Est-ce que vous le trouvez génial?",
+                  "Le trouves-tu génial",
+                  "Le trouves-tu génial ?",
+                  "Le trouves-tu génial?",
+                  "Le trouvez-vous génial",
+                  "Le trouvez-vous génial ?",
+                  "Le trouvez-vous génial?"
+                ]
+              }
+            ],
+            "explanationVi": "Câu trả lời dùng 'Oui' → câu hỏi khẳng định với 'tu' (hoặc 'vous'): Tu le trouves génial ?"
+          }
+        ]
+      }
+    }
+  ]
+}

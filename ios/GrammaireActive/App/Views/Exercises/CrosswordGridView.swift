@@ -10,6 +10,7 @@ struct CrosswordGridView: View {
     @State private var userGrid: [CrosswordCoord: String] = [:]
     @State private var selectedCoord: CrosswordCoord?
     @State private var evaluation: EvaluationResult?
+    @State private var hasAttemptedGrid: Bool = false
 
     private var solutionCoords: Set<CrosswordCoord> {
         let map = (try? AnswerEvaluator.buildCrosswordSolution(payload: payload)) ?? [:]
@@ -22,10 +23,20 @@ struct CrosswordGridView: View {
         })
     }
 
-    private let frenchLetters = [
-        ["A", "E", "Ê", "I", "M", "N"],
-        ["O", "S", "T", "U", "⌫"]
-    ]
+    private var letterPadRows: [[String]] {
+        let uniqueLetters = Set(
+            payload.words.flatMap { $0.answer.uppercased().map { String($0) } }
+        ).sorted { $0.localizedCompare($1) == .orderedAscending }
+        let keys = uniqueLetters + ["⌫"]
+        let rowSize = keys.count <= 12 ? 6 : 7
+        return stride(from: 0, to: keys.count, by: rowSize).map { idx in
+            Array(keys[idx..<min(idx + rowSize, keys.count)])
+        }
+    }
+
+    private var summaryAudioTranscript: String {
+        payload.words.map { $0.answer.lowercased() }.joined(separator: ", ") + "."
+    }
 
     var body: some View {
         ScrollView {
@@ -37,20 +48,23 @@ struct CrosswordGridView: View {
                 )
 
                 // Interactive Crossword Grid
-                VStack(spacing: 4) {
-                    ForEach(0..<payload.rows, id: \.self) { row in
-                        HStack(spacing: 4) {
-                            ForEach(0..<payload.cols, id: \.self) { col in
-                                let coord = CrosswordCoord(row: row, col: col)
-                                if solutionCoords.contains(coord) {
-                                    cellButton(coord: coord)
-                                } else {
-                                    Color.clear
-                                        .frame(width: 42, height: 42)
+                ScrollView(.horizontal, showsIndicators: payload.cols > 7) {
+                    VStack(spacing: 4) {
+                        ForEach(0..<payload.rows, id: \.self) { row in
+                            HStack(spacing: 4) {
+                                ForEach(0..<payload.cols, id: \.self) { col in
+                                    let coord = CrosswordCoord(row: row, col: col)
+                                    if solutionCoords.contains(coord) {
+                                        cellButton(coord: coord)
+                                    } else {
+                                        Color.clear
+                                            .frame(width: 42, height: 42)
+                                    }
                                 }
                             }
                         }
                     }
+                    .frame(maxWidth: .infinity)
                 }
                 .padding(14)
                 .frame(maxWidth: .infinity)
@@ -96,7 +110,7 @@ struct CrosswordGridView: View {
                 // Compact French Letter Pad
                 if evaluation == nil {
                     VStack(spacing: 8) {
-                        ForEach(frenchLetters, id: \.self) { row in
+                        ForEach(letterPadRows, id: \.self) { row in
                             HStack(spacing: 6) {
                                 ForEach(row, id: \.self) { key in
                                     let isDelete = key == "⌫"
@@ -140,11 +154,12 @@ struct CrosswordGridView: View {
                 if let evaluation {
                     FeedbackCardView(
                         result: evaluation,
-                        audioTranscript: "Je suis, tu es, il est, nous sommes, vous êtes, ils sont.",
+                        audioTranscript: summaryAudioTranscript,
                         onNext: {
                             onFinished(evaluation.status == .incorrect ? 0 : 1, 1)
                         },
-                        nextLabel: "Results"
+                        nextLabel: "Results",
+                        onRetry: retryGrid
                     )
                 }
             }
@@ -227,6 +242,26 @@ struct CrosswordGridView: View {
         withAnimation(AppTheme.Motion.flip) {
             evaluation = result
         }
-        onItemEvaluated(exercise.id, "Grille du verbe être", "grid_submitted", result)
+        if !hasAttemptedGrid {
+            hasAttemptedGrid = true
+            onItemEvaluated(exercise.id, exercise.instructionFr, "grid_submitted", result)
+        }
+    }
+
+    private func retryGrid() {
+        let solution = (try? AnswerEvaluator.buildCrosswordSolution(payload: payload)) ?? [:]
+        withAnimation(AppTheme.Motion.quick) {
+            evaluation = nil
+            for (coord, expected) in solution where prefilledMap[coord] == nil {
+                let typed = (userGrid[coord] ?? "").trimmingCharacters(in: .whitespacesAndNewlines).uppercased()
+                if typed != expected.uppercased() {
+                    userGrid[coord] = ""
+                }
+            }
+            let orderedEditable = solutionCoords
+                .filter { prefilledMap[$0] == nil }
+                .sorted { ($0.row, $0.col) < ($1.row, $1.col) }
+            selectedCoord = orderedEditable.first(where: { (userGrid[$0] ?? "").isEmpty }) ?? orderedEditable.first
+        }
     }
 }

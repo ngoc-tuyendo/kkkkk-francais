@@ -10,10 +10,14 @@ mkdir -p "$DEST"
 cp "$ROOT/data/catalog.json" "$DEST/"
 
 # 2. All CEFR level manifests (level_a1.json, level_a2.json, level_b1.json, level_b2.json)
+#    plus book CD transcripts (cd_transcripts_<level>.json) when available
 for lvl_dir in "$ROOT/data/levels/"*; do
   if [[ -d "$lvl_dir" && -f "$lvl_dir/level.json" ]]; then
     lvl_id="$(basename "$lvl_dir")"
     cp "$lvl_dir/level.json" "$DEST/level_${lvl_id}.json"
+    if [[ -f "$lvl_dir/cd_transcripts.json" ]]; then
+      cp "$lvl_dir/cd_transcripts.json" "$DEST/cd_transcripts_${lvl_id}.json"
+    fi
     # Copy all available unit JSONs for this level
     if [[ -d "$lvl_dir/units" ]]; then
       for ufile in "$lvl_dir/units/"*.json(N); do

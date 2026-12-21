@@ -7,8 +7,9 @@
 #   ./scripts/digitize_a1.sh --transcripts
 #   ./scripts/digitize_a1.sh --units a1_u03,a1_u04 --dry-run
 #   ./scripts/digitize_a1.sh --units a1_u03,a1_u04 --register
-#   ./scripts/digitize_a1.sh --module a1_m01 --register
-#   ./scripts/digitize_a1.sh --all-missing --register
+#   ./scripts/digitize_a1.sh --module a1_m03 --verify --register
+#   ./scripts/digitize_a1.sh --verify --module a1_m02 --auto-fix
+#   ./scripts/digitize_a1.sh --all-missing --verify --register
 
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
@@ -19,6 +20,14 @@ run_py() {
     uv run --project "$ROOT/scripts/pipeline" python "$ROOT/scripts/digitize_unit.py" "$@"
   else
     python3 "$ROOT/scripts/digitize_unit.py" "$@"
+  fi
+}
+
+run_verify_py() {
+  if command -v uv >/dev/null 2>&1; then
+    uv run --project "$ROOT/scripts/pipeline" python "$ROOT/scripts/verify_unit.py" "$@"
+  else
+    python3 "$ROOT/scripts/verify_unit.py" "$@"
   fi
 }
 
@@ -43,6 +52,10 @@ case "$1" in
   --transcripts)
     shift
     run_py --level a1 --extract-transcripts "$@"
+    ;;
+  --verify)
+    shift
+    run_verify_py --level a1 "$@"
     ;;
   *)
     run_py --level a1 "$@"

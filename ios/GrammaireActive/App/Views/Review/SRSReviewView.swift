@@ -83,7 +83,7 @@ struct SRSReviewView: View {
                 .frame(maxWidth: 720)
                 .frame(maxWidth: .infinity)
             }
-            .background(AppTheme.pageBg)
+            .background(Color.clear)
         }
         .sheet(item: $inspectTheoryUnit) { unit in
             UnitDetailView(unit: unit, onBack: { inspectTheoryUnit = nil })

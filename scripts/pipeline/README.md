@@ -2,7 +2,7 @@
 
 Pipeline chuyển đổi sách PDF ảnh scan trong `books/` thành các file JSON bài học đạt chuẩn [`data/schema/unit.schema.json`](../../data/schema/unit.schema.json) và tự động kiểm duyệt qua Swift `GrammaireValidator`.
 
-## Kiến trúc 4 bước
+## Kiến trúc 5 bước (bắt buộc 2-pass Digitize → Verify cho Module 3–5)
 
 1. **Render PDF → PNG + bóc text layer (macOS `PDFKit`)**: [`scripts/render_pdf_pages.swift`](../render_pdf_pages.swift)
    - Không cần cài thêm thư viện ngoài; dùng native `PDFKit` + `CoreGraphics`.
@@ -10,11 +10,19 @@ Pipeline chuyển đổi sách PDF ảnh scan trong `books/` thành các file JS
 2. **Bóc tách *Transcription du CD audio* 1 lần duy nhất**:
    - Đọc trọn 4 trang `92–95` của A1 qua Gemini Vision Structured Output → lưu `data/levels/a1/cd_transcripts.json`.
    - Khi số hóa từng Unité, pipeline tự ghép đúng transcript của bài đó vào prompt.
-3. **Bóc tách từng Unité qua Gemini Vision Structured Output**: [`scripts/digitize_unit.py`](../digitize_unit.py)
+3. **Pass 1 — Bóc tách từng Unité qua Gemini Vision Structured Output**: [`scripts/digitize_unit.py`](../digitize_unit.py)
    - Dùng `google-genai` SDK mới nhất (`client.interactions.create`, mặc định `gemini-3.8-flash`; có thể đổi `--model gemini-3.1-pro-preview` cho các bài có ô chữ hoặc bảng phức tạp).
    - Metadata chuẩn (`id`, `unitNumber`, `moduleId`, `conceptIds`, `prerequisiteUnitIds`, `nextInSpiralUnitIds`, `autoEvaluationIds`, `sourcePages`) được điền tự động từ `data/levels/a1/level.json` để không bao giờ gãy đồ thị Xoắn ốc.
    - Tự động tự sửa lỗi (`--max-retries 2`) nếu Python validator phát hiện sai số chỗ trống `___`, đáp án không nằm trong `options`, hoặc ô chữ xung đột tọa độ.
-4. **Kiểm duyệt Swift & Đồng bộ App Bundle**:
+4. **Pass 2 — Kiểm định độc lập Vision + Ngữ pháp (`--verify` / [`scripts/verify_unit.py`](../verify_unit.py))**:
+   - Độc lập mở lại ảnh trang sách gốc + CD transcript và **tự giải lại từng câu tiếng Pháp** đối chiếu với JSON trên 5 trục:
+     1. Chính tả / dấu tiếng Pháp & đầy đủ bài tập (OCR fidelity).
+     2. Tính đúng đắn của đáp án ngữ pháp (`correctOption`, `blanks`, `pairs`, `acceptedSentences`, `categoryId`, `crossword_grid`).
+     3. Độ công bằng của `accepted` variants (dấu nháy `'`/`’`, dấu chấm/hỏi, đại từ tương đương).
+     4. Khớp audio CD (`hasAudio`, `cdTrackNumber`, `audioFile`, transcript & mốc thời gian).
+     5. Độ chính xác của lời giải thích tiếng Việt (`explanationVi`).
+   - Lưu báo cáo QA vào `build/qa/<level>/<unit_id>_qa.json`; khi có lỗi `critical`/`major` và bật `--auto-fix` (mặc định khi dùng `--verify`), tự động sửa, giữ nguyên mốc audio đã căn chỉnh và chạy lại cả Python + Swift `GrammaireValidator`.
+5. **Kiểm duyệt Swift & Đồng bộ App Bundle**:
    - Gọi `swift run GrammaireValidator --unit <file>` cho từng bài xuất ra.
    - Khi bật `--register`, tự động bật `isAvailable: true` trong `level.json`, thêm vào `catalog.json`, chạy `./scripts/sync_resources.sh` và chạy toàn bộ `GrammaireValidator`.
 
@@ -46,15 +54,16 @@ Pipeline dùng `uv` với [`scripts/pipeline/pyproject.toml`](pyproject.toml) đ
 # Bước 2: Chạy thử dry-run (không gọi API) để kiểm tra ảnh & prompt cho Module 1
 ./scripts/digitize_a1.sh --units a1_u03,a1_u04,a1_u05,a1_u06 --dry-run
 
-# Bước 3: Số hóa thực tế + kiểm duyệt Swift + đồng bộ thẳng vào iOS App Bundle
-./scripts/digitize_a1.sh --units a1_u03,a1_u04,a1_u05,a1_u06 --register
+# Bước 3: Số hóa thực tế + Pass-2 kiểm định độc lập (--verify) + đồng bộ iOS App Bundle
+./scripts/digitize_a1.sh --module a1_m03 --verify --register
+./scripts/digitize_a1.sh --all-missing --verify --register
 
-# Hoặc chạy theo từng Module (a1_m01 .. a1_m05) hoặc toàn bộ bài còn thiếu
-./scripts/digitize_a1.sh --module a1_m02 --register
-./scripts/digitize_a1.sh --all-missing --register
+# Hoặc chạy riêng Pass-2 kiểm định độc lập & tự sửa cho các bài đã có JSON
+./scripts/digitize_a1.sh --verify --module a1_m02 --dry-run
+./scripts/digitize_a1.sh --verify --module a1_m02 --auto-fix
 
 # Dùng model mạnh hơn cho các bài có ô chữ (VD: U6) hoặc layout dày
-./scripts/digitize_a1.sh --units a1_u06 --model gemini-3.1-pro-preview --register
+./scripts/digitize_a1.sh --units a1_u06 --model gemini-3.1-pro-preview --verify --register
 ```
 
 ---

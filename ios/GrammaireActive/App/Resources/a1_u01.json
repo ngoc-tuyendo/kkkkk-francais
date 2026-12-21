@@ -79,8 +79,8 @@
         "kind": "tip_vi",
         "titleFr": "Attention aux professions & à la prononciation",
         "titleVi": "Mẹo cho người Việt",
-        "bodyFr": "Pas d'article devant une profession après être (Il est médecin). Attention : tu es / il est se prononcent [ɛ], mais ils sont se prononce [sɔ̃].",
-        "bodyVi": "Sau être + nghề nghiệp KHÔNG dùng mạo từ un/une (nói 'Il est médecin', không nói 'Il est un médecin'). Chú ý dấu mũ trong 'Vous êtes'!",
+        "bodyFr": "Pas d'article devant une profession seule après être (Il est médecin). Attention à la prononciation : les formes es (tu es) et est (il/elle est) se prononcent [ɛ] (consonne finale muette), sont se prononce [sɔ̃], et on fait la liaison dans « vous êtes » [vu zɛt].",
+        "bodyVi": "Sau être + nghề nghiệp (không có tính từ đi kèm) KHÔNG dùng mạo từ un/une (nói 'Il est médecin', không nói 'Il est un médecin'). Về phát âm: 'es' và 'est' đều đọc [ɛ] (phụ âm cuối câm), 'sont' đọc [sɔ̃] (-t câm), và 'vous êtes' có nối âm [vu zɛt]. Chú ý dấu mũ trong 'Vous êtes'!",
         "examples": [
           {
             "fr": "Elle est boulangère.",
@@ -427,7 +427,7 @@
                 ]
               }
             ],
-            "explanationVi": "'est' không rõ giống nên 'Il' hoặc 'Elle' đều đúng."
+            "explanationVi": "'est' không rõ giống nên 'Il', 'Elle' (hoặc 'On') đều đúng."
           },
           {
             "id": "a1_u01_ex04_i06",
@@ -656,7 +656,8 @@
               "est"
             ],
             "acceptedSentences": [
-              "Mon prénom est Suzanne."
+              "Mon prénom est Suzanne.",
+              "Suzanne est mon prénom."
             ],
             "audioTranscriptFr": "Mon prénom est Suzanne.",
             "explanationVi": "Cụm chủ ngữ 'Mon prénom' + est + tên riêng 'Suzanne'.",
@@ -859,7 +860,7 @@
                 ]
               }
             ],
-            "explanationVi": "Trong ảnh là 1 nữ giáo viên → Elle est professeur."
+            "explanationVi": "Trong ảnh là 1 nữ giáo viên → Elle est professeur (từ 'professeur' dùng được cho cả nam và nữ; hiện nay cũng có dạng 'professeure')."
           },
           {
             "id": "a1_u01_ex08_i06",

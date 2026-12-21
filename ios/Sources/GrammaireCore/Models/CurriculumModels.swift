@@ -221,3 +221,72 @@ public struct VerbConjugation: Codable, Identifiable, Sendable {
         }
     }
 }
+
+// MARK: - Book CD Audio Transcripts & Chunk Alignment Models
+
+public struct CDTranscriptCatalog: Codable, Sendable {
+    public let schemaVersion: String
+    public let levelId: String
+    public let bookTitle: String
+    public let sourcePages: [Int]
+    public let tracks: [CDTrack]
+    public let ipaAudio: CDIPAAudio?
+}
+
+public struct CDIPAAudio: Codable, Sendable, Hashable {
+    public let trackNumber: Int
+    public let sourceFile: String?
+    public let audioFile: String
+    public let durationSec: Double?
+}
+
+public struct CDTrack: Codable, Identifiable, Sendable, Hashable {
+    public var id: String {
+        audioFile ?? "track_\(trackNumber)_u\(unitNumber)_ex\(exerciseNumber)"
+    }
+    public let trackNumber: Int
+    public let unitNumber: Int
+    public let exerciseNumber: Int
+    public let sourcePage: Int
+    public let items: [String]
+    public let sourceFile: String?
+    public let audioFile: String?
+    public let durationSec: Double?
+    public let itemTimings: [CDTrackItemTiming]?
+
+    public var hasExactChunkTimings: Bool {
+        !(itemTimings ?? []).isEmpty
+    }
+
+    /// Expands bullet-joined word lists (e.g. "heureuse • bon • grand") into individual clean lines.
+    public var expandedTranscriptItems: [String] {
+        if items.count == 1, items[0].contains("•") {
+            return items[0]
+                .components(separatedBy: "•")
+                .map { raw -> String in
+                    let trimmed = raw.trimmingCharacters(in: .whitespacesAndNewlines)
+                    return trimmed.replacingOccurrences(
+                        of: #"^\d+\.?\s*"#,
+                        with: "",
+                        options: .regularExpression
+                    )
+                }
+                .filter { !$0.isEmpty }
+        }
+        return items
+            .map { $0.trimmingCharacters(in: .whitespacesAndNewlines) }
+            .filter { !$0.isEmpty }
+    }
+}
+
+public struct CDTrackItemTiming: Codable, Identifiable, Sendable, Hashable {
+    public var id: Int { itemIndex }
+    public let itemIndex: Int
+    public let textFr: String
+    public let startSec: Double
+    public let endSec: Double
+
+    public var durationSec: Double {
+        max(0, endSec - startSec)
+    }
+}

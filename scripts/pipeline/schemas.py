@@ -10,6 +10,7 @@ from book_utils import (
     INLINE_CHOICE_TYPES,
     PLACEHOLDER_TYPES,
     UnitPlan,
+    summarize_verification_report,
 )
 
 
@@ -237,6 +238,43 @@ class ExtractedUnit(BaseModel):
     estimatedMinutes: int = Field(ge=5, le=45, description="Estimated study duration in minutes (typically 10-18).")
     grammarLesson: ExtractedGrammarLesson
     exercises: list[ExtractedExercise]
+
+
+# MARK: - Pass-2 Independent Vision + Grammar Verification Schema
+
+class VerificationFinding(BaseModel):
+    severity: Literal["critical", "major", "minor"] = Field(
+        description=(
+            "'critical' = wrong French grammar answer, wrong correctOption/categoryId, missing exercise/item, "
+            "or broken OCR changing meaning; 'major' = missing valid accepted variant (e.g. elision/pronoun/gender) "
+            "or inaccurate Vietnamese explanation/audio mismatch; 'minor' = tiny punctuation/typo/formatting polish."
+        )
+    )
+    axis: Literal[
+        "ocr_fidelity",
+        "grammar_answer",
+        "accepted_variants",
+        "audio_alignment",
+        "vietnamese_pedagogy",
+    ]
+    targetPath: str = Field(
+        description="JSON path or exercise/item ID where the issue occurs, e.g. 'a1_u12_ex03_i05.blanks[0].accepted'."
+    )
+    bookEvidence: str = Field(
+        description="Exact French text, answer, or transcript observed directly on the textbook scan."
+    )
+    currentValue: str = Field(description="What the current unit JSON contains.")
+    suggestedFix: str = Field(description="Exact concrete fix to align the JSON with the textbook and French grammar.")
+
+
+class VerificationReport(BaseModel):
+    unitId: str
+    verdict: Literal["pass", "needs_fix"] = Field(
+        description="'pass' ONLY when there are 0 critical and 0 major findings; otherwise 'needs_fix'."
+    )
+    checkedExercises: int = Field(ge=0, description="Total number of exercises independently audited against the scans.")
+    summary: str = Field(description="Concise 1-3 sentence audit summary.")
+    findings: list[VerificationFinding] = Field(default_factory=list)
 
 
 # MARK: - Deterministic Normalizer -> unit.schema.json v2.0.0

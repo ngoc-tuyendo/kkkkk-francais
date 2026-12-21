@@ -1,0 +1,1100 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u07",
+  "unitNumber": 7,
+  "moduleId": "a1_m02",
+  "titleFr": "Décrire une personne",
+  "titleVi": "Miêu tả một người",
+  "subtitleVi": "Học từ vựng và cấu trúc miêu tả ngoại hình, đặc điểm tóc/mắt, trang phục và tính cách bằng tiếng Pháp.",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    16,
+    17,
+    18,
+    92
+  ],
+  "estimatedMinutes": 20,
+  "conceptIds": [
+    "concept_communication"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u01",
+    "a1_u06"
+  ],
+  "nextInSpiralUnitIds": [],
+  "autoEvaluationIds": [
+    "a1_ae_04",
+    "a1_ae_05",
+    "a1_ae_06"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Để miêu tả một người trong tiếng Pháp, ta kết hợp động từ être + tính từ (vóc dáng, tuổi tác, tính cách), avoir + danh từ (màu/kiểu tóc, màu mắt), avoir/porter + trang phục, và avoir l'air + tính từ (trông có vẻ...).",
+    "tables": [
+      {
+        "id": "a1_u07_tbl_01",
+        "titleFr": "La description physique : verbe être + adjectif",
+        "titleVi": "Miêu tả vóc dáng & ngoại hình : être + tính từ",
+        "headers": [
+          "Masculin (Il est...)",
+          "Féminin (Elle est...)",
+          "Nghĩa tiếng Việt"
+        ],
+        "rows": [
+          [
+            "Il est grand",
+            "Elle est grande",
+            "cao"
+          ],
+          [
+            "Il est petit",
+            "Elle est petite",
+            "thấp / nhỏ"
+          ],
+          [
+            "Il est gros",
+            "Elle est grosse",
+            "mập / béo"
+          ],
+          [
+            "Il est mince",
+            "Elle est mince",
+            "mảnh khảnh / thon gọn"
+          ],
+          [
+            "Il est beau",
+            "Elle est belle",
+            "đẹp trai / xinh đẹp"
+          ],
+          [
+            "Il est laid",
+            "Elle est laide",
+            "xấu"
+          ],
+          [
+            "Il est blond",
+            "Elle est blonde",
+            "tóc vàng"
+          ],
+          [
+            "Il est brun",
+            "Elle est brune",
+            "tóc nâu / đen"
+          ],
+          [
+            "Il est jeune",
+            "Elle est jeune",
+            "trẻ"
+          ],
+          [
+            "Il est âgé",
+            "Elle est âgée",
+            "lớn tuổi / già"
+          ]
+        ]
+      },
+      {
+        "id": "a1_u07_tbl_02",
+        "titleFr": "Les caractéristiques et l'habillement : avoir / porter + nom",
+        "titleVi": "Đặc điểm tóc, mắt & trang phục : avoir / porter + danh từ",
+        "headers": [
+          "Structure",
+          "Vocabulaire",
+          "Nghĩa tiếng Việt"
+        ],
+        "rows": [
+          [
+            "Il / Elle a les cheveux...",
+            "blonds, bruns, roux, châtains",
+            "tóc vàng, nâu/đen, đỏ hung, nâu hạt dẻ"
+          ],
+          [
+            "Il / Elle a les cheveux...",
+            "longs, courts, frisés, raides",
+            "tóc dài, ngắn, xoăn, thẳng"
+          ],
+          [
+            "Il / Elle a les yeux...",
+            "bleus, verts, marron",
+            "mắt xanh dương, xanh lá, nâu"
+          ],
+          [
+            "Il / Elle a / porte...",
+            "un pull rouge ; un pantalon gris",
+            "mặc một chiếc áo len đỏ ; mặc một chiếc quần dài xám"
+          ]
+        ]
+      },
+      {
+        "id": "a1_u07_tbl_03",
+        "titleFr": "La description du caractère : être / avoir l'air + adjectif",
+        "titleVi": "Miêu tả tính cách : être / avoir l'air + tính từ",
+        "headers": [
+          "Masculin (Il est...)",
+          "Féminin (Elle a l'air...)",
+          "Nghĩa tiếng Việt"
+        ],
+        "rows": [
+          [
+            "joyeux",
+            "joyeuse",
+            "vui vẻ, hân hoan"
+          ],
+          [
+            "triste",
+            "triste",
+            "buồn bã"
+          ],
+          [
+            "sympathique",
+            "sympathique",
+            "thân thiện, dễ mến"
+          ],
+          [
+            "antipathique",
+            "antipathique",
+            "khó ưa, không thân thiện"
+          ],
+          [
+            "gentil",
+            "gentille",
+            "tốt bụng, hiền lành"
+          ],
+          [
+            "méchant",
+            "méchante",
+            "xấu tính, dữ tợn"
+          ],
+          [
+            "timide",
+            "timide",
+            "rụt rè, nhút nhát"
+          ],
+          [
+            "ouvert",
+            "ouverte",
+            "cởi mở"
+          ],
+          [
+            "calme",
+            "calme",
+            "điềm tĩnh, bình tĩnh"
+          ],
+          [
+            "vif",
+            "vive",
+            "nhanh nhẹn, hoạt bát"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a1_u07_rule_01",
+        "kind": "rule",
+        "titleFr": "La description physique",
+        "titleVi": "Miêu tả ngoại hình",
+        "bodyFr": "Pour décrire le physique, on utilise : le verbe être + adjectif (la personne), le verbe avoir + nom (les caractéristiques : cheveux, yeux) et avoir / porter + nom de vêtement ou d'accessoire (un pull, des lunettes, une barbe, une moustache).",
+        "bodyVi": "Để miêu tả ngoại hình, ta dùng: động từ être + tính từ (vóc dáng, độ tuổi, diện mạo chung), động từ avoir + danh từ (đặc điểm tóc, mắt) và động từ avoir / porter + tên trang phục hoặc phụ kiện/đặc điểm (un pull, des lunettes, une barbe, une moustache).",
+        "examples": [
+          {
+            "fr": "Il est grand. / Elle est grande.",
+            "vi": "Anh ấy cao. / Cô ấy cao.",
+            "highlight": "est"
+          },
+          {
+            "fr": "Elle a les cheveux longs et frisés.",
+            "vi": "Cô ấy có mái tóc dài và xoăn.",
+            "highlight": "a les cheveux"
+          },
+          {
+            "fr": "Il a un pull rouge ; Elle porte un pantalon gris.",
+            "vi": "Anh ấy mặc áo len đỏ ; Cô ấy mặc quần dài xám.",
+            "highlight": "porte"
+          }
+        ]
+      },
+      {
+        "id": "a1_u07_rule_02",
+        "kind": "rule",
+        "titleFr": "La description du caractère",
+        "titleVi": "Miêu tả tính cách",
+        "bodyFr": "Pour décrire le caractère, on utilise le verbe être + adjectif ou la locution avoir l'air + adjectif (qui s'accorde avec le sujet).",
+        "bodyVi": "Để miêu tả tính cách, ta dùng động từ être + tính từ hoặc cụm từ avoir l'air + tính từ (trông có vẻ..., tính từ hợp giống và số với chủ ngữ).",
+        "examples": [
+          {
+            "fr": "Il est joyeux, gentil et vif.",
+            "vi": "Anh ấy vui vẻ, tốt bụng và hoạt bát.",
+            "highlight": "est"
+          },
+          {
+            "fr": "Elle a l'air joyeuse et ouverte.",
+            "vi": "Cô ấy trông có vẻ vui vẻ và cởi mở.",
+            "highlight": "a l'air"
+          }
+        ]
+      },
+      {
+        "id": "a1_u07_rule_03",
+        "kind": "attention",
+        "titleFr": "Accord des adjectifs de couleur (marron, châtain, roux)",
+        "titleVi": "Chú ý hợp giống/số với màu tóc và màu mắt",
+        "bodyFr": "L'adjectif « marron » (comme « noisette ») est strictement invariable en genre et en nombre (« les yeux marron », « une veste marron »). En revanche, « châtain » prend bien un -s au masculin pluriel (« les cheveux châtains ») ; il reste invariable s'il est suivi d'un autre mot (« les cheveux châtain clair ») et reste traditionnellement invariable au féminin (« une barbe châtain », bien que « châtaine » soit aussi admis). L'adjectif « roux » ne change pas au masculin pluriel (« les cheveux roux »), mais devient « rousse / rousses » au féminin.",
+        "bodyVi": "Tính từ màu « marron » (nâu, cũng như « noisette » màu hạt phỉ) bất biến hoàn toàn ở mọi giống và số (« les yeux marron », « une veste marron »). Ngược lại, « châtain » (nâu hạt dẻ) CÓ thêm -s ở giống đực số nhiều (« les cheveux châtains ») ; nó chỉ bất biến khi có từ bổ nghĩa đi kèm (« les cheveux châtain clair ») và theo truyền thống thường giữ nguyên ở giống cái (« une barbe châtain », ngày nay « châtaine » cũng được chấp nhận). Tính từ « roux » giữ nguyên ở giống đực số nhiều vì đã có -x (« les cheveux roux »), nhưng đổi thành « rousse / rousses » ở giống cái.",
+        "examples": [
+          {
+            "fr": "Il a les yeux marron et les cheveux châtains.",
+            "vi": "Anh ấy có đôi mắt nâu và mái tóc màu hạt dẻ.",
+            "highlight": "châtains"
+          },
+          {
+            "fr": "Elle est rousse aux yeux bleus.",
+            "vi": "Cô ấy có mái tóc hung đỏ và đôi mắt xanh dương.",
+            "highlight": "rousse"
+          }
+        ]
+      },
+      {
+        "id": "a1_u07_rule_04",
+        "kind": "tip_vi",
+        "titleFr": "Mẹo phân biệt être và avoir khi miêu tả",
+        "titleVi": "Mẹo cho người Việt",
+        "bodyFr": "En français, pour décrire les cheveux ou les yeux, on utilise le plus souvent « avoir + les + nom » : « Il a les cheveux courts » (avec l'article défini « les », jamais sans article *« Il a cheveux courts »). On peut aussi dire « Ses cheveux sont courts / frisés » (comme dans l'exercice 7), mais la tournure avec « avoir » est la plus naturelle. On réserve « être » pour la personne entière (Il est grand, il est blond, il est gentil).",
+        "bodyVi": "Người Việt hay bỏ quên mạo từ (sai: *Il a cheveux courts). Trong tiếng Pháp tự nhiên, cấu trúc phổ biến nhất để tả tóc/mắt là 'avoir + les + bộ phận + tính từ' (Il a les cheveux courts, Elle a les yeux verts). Ta vẫn có thể dùng 'Ses cheveux sont frisés / blonds' (như ở Bài 7), nhưng 'avoir les cheveux...' tự nhiên hơn. Dùng 'être' cho đặc điểm toàn cơ thể hoặc tính cách (Il est mince, Elle est sympathique).",
+        "examples": [
+          {
+            "fr": "Il a les cheveux courts et les yeux verts.",
+            "vi": "Anh ấy có mái tóc ngắn và đôi mắt xanh lá.",
+            "highlight": "a les cheveux"
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u07_ex01",
+      "exerciseNumber": 1,
+      "type": "categorize",
+      "instructionFr": "Lis cette description et recopie les adjectifs soulignés dans le tableau.\n\n« Mon chat s'appelle Tigrou parce qu'il a le poil roux et brun. Il est petit et agile. Il est très câlin et joueur. Il a des longues moustaches noires et deux petits yeux verts. Il a parfois l'air méchant mais il est très gentil. »",
+      "instructionVi": "Đọc đoạn miêu tả chú mèo Tigrou và phân loại các từ/cụm từ gạch chân vào đúng cột Ngoại hình (PHYSIQUE) hoặc Tính cách (CARACTÈRE).",
+      "sourcePage": 17,
+      "grammarTag": "physique_vs_caractere",
+      "difficulty": 1,
+      "points": 10,
+      "hasAudio": false,
+      "payload": {
+        "categories": [
+          {
+            "id": "physique",
+            "titleFr": "PHYSIQUE",
+            "subtitleVi": "Ngoại hình / Thể chất"
+          },
+          {
+            "id": "caractere",
+            "titleFr": "CARACTÈRE",
+            "subtitleVi": "Tính cách"
+          }
+        ],
+        "items": [
+          {
+            "id": "a1_u07_ex01_i01",
+            "text": "roux",
+            "categoryId": "physique",
+            "explanationVi": "'roux' (màu hung đỏ) miêu tả màu lông → thuộc ngoại hình (PHYSIQUE)."
+          },
+          {
+            "id": "a1_u07_ex01_i02",
+            "text": "brun",
+            "categoryId": "physique",
+            "explanationVi": "'brun' (màu nâu) miêu tả màu lông → thuộc ngoại hình (PHYSIQUE)."
+          },
+          {
+            "id": "a1_u07_ex01_i03",
+            "text": "petit",
+            "categoryId": "physique",
+            "explanationVi": "'petit' (nhỏ bé) miêu tả kích thước cơ thể → thuộc ngoại hình (PHYSIQUE)."
+          },
+          {
+            "id": "a1_u07_ex01_i04",
+            "text": "agile",
+            "categoryId": "physique",
+            "explanationVi": "'agile' (nhanh nhẹn, linh hoạt về vận động) thuộc đặc điểm thể chất (PHYSIQUE)."
+          },
+          {
+            "id": "a1_u07_ex01_i05",
+            "text": "câlin",
+            "categoryId": "caractere",
+            "explanationVi": "'câlin' (âu yếm, thích được vuốt ve) miêu tả tính cách (CARACTÈRE)."
+          },
+          {
+            "id": "a1_u07_ex01_i06",
+            "text": "joueur",
+            "categoryId": "caractere",
+            "explanationVi": "'joueur' (thích chơi đùa, tinh nghịch) miêu tả tính cách (CARACTÈRE)."
+          },
+          {
+            "id": "a1_u07_ex01_i07",
+            "text": "longues moustaches noires",
+            "categoryId": "physique",
+            "explanationVi": "'longues moustaches noires' (bộ ria dài màu đen) miêu tả đặc điểm ngoại hình (PHYSIQUE)."
+          },
+          {
+            "id": "a1_u07_ex01_i08",
+            "text": "deux petits yeux verts",
+            "categoryId": "physique",
+            "explanationVi": "'deux petits yeux verts' (đôi mắt nhỏ màu xanh lá) miêu tả ngoại hình (PHYSIQUE)."
+          },
+          {
+            "id": "a1_u07_ex01_i09",
+            "text": "l'air méchant",
+            "categoryId": "caractere",
+            "explanationVi": "'l'air méchant' (trông có vẻ dữ tợn) miêu tả sắc thái tính cách (CARACTÈRE)."
+          },
+          {
+            "id": "a1_u07_ex01_i10",
+            "text": "gentil",
+            "categoryId": "caractere",
+            "explanationVi": "'gentil' (hiền lành, tốt bụng) miêu tả tính cách (CARACTÈRE)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u07_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Lis la description physique de Luc et décris Marthe, sa sœur jumelle.\n\n« Luc est grand et maigre. Il est blond et il a les yeux verts. Il a un petit nez. Il est sympathique et gentil. Il est sportif et actif. »",
+      "instructionVi": "Đọc đoạn miêu tả Luc rồi điền vào chỗ trống để miêu tả Marthe, chị em sinh đôi của cậu ấy (chú ý chuyển đại từ và tính từ sang giống cái).",
+      "sourcePage": 17,
+      "grammarTag": "description_feminine_agreement",
+      "difficulty": 2,
+      "points": 9,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u07_ex02_i01",
+            "template": "Luc est grand et maigre.\n→ Marthe est ___ et ___ .",
+            "blanks": [
+              {
+                "accepted": [
+                  "grande"
+                ]
+              },
+              {
+                "accepted": [
+                  "maigre"
+                ]
+              }
+            ],
+            "explanationVi": "'grand' thêm -e thành 'grande'; 'maigre' đã có -e cuối nên giữ nguyên."
+          },
+          {
+            "id": "a1_u07_ex02_i02",
+            "template": "Il est blond et il a les yeux verts.\n→ Elle est ___ et ___ .",
+            "blanks": [
+              {
+                "accepted": [
+                  "blonde"
+                ]
+              },
+              {
+                "accepted": [
+                  "elle a les yeux verts",
+                  "a les yeux verts"
+                ]
+              }
+            ],
+            "explanationVi": "'blond' → 'blonde'; 'il a les yeux verts' đổi chủ ngữ thành 'elle a les yeux verts'."
+          },
+          {
+            "id": "a1_u07_ex02_i03",
+            "template": "Il a un petit nez.\n→ ___ un petit nez.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle a",
+                  "elle a",
+                  "Marthe a"
+                ]
+              }
+            ],
+            "explanationVi": "Đổi chủ ngữ giống đực 'Il a' sang giống cái 'Elle a'."
+          },
+          {
+            "id": "a1_u07_ex02_i04",
+            "template": "Il est sympathique et gentil.\n→ Elle est ___ et ___ .",
+            "blanks": [
+              {
+                "accepted": [
+                  "sympathique"
+                ]
+              },
+              {
+                "accepted": [
+                  "gentille"
+                ]
+              }
+            ],
+            "explanationVi": "'sympathique' kết thúc bằng -e nên giữ nguyên; 'gentil' đổi sang giống cái là 'gentille'."
+          },
+          {
+            "id": "a1_u07_ex02_i05",
+            "template": "Il est sportif et actif.\n→ ___ est ___ .",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle",
+                  "elle",
+                  "Marthe"
+                ]
+              },
+              {
+                "accepted": [
+                  "sportive et active",
+                  "active et sportive"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ đuôi -if đổi thành -ive ở giống cái: 'sportif' → 'sportive', 'actif' → 'active'."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u07_ex03",
+      "exerciseNumber": 3,
+      "type": "inline_choice",
+      "instructionFr": "Écoute le CD et indique si l'adjectif est au masculin (M), au féminin (F) ou s'il ne change pas (M = F).",
+      "instructionVi": "Nghe CD và chọn xem tính từ ở giống đực (M), giống cái (F) hay không thay đổi giữa hai giống (M = F).",
+      "sourcePage": 17,
+      "grammarTag": "listening_adjective_gender",
+      "difficulty": 2,
+      "points": 10,
+      "hasAudio": true,
+      "cdTrackNumber": 8,
+      "audioFile": "a1_cd_08.mp3",
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u07_ex03_i01",
+            "beforeBlank": "1.",
+            "options": [
+              "M",
+              "F",
+              "M = F"
+            ],
+            "correctOption": "M",
+            "afterBlank": "",
+            "explanationVi": "Audio đọc 'Grand' (âm 'd' cuối câm) → giống đực (M), giống cái là 'grande'.",
+            "audioTranscriptFr": "Grand",
+            "audioStartSec": 8.84,
+            "audioEndSec": 9.46
+          },
+          {
+            "id": "a1_u07_ex03_i02",
+            "beforeBlank": "2.",
+            "options": [
+              "M",
+              "F",
+              "M = F"
+            ],
+            "correctOption": "M = F",
+            "afterBlank": "",
+            "explanationVi": "Audio đọc 'triste' — kết thúc bằng -e nên giống đực và giống cái giống hệt nhau (M = F).",
+            "audioTranscriptFr": "triste",
+            "audioStartSec": 12.98,
+            "audioEndSec": 13.86
+          },
+          {
+            "id": "a1_u07_ex03_i03",
+            "beforeBlank": "3.",
+            "options": [
+              "M",
+              "F",
+              "M = F"
+            ],
+            "correctOption": "F",
+            "afterBlank": "",
+            "explanationVi": "Audio đọc 'petite' (nghe rõ âm /t/ cuối) → giống cái (F).",
+            "audioTranscriptFr": "petite",
+            "audioStartSec": 17.58,
+            "audioEndSec": 18.32
+          },
+          {
+            "id": "a1_u07_ex03_i04",
+            "beforeBlank": "4.",
+            "options": [
+              "M",
+              "F",
+              "M = F"
+            ],
+            "correctOption": "M",
+            "afterBlank": "",
+            "explanationVi": "Audio đọc 'blond' (âm 'd' cuối câm) → giống đực (M), giống cái là 'blonde'.",
+            "audioTranscriptFr": "blond",
+            "audioStartSec": 22.22,
+            "audioEndSec": 22.86
+          },
+          {
+            "id": "a1_u07_ex03_i05",
+            "beforeBlank": "5.",
+            "options": [
+              "M",
+              "F",
+              "M = F"
+            ],
+            "correctOption": "F",
+            "afterBlank": "",
+            "explanationVi": "Audio đọc 'grosse' (nghe rõ âm /s/ cuối) → giống cái (F) của 'gros'.",
+            "audioTranscriptFr": "grosse",
+            "audioStartSec": 26.92,
+            "audioEndSec": 27.88
+          },
+          {
+            "id": "a1_u07_ex03_i06",
+            "beforeBlank": "6.",
+            "options": [
+              "M",
+              "F",
+              "M = F"
+            ],
+            "correctOption": "M",
+            "afterBlank": "",
+            "explanationVi": "Audio đọc 'petit' (âm 't' cuối câm) → giống đực (M).",
+            "audioTranscriptFr": "petit",
+            "audioStartSec": 31.82,
+            "audioEndSec": 32.44
+          },
+          {
+            "id": "a1_u07_ex03_i07",
+            "beforeBlank": "7.",
+            "options": [
+              "M",
+              "F",
+              "M = F"
+            ],
+            "correctOption": "M = F",
+            "afterBlank": "",
+            "explanationVi": "Audio đọc 'mince' — kết thúc bằng -e nên không đổi giữa giống đực và giống cái (M = F).",
+            "audioTranscriptFr": "mince",
+            "audioStartSec": 36.64,
+            "audioEndSec": 37.44
+          },
+          {
+            "id": "a1_u07_ex03_i08",
+            "beforeBlank": "8.",
+            "options": [
+              "M",
+              "F",
+              "M = F"
+            ],
+            "correctOption": "M",
+            "afterBlank": "",
+            "explanationVi": "Audio đọc 'gentil' [ʒɑ̃.ti] (âm 'l' cuối câm, không có âm /j/ cuối của giống cái 'gentille' [ʒɑ̃.tij]) → giống đực (M).",
+            "audioTranscriptFr": "gentil",
+            "audioStartSec": 41.3,
+            "audioEndSec": 42.14
+          },
+          {
+            "id": "a1_u07_ex03_i09",
+            "beforeBlank": "9.",
+            "options": [
+              "M",
+              "F",
+              "M = F"
+            ],
+            "correctOption": "F",
+            "afterBlank": "",
+            "explanationVi": "Audio đọc 'laide' (nghe rõ âm /d/ cuối) → giống cái (F) của 'laid'.",
+            "audioTranscriptFr": "laide",
+            "audioStartSec": 46.16,
+            "audioEndSec": 47.0
+          },
+          {
+            "id": "a1_u07_ex03_i10",
+            "beforeBlank": "10.",
+            "options": [
+              "M",
+              "F",
+              "M = F"
+            ],
+            "correctOption": "F",
+            "afterBlank": "",
+            "explanationVi": "Audio đọc 'belle' → giống cái (F) của 'beau'.",
+            "audioTranscriptFr": "belle",
+            "audioStartSec": 50.58,
+            "audioEndSec": 51.46
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u07_ex04",
+      "exerciseNumber": 4,
+      "type": "inline_choice",
+      "instructionFr": "Écoute le CD et indique vrai ou faux.",
+      "instructionVi": "Nghe đoạn tự giới thiệu trên CD và chọn Đúng (Vrai) hoặc Sai (Faux) cho từng câu sau.",
+      "sourcePage": 17,
+      "grammarTag": "listening_comprehension_description",
+      "difficulty": 2,
+      "points": 12,
+      "hasAudio": true,
+      "cdTrackNumber": 9,
+      "audioFile": "a1_cd_09.mp3",
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u07_ex04_i01",
+            "beforeBlank": "1. Il s'appelle Pierre.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctOption": "Faux",
+            "afterBlank": "",
+            "explanationVi": "Sai — Trong CD anh ấy nói: « Je m'appelle Paul. » (không phải Pierre).",
+            "audioTranscriptFr": "Bonjour! Je m'appelle Paul. J'ai vingt ans et je suis français. J'habite à Paris. Je suis roux et j'ai les yeux marron. Je suis petit et maigre, je suis très sympathique et j'aime rire. J'ai beaucoup d'amis. J'ai une sœur et un frère.",
+            "audioStartSec": 6.2,
+            "audioEndSec": 24.46
+          },
+          {
+            "id": "a1_u07_ex04_i02",
+            "beforeBlank": "2. Il a 21 ans.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctOption": "Faux",
+            "afterBlank": "",
+            "explanationVi": "Sai — Trong CD anh ấy nói: « J'ai vingt ans » (20 tuổi, không phải 21 tuổi).",
+            "audioTranscriptFr": "Bonjour! Je m'appelle Paul. J'ai vingt ans et je suis français. J'habite à Paris. Je suis roux et j'ai les yeux marron. Je suis petit et maigre, je suis très sympathique et j'aime rire. J'ai beaucoup d'amis. J'ai une sœur et un frère.",
+            "audioStartSec": 6.2,
+            "audioEndSec": 24.46
+          },
+          {
+            "id": "a1_u07_ex04_i03",
+            "beforeBlank": "3. Il est français.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctOption": "Vrai",
+            "afterBlank": "",
+            "explanationVi": "Đúng — Trong CD anh ấy nói: « ...et je suis français. »",
+            "audioTranscriptFr": "Bonjour! Je m'appelle Paul. J'ai vingt ans et je suis français. J'habite à Paris. Je suis roux et j'ai les yeux marron. Je suis petit et maigre, je suis très sympathique et j'aime rire. J'ai beaucoup d'amis. J'ai une sœur et un frère.",
+            "audioStartSec": 6.2,
+            "audioEndSec": 24.46
+          },
+          {
+            "id": "a1_u07_ex04_i04",
+            "beforeBlank": "4. Il habite à Bali.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctOption": "Faux",
+            "afterBlank": "",
+            "explanationVi": "Sai — Trong CD anh ấy nói: « J'habite à Paris. » (sống ở Paris, không phải Bali).",
+            "audioTranscriptFr": "Bonjour! Je m'appelle Paul. J'ai vingt ans et je suis français. J'habite à Paris. Je suis roux et j'ai les yeux marron. Je suis petit et maigre, je suis très sympathique et j'aime rire. J'ai beaucoup d'amis. J'ai une sœur et un frère.",
+            "audioStartSec": 6.2,
+            "audioEndSec": 24.46
+          },
+          {
+            "id": "a1_u07_ex04_i05",
+            "beforeBlank": "5. Il est roux.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctOption": "Vrai",
+            "afterBlank": "",
+            "explanationVi": "Đúng — Trong CD anh ấy nói: « Je suis roux... » (tóc đỏ hung).",
+            "audioTranscriptFr": "Bonjour! Je m'appelle Paul. J'ai vingt ans et je suis français. J'habite à Paris. Je suis roux et j'ai les yeux marron. Je suis petit et maigre, je suis très sympathique et j'aime rire. J'ai beaucoup d'amis. J'ai une sœur et un frère.",
+            "audioStartSec": 6.2,
+            "audioEndSec": 24.46
+          },
+          {
+            "id": "a1_u07_ex04_i06",
+            "beforeBlank": "6. Il a les yeux bleus.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctOption": "Faux",
+            "afterBlank": "",
+            "explanationVi": "Sai — Trong CD anh ấy nói: « ...et j'ai les yeux marron. » (mắt nâu, không phải mắt xanh dương).",
+            "audioTranscriptFr": "Bonjour! Je m'appelle Paul. J'ai vingt ans et je suis français. J'habite à Paris. Je suis roux et j'ai les yeux marron. Je suis petit et maigre, je suis très sympathique et j'aime rire. J'ai beaucoup d'amis. J'ai une sœur et un frère.",
+            "audioStartSec": 6.2,
+            "audioEndSec": 24.46
+          },
+          {
+            "id": "a1_u07_ex04_i07",
+            "beforeBlank": "7. Il est petit.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctOption": "Vrai",
+            "afterBlank": "",
+            "explanationVi": "Đúng — Trong CD anh ấy nói: « Je suis petit et maigre... »",
+            "audioTranscriptFr": "Bonjour! Je m'appelle Paul. J'ai vingt ans et je suis français. J'habite à Paris. Je suis roux et j'ai les yeux marron. Je suis petit et maigre, je suis très sympathique et j'aime rire. J'ai beaucoup d'amis. J'ai une sœur et un frère.",
+            "audioStartSec": 6.2,
+            "audioEndSec": 24.46
+          },
+          {
+            "id": "a1_u07_ex04_i08",
+            "beforeBlank": "8. Il est gros.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctOption": "Faux",
+            "afterBlank": "",
+            "explanationVi": "Sai — Anh ấy nói « Je suis petit et maigre » (nhỏ và gầy, không phải béo/mập).",
+            "audioTranscriptFr": "Bonjour! Je m'appelle Paul. J'ai vingt ans et je suis français. J'habite à Paris. Je suis roux et j'ai les yeux marron. Je suis petit et maigre, je suis très sympathique et j'aime rire. J'ai beaucoup d'amis. J'ai une sœur et un frère.",
+            "audioStartSec": 6.2,
+            "audioEndSec": 24.46
+          },
+          {
+            "id": "a1_u07_ex04_i09",
+            "beforeBlank": "9. Il aime rire.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctOption": "Vrai",
+            "afterBlank": "",
+            "explanationVi": "Đúng — Trong CD anh ấy nói: « ...je suis très sympathique et j'aime rire. »",
+            "audioTranscriptFr": "Bonjour! Je m'appelle Paul. J'ai vingt ans et je suis français. J'habite à Paris. Je suis roux et j'ai les yeux marron. Je suis petit et maigre, je suis très sympathique et j'aime rire. J'ai beaucoup d'amis. J'ai une sœur et un frère.",
+            "audioStartSec": 6.2,
+            "audioEndSec": 24.46
+          },
+          {
+            "id": "a1_u07_ex04_i10",
+            "beforeBlank": "10. Il a peu d'amis.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctOption": "Faux",
+            "afterBlank": "",
+            "explanationVi": "Sai — Trong CD anh ấy nói: « J'ai beaucoup d'amis. » (có rất nhiều bạn, không phải ít bạn).",
+            "audioTranscriptFr": "Bonjour! Je m'appelle Paul. J'ai vingt ans et je suis français. J'habite à Paris. Je suis roux et j'ai les yeux marron. Je suis petit et maigre, je suis très sympathique et j'aime rire. J'ai beaucoup d'amis. J'ai une sœur et un frère.",
+            "audioStartSec": 6.2,
+            "audioEndSec": 24.46
+          },
+          {
+            "id": "a1_u07_ex04_i11",
+            "beforeBlank": "11. Il a deux sœurs.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctOption": "Faux",
+            "afterBlank": "",
+            "explanationVi": "Sai — Trong CD anh ấy nói: « J'ai une sœur et un frère. » (chỉ có 1 chị/em gái, không phải 2).",
+            "audioTranscriptFr": "Bonjour! Je m'appelle Paul. J'ai vingt ans et je suis français. J'habite à Paris. Je suis roux et j'ai les yeux marron. Je suis petit et maigre, je suis très sympathique et j'aime rire. J'ai beaucoup d'amis. J'ai une sœur et un frère.",
+            "audioStartSec": 6.2,
+            "audioEndSec": 24.46
+          },
+          {
+            "id": "a1_u07_ex04_i12",
+            "beforeBlank": "12. Il a un frère et une sœur.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctOption": "Vrai",
+            "afterBlank": "",
+            "explanationVi": "Đúng — Trong CD anh ấy nói: « J'ai une sœur et un frère. »",
+            "audioTranscriptFr": "Bonjour! Je m'appelle Paul. J'ai vingt ans et je suis français. J'habite à Paris. Je suis roux et j'ai les yeux marron. Je suis petit et maigre, je suis très sympathique et j'aime rire. J'ai beaucoup d'amis. J'ai une sœur et un frère.",
+            "audioStartSec": 6.2,
+            "audioEndSec": 24.46
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u07_ex05",
+      "exerciseNumber": 5,
+      "type": "inline_choice",
+      "instructionFr": "Écoute le CD et indique à quelle description correspondent les dessins.",
+      "instructionVi": "Nghe 5 đoạn miêu tả trên CD và chọn bức tranh tương ứng (Tranh 1 đến Tranh 5 từ trái sang phải trong sách).",
+      "sourcePage": 17,
+      "grammarTag": "listening_match_person_drawing",
+      "difficulty": 2,
+      "points": 5,
+      "hasAudio": true,
+      "cdTrackNumber": 10,
+      "audioFile": "a1_cd_10.mp3",
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u07_ex05_i01",
+            "beforeBlank": "Description 1 :",
+            "options": [
+              "Tranh 1 : Người đàn ông cao, tóc nâu ngắn, vẻ mệt mỏi",
+              "Tranh 2 : Cô gái tóc vàng dài xoăn, vẻ rụt rè",
+              "Tranh 3 : Cô gái tóc vàng ngắn xoăn, vẻ dữ tợn",
+              "Tranh 4 : Cô gái cao, tóc nâu ngắn, vẻ vui vẻ",
+              "Tranh 5 : Người đàn ông thấp, tóc nâu ngắn xoăn, vẻ thân thiện"
+            ],
+            "correctOption": "Tranh 1 : Người đàn ông cao, tóc nâu ngắn, vẻ mệt mỏi",
+            "afterBlank": "",
+            "explanationVi": "CD 1: « Il est grand, brun et il a les cheveux courts. Il a l'air fatigué. » → Tranh 1 (bên trái nhất).",
+            "audioTranscriptFr": "Il est grand, brun et il a les cheveux courts. Il a l'air fatigué.",
+            "audioStartSec": 7.76,
+            "audioEndSec": 13.54
+          },
+          {
+            "id": "a1_u07_ex05_i02",
+            "beforeBlank": "Description 2 :",
+            "options": [
+              "Tranh 1 : Người đàn ông cao, tóc nâu ngắn, vẻ mệt mỏi",
+              "Tranh 2 : Cô gái tóc vàng dài xoăn, vẻ rụt rè",
+              "Tranh 3 : Cô gái tóc vàng ngắn xoăn, vẻ dữ tợn",
+              "Tranh 4 : Cô gái cao, tóc nâu ngắn, vẻ vui vẻ",
+              "Tranh 5 : Người đàn ông thấp, tóc nâu ngắn xoăn, vẻ thân thiện"
+            ],
+            "correctOption": "Tranh 4 : Cô gái cao, tóc nâu ngắn, vẻ vui vẻ",
+            "afterBlank": "",
+            "explanationVi": "CD 2: « Elle est brune et a les cheveux courts. Elle est grande et elle est heureuse. » → Tranh 4.",
+            "audioTranscriptFr": "Elle est brune et a les cheveux courts. Elle est grande et elle est heureuse.",
+            "audioStartSec": 18.2,
+            "audioEndSec": 24.62
+          },
+          {
+            "id": "a1_u07_ex05_i03",
+            "beforeBlank": "Description 3 :",
+            "options": [
+              "Tranh 1 : Người đàn ông cao, tóc nâu ngắn, vẻ mệt mỏi",
+              "Tranh 2 : Cô gái tóc vàng dài xoăn, vẻ rụt rè",
+              "Tranh 3 : Cô gái tóc vàng ngắn xoăn, vẻ dữ tợn",
+              "Tranh 4 : Cô gái cao, tóc nâu ngắn, vẻ vui vẻ",
+              "Tranh 5 : Người đàn ông thấp, tóc nâu ngắn xoăn, vẻ thân thiện"
+            ],
+            "correctOption": "Tranh 2 : Cô gái tóc vàng dài xoăn, vẻ rụt rè",
+            "afterBlank": "",
+            "explanationVi": "CD 3: « C'est une femme blonde aux cheveux longs et frisés. Elle a l'air timide. » → Tranh 2.",
+            "audioTranscriptFr": "C'est une femme blonde aux cheveux longs et frisés. Elle a l'air timide.",
+            "audioStartSec": 29.62,
+            "audioEndSec": 36.2
+          },
+          {
+            "id": "a1_u07_ex05_i04",
+            "beforeBlank": "Description 4 :",
+            "options": [
+              "Tranh 1 : Người đàn ông cao, tóc nâu ngắn, vẻ mệt mỏi",
+              "Tranh 2 : Cô gái tóc vàng dài xoăn, vẻ rụt rè",
+              "Tranh 3 : Cô gái tóc vàng ngắn xoăn, vẻ dữ tợn",
+              "Tranh 4 : Cô gái cao, tóc nâu ngắn, vẻ vui vẻ",
+              "Tranh 5 : Người đàn ông thấp, tóc nâu ngắn xoăn, vẻ thân thiện"
+            ],
+            "correctOption": "Tranh 5 : Người đàn ông thấp, tóc nâu ngắn xoăn, vẻ thân thiện",
+            "afterBlank": "",
+            "explanationVi": "CD 4: « C'est un homme petit, il a l'air sympathique. Il a les cheveux bruns, courts et frisés. » → Tranh 5 (bên phải nhất).",
+            "audioTranscriptFr": "C'est un homme petit, il a l'air sympathique. Il a les cheveux bruns, courts et frisés.",
+            "audioStartSec": 41.46,
+            "audioEndSec": 46.82
+          },
+          {
+            "id": "a1_u07_ex05_i05",
+            "beforeBlank": "Description 5 :",
+            "options": [
+              "Tranh 1 : Người đàn ông cao, tóc nâu ngắn, vẻ mệt mỏi",
+              "Tranh 2 : Cô gái tóc vàng dài xoăn, vẻ rụt rè",
+              "Tranh 3 : Cô gái tóc vàng ngắn xoăn, vẻ dữ tợn",
+              "Tranh 4 : Cô gái cao, tóc nâu ngắn, vẻ vui vẻ",
+              "Tranh 5 : Người đàn ông thấp, tóc nâu ngắn xoăn, vẻ thân thiện"
+            ],
+            "correctOption": "Tranh 3 : Cô gái tóc vàng ngắn xoăn, vẻ dữ tợn",
+            "afterBlank": "",
+            "explanationVi": "CD 5: « Elle est blonde aux cheveux courts et frisés, elle est petite et elle a l'air méchante. » → Tranh 3 (ở giữa).",
+            "audioTranscriptFr": "Elle est blonde aux cheveux courts et frisés, elle est petite et elle a l'air méchante.",
+            "audioStartSec": 53.74,
+            "audioEndSec": 60.06
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u07_ex06",
+      "exerciseNumber": 6,
+      "type": "inline_choice",
+      "instructionFr": "Pour chaque groupe de mots, trouve l'intrus et écris une phrase.",
+      "instructionVi": "Tìm từ khác loại trong mỗi nhóm (ngoại hình vs tính cách) và xem câu ví dụ mẫu trong phần giải thích.",
+      "sourcePage": 17,
+      "grammarTag": "description_odd_one_out",
+      "difficulty": 2,
+      "points": 6,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u07_ex06_i01",
+            "beforeBlank": "1. Trouve l'intrus :",
+            "options": [
+              "joyeux",
+              "heureux",
+              "vif",
+              "maigre"
+            ],
+            "correctOption": "maigre",
+            "afterBlank": "",
+            "explanationVi": "'maigre' (gầy) chỉ ngoại hình, còn 'joyeux, heureux, vif' chỉ tính cách/tâm trạng. Câu mẫu : Mon frère est grand et maigre."
+          },
+          {
+            "id": "a1_u07_ex06_i02",
+            "beforeBlank": "2. Trouve l'intrus :",
+            "options": [
+              "content",
+              "souriant",
+              "sympathique",
+              "blond"
+            ],
+            "correctOption": "blond",
+            "afterBlank": "",
+            "explanationVi": "'blond' (tóc vàng) chỉ ngoại hình, còn 'content, souriant, sympathique' chỉ tính cách/thái độ vui vẻ. Câu mẫu : Ce garçon est blond aux yeux bleus."
+          },
+          {
+            "id": "a1_u07_ex06_i03",
+            "beforeBlank": "3. Trouve l'intrus :",
+            "options": [
+              "grand",
+              "large",
+              "gros",
+              "gentil"
+            ],
+            "correctOption": "gentil",
+            "afterBlank": "",
+            "explanationVi": "'gentil' (tốt bụng) chỉ tính cách, còn 'grand, large, gros' chỉ vóc dáng/kích thước. Câu mẫu : Notre voisin est très gentil."
+          },
+          {
+            "id": "a1_u07_ex06_i04",
+            "beforeBlank": "4. Trouve l'intrus :",
+            "options": [
+              "mince",
+              "petit",
+              "timide",
+              "court"
+            ],
+            "correctOption": "timide",
+            "afterBlank": "",
+            "explanationVi": "'timide' (nhút nhát) chỉ tính cách, còn 'mince, petit, court' chỉ kích thước/ngoại hình. Câu mẫu : Elle est un peu timide mais très sympathique."
+          },
+          {
+            "id": "a1_u07_ex06_i05",
+            "beforeBlank": "5. Trouve l'intrus :",
+            "options": [
+              "antipathique",
+              "méchant",
+              "triste",
+              "grand"
+            ],
+            "correctOption": "grand",
+            "afterBlank": "",
+            "explanationVi": "'grand' (cao) chỉ ngoại hình, còn 'antipathique, méchant, triste' chỉ tính cách/tâm trạng. Câu mẫu : Luc est grand et sportif."
+          },
+          {
+            "id": "a1_u07_ex06_i06",
+            "beforeBlank": "6. Trouve l'intrus :",
+            "options": [
+              "calme",
+              "brun",
+              "blond",
+              "châtain"
+            ],
+            "correctOption": "calme",
+            "afterBlank": "",
+            "explanationVi": "'calme' (điềm tĩnh) chỉ tính cách, còn 'brun, blond, châtain' đều chỉ màu tóc. Câu mẫu : Mon professeur est toujours calme."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u07_ex07",
+      "exerciseNumber": 7,
+      "type": "matching_pairs",
+      "instructionFr": "Qui est-ce ? Lis les descriptions et trouve à quels personnages elles correspondent.",
+      "instructionVi": "Đọc 4 đoạn miêu tả (A–D) và nối với đúng nhân vật trong 6 bức ảnh trang 18 (Ảnh 3 và Ảnh 6 còn lại dành cho Bài 8).",
+      "sourcePage": 18,
+      "grammarTag": "reading_match_character",
+      "difficulty": 2,
+      "points": 4,
+      "hasAudio": false,
+      "payload": {
+        "pairs": [
+          {
+            "id": "a1_u07_ex07_p1",
+            "left": "A — Il est de taille moyenne, châtain aux cheveux courts. Il est courageux, calme, intelligent et imaginatif.",
+            "right": "Photo 4 : Chàng trai đeo kính, tóc nâu hạt dẻ ngắn, có hình bóng đèn ý tưởng",
+            "explanationVi": "Ảnh 4 là người đàn ông tóc nâu ngắn đeo kính, có biểu tượng bóng đèn sáng tạo ('intelligent et imaginatif')."
+          },
+          {
+            "id": "a1_u07_ex07_p2",
+            "left": "B — Il est petit et gros. C'est le plus jeune des personnages. Ses cheveux sont blonds et il est très sympathique !",
+            "right": "Photo 2 : Em bé tóc vàng mũm mĩm đang ngồi cười tươi",
+            "explanationVi": "Ảnh 2 là em bé nhỏ tuổi nhất ('le plus jeune des personnages'), tóc vàng, mũm mĩm và rất dễ thương."
+          },
+          {
+            "id": "a1_u07_ex07_p3",
+            "left": "C — Il est grand et maigre. Ses cheveux sont frisés. Il est timide et ne parle pas beaucoup.",
+            "right": "Photo 5 : Chàng trai trẻ tóc xoăn mặc áo sọc, vẻ ngại ngùng trầm tư",
+            "explanationVi": "Ảnh 5 là chàng trai gầy, tóc xoăn ('cheveux frisés'), chống cằm cúi mặt vẻ nhút nhát ('timide')."
+          },
+          {
+            "id": "a1_u07_ex07_p4",
+            "left": "D — Elle est rousse aux yeux bleus. Elle adore les voyages, c'est une fille très romantique.",
+            "right": "Photo 1 : Cô gái trẻ tóc hung đỏ, mắt xanh, áp tay lên má mơ mộng",
+            "explanationVi": "Ảnh 1 là cô gái trẻ tóc hung đỏ, mắt xanh dương với vẻ mặt lãng mạn mơ mộng ('très romantique')."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u07_ex08",
+      "exerciseNumber": 8,
+      "type": "free_writing",
+      "instructionFr": "Sur le modèle de l'exercice 7 fais la description des personnages restants.",
+      "instructionVi": "Dựa theo mẫu của Bài 7, viết đoạn miêu tả hai nhân vật còn lại (Ảnh 3 và Ảnh 6 trang 18).",
+      "sourcePage": 18,
+      "grammarTag": "free_writing_describe_characters",
+      "difficulty": 3,
+      "points": 6,
+      "hasAudio": false,
+      "payload": {
+        "promptsFr": [
+          "E (Photo 3 — femme blonde aux cheveux courts, bras croisés, air fâché) : Décris ce personnage.",
+          "F (Photo 6 — dame âgée aux cheveux courts blancs, lunettes, souriante) : Décris ce personnage."
+        ],
+        "referenceAnswersFr": [
+          "E (Photo 3) : Elle est jeune et blonde. Elle a les cheveux courts et raides. Elle a l'air méchante, fâchée ou antipathique.",
+          "F (Photo 6) : C'est une dame âgée. Elle a les cheveux courts et blancs et elle porte des lunettes. Elle est souriante et elle a l'air très gentille et sympathique."
+        ],
+        "rubricVi": "Kiểm tra xem bài viết có đủ ngoại hình (être + tính từ giống cái, avoir les cheveux..., porter des lunettes) và tính cách/sắc thái (avoir l'air + tính từ giống cái) cho cả hai nhân vật Ảnh 3 và Ảnh 6 hay không."
+      }
+    },
+    {
+      "id": "a1_u07_ex09",
+      "exerciseNumber": 9,
+      "type": "free_writing",
+      "instructionFr": "Décris ton physique et ton caractère.",
+      "instructionVi": "Tự viết đoạn ngắn miêu tả ngoại hình và tính cách của chính bạn.",
+      "sourcePage": 18,
+      "grammarTag": "free_writing_self_description",
+      "difficulty": 3,
+      "points": 6,
+      "hasAudio": false,
+      "payload": {
+        "promptsFr": [
+          "Décris ton physique (taille, cheveux, yeux, vêtements) et ton caractère (qualités, défauts)."
+        ],
+        "referenceAnswersFr": [
+          "Je suis de taille moyenne et mince. J'ai les cheveux noirs et courts et les yeux marron. Je porte un tee-shirt bleu et un pantalon gris. Je suis calme, ouvert(e) et sympathique, mais parfois un peu timide."
+        ],
+        "rubricVi": "Kiểm tra: ít nhất 2 câu về ngoại hình ('Je suis + tính từ', 'J'ai les cheveux / les yeux...'), 1 câu về tính cách ('Je suis...' / 'J'ai l'air...'), và hợp giống tính từ đúng với giới tính của bản thân."
+      }
+    }
+  ]
+}

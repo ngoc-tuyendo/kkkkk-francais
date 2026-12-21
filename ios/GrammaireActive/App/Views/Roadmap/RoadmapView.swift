@@ -153,8 +153,9 @@ struct RoadmapView: View {
                 .frame(maxWidth: 960)
                 .frame(maxWidth: .infinity)
             }
-            .background(AppTheme.pageBg)
+            .background(Color.clear)
         }
+        .background(AppBackgroundView())
     }
 
     // MARK: - 0. Compact Profile Status Summary

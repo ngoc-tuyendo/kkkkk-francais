@@ -49,4 +49,20 @@ struct GrammaireCoreTests {
         #expect(solution.count == 18)
         #expect(AnswerEvaluator.evaluateCrossword(userGrid: solution, payload: cw).status == .correct)
     }
+
+    @Test("A1 CD transcripts decode with exact chunk timings and bullet expansion")
+    func cdTranscriptsValidation() throws {
+        let cd = try ContentLoader.load(
+            CDTranscriptCatalog.self,
+            from: dataRootURL.appendingPathComponent("levels/a1/cd_transcripts.json")
+        )
+        #expect(cd.tracks.count == 42)
+        #expect(cd.ipaAudio?.audioFile == "a1_cd_43.mp3")
+        let aligned = cd.tracks.filter(\.hasExactChunkTimings)
+        #expect(aligned.count >= 19)
+        if let t4 = cd.tracks.first(where: { $0.trackNumber == 4 }) {
+            #expect(t4.expandedTranscriptItems.count == 12)
+            #expect(t4.itemTimings?.count == 12)
+        }
+    }
 }

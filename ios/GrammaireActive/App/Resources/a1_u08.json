@@ -1,0 +1,1511 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u08",
+  "unitNumber": 8,
+  "moduleId": "a1_m02",
+  "titleFr": "Le présent des verbes en -er (1er groupe)",
+  "titleVi": "Hiện tại động từ nhóm 1 (-er)",
+  "subtitleVi": "Học quy tắc chia động từ nhóm 1 (-er) ở thì hiện tại, quy tắc lược âm (j') và nối âm bắt buộc (liaison).",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    19,
+    20,
+    21,
+    22,
+    92
+  ],
+  "estimatedMinutes": 25,
+  "conceptIds": [
+    "concept_verbs_aux",
+    "concept_tenses"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u01"
+  ],
+  "nextInSpiralUnitIds": [
+    "a1_u22",
+    "a1_u32"
+  ],
+  "autoEvaluationIds": [
+    "a1_ae_11",
+    "a1_ae_12"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Động từ nhóm 1 (tận cùng bằng -er, trừ aller) chiếm đa số trong tiếng Pháp và chia rất đều đặn: bỏ đuôi -er rồi thêm 6 đuôi -e, -es, -e, -ons, -ez, -ent. Chú ý lược âm j' và nối âm [z] trước nguyên âm hoặc h câm.",
+    "tables": [
+      {
+        "id": "a1_u08_tbl_01",
+        "titleFr": "Le présent des verbes en -er : PARLER & AIMER",
+        "titleVi": "Bảng chia động từ nhóm 1 (-er) ở thì hiện tại",
+        "headers": [
+          "Personne",
+          "Terminaison",
+          "PARLER",
+          "AIMER"
+        ],
+        "rows": [
+          [
+            "Je / J'",
+            "-e",
+            "Je parle",
+            "J'aime"
+          ],
+          [
+            "Tu",
+            "-es",
+            "Tu parles",
+            "Tu aimes"
+          ],
+          [
+            "Il / Elle / On",
+            "-e",
+            "Il/Elle/On parle",
+            "Il/Elle/On aime"
+          ],
+          [
+            "Nous",
+            "-ons",
+            "Nous parlons",
+            "Nous aimons"
+          ],
+          [
+            "Vous",
+            "-ez",
+            "Vous parlez",
+            "Vous aimez"
+          ],
+          [
+            "Ils / Elles",
+            "-ent",
+            "Ils/Elles parlent",
+            "Ils/Elles aiment"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a1_u08_rule_01",
+        "kind": "rule",
+        "titleFr": "Formation du présent (1er groupe)",
+        "titleVi": "Cách chia động từ nhóm 1 (-er)",
+        "bodyFr": "On enlève -er à l'infinitif pour obtenir le radical, puis on ajoute les terminaisons : -e, -es, -e, -ons, -ez, -ent. Tous les verbes en -er appartiennent au 1er groupe sauf « aller » (verbe irrégulier du 3e groupe). Remarque orthographique : les verbes en -ger gardent un -e- devant -ons pour conserver le son [ʒ] (manger → nous mangeons, voyager → nous voyageons, ranger → nous rangeons).",
+        "bodyVi": "Bỏ đuôi -er ở dạng nguyên mẫu để lấy gốc động từ, sau đó thêm các đuôi: -e (je), -es (tu), -e (il/elle/on), -ons (nous), -ez (vous), -ent (ils/elles). Mọi động từ đuôi -er đều thuộc nhóm 1 ngoại trừ « aller » (bất quy tắc nhóm 3). Lưu ý chính tả: các động từ đuôi -ger thêm -e- trước -ons ở ngôi nous để giữ âm [ʒ] (manger → nous mangeons, voyager → nous voyageons, ranger → nous rangeons).",
+        "examples": [
+          {
+            "fr": "regarder → je regarde, nous regardons, ils regardent",
+            "vi": "xem → tôi xem, chúng tôi xem, họ xem",
+            "highlight": "regard"
+          },
+          {
+            "fr": "étudier → tu étudies, vous étudiez",
+            "vi": "học → bạn học, các bạn học",
+            "highlight": "étudi"
+          }
+        ]
+      },
+      {
+        "id": "a1_u08_rule_02",
+        "kind": "attention",
+        "titleFr": "Attention : terminaisons muettes et élision (j')",
+        "titleVi": "Chú ý : đuôi câm (-e, -es, -ent) và lược âm j'",
+        "bodyFr": "Les terminaisons -e, -es et -ent ne se prononcent pas ! Devant un verbe qui commence par une voyelle ou un h muet, on utilise j' : J'aime, J'habite.",
+        "bodyVi": "Các đuôi -e, -es và -ent KHÔNG phát âm! Trước động từ bắt đầu bằng nguyên âm (a, e, i, o, u, y) hoặc chữ h câm, bắt buộc lược âm 'je' thành 'j'' (J'aime, J'habite).",
+        "examples": [
+          {
+            "fr": "J'aime le chocolat. / J'habite à Paris.",
+            "vi": "Tôi thích sô-cô-la. / Tôi sống ở Paris.",
+            "highlight": "J'"
+          },
+          {
+            "fr": "Je parle / Tu parles / Il parle / Ils parlent → [paʁl]",
+            "vi": "Cả 4 dạng đều đọc giống hệt nhau là [paʁl] (không đọc -ent).",
+            "highlight": "parlent"
+          }
+        ]
+      },
+      {
+        "id": "a1_u08_rule_03",
+        "kind": "attention",
+        "titleFr": "Attention : la liaison obligatoire (pluriel et « on »)",
+        "titleVi": "Chú ý : nối âm bắt buộc ở ngôi số nhiều và « on »",
+        "bodyFr": "Avec un verbe qui commence par une voyelle ou un h muet (aimer, habiter), on fait la liaison obligatoire [z] au pluriel : Nous‿aimons ; Vous‿aimez ; Ils / Elles‿aiment ; Nous‿habitons ; Vous‿habitez ; Ils / Elles‿habitent, ainsi que la liaison [n] avec « on » : On‿aime, On‿habite. (Attention : devant un h aspiré, on ne fait ni élision ni liaison.)",
+        "bodyVi": "Với động từ bắt đầu bằng nguyên âm hoặc chữ h câm (aimer, habiter...), bắt buộc nối âm [z] từ chữ -s của đại từ số nhiều sang động từ: Nous‿aimons, Vous‿aimez, Ils/Elles‿aiment, Nous‿habitons, Vous‿habitez, Ils/Elles‿habitent, và nối âm [n] với « on »: On‿aime [ɔ̃.nɛm], On‿habite [ɔ̃.na.bit]. (Lưu ý: trước h bật hơi / h aspiré thì không lược âm và không nối âm.)",
+        "examples": [
+          {
+            "fr": "Nous‿aimons / Vous‿aimez / Ils‿aiment",
+            "vi": "Đọc nối âm [z]: [nu.zɛ.mɔ̃] / [vu.zɛ.me] / [il.zɛm]",
+            "highlight": "‿"
+          },
+          {
+            "fr": "Nous‿habitons / Vous‿habitez / Elles‿habitent",
+            "vi": "Đọc nối âm [z] qua chữ h câm: [nu.za.bi.tɔ̃] / [vu.za.bi.te] / [ɛl.za.bit]",
+            "highlight": "‿"
+          }
+        ]
+      },
+      {
+        "id": "a1_u08_rule_04",
+        "kind": "tip_vi",
+        "titleFr": "Mẹo tránh đọc sai đuôi -ent và phân biệt số ít / số nhiều",
+        "titleVi": "Mẹo cho người Việt",
+        "bodyFr": "Ne jamais prononcer la terminaison verbale -ent comme [ɑ̃] : « ils parlent » se prononce [il paʁl] et non [il paʁlɑ̃]. Devant une voyelle, c'est la liaison [z] qui permet de distinguer « il aime » [i.lɛm] de « ils aiment » [il.zɛm].",
+        "bodyVi": "Lỗi phổ biến nhất của người Việt là đọc đuôi động từ -ent thành 'ăng' (ví dụ đọc 'ils parlent' thành 'pác-lăng'). Hãy nhớ đuôi động từ -ent LUÔN CÂM hoàn toàn! Khi nghe động từ mở đầu bằng nguyên âm/h câm, chính âm nối [z] giúp bạn phân biệt số ít 'il aime' ([i.lɛm]) với số nhiều 'ils‿aiment' ([il.zɛm]).",
+        "examples": [
+          {
+            "fr": "Il aime [i.lɛm] ≠ Ils‿aiment [il.zɛm]",
+            "vi": "Anh ấy thích ≠ Họ thích (khác nhau ở âm nối [z]).",
+            "highlight": "Ils‿aiment"
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u08_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Conjugue les verbes au présent.",
+      "instructionVi": "Chia 3 động từ HABITER, REGARDER và CHANTER ở thì hiện tại theo đầy đủ 6 ngôi.",
+      "sourcePage": 19,
+      "grammarTag": "er_verbs_conjugation_table",
+      "difficulty": 1,
+      "points": 18,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u08_ex01_i01",
+            "template": "HABITER\n1. ___ (je + habiter)\n2. Tu ___\n3. Il / Elle / On ___\n4. Nous ___\n5. Vous ___\n6. Ils / Elles ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "J'habite",
+                  "J’habite",
+                  "j'habite",
+                  "j’habite"
+                ]
+              },
+              {
+                "accepted": [
+                  "habites"
+                ]
+              },
+              {
+                "accepted": [
+                  "habite"
+                ]
+              },
+              {
+                "accepted": [
+                  "habitons"
+                ]
+              },
+              {
+                "accepted": [
+                  "habitez"
+                ]
+              },
+              {
+                "accepted": [
+                  "habitent"
+                ]
+              }
+            ],
+            "explanationVi": "Gốc 'habit-' + đuôi -e, -es, -e, -ons, -ez, -ent. Chú ý 'h' câm nên ngôi 1 số ít phải lược âm thành J'habite."
+          },
+          {
+            "id": "a1_u08_ex01_i02",
+            "template": "REGARDER\n1. Je ___\n2. Tu ___\n3. Il / Elle / On ___\n4. Nous ___\n5. Vous ___\n6. Ils / Elles ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "regarde"
+                ]
+              },
+              {
+                "accepted": [
+                  "regardes"
+                ]
+              },
+              {
+                "accepted": [
+                  "regarde"
+                ]
+              },
+              {
+                "accepted": [
+                  "regardons"
+                ]
+              },
+              {
+                "accepted": [
+                  "regardez"
+                ]
+              },
+              {
+                "accepted": [
+                  "regardent"
+                ]
+              }
+            ],
+            "explanationVi": "Bỏ -er của 'regarder' lấy gốc 'regard-' rồi thêm -e, -es, -e, -ons, -ez, -ent."
+          },
+          {
+            "id": "a1_u08_ex01_i03",
+            "template": "CHANTER\n1. Je ___\n2. Tu ___\n3. Il / Elle / On ___\n4. Nous ___\n5. Vous ___\n6. Ils / Elles ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "chante"
+                ]
+              },
+              {
+                "accepted": [
+                  "chantes"
+                ]
+              },
+              {
+                "accepted": [
+                  "chante"
+                ]
+              },
+              {
+                "accepted": [
+                  "chantons"
+                ]
+              },
+              {
+                "accepted": [
+                  "chantez"
+                ]
+              },
+              {
+                "accepted": [
+                  "chantent"
+                ]
+              }
+            ],
+            "explanationVi": "Bỏ -er của 'chanter' lấy gốc 'chant-' rồi thêm -e, -es, -e, -ons, -ez, -ent."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u08_ex02",
+      "exerciseNumber": 2,
+      "type": "inline_choice",
+      "instructionFr": "Associe les verbes à l'infinitif à l'expression qui fait sens.",
+      "instructionVi": "Chọn cụm từ hợp nghĩa đi kèm với mỗi động từ nguyên mẫu nhóm 1.",
+      "sourcePage": 19,
+      "grammarTag": "er_verbs_collocations",
+      "difficulty": 1,
+      "points": 10,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u08_ex02_i01",
+            "beforeBlank": "1. Parler",
+            "options": [
+              "une histoire à quelqu'un",
+              "français avec son correspondant",
+              "à l'heure à un rendez-vous"
+            ],
+            "correctOption": "français avec son correspondant",
+            "afterBlank": "",
+            "explanationVi": "'parler français avec son correspondant' = nói tiếng Pháp với bạn trao đổi thư từ."
+          },
+          {
+            "id": "a1_u08_ex02_i02",
+            "beforeBlank": "2. Écouter",
+            "options": [
+              "le professeur",
+              "un film à la télé",
+              "une bonne glace"
+            ],
+            "correctOption": "le professeur",
+            "afterBlank": "",
+            "explanationVi": "'écouter le professeur' = lắng nghe giáo viên (xem phim dùng 'regarder', ăn kem dùng 'manger')."
+          },
+          {
+            "id": "a1_u08_ex02_i03",
+            "beforeBlank": "3. Aimer",
+            "options": [
+              "pour donner des nouvelles",
+              "faire du shopping",
+              "à un ami"
+            ],
+            "correctOption": "faire du shopping",
+            "afterBlank": "",
+            "explanationVi": "'aimer + động từ nguyên mẫu': 'aimer faire du shopping' = thích đi mua sắm."
+          },
+          {
+            "id": "a1_u08_ex02_i04",
+            "beforeBlank": "4. Regarder",
+            "options": [
+              "en train",
+              "dans une petite ville",
+              "un film à la télévision"
+            ],
+            "correctOption": "un film à la télévision",
+            "afterBlank": "",
+            "explanationVi": "'regarder un film à la télévision' = xem một bộ phim trên ti-vi."
+          },
+          {
+            "id": "a1_u08_ex02_i05",
+            "beforeBlank": "5. Manger",
+            "options": [
+              "parce qu'il pleut",
+              "avec des amis",
+              "son adresse"
+            ],
+            "correctOption": "avec des amis",
+            "afterBlank": "",
+            "explanationVi": "'manger avec des amis' = ăn cùng với bạn bè."
+          },
+          {
+            "id": "a1_u08_ex02_i06",
+            "beforeBlank": "6. Habiter",
+            "options": [
+              "dans un appartement",
+              "à l'heure",
+              "après le travail"
+            ],
+            "correctOption": "dans un appartement",
+            "afterBlank": "",
+            "explanationVi": "'habiter dans un appartement' = sống trong một căn hộ."
+          },
+          {
+            "id": "a1_u08_ex02_i07",
+            "beforeBlank": "7. Danser",
+            "options": [
+              "pour demain",
+              "en train",
+              "sur de la musique classique"
+            ],
+            "correctOption": "sur de la musique classique",
+            "afterBlank": "",
+            "explanationVi": "'danser sur de la musique classique' = khiêu vũ trên nền nhạc cổ điển."
+          },
+          {
+            "id": "a1_u08_ex02_i08",
+            "beforeBlank": "8. Arriver",
+            "options": [
+              "en retard",
+              "sur la chaise",
+              "un mail à un ami"
+            ],
+            "correctOption": "en retard",
+            "afterBlank": "",
+            "explanationVi": "'arriver en retard' = đến muộn."
+          },
+          {
+            "id": "a1_u08_ex02_i09",
+            "beforeBlank": "9. Travailler",
+            "options": [
+              "dans un magasin",
+              "une émission à la radio",
+              "sous la table"
+            ],
+            "correctOption": "dans un magasin",
+            "afterBlank": "",
+            "explanationVi": "'travailler dans un magasin' = làm việc trong một cửa hàng."
+          },
+          {
+            "id": "a1_u08_ex02_i10",
+            "beforeBlank": "10. Étudier",
+            "options": [
+              "au football avec des copains",
+              "pour l'examen",
+              "au restaurant"
+            ],
+            "correctOption": "pour l'examen",
+            "afterBlank": "",
+            "explanationVi": "'étudier pour l'examen' = học ôn cho kỳ thi."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u08_ex03",
+      "exerciseNumber": 3,
+      "type": "matching_pairs",
+      "instructionFr": "Relie par une flèche chaque sujet à sa forme verbale.",
+      "instructionVi": "Nối mỗi chủ ngữ ở cột trái với dạng động từ chia đúng ở cột phải (chú ý quy tắc lược âm 'Je' không đứng trước nguyên âm/h câm).",
+      "sourcePage": 20,
+      "grammarTag": "er_verbs_subject_matching",
+      "difficulty": 1,
+      "points": 8,
+      "hasAudio": false,
+      "payload": {
+        "pairs": [
+          {
+            "id": "a1_u08_ex03_p1",
+            "left": "1. Luc",
+            "right": "d. habite à Paris.",
+            "explanationVi": "Luc (ngôi 3 số ít = il) đi với động từ đuôi -e: habite à Paris."
+          },
+          {
+            "id": "a1_u08_ex03_p2",
+            "left": "2. Les enfants",
+            "right": "a. jouent.",
+            "explanationVi": "Les enfants (ngôi 3 số nhiều = ils) đi với động từ đuôi -ent: jouent."
+          },
+          {
+            "id": "a1_u08_ex03_p3",
+            "left": "3. Tu",
+            "right": "e. écoutes un CD ?",
+            "explanationVi": "Ngôi 'Tu' luôn đi với đuôi -es: écoutes."
+          },
+          {
+            "id": "a1_u08_ex03_p4",
+            "left": "4. Nous",
+            "right": "b. regardons les étoiles.",
+            "explanationVi": "Ngôi 'Nous' luôn đi với đuôi -ons: regardons."
+          },
+          {
+            "id": "a1_u08_ex03_p5",
+            "left": "5. Murielle",
+            "right": "g. aime bien danser.",
+            "explanationVi": "Murielle (ngôi 3 số ít = elle) đi với động từ đuôi -e: aime bien danser."
+          },
+          {
+            "id": "a1_u08_ex03_p6",
+            "left": "6. Vous",
+            "right": "h. arrivez en retard.",
+            "explanationVi": "Ngôi 'Vous' luôn đi với đuôi -ez: arrivez."
+          },
+          {
+            "id": "a1_u08_ex03_p7",
+            "left": "7. Nicole et Catherine",
+            "right": "c. aiment la glace à la vanille.",
+            "explanationVi": "Nicole et Catherine (ngôi 3 số nhiều = elles) đi với đuôi -ent: aiment."
+          },
+          {
+            "id": "a1_u08_ex03_p8",
+            "left": "8. Je",
+            "right": "f. parle aussi anglais.",
+            "explanationVi": "'Je' KHÔNG thể ghép với 'habite' hay 'aime' (vì phải lược âm thành J'), nên chỉ ghép được với 'parle aussi anglais.'."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u08_ex04",
+      "exerciseNumber": 4,
+      "type": "inline_choice",
+      "instructionFr": "Souligne la forme verbale correcte.",
+      "instructionVi": "Chọn dạng động từ chia đúng trong mỗi câu.",
+      "sourcePage": 20,
+      "grammarTag": "er_verbs_agreement_choice",
+      "difficulty": 1,
+      "points": 8,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u08_ex04_i01",
+            "beforeBlank": "1. J'",
+            "options": [
+              "aime",
+              "aimes"
+            ],
+            "correctOption": "aime",
+            "afterBlank": "le chocolat.",
+            "explanationVi": "Ngôi 1 số ít (J') dùng đuôi -e → aime."
+          },
+          {
+            "id": "a1_u08_ex04_i02",
+            "beforeBlank": "2. Nous",
+            "options": [
+              "regardez",
+              "regardons"
+            ],
+            "correctOption": "regardons",
+            "afterBlank": "un beau film.",
+            "explanationVi": "Ngôi 1 số nhiều (Nous) dùng đuôi -ons → regardons."
+          },
+          {
+            "id": "a1_u08_ex04_i03",
+            "beforeBlank": "3. Marie",
+            "options": [
+              "étudie",
+              "étudient"
+            ],
+            "correctOption": "étudie",
+            "afterBlank": "beaucoup.",
+            "explanationVi": "Marie là ngôi 3 số ít (elle) dùng đuôi -e → étudie."
+          },
+          {
+            "id": "a1_u08_ex04_i04",
+            "beforeBlank": "4. Pauline et Julie",
+            "options": [
+              "mange",
+              "mangent"
+            ],
+            "correctOption": "mangent",
+            "afterBlank": "une tarte aux pommes.",
+            "explanationVi": "Pauline et Julie là ngôi 3 số nhiều (elles) dùng đuôi -ent → mangent."
+          },
+          {
+            "id": "a1_u08_ex04_i05",
+            "beforeBlank": "5. M. Duval",
+            "options": [
+              "travaillent",
+              "travaille"
+            ],
+            "correctOption": "travaille",
+            "afterBlank": "aussi le samedi matin.",
+            "explanationVi": "M. Duval là ngôi 3 số ít (il) dùng đuôi -e → travaille."
+          },
+          {
+            "id": "a1_u08_ex04_i06",
+            "beforeBlank": "6. Vous",
+            "options": [
+              "cherchent",
+              "cherchez"
+            ],
+            "correctOption": "cherchez",
+            "afterBlank": "vos lunettes ?",
+            "explanationVi": "Ngôi 2 số nhiều (Vous) dùng đuôi -ez → cherchez."
+          },
+          {
+            "id": "a1_u08_ex04_i07",
+            "beforeBlank": "7. Tu",
+            "options": [
+              "joue",
+              "joues"
+            ],
+            "correctOption": "joues",
+            "afterBlank": "avec nous ?",
+            "explanationVi": "Ngôi 2 số ít (Tu) dùng đuôi -es → joues."
+          },
+          {
+            "id": "a1_u08_ex04_i08",
+            "beforeBlank": "8. Ils",
+            "options": [
+              "danse",
+              "dansent"
+            ],
+            "correctOption": "dansent",
+            "afterBlank": "bien.",
+            "explanationVi": "Ngôi 3 số nhiều (Ils) dùng đuôi -ent → dansent."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u08_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Conjugue les verbes",
+      "instructionVi": "Chia các động từ trong ngoặc ở thì hiện tại.",
+      "sourcePage": 20,
+      "grammarTag": "er_verbs_fill_conjugation",
+      "difficulty": 2,
+      "points": 10,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u08_ex05_i01",
+            "template": "1. Marie ___ (regarder) un film.",
+            "blanks": [
+              {
+                "accepted": [
+                  "regarde"
+                ]
+              }
+            ],
+            "explanationVi": "Marie (elle) → regarde."
+          },
+          {
+            "id": "a1_u08_ex05_i02",
+            "template": "2. Vous ___ (habiter) à Grasse ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "habitez"
+                ]
+              }
+            ],
+            "explanationVi": "Vous → habitez (đuôi -ez)."
+          },
+          {
+            "id": "a1_u08_ex05_i03",
+            "template": "3. ___ (je / écouter) de la musique.",
+            "blanks": [
+              {
+                "accepted": [
+                  "J'écoute",
+                  "J’écoute",
+                  "j'écoute",
+                  "j’écoute"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'écouter' bắt đầu bằng nguyên âm 'é', nên 'Je' lược âm thành 'J'écoute'."
+          },
+          {
+            "id": "a1_u08_ex05_i04",
+            "template": "4. Elles ___ (manger) trop.",
+            "blanks": [
+              {
+                "accepted": [
+                  "mangent"
+                ]
+              }
+            ],
+            "explanationVi": "Elles (ngôi 3 số nhiều) → mangent."
+          },
+          {
+            "id": "a1_u08_ex05_i05",
+            "template": "5. Nous ___ (passer) la journée à la piscine.",
+            "blanks": [
+              {
+                "accepted": [
+                  "passons"
+                ]
+              }
+            ],
+            "explanationVi": "Nous → passons (đuôi -ons)."
+          },
+          {
+            "id": "a1_u08_ex05_i06",
+            "template": "6. Il ___ (jouer) avec son frère.",
+            "blanks": [
+              {
+                "accepted": [
+                  "joue"
+                ]
+              }
+            ],
+            "explanationVi": "Il (ngôi 3 số ít) → joue."
+          },
+          {
+            "id": "a1_u08_ex05_i07",
+            "template": "7. Les filles ___ (danser) le rock.",
+            "blanks": [
+              {
+                "accepted": [
+                  "dansent"
+                ]
+              }
+            ],
+            "explanationVi": "Les filles (elles) → dansent."
+          },
+          {
+            "id": "a1_u08_ex05_i08",
+            "template": "8. Nous ___ (arriver) à huit heures.",
+            "blanks": [
+              {
+                "accepted": [
+                  "arrivons"
+                ]
+              }
+            ],
+            "explanationVi": "Nous → arrivons (chú ý đọc nối âm Nous‿arrivons)."
+          },
+          {
+            "id": "a1_u08_ex05_i09",
+            "template": "9. Tu ___ (raconter) cette histoire ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "racontes"
+                ]
+              }
+            ],
+            "explanationVi": "Tu → racontes (đuôi -es)."
+          },
+          {
+            "id": "a1_u08_ex05_i10",
+            "template": "10. Romain et Julie ___ (voyager) souvent.",
+            "blanks": [
+              {
+                "accepted": [
+                  "voyagent"
+                ]
+              }
+            ],
+            "explanationVi": "Romain et Julie (ils) → voyagent."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u08_ex06",
+      "exerciseNumber": 6,
+      "type": "sentence_transform",
+      "instructionFr": "Mets les phrases au pluriel comme dans l'exemple",
+      "instructionVi": "Chuyển các câu sau sang số nhiều giống như ví dụ mẫu.",
+      "sourcePage": 20,
+      "grammarTag": "er_verbs_singular_to_plural",
+      "difficulty": 2,
+      "points": 8,
+      "hasAudio": false,
+      "example": {
+        "promptFr": "Je pleure parce que le film est triste.",
+        "answerFr": "Nous pleurons parce que le film est triste.",
+        "noteVi": "Đổi chủ ngữ và động từ chính sang số nhiều: Je pleure → Nous pleurons."
+      },
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u08_ex06_i01",
+            "template": "1. J'oublie toujours de répondre à son message.\n→ ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous oublions toujours de répondre à son message.",
+                  "Nous oublions toujours de répondre à son message",
+                  "Nous oublions toujours de répondre à ses messages.",
+                  "Nous oublions toujours de répondre à ses messages"
+                ]
+              }
+            ],
+            "explanationVi": "J'oublie → Nous oublions (số nhiều của ngôi 1 là Nous + đuôi -ons)."
+          },
+          {
+            "id": "a1_u08_ex06_i02",
+            "template": "2. Il arrive en retard au rendez-vous.\n→ ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils arrivent en retard au rendez-vous.",
+                  "Ils arrivent en retard au rendez-vous",
+                  "Ils arrivent en retard aux rendez-vous.",
+                  "Ils arrivent en retard aux rendez-vous"
+                ]
+              }
+            ],
+            "explanationVi": "Il arrive → Ils arrivent (ngôi 3 số nhiều thêm -ent)."
+          },
+          {
+            "id": "a1_u08_ex06_i03",
+            "template": "3. Tu voyages en première classe.\n→ ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous voyagez en première classe.",
+                  "Vous voyagez en première classe"
+                ]
+              }
+            ],
+            "explanationVi": "Tu voyages → Vous voyagez (ngôi 2 số nhiều là Vous + đuôi -ez)."
+          },
+          {
+            "id": "a1_u08_ex06_i04",
+            "template": "4. La fille achète un pantalon au marché.\n→ ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les filles achètent un pantalon au marché.",
+                  "Les filles achètent un pantalon au marché",
+                  "Les filles achètent des pantalons au marché.",
+                  "Les filles achètent des pantalons au marché"
+                ]
+              }
+            ],
+            "explanationVi": "La fille achète → Les filles achètent (giữ nguyên dấu huyền è ở 'achètent' + đuôi -ent)."
+          },
+          {
+            "id": "a1_u08_ex06_i05",
+            "template": "5. Le voisin raconte une histoire.\n→ ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les voisins racontent une histoire.",
+                  "Les voisins racontent une histoire",
+                  "Les voisins racontent des histoires.",
+                  "Les voisins racontent des histoires"
+                ]
+              }
+            ],
+            "explanationVi": "Le voisin raconte → Les voisins racontent."
+          },
+          {
+            "id": "a1_u08_ex06_i06",
+            "template": "6. Le boulanger travaille la nuit.\n→ ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les boulangers travaillent la nuit.",
+                  "Les boulangers travaillent la nuit"
+                ]
+              }
+            ],
+            "explanationVi": "Le boulanger travaille → Les boulangers travaillent."
+          },
+          {
+            "id": "a1_u08_ex06_i07",
+            "template": "7. J'habite dans un grand appartement.\n→ ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous habitons dans un grand appartement.",
+                  "Nous habitons dans un grand appartement",
+                  "Nous habitons dans de grands appartements.",
+                  "Nous habitons dans de grands appartements"
+                ]
+              }
+            ],
+            "explanationVi": "J'habite → Nous habitons."
+          },
+          {
+            "id": "a1_u08_ex06_i08",
+            "template": "8. Tu manges avec nous dimanche midi ?\n→ ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous mangez avec nous dimanche midi ?",
+                  "Vous mangez avec nous dimanche midi?",
+                  "Vous mangez avec nous dimanche midi"
+                ]
+              }
+            ],
+            "explanationVi": "Tu manges → Vous mangez (chú ý giữ dấu hỏi chấm cuối câu)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u08_ex07",
+      "exerciseNumber": 7,
+      "type": "sentence_transform",
+      "instructionFr": "Mets les phrases au singulier",
+      "instructionVi": "Chuyển các câu sau sang số ít (chú ý số ít bất quy tắc và lược âm J').",
+      "sourcePage": 20,
+      "grammarTag": "er_verbs_plural_to_singular",
+      "difficulty": 3,
+      "points": 8,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u08_ex07_i01",
+            "template": "1. Les chevaux passent devant la maison.\n→ ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Le cheval passe devant la maison.",
+                  "Le cheval passe devant la maison"
+                ]
+              }
+            ],
+            "explanationVi": "Số ít của 'Les chevaux' là 'Le cheval' (-aux → -al); 'passent' → 'passe'."
+          },
+          {
+            "id": "a1_u08_ex07_i02",
+            "template": "2. Vous n'étudiez pas pour demain ?\n→ ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu n'étudies pas pour demain ?",
+                  "Tu n’étudies pas pour demain ?",
+                  "Tu n'étudies pas pour demain?",
+                  "Tu n’étudies pas pour demain?",
+                  "Tu n'étudies pas pour demain",
+                  "Tu n’étudies pas pour demain"
+                ]
+              }
+            ],
+            "explanationVi": "Vous n'étudiez pas → Tu n'étudies pas (ngôi 2 số ít thêm -es)."
+          },
+          {
+            "id": "a1_u08_ex07_i03",
+            "template": "3. Les professeurs donnent des devoirs.\n→ ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Le professeur donne des devoirs.",
+                  "Le professeur donne des devoirs",
+                  "La professeure donne des devoirs.",
+                  "La professeure donne des devoirs",
+                  "Le professeur donne un devoir.",
+                  "Le professeur donne un devoir",
+                  "La professeure donne un devoir.",
+                  "La professeure donne un devoir"
+                ]
+              }
+            ],
+            "explanationVi": "Les professeurs donnent → Le professeur donne."
+          },
+          {
+            "id": "a1_u08_ex07_i04",
+            "template": "4. Nous fabriquons un avion en papier.\n→ ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Je fabrique un avion en papier.",
+                  "Je fabrique un avion en papier"
+                ]
+              }
+            ],
+            "explanationVi": "Nous fabriquons → Je fabrique."
+          },
+          {
+            "id": "a1_u08_ex07_i05",
+            "template": "5. Les présentateurs animent la soirée.\n→ ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Le présentateur anime la soirée.",
+                  "Le présentateur anime la soirée"
+                ]
+              }
+            ],
+            "explanationVi": "Les présentateurs animent → Le présentateur anime."
+          },
+          {
+            "id": "a1_u08_ex07_i06",
+            "template": "6. Vous parlez mais vous n'écoutez pas.\n→ ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu parles mais tu n'écoutes pas.",
+                  "Tu parles mais tu n’écoutes pas.",
+                  "Tu parles mais tu n'écoutes pas",
+                  "Tu parles mais tu n’écoutes pas"
+                ]
+              }
+            ],
+            "explanationVi": "Đổi cả hai vế từ Vous sang Tu: 'Tu parles mais tu n'écoutes pas.'."
+          },
+          {
+            "id": "a1_u08_ex07_i07",
+            "template": "7. Nous observons le tableau avec attention.\n→ ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "J'observe le tableau avec attention.",
+                  "J’observe le tableau avec attention.",
+                  "J'observe le tableau avec attention",
+                  "J’observe le tableau avec attention"
+                ]
+              }
+            ],
+            "explanationVi": "Nous observons → J'observe (lược âm 'Je' thành 'J'' trước nguyên âm 'o')."
+          },
+          {
+            "id": "a1_u08_ex07_i08",
+            "template": "8. Vous aidez les gens en difficulté.\n→ ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu aides les gens en difficulté.",
+                  "Tu aides les gens en difficulté"
+                ]
+              }
+            ],
+            "explanationVi": "Vous aidez → Tu aides."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u08_ex08",
+      "exerciseNumber": 8,
+      "type": "fill_in_blank",
+      "instructionFr": "Trouve le sujet.",
+      "instructionVi": "Điền đại từ chủ ngữ thích hợp dựa theo đuôi chia động từ.",
+      "sourcePage": 21,
+      "grammarTag": "er_verbs_find_subject",
+      "difficulty": 2,
+      "points": 10,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u08_ex08_i01",
+            "template": "1. ___ invitons des amis à une fête.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous",
+                  "nous"
+                ]
+              }
+            ],
+            "explanationVi": "Đuôi -ons chỉ đi với chủ ngữ 'Nous'."
+          },
+          {
+            "id": "a1_u08_ex08_i02",
+            "template": "2. ___ acceptent de venir avec moi.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils",
+                  "Elles",
+                  "ils",
+                  "elles"
+                ]
+              }
+            ],
+            "explanationVi": "Đuôi -ent đi với chủ ngữ ngôi 3 số nhiều: 'Ils' hoặc 'Elles'."
+          },
+          {
+            "id": "a1_u08_ex08_i03",
+            "template": "3. ___ prépare un voyage à l'étranger.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Je",
+                  "Il",
+                  "Elle",
+                  "On",
+                  "je",
+                  "il",
+                  "elle",
+                  "on"
+                ]
+              }
+            ],
+            "explanationVi": "Đuôi -e (và 'prépare' mở đầu bằng phụ âm) đi được với 'Je', 'Il', 'Elle' hoặc 'On'."
+          },
+          {
+            "id": "a1_u08_ex08_i04",
+            "template": "4. ___ proposes d'aller au cinéma.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu",
+                  "tu"
+                ]
+              }
+            ],
+            "explanationVi": "Đuôi -es chỉ đi với chủ ngữ 'Tu'."
+          },
+          {
+            "id": "a1_u08_ex08_i05",
+            "template": "5. ___ gagnons toujours à ce jeu.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous",
+                  "nous"
+                ]
+              }
+            ],
+            "explanationVi": "Đuôi -ons đi với 'Nous'."
+          },
+          {
+            "id": "a1_u08_ex08_i06",
+            "template": "6. ___ lavons la voiture.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous",
+                  "nous"
+                ]
+              }
+            ],
+            "explanationVi": "Đuôi -ons đi với 'Nous'."
+          },
+          {
+            "id": "a1_u08_ex08_i07",
+            "template": "7. ___ rangent avant de partir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils",
+                  "Elles",
+                  "ils",
+                  "elles"
+                ]
+              }
+            ],
+            "explanationVi": "Đuôi -ent đi với ngôi 3 số nhiều 'Ils' hoặc 'Elles'."
+          },
+          {
+            "id": "a1_u08_ex08_i08",
+            "template": "8. ___ présentez un projet intéressant.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous",
+                  "vous"
+                ]
+              }
+            ],
+            "explanationVi": "Đuôi -ez chỉ đi với chủ ngữ 'Vous'."
+          },
+          {
+            "id": "a1_u08_ex08_i09",
+            "template": "9. ___ consulte le dictionnaire.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Je",
+                  "Il",
+                  "Elle",
+                  "On",
+                  "je",
+                  "il",
+                  "elle",
+                  "on"
+                ]
+              }
+            ],
+            "explanationVi": "Đuôi -e (và 'consulte' mở đầu bằng phụ âm) đi được với 'Je', 'Il', 'Elle' hoặc 'On'."
+          },
+          {
+            "id": "a1_u08_ex08_i10",
+            "template": "10. ___ détestons ce film.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous",
+                  "nous"
+                ]
+              }
+            ],
+            "explanationVi": "Đuôi -ons đi với 'Nous'."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u08_ex09",
+      "exerciseNumber": 9,
+      "type": "listening_liaison",
+      "instructionFr": "Écoute le CD et indique les liaisons que tu entends.",
+      "instructionVi": "Nghe CD Track 11 và đánh dấu vị trí nối âm [z] (liaison) giữa chủ ngữ và động từ bạn nghe được.",
+      "sourcePage": 21,
+      "grammarTag": "listening_er_verbs_liaison",
+      "difficulty": 2,
+      "points": 8,
+      "hasAudio": true,
+      "cdTrackNumber": 11,
+      "audioFile": "a1_cd_11.mp3",
+      "payload": {
+        "promptsFr": [
+          "1. Ils aiment le chocolat.",
+          "2. Elles demandent un jus de fruit.",
+          "3. Nous entendons du bruit.",
+          "4. Elles habitent en face de l'école.",
+          "5. Vous arrivez à quelle heure ?",
+          "6. Il observe le tableau.",
+          "7. Nous étudions ensemble.",
+          "8. Ils racontent une blague."
+        ],
+        "referenceAnswersFr": [
+          "1. Ils‿aiment le chocolat. (Liaison [z] obligatoire)",
+          "2. Elles demandent un jus de fruit. (Pas de liaison sujet-verbe)",
+          "3. Nous‿entendons du bruit. (Liaison [z] obligatoire)",
+          "4. Elles‿habitent en face de l'école. (Liaison [z] obligatoire — h muet)",
+          "5. Vous‿arrivez à quelle heure ? (Liaison [z] obligatoire)",
+          "6. Il observe le tableau. (Pas de liaison — simple enchaînement consonantique)",
+          "7. Nous‿étudions ensemble. (Liaison [z] obligatoire)",
+          "8. Ils racontent une blague. (Pas de liaison sujet-verbe)"
+        ],
+        "rubricVi": "Các câu CÓ nối âm bắt buộc [z] giữa đại từ số nhiều và động từ bắt đầu bằng nguyên âm/h câm là câu 1 (Ils‿aiment), 3 (Nous‿entendons), 4 (Elles‿habitent), 5 (Vous‿arrivez) và 7 (Nous‿étudions). Các câu 2 và 8 không có nối âm chủ ngữ–động từ; riêng câu 6 (Il observe) là hiện tượng nối phụ âm sẵn phát âm (enchaînement consonantique [i.lɔp.sɛʁv] vì chữ -l của 'il' luôn được đọc), không phải liaison từ phụ âm câm."
+      }
+    },
+    {
+      "id": "a1_u08_ex10",
+      "exerciseNumber": 10,
+      "type": "listening_cloze_passage",
+      "instructionFr": "Écoute le CD et complète les textes.",
+      "instructionVi": "Nghe CD Track 12 và điền các động từ nhóm 1 còn thiếu vào 3 đoạn văn ngắn.",
+      "sourcePage": 21,
+      "grammarTag": "listening_er_verbs_passage",
+      "difficulty": 3,
+      "points": 14,
+      "hasAudio": true,
+      "cdTrackNumber": 12,
+      "audioFile": "a1_cd_12.mp3",
+      "payload": {
+        "promptsFr": [
+          "1. Marie ___ à Nice. Elle ___ beaucoup la mer et ___ souvent le port. Elle ___ faire une longue croisière, un jour ! Elle ___ écouter le bruit des vagues sur la plage. Elle est un peu romantique !",
+          "2. Frédéric ___ beaucoup. Il ___ découvrir les villes et les gens. Il ___ anglais et français. Il ___ ses aventures dans le journal de son école.",
+          "3. Nous ___ la campagne. Nous ___ un petit village dans le sud de la France. Nous ___ beaucoup de temps dehors. Nous ___ trois heures par jour. Nous ___ tous les samedis des amis."
+        ],
+        "referenceAnswersFr": [
+          "1. Marie habite à Nice. Elle aime beaucoup la mer et regarde souvent le port. Elle pense faire une longue croisière, un jour ! Elle adore écouter le bruit des vagues sur la plage. Elle est un peu romantique ! (habite, aime, regarde, pense, adore)",
+          "2. Frédéric voyage beaucoup. Il aime découvrir les villes et les gens. Il parle anglais et français. Il raconte ses aventures dans le journal de son école. (voyage, aime, parle, raconte)",
+          "3. Nous aimons la campagne. Nous habitons un petit village dans le sud de la France. Nous passons beaucoup de temps dehors. Nous marchons trois heures par jour. Nous invitons tous les samedis des amis. (aimons, habitons, passons, marchons, invitons)"
+        ],
+        "rubricVi": "Kiểm tra đủ 14 động từ nhóm 1 đúng chính tả và đúng đuôi chia theo chủ ngữ: Đoạn 1 (Elle → -e: habite, aime, regarde, pense, adore), Đoạn 2 (Il → -e: voyage, aime, parle, raconte), Đoạn 3 (Nous → -ons: aimons, habitons, passons, marchons, invitons)."
+      }
+    },
+    {
+      "id": "a1_u08_ex11",
+      "exerciseNumber": 11,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète le texte à l'aide des verbes proposés. Attention à bien conjuguer les verbes !",
+      "instructionVi": "Chọn động từ thích hợp trong 3 động từ gợi ý cho mỗi chỗ trống và chia đúng ở thì hiện tại.",
+      "sourcePage": 22,
+      "grammarTag": "er_verbs_context_cloze",
+      "difficulty": 3,
+      "points": 8,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u08_ex11_i01",
+            "template": "Le festival international de la bande dessinée d'Angoulême (1) ___ (représenter / manger / pleurer) le principal festival de la bande dessinée francophone.",
+            "blanks": [
+              {
+                "accepted": [
+                  "représente"
+                ]
+              }
+            ],
+            "explanationVi": "'représenter' (đại diện cho / là biểu tượng của), chủ ngữ số ít 'Le festival...' → représente."
+          },
+          {
+            "id": "a1_u08_ex11_i02",
+            "template": "Il se (2) ___ (observer / dérouler / rentrer) tous les ans au mois de janvier et (3) ___ (photographier / travailler / durer) une semaine.",
+            "blanks": [
+              {
+                "accepted": [
+                  "déroule"
+                ]
+              },
+              {
+                "accepted": [
+                  "dure"
+                ]
+              }
+            ],
+            "explanationVi": "'se dérouler' (diễn ra) → Il se déroule; 'durer' (kéo dài) → dure une semaine."
+          },
+          {
+            "id": "a1_u08_ex11_i03",
+            "template": "Il (4) ___ (proposer / laver / mélanger) des expositions et les visiteurs (5) ___ (oublier / assister / téléphoner) à des spectacles dans toute la ville.",
+            "blanks": [
+              {
+                "accepted": [
+                  "propose"
+                ]
+              },
+              {
+                "accepted": [
+                  "assistent"
+                ]
+              }
+            ],
+            "explanationVi": "'proposer des expositions' (tổ chức/mang đến các triển lãm) → Il propose; 'assister à des spectacles' (tham dự các buổi biểu diễn) → les visiteurs assistent."
+          },
+          {
+            "id": "a1_u08_ex11_i04",
+            "template": "Le jury du festival (6) ___ (donner / aider / parler) un prix aux meilleurs albums.",
+            "blanks": [
+              {
+                "accepted": [
+                  "donne"
+                ]
+              }
+            ],
+            "explanationVi": "'donner un prix' (trao giải thưởng), chủ ngữ số ít 'Le jury' → donne."
+          },
+          {
+            "id": "a1_u08_ex11_i05",
+            "template": "À Angoulême il (7) ___ (exister / trouver / habiter) aussi un lycée très particulier : le lycée de l'Image et du Son.",
+            "blanks": [
+              {
+                "accepted": [
+                  "existe"
+                ]
+              }
+            ],
+            "explanationVi": "Cấu trúc vô nhân xưng 'il existe' (có / tồn tại) → existe."
+          },
+          {
+            "id": "a1_u08_ex11_i06",
+            "template": "Dans ce lycée, les élèves se (8) ___ (aimer / préparer / chanter) aux métiers de l'image.",
+            "blanks": [
+              {
+                "accepted": [
+                  "préparent"
+                ]
+              }
+            ],
+            "explanationVi": "'se préparer à' (chuẩn bị cho), chủ ngữ số nhiều 'les élèves' → se préparent."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u08_ex12",
+      "exerciseNumber": 12,
+      "type": "categorize",
+      "instructionFr": "Trouve les 21 verbes en -er écrits horizontalement dans la grille.",
+      "instructionVi": "Phân loại 25 động từ ẩn theo hàng ngang trong lưới chữ trang 22: tách 21 động từ nhóm 1 (-er) ra khỏi 4 động từ bẫy không thuộc nhóm 1.",
+      "sourcePage": 22,
+      "grammarTag": "er_verbs_word_search",
+      "difficulty": 2,
+      "points": 25,
+      "hasAudio": false,
+      "payload": {
+        "categories": [
+          {
+            "id": "cat_er_group1",
+            "titleFr": "Verbe en -er (1er groupe)",
+            "subtitleVi": "21 động từ nhóm 1 (-er)"
+          },
+          {
+            "id": "cat_other_group",
+            "titleFr": "Autre groupe (piège)",
+            "subtitleVi": "4 động từ bẫy không kết thúc bằng -er"
+          }
+        ],
+        "items": [
+          {
+            "id": "a1_u08_ex12_i01",
+            "text": "travailler",
+            "categoryId": "cat_er_group1",
+            "explanationVi": "Hàng 1 (trái): travailler (làm việc) — động từ nhóm 1 (-er)."
+          },
+          {
+            "id": "a1_u08_ex12_i02",
+            "text": "habiter",
+            "categoryId": "cat_er_group1",
+            "explanationVi": "Hàng 1 (phải): habiter (sống, cư trú) — động từ nhóm 1 (-er)."
+          },
+          {
+            "id": "a1_u08_ex12_i03",
+            "text": "donner",
+            "categoryId": "cat_er_group1",
+            "explanationVi": "Hàng 2: donner (cho, tặng) — động từ nhóm 1 (-er)."
+          },
+          {
+            "id": "a1_u08_ex12_i04",
+            "text": "demander",
+            "categoryId": "cat_er_group1",
+            "explanationVi": "Hàng 3 (trái): demander (hỏi, yêu cầu) — động từ nhóm 1 (-er)."
+          },
+          {
+            "id": "a1_u08_ex12_i05",
+            "text": "aimer",
+            "categoryId": "cat_er_group1",
+            "explanationVi": "Hàng 3 (phải): aimer (thích, yêu) — động từ nhóm 1 (-er)."
+          },
+          {
+            "id": "a1_u08_ex12_i06",
+            "text": "faire",
+            "categoryId": "cat_other_group",
+            "explanationVi": "Hàng 9 (trái): faire (làm) là động từ bất quy tắc nhóm 3 (-re), KHÔNG phải nhóm 1 (-er)."
+          },
+          {
+            "id": "a1_u08_ex12_i07",
+            "text": "regarder",
+            "categoryId": "cat_er_group1",
+            "explanationVi": "Hàng 4 (trái): regarder (nhìn, xem) — động từ nhóm 1 (-er)."
+          },
+          {
+            "id": "a1_u08_ex12_i08",
+            "text": "jouer",
+            "categoryId": "cat_er_group1",
+            "explanationVi": "Hàng 4 (giữa): jouer (chơi) — động từ nhóm 1 (-er)."
+          },
+          {
+            "id": "a1_u08_ex12_i09",
+            "text": "aider",
+            "categoryId": "cat_er_group1",
+            "explanationVi": "Hàng 4 (phải): aider (giúp đỡ) — động từ nhóm 1 (-er)."
+          },
+          {
+            "id": "a1_u08_ex12_i10",
+            "text": "détester",
+            "categoryId": "cat_er_group1",
+            "explanationVi": "Hàng 5 (trái): détester (ghét) — động từ nhóm 1 (-er)."
+          },
+          {
+            "id": "a1_u08_ex12_i11",
+            "text": "chanter",
+            "categoryId": "cat_er_group1",
+            "explanationVi": "Hàng 5 (phải): chanter (hát) — động từ nhóm 1 (-er)."
+          },
+          {
+            "id": "a1_u08_ex12_i12",
+            "text": "prendre",
+            "categoryId": "cat_other_group",
+            "explanationVi": "Hàng 11 (trái): prendre (lấy, bắt xe) là động từ nhóm 3 (-re), KHÔNG phải nhóm 1 (-er)."
+          },
+          {
+            "id": "a1_u08_ex12_i13",
+            "text": "danser",
+            "categoryId": "cat_er_group1",
+            "explanationVi": "Hàng 6: danser (nhảy múa, khiêu vũ) — động từ nhóm 1 (-er)."
+          },
+          {
+            "id": "a1_u08_ex12_i14",
+            "text": "inviter",
+            "categoryId": "cat_er_group1",
+            "explanationVi": "Hàng 8 (trái): inviter (mời) — động từ nhóm 1 (-er)."
+          },
+          {
+            "id": "a1_u08_ex12_i15",
+            "text": "préparer",
+            "categoryId": "cat_er_group1",
+            "explanationVi": "Hàng 8 (phải): préparer (chuẩn bị) — động từ nhóm 1 (-er)."
+          },
+          {
+            "id": "a1_u08_ex12_i16",
+            "text": "exister",
+            "categoryId": "cat_er_group1",
+            "explanationVi": "Hàng 9 (phải): exister (tồn tại) — động từ nhóm 1 (-er)."
+          },
+          {
+            "id": "a1_u08_ex12_i17",
+            "text": "manger",
+            "categoryId": "cat_er_group1",
+            "explanationVi": "Hàng 10 (trái): manger (ăn) — động từ nhóm 1 (-er; lưu ý ngôi nous: nous mangeons)."
+          },
+          {
+            "id": "a1_u08_ex12_i18",
+            "text": "représenter",
+            "categoryId": "cat_er_group1",
+            "explanationVi": "Hàng 10 (phải): représenter (đại diện cho) — động từ nhóm 1 (-er)."
+          },
+          {
+            "id": "a1_u08_ex12_i19",
+            "text": "coudre",
+            "categoryId": "cat_other_group",
+            "explanationVi": "Hàng 15 (trái): coudre (khâu, may) là động từ nhóm 3 (-re), KHÔNG phải nhóm 1 (-er)."
+          },
+          {
+            "id": "a1_u08_ex12_i20",
+            "text": "gagner",
+            "categoryId": "cat_er_group1",
+            "explanationVi": "Hàng 12 (trái): gagner (thắng, kiếm được) — động từ nhóm 1 (-er)."
+          },
+          {
+            "id": "a1_u08_ex12_i21",
+            "text": "ranger",
+            "categoryId": "cat_er_group1",
+            "explanationVi": "Hàng 12 (phải): ranger (dọn dẹp, sắp xếp) — động từ nhóm 1 (-er; lưu ý ngôi nous: nous rangeons)."
+          },
+          {
+            "id": "a1_u08_ex12_i22",
+            "text": "accepter",
+            "categoryId": "cat_er_group1",
+            "explanationVi": "Hàng 13: accepter (chấp nhận, đồng ý) — động từ nhóm 1 (-er)."
+          },
+          {
+            "id": "a1_u08_ex12_i23",
+            "text": "parler",
+            "categoryId": "cat_er_group1",
+            "explanationVi": "Hàng 15 (phải): parler (nói chuyện) — động từ nhóm 1 (-er)."
+          },
+          {
+            "id": "a1_u08_ex12_i24",
+            "text": "finir",
+            "categoryId": "cat_other_group",
+            "explanationVi": "Hàng 16 (giữa): finir (kết thúc) là động từ nhóm 2 (-ir), KHÔNG phải nhóm 1 (-er)."
+          },
+          {
+            "id": "a1_u08_ex12_i25",
+            "text": "arriver",
+            "categoryId": "cat_er_group1",
+            "explanationVi": "Hàng 16 (phải): arriver (đến nơi) — động từ nhóm 1 (-er)."
+          }
+        ]
+      }
+    }
+  ]
+}

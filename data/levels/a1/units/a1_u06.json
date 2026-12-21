@@ -51,7 +51,7 @@
           ],
           [
             "3ème pers.",
-            "Il a / Elle a",
+            "Il / Elle / On a",
             "Ils / Elles ont"
           ]
         ]
@@ -84,22 +84,40 @@
         ]
       },
       {
+        "id": "a1_u06_rule_03",
+        "kind": "attention",
+        "titleFr": "Liaison [z] et expressions courantes avec avoir",
+        "titleVi": "Nối âm bắt buộc [z] & các cụm cố định với avoir",
+        "bodyFr": "La liaison en [z] est obligatoire : nous‿avons [nu.za.vɔ̃], vous‿avez [vu.za.ve], ils‿ont [il.zɔ̃], elles‿ont [ɛl.zɔ̃] (attention à ne pas confondre « ils ont » [il.zɔ̃] et « ils sont » [il.sɔ̃]). Expressions usuelles : avoir faim, soif, chaud, froid, peur, sommeil, mal à, besoin de, envie de, raison, tort, X ans, l'air, rendez-vous, le temps.",
+        "bodyVi": "Bắt buộc nối âm [z] ở số nhiều: nous‿avons [nu.za.vɔ̃], vous‿avez [vu.za.ve], ils‿ont [il.zɔ̃], elles‿ont [ɛl.zɔ̃] — phân biệt rõ 'ils ont' [il.zɔ̃] (có) với 'ils sont' [il.sɔ̃] (là/ở). Các cụm cố định thông dụng với avoir: avoir faim (đói), soif (khát), chaud (nóng), froid (lạnh), peur (sợ), sommeil (buồn ngủ), mal à (đau ở...), besoin de (cần), envie de (muốn), raison (đúng), tort (sai), X ans (X tuổi), l'air (trông có vẻ), rendez-vous (có hẹn), le temps (có thời gian).",
+        "examples": [
+          {
+            "fr": "Ils ont [il.zɔ̃] huit ans, elles sont [ɛl.sɔ̃] grandes.",
+            "vi": "Chúng 8 tuổi (avoir), chúng lớn rồi (être)."
+          },
+          {
+            "fr": "Nous avons envie d'aller à la piscine.",
+            "vi": "Chúng tôi muốn đi hồ bơi. (avoir envie de)"
+          }
+        ]
+      },
+      {
         "id": "a1_u06_rule_02",
         "kind": "tip_vi",
-        "titleFr": "Attention : J'ai & avoir + tuổi/cảm giác",
-        "titleVi": "Mẹo cho người Việt",
-        "bodyFr": "Je + ai s'élide toujours en J'ai. En français, on utilise avoir (et non être) pour l'âge (J'ai douze ans) et les sensations (avoir faim, soif, chaud, envie de).",
-        "bodyVi": "Luôn lược âm 'Je ai' thành 'J'ai'. Khác với tiếng Anh/tiếng Việt, tiếng Pháp dùng 'avoir' (KHÔNG dùng être) cho tuổi tác (J'ai 12 ans) và cảm giác (avoir faim = đói, avoir soif = khát, avoir chaud = nóng).",
+        "titleFr": "Attention : élision (J'ai) et contraste être / avoir",
+        "titleVi": "Mẹo cho người Việt: lược âm J'ai & phân biệt être / avoir",
+        "bodyFr": "Je + ai s'élide toujours en J'ai. En français, on utilise avoir (et non être) pour l'âge (J'ai douze ans), les sensations (avoir faim, soif, chaud, froid, peur, sommeil) et les expressions (avoir envie de, mal à, rendez-vous). On utilise être pour la profession (être architecte), la nationalité (être étranger), les adjectifs (être grand, content, libre) et les états/lieux (être en vacances).",
+        "bodyVi": "Luôn lược âm 'Je + ai' thành 'J'ai'. Khác với tiếng Anh/tiếng Việt, tiếng Pháp dùng 'avoir' (KHÔNG dùng être) cho tuổi tác (J'ai douze ans) và cảm giác (avoir faim = đói, soif = khát, chaud = nóng, froid = lạnh, peur = sợ, sommeil = buồn ngủ, mal à = đau). Ngược lại, dùng 'être' cho nghề nghiệp (est architecte), quốc tịch (sommes étrangers), tính từ miêu tả/cảm xúc (es grand, suis contente, es libre) và trạng thái (sont en vacances).",
         "examples": [
           {
             "fr": "J'ai douze ans.",
-            "vi": "Tôi 12 tuổi.",
+            "vi": "Tôi 12 tuổi. (tuổi tác → avoir)",
             "highlight": "J'ai"
           },
           {
-            "fr": "Nous avons trop chaud.",
-            "vi": "Chúng tôi quá nóng.",
-            "highlight": "avons"
+            "fr": "Notre voisin est architecte, il a une belle maison.",
+            "vi": "Hàng xóm của chúng tôi là kiến trúc sư (être), ông ấy có một ngôi nhà đẹp (avoir).",
+            "highlight": "a"
           }
         ]
       }
@@ -153,6 +171,7 @@
                   "J’ai",
                   "Il a",
                   "Elle a",
+                  "On a",
                   "Tu as",
                   "Nous avons",
                   "Vous avez",
@@ -316,7 +335,7 @@
             ],
             "correctOption": "avons",
             "afterBlank": "des bonnes notes.",
-            "explanationVi": "Chủ ngữ chính là 'nous' → avons."
+            "explanationVi": "Chủ ngữ chính là 'nous' → avons. (Lưu ý: sách dùng khẩu ngữ 'des bonnes notes'; trong văn viết chuẩn thường rút gọn thành 'de bonnes notes' trước tính từ số nhiều.)"
           },
           {
             "id": "a1_u06_ex02_i06",
@@ -416,7 +435,9 @@
                   "Oui, nous avons des devoirs",
                   "Oui, nous avons des devoirs.",
                   "Oui, j'ai des devoirs",
-                  "Oui, j'ai des devoirs."
+                  "Oui, j'ai des devoirs.",
+                  "Oui, j’ai des devoirs",
+                  "Oui, j’ai des devoirs."
                 ]
               }
             ],
@@ -429,7 +450,9 @@
               {
                 "accepted": [
                   "Oui, j'ai un chien",
-                  "Oui, j'ai un chien."
+                  "Oui, j'ai un chien.",
+                  "Oui, j’ai un chien",
+                  "Oui, j’ai un chien."
                 ]
               }
             ],
@@ -457,7 +480,9 @@
                   "Oui, nous avons des amis français",
                   "Oui, nous avons des amis français.",
                   "Oui, j'ai des amis français",
-                  "Oui, j'ai des amis français."
+                  "Oui, j'ai des amis français.",
+                  "Oui, j’ai des amis français",
+                  "Oui, j’ai des amis français."
                 ]
               }
             ],
@@ -470,14 +495,33 @@
               {
                 "accepted": [
                   "Oui, j'ai un chien",
+                  "Oui, j'ai un chien.",
+                  "Oui, j’ai un chien",
+                  "Oui, j’ai un chien.",
                   "Oui, j'ai un chat",
+                  "Oui, j'ai un chat.",
+                  "Oui, j’ai un chat",
+                  "Oui, j’ai un chat.",
                   "Oui, j'ai un chien et un chat",
-                  "Oui, j'ai un chien ou un chat",
-                  "Oui, j'ai un chien."
+                  "Oui, j'ai un chien et un chat.",
+                  "Oui, j’ai un chien et un chat",
+                  "Oui, j’ai un chien et un chat.",
+                  "J'ai un chien",
+                  "J'ai un chien.",
+                  "J’ai un chien",
+                  "J’ai un chien.",
+                  "J'ai un chat",
+                  "J'ai un chat.",
+                  "J’ai un chat",
+                  "J’ai un chat.",
+                  "J'ai un chien et un chat",
+                  "J'ai un chien et un chat.",
+                  "J’ai un chien et un chat",
+                  "J’ai un chien et un chat."
                 ]
               }
             ],
-            "explanationVi": "Trả lời khẳng định với 'j'ai...'."
+            "explanationVi": "Trả lời khẳng định với 'j'ai...' chọn 'un chien', 'un chat', hoặc cả hai 'un chien et un chat' (có thể có hoặc không có 'Oui,')."
           },
           {
             "id": "a1_u06_ex03_i07",
@@ -501,7 +545,9 @@
               {
                 "accepted": [
                   "Oui, j'ai un frère",
-                  "Oui, j'ai un frère."
+                  "Oui, j'ai un frère.",
+                  "Oui, j’ai un frère",
+                  "Oui, j’ai un frère."
                 ]
               }
             ],
@@ -540,7 +586,9 @@
               {
                 "accepted": [
                   "Oui, j'ai une grande chambre",
-                  "Oui, j'ai une grande chambre."
+                  "Oui, j'ai une grande chambre.",
+                  "Oui, j’ai une grande chambre",
+                  "Oui, j’ai une grande chambre."
                 ]
               }
             ],
@@ -568,8 +616,11 @@
               {
                 "accepted": [
                   "Oui, nous avons des stylos pour écrire",
+                  "Oui, nous avons des stylos pour écrire.",
                   "Oui, j'ai des stylos pour écrire",
-                  "Oui, nous avons des stylos pour écrire."
+                  "Oui, j'ai des stylos pour écrire.",
+                  "Oui, j’ai des stylos pour écrire",
+                  "Oui, j’ai des stylos pour écrire."
                 ]
               }
             ],
@@ -939,7 +990,9 @@
               {
                 "accepted": [
                   "J'ai",
+                  "J’ai",
                   "j'ai",
+                  "j’ai",
                   "ai"
                 ]
               }
@@ -974,7 +1027,7 @@
             "row": 0,
             "col": 4,
             "answer": "ES",
-            "clueVi": "H1: verbe être 2ème pers. sing. (Tu ___)"
+            "clueVi": "H1: Động từ être — ngôi 2 số ít (Tu ___)"
           },
           {
             "id": "w2",
@@ -982,7 +1035,7 @@
             "row": 2,
             "col": 3,
             "answer": "ÊTES",
-            "clueVi": "H2: verbe être 2ème pers. plur. (Vous ___)"
+            "clueVi": "H2: Động từ être — ngôi 2 số nhiều (Vous ___)"
           },
           {
             "id": "w3",
@@ -990,7 +1043,7 @@
             "row": 3,
             "col": 1,
             "answer": "AI",
-            "clueVi": "H3: verbe avoir 1ère pers. sing. (J'___)"
+            "clueVi": "H3: Động từ avoir — ngôi 1 số ít (J'___)"
           },
           {
             "id": "w4",
@@ -998,7 +1051,7 @@
             "row": 5,
             "col": 0,
             "answer": "SONT",
-            "clueVi": "H4: verbe être 3ème pers. plur. (Ils/Elles ___)"
+            "clueVi": "H4: Động từ être — ngôi 3 số nhiều (Ils/Elles ___)"
           },
           {
             "id": "w5",
@@ -1006,7 +1059,7 @@
             "row": 5,
             "col": 5,
             "answer": "AS",
-            "clueVi": "H5: verbe avoir 2ème pers. sing. (Tu ___)"
+            "clueVi": "H5: Động từ avoir — ngôi 2 số ít (Tu ___)"
           },
           {
             "id": "w6",
@@ -1014,7 +1067,7 @@
             "row": 7,
             "col": 1,
             "answer": "SOMMES",
-            "clueVi": "H6: verbe être 1ère pers. plur. (Nous ___)"
+            "clueVi": "H6: Động từ être — ngôi 1 số nhiều (Nous ___)"
           },
           {
             "id": "w7",
@@ -1022,7 +1075,7 @@
             "row": 0,
             "col": 4,
             "answer": "EST",
-            "clueVi": "V1: verbe être 3ème pers. sing. (Il/Elle ___)"
+            "clueVi": "V1: Động từ être — ngôi 3 số ít (Il/Elle/On ___)"
           },
           {
             "id": "w8",
@@ -1030,7 +1083,7 @@
             "row": 2,
             "col": 6,
             "answer": "SUIS",
-            "clueVi": "V2: verbe être 1ère pers. sing. (Je ___)"
+            "clueVi": "V2: Động từ être — ngôi 1 số ít (Je ___)"
           },
           {
             "id": "w9",
@@ -1038,7 +1091,7 @@
             "row": 3,
             "col": 1,
             "answer": "AVONS",
-            "clueVi": "V3: verbe avoir 1ère pers. plur. (Nous ___)"
+            "clueVi": "V3: Động từ avoir — ngôi 1 số nhiều (Nous ___)"
           },
           {
             "id": "w10",
@@ -1046,7 +1099,7 @@
             "row": 7,
             "col": 2,
             "answer": "ONT",
-            "clueVi": "V4: verbe avoir 3ème pers. plur. (Ils/Elles ___)"
+            "clueVi": "V4: Động từ avoir — ngôi 3 số nhiều (Ils/Elles ___)"
           },
           {
             "id": "w11",
@@ -1054,7 +1107,7 @@
             "row": 5,
             "col": 5,
             "answer": "AVEZ",
-            "clueVi": "V5: verbe avoir 2ème pers. plur. (Vous ___)"
+            "clueVi": "V5: Động từ avoir — ngôi 2 số nhiều (Vous ___)"
           }
         ],
         "prefilledCells": []

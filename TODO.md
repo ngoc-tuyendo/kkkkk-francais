@@ -23,15 +23,17 @@ Danh sách các hạng mục triển khai tập trung hoàn thiện trọn bộ 
   - [x] Viết script render từng trang PDF → PNG + bóc text layer (nếu có) bằng macOS `PDFKit` (`scripts/render_pdf_pages.swift`).
   - [x] Tạo cấu hình ánh xạ sách → trang bài học / *Transcription du CD* (`scripts/pipeline/books_config.json`), khởi tạo sẵn cho **A1** (tr. 3–81 bài học, tr. 92–95 CD transcripts).
   - [x] Viết script bóc tách *Transcription du CD* (tr. 92–95 → `data/levels/a1/cd_transcripts.json`) và gọi Multimodal LLM (Gemini Vision Structured Output qua `google-genai`) xuất JSON từng Unité đúng chuẩn [`data/schema/unit.schema.json`](data/schema/unit.schema.json) (`scripts/digitize_unit.py` + `scripts/digitize_a1.sh`).
-  - [x] Nâng cấp & tích hợp kiểm duyệt tự động bằng `cd ios && swift run GrammaireValidator` (kiểm tra schema, số chỗ trống, đáp án, ô chữ, timestamp audio, đồng bộ `level.json`/`catalog.json` & app bundle) sau mỗi batch xuất.
+  - [x] Nâng cấp & tích hợp kiểm duyệt tự động 2 tầng:
+    - Tầng cấu trúc: `cd ios && swift run GrammaireValidator` (kiểm tra schema, số chỗ trống, đáp án, ô chữ, timestamp audio, đồng bộ `level.json`/`catalog.json` & app bundle).
+    - Tầng phản biện độc lập Pass-2 (**bắt buộc cho Module 3–5**): `scripts/verify_unit.py` + cờ `--verify` trong `scripts/digitize_unit.py` & `scripts/digitize_a1.sh` (mở lại ảnh trang sách + CD transcript, tự giải lại từng câu ngữ pháp, phát hiện lỗi OCR/đáp án/biến thể `accepted` và tự sửa kèm báo cáo QA tại `build/qa/`).
 - [ ] **Hoàn thiện trọn bộ 34 Unités & Audio CD của sách A1 (`data/levels/a1/units/`)**
   - [x] Bóc tách trọn bộ *Transcription du CD audio* (tr. 92–95 → `data/levels/a1/cd_transcripts.json`, 42 bài nghe) & ánh xạ 1:1 sang 43 file MP3 bản gốc (`data/audios/a1/`, gồm Track 43 *Les sons du français*).
   - [x] Xây pipeline căn chỉnh mốc thời gian audio theo từng câu (`scripts/detect_audio_segments.swift` + `scripts/align_audio.py`) và align trọn bộ 7 track CD của Module 1 (62/62 câu trong `a1_u01`–`a1_u06`), tích hợp `AVAudioPlayer` phát audio CD thật (1.0x / 0.78x) kèm fallback TTS trong `SpeechService`.
   - [x] Module 1 — Nền tảng câu: hoàn thiện trọn bộ 6/6 bài (`a1_u01`–`a1_u02` MVP + `a1_u03` *féminin*, `a1_u04` *pluriel*, `a1_u05` *Qui c'est / Qu'est-ce que c'est*, `a1_u06` *avoir*).
-  - [ ] Module 2 — Giao tiếp & Nhóm 1: `a1_u07` → `a1_u13` (miêu tả người, `-er`, `aller`, nghi vấn, phủ định, `Oui/Non/Si`, chào hỏi) + align audio CD tương ứng.
-  - [ ] Module 3 — Đời sống hàng ngày: `a1_u14` → `a1_u21` (sở hữu/chỉ định, số đếm, giờ, không gian/thời gian, `faire/venir/dire`, vô nhân xưng, viết bưu thiếp) + align audio CD tương ứng.
-  - [ ] Module 4 — Động từ mở rộng & Mệnh lệnh: `a1_u22` → `a1_u27` (nhóm 2 `-ir`, số thứ tự, `vouloir/pouvoir/devoir`, `impératif`, **đồng âm `a/à – et/est` U26**, nhóm 3) + align audio CD tương ứng.
-  - [ ] Module 5 — Tinh chỉnh & Thực chiến A1: `a1_u28` → `a1_u34` (số lượng, đại từ nhấn mạnh, `C'est` vs `Il est`, *gallicismes*, `-cer/-ger/-eler`, mời & từ chối) + align audio CD tương ứng.
+  - [x] Module 2 — Giao tiếp & Nhóm 1: hoàn thiện trọn bộ 7/7 bài (`a1_u07` *Décrire une personne*, `a1_u08` *verbes en -er*, `a1_u09` *aller*, `a1_u10` *forme interrogative*, `a1_u11` *forme négative*, `a1_u12` *Oui/Non/Si*, `a1_u13` *Se présenter/saluer/congédier*) + align trọn bộ 12 track audio CD (`Track 8`–`Track 19`) + hoàn tất lượt kiểm định độc lập Pass-2 đối chiếu 1:1 với ảnh sách gốc.
+  - [ ] Module 3 — Đời sống hàng ngày: `a1_u14` → `a1_u21` (sở hữu/chỉ định, số đếm, giờ, không gian/thời gian, `faire/venir/dire`, vô nhân xưng, viết bưu thiếp) + align audio CD + **bắt buộc Pass-2 `--verify`**.
+  - [ ] Module 4 — Động từ mở rộng & Mệnh lệnh: `a1_u22` → `a1_u27` (nhóm 2 `-ir`, số thứ tự, `vouloir/pouvoir/devoir`, `impératif`, **đồng âm `a/à – et/est` U26**, nhóm 3) + align audio CD + **bắt buộc Pass-2 `--verify`**.
+  - [ ] Module 5 — Tinh chỉnh & Thực chiến A1: `a1_u28` → `a1_u34` (số lượng, đại từ nhấn mạnh, `C'est` vs `Il est`, *gallicismes*, `-cer/-ger/-eler`, mời & từ chối) + align audio CD + **bắt buộc Pass-2 `--verify`**.
 - [ ] **Thay thế visual tạm bằng hình ảnh cắt trực tiếp từ sách A1**
   - [ ] Cắt ảnh minh họa trực tiếp từ bản scan PDF A1 cho các bài có hình (`image_prompt_fill`: U1 Ex 8, U2 Ex 1–2, U4 Ex 5, U5 Ex 1–2, U7, U13, U21) thay cho emoji tạm trong MVP.
 
@@ -82,7 +84,7 @@ Danh sách các hạng mục triển khai tập trung hoàn thiện trọn bộ 
   - [ ] Hỏi ngẫu nhiên `đại từ + động từ A1 + Présent/Impératif` trong 60 giây, có combo streak và lưu điểm cao nhất.
 - [x] **Tích hợp Audio CD gốc cho các bài nghe A1 (`data/audios/a1/`)**
   - [x] Đồng bộ 43 track MP3 chuẩn A1 (`a1_cd_01.mp3`..`a1_cd_43.mp3`) qua `scripts/sync_resources.sh`, phát trực tiếp từng câu theo timestamp `[audioStartSec, audioEndSec]` + nút nghe toàn track `CD #N` với tốc độ thường/chậm (0.78x).
-  - [ ] Chạy `scripts/align_audio.py --tracks 8-42 --inject-units` để hoàn tất căn chỉnh timestamp cho toàn bộ Module 2–5 của A1.
+  - [ ] Chạy `scripts/align_audio.py --tracks 20-42 --inject-units` để hoàn tất căn chỉnh timestamp cho toàn bộ Module 3–5 của A1 (Module 1–2 `Track 1–19` đã hoàn tất).
 
 ---
 

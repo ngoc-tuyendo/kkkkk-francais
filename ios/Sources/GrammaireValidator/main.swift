@@ -53,6 +53,25 @@ struct GrammaireValidator {
         check(a1Manifest.unitsIndex.count == 34, "A1 manifest indexes all 34 units")
         check(a1Manifest.autoEvaluation.count == 21, "A1 Auto-évaluation has 21 CEFR criteria")
 
+        // 2b. Book CD Transcripts & Chunk Timings (A1)
+        let a1CD = try ContentLoader.load(
+            CDTranscriptCatalog.self,
+            from: dataRoot.appendingPathComponent("levels/a1/cd_transcripts.json")
+        )
+        check(a1CD.tracks.count == 42, "A1 CD transcripts catalog has all 42 exercise tracks")
+        let alignedTracks = a1CD.tracks.filter(\.hasExactChunkTimings)
+        let totalChunks = alignedTracks.reduce(0) { $0 + ($1.itemTimings?.count ?? 0) }
+        check(alignedTracks.count >= 19 && totalChunks >= 160,
+              "A1 CD transcripts have \(alignedTracks.count) chunk-aligned tracks (\(totalChunks) timed chunks)")
+        for track in a1CD.tracks {
+            if let timings = track.itemTimings {
+                for t in timings {
+                    check(t.startSec >= 0 && t.endSec > t.startSec,
+                          "CD Track \(track.trackNumber) item \(t.itemIndex) timing valid [\(t.startSec), \(t.endSec)]")
+                }
+            }
+        }
+
         // 3. Validate Spiral Graph Integrity, Global Search & Smart Resume
         let graph = CurriculumGraph(catalog: catalog, manifests: manifests)
         let graphIssues = graph.validateLinks()

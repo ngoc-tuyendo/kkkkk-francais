@@ -221,7 +221,7 @@ def call_gemini_structured(
     schema_dict: dict[str, Any],
     temperature: float = 0.1,
     fallback_models: list[str] | None = None,
-    timeout_seconds: float = 120.0,
+    timeout_seconds: float = 240.0,
 ) -> tuple[str, dict[str, Any], str]:
     """Calls Gemini Interactions API with multimodal images, JSON Schema structured output, and automatic fallback on 503/timeout."""
     image_parts, uploaded_files = build_image_inputs(client, image_paths)
@@ -530,6 +530,9 @@ def cmd_digitize_units(
     max_retries: int,
     register: bool,
     dry_run: bool,
+    verify: bool = False,
+    verify_model: str | None = None,
+    auto_fix_verify: bool = True,
 ) -> int:
     book = get_book_config(level_id)
     if book["status"] != "ready":
@@ -686,6 +689,26 @@ def cmd_digitize_units(
             continue
         print(f"PASS [Swift]: {swift_out.splitlines()[-1]}")
 
+        if verify:
+            from verify_unit import verify_single_unit
+
+            v_model = verify_model or load_books_config().get("verifyModel", "gemini-3.1-pro-preview")
+            v_ok, _ = verify_single_unit(
+                plan=plan,
+                level_id=level_id,
+                verify_model=v_model,
+                fallback_models=fallback_models,
+                dpi=dpi,
+                auto_fix=auto_fix_verify,
+                save_report=True,
+                dry_run=False,
+                client=client,
+            )
+            if not v_ok:
+                print(f"FAIL [Pass-2 Verify] for {plan.unit_id}; skipping registration until resolved.")
+                failed.append(plan.unit_id)
+                continue
+
         if register:
             register_unit_in_manifests(level_id, plan.unit_id)
             print(f"   Registered {plan.unit_id} in level.json & catalog.json")
@@ -728,6 +751,9 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--overwrite", action="store_true", help="Overwrite existing unit JSON files")
     p.add_argument("--include-transcript-images", action="store_true", help="Always attach CD transcript PNGs directly")
     p.add_argument("--max-retries", type=int, default=2, help="Max self-repair retries when validation fails (default: 2)")
+    p.add_argument("--verify", action="store_true", help="Run Pass-2 independent Vision + Grammar QA verification (with auto-fix) before registration")
+    p.add_argument("--verify-model", default=cfg.get("verifyModel", "gemini-3.1-pro-preview"), help="Independent model used for --verify pass")
+    p.add_argument("--no-auto-fix", action="store_true", help="Report --verify findings without auto-fixing")
     p.add_argument("--register", action="store_true", help="Mark validated units available in level.json & catalog.json, sync bundle, and run full GrammaireValidator")
     return p.parse_args()
 
@@ -769,6 +795,9 @@ def main() -> int:
             max_retries=args.max_retries,
             register=args.register,
             dry_run=args.dry_run,
+            verify=args.verify,
+            verify_model=args.verify_model,
+            auto_fix_verify=not args.no_auto_fix,
         )
     except Exception as exc:
         print(f"ERROR: {exc}", file=sys.stderr)

@@ -170,7 +170,7 @@
       "titleFr": "Décrire une personne",
       "titleVi": "Miêu tả một người",
       "sourcePage": 16,
-      "isAvailable": false,
+      "isAvailable": true,
       "conceptIds": [
         "concept_communication"
       ],
@@ -188,7 +188,7 @@
       "titleFr": "Le présent des verbes en -er (1er groupe)",
       "titleVi": "Hiện tại động từ nhóm 1 (-er)",
       "sourcePage": 19,
-      "isAvailable": false,
+      "isAvailable": true,
       "conceptIds": [
         "concept_verbs_aux",
         "concept_tenses"
@@ -209,7 +209,7 @@
       "titleFr": "Verbe aller (à, au, aux, chez, en)",
       "titleVi": "Động từ aller và giới từ chỉ nơi chốn",
       "sourcePage": 23,
-      "isAvailable": false,
+      "isAvailable": true,
       "conceptIds": [
         "concept_prepositions",
         "concept_tenses"
@@ -230,7 +230,7 @@
       "titleFr": "La forme interrogative",
       "titleVi": "Câu nghi vấn (3 cách đặt câu hỏi)",
       "sourcePage": 26,
-      "isAvailable": false,
+      "isAvailable": true,
       "conceptIds": [
         "concept_sentences"
       ],
@@ -250,7 +250,7 @@
       "titleFr": "La forme négative",
       "titleVi": "Câu phủ định (ne ... pas)",
       "sourcePage": 28,
-      "isAvailable": false,
+      "isAvailable": true,
       "conceptIds": [
         "concept_sentences"
       ],
@@ -270,7 +270,7 @@
       "titleFr": "Oui, Non, Si / La forme interro-négative",
       "titleVi": "Oui, Non, Si và câu hỏi phủ định",
       "sourcePage": 30,
-      "isAvailable": false,
+      "isAvailable": true,
       "conceptIds": [
         "concept_sentences"
       ],
@@ -288,7 +288,7 @@
       "titleFr": "Se présenter, saluer, congédier",
       "titleVi": "Giới thiệu bản thân, chào hỏi & tạm biệt",
       "sourcePage": 32,
-      "isAvailable": false,
+      "isAvailable": true,
       "conceptIds": [
         "concept_communication"
       ],

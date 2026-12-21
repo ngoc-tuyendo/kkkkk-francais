@@ -14,6 +14,7 @@ struct WordOrderView: View {
     @State private var selectedIndices: [Int] = []
     @State private var evaluation: EvaluationResult?
     @State private var correctCount: Int = 0
+    @State private var hasAttemptedCurrentItem: Bool = false
 
     private var currentItem: WordOrderPayload.Item {
         payload.items[index]
@@ -173,7 +174,8 @@ struct WordOrderView: View {
                         audioStartSec: currentItem.audioStartSec,
                         audioEndSec: currentItem.audioEndSec,
                         onNext: advance,
-                        nextLabel: index + 1 < payload.items.count ? "Next" : "Results"
+                        nextLabel: index + 1 < payload.items.count ? "Next" : "Results",
+                        onRetry: retryCurrentItem
                     )
                 }
             }
@@ -192,9 +194,6 @@ struct WordOrderView: View {
         withAnimation(AppTheme.Motion.flip) {
             evaluation = result
         }
-        if result.status == .correct {
-            correctCount += 1
-        }
         if exercise.audioFile != nil || currentItem.audioTranscriptFr != nil {
             speech.playExerciseAudio(
                 audioFile: exercise.audioFile,
@@ -204,7 +203,21 @@ struct WordOrderView: View {
                 slow: settings.slowSpeechDefault
             )
         }
-        onItemEvaluated(currentItem.id, currentItem.tokens.joined(separator: " – "), builtSentence, result)
+        if !hasAttemptedCurrentItem {
+            hasAttemptedCurrentItem = true
+            if result.status == .correct {
+                correctCount += 1
+            }
+            onItemEvaluated(currentItem.id, currentItem.tokens.joined(separator: " – "), builtSentence, result)
+        }
+    }
+
+    private func retryCurrentItem() {
+        speech.stop()
+        withAnimation(AppTheme.Motion.quick) {
+            selectedIndices.removeAll()
+            evaluation = nil
+        }
     }
 
     private func advance() {
@@ -214,6 +227,7 @@ struct WordOrderView: View {
                 index += 1
                 selectedIndices.removeAll()
                 evaluation = nil
+                hasAttemptedCurrentItem = false
             }
         } else {
             onFinished(correctCount, payload.items.count)

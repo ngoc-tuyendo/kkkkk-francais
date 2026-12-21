@@ -97,7 +97,7 @@ struct SelfEvaluationView: View {
                 .frame(maxWidth: 960)
                 .frame(maxWidth: .infinity)
             }
-            .background(AppTheme.pageBg)
+            .background(Color.clear)
         }
     }
 

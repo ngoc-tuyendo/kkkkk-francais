@@ -1,0 +1,920 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u11",
+  "unitNumber": 11,
+  "moduleId": "a1_m02",
+  "titleFr": "La forme négative",
+  "titleVi": "Câu phủ định (ne ... pas)",
+  "subtitleVi": "Học cách tạo câu phủ định trong tiếng Pháp với ne ... pas / n' ... pas và cấu trúc phủ định của c'est (ce n'est pas).",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    28,
+    29,
+    93
+  ],
+  "estimatedMinutes": 20,
+  "conceptIds": [
+    "concept_sentences"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u08"
+  ],
+  "nextInSpiralUnitIds": [
+    "a1_u12",
+    "a2_u06"
+  ],
+  "autoEvaluationIds": [
+    "a1_ae_10"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Câu phủ định trong tiếng Pháp được tạo bằng cặp từ 'ne ... pas' (hoặc 'n' ... pas' trước động từ bắt đầu bằng nguyên âm/h câm) kẹp chặt lấy động từ đã chia. Với cấu trúc giới thiệu 'c'est', dạng phủ định là 'ce n'est pas'.",
+    "tables": [
+      {
+        "id": "a1_u11_tbl_01",
+        "titleFr": "La construction de la forme négative",
+        "titleVi": "Bảng cấu trúc câu phủ định",
+        "headers": [
+          "Cas",
+          "Structure",
+          "Forme affirmative",
+          "Forme négative"
+        ],
+        "rows": [
+          [
+            "Verbe (consonne initiale)",
+            "ne + verbe + pas",
+            "Il regarde le film.",
+            "Il ne regarde pas le film."
+          ],
+          [
+            "Verbe (voyelle / h muet)",
+            "n' + verbe + pas",
+            "Il aime le ski.",
+            "Il n'aime pas le ski."
+          ],
+          [
+            "Présentatif c'est",
+            "ce n'est pas",
+            "C'est une voiture.",
+            "Ce n'est pas une voiture."
+          ],
+          [
+            "Articles indéfinis / partitifs",
+            "ne ... pas de / d'",
+            "J'ai des frères.",
+            "Je n'ai pas de frères."
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a1_u11_rule_01",
+        "kind": "rule",
+        "titleFr": "La négation : ne ... pas / n' ... pas",
+        "titleVi": "Cấu trúc phủ định ne ... pas và n' ... pas",
+        "bodyFr": "La forme négative du verbe se construit en ajoutant : ne ... pas autour du verbe, ou n' ... pas devant une voyelle ou un h muet.",
+        "bodyVi": "Để phủ định động từ, ta đặt 'ne' ngay trước động từ đã chia và 'pas' ngay sau động từ đó. Nếu động từ bắt đầu bằng nguyên âm (a, e, i, o, u, y) hoặc âm h câm (habiter...), 'ne' lược âm thành 'n''.",
+        "examples": [
+          {
+            "fr": "« Il regarde le film ? » « Non, il ne regarde pas le film. »",
+            "vi": "« Anh ấy đang xem phim à? » « Không, anh ấy không xem phim. »",
+            "highlight": "ne regarde pas"
+          },
+          {
+            "fr": "« Il aime le ski ? » « Non, il n'aime pas le ski. »",
+            "vi": "« Anh ấy thích trượt tuyết à? » « Không, anh ấy không thích trượt tuyết. »",
+            "highlight": "n'aime pas"
+          }
+        ]
+      },
+      {
+        "id": "a1_u11_rule_02",
+        "kind": "attention",
+        "titleFr": "Attention : c'est → ce n'est pas",
+        "titleVi": "Chú ý: Phủ định của c'est là ce n'est pas",
+        "bodyFr": "À la forme négative, c'est devient ce n'est pas (et ce sont devient ce ne sont pas). Attention : après le verbe être, les articles indéfinis (un, une, des) ne changent jamais en « de ».",
+        "bodyVi": "Khi chuyển 'c'est' sang dạng phủ định, ta tách lại thành 'ce n'est pas' (không viết c'n'est pas), và số nhiều 'ce sont' → 'ce ne sont pas'. Ngoại lệ quan trọng: sau động từ 'être', các mạo từ không xác định (un, une, des) KHÔNG đổi thành 'de'.",
+        "examples": [
+          {
+            "fr": "« C'est une voiture ? » « Non, ce n'est pas une voiture. »",
+            "vi": "« Đây là một chiếc ô tô à? » « Không, đây không phải là một chiếc ô tô. »",
+            "highlight": "ce n'est pas une"
+          }
+        ]
+      },
+      {
+        "id": "a1_u11_rule_03",
+        "kind": "tip_vi",
+        "titleFr": "Astuce : ne ... pas, J'ai → Je n'ai pas et les articles à la forme négative",
+        "titleVi": "Mẹo cho người Việt",
+        "bodyFr": "À l'écrit et aux examens, il faut toujours les deux éléments (ne/n' ET pas), même si l'oral familier omet parfois « ne ». Devant un pronom réfléchi ou complément, « ne » se place avant le pronom (Je ne m'appelle pas..., Je n'y vais pas). Pour « j'ai / j'aime », « j' » redevient « je » devant « n' » (Je n'ai pas, Je n'aime pas). Enfin, les articles indéfinis (un, une, des) et partitifs (du, de la, de l') deviennent « de / d' » à la forme négative — sauf après « être » (Ce n'est pas un chat) et dans une négation d'opposition (pas X, mais Y). Les articles définis (le, la, l', les), possessifs et démonstratifs ne changent jamais.",
+        "bodyVi": "1) Trong tiếng Pháp chuẩn, văn viết và bài thi, câu phủ định LUÔN cần đủ 2 phần 'ne/n'' và 'pas' kẹp động từ đã chia (trong khẩu ngữ thân mật người Pháp hay bỏ 'ne' như 'j'aime pas', nhưng không dùng khi viết/thi). 2) Nếu có đại từ phản thân hay đại từ bổ ngữ, 'ne' đứng trước đại từ đó (Je ne m'appelle pas..., Je n'y vais pas). 3) Khi phủ định 'j'aime / j'ai / j'habite', phải trả 'j'' về 'je' vì đứng trước phụ âm 'n' → 'je n'aime pas', 'je n'ai pas', 'je n'habite pas'. 4) Quy tắc mạo từ: mạo từ không xác định (un, une, des) và bộ phận (du, de la, de l') đổi thành 'de / d'' sau 'ne ... pas' (Je n'ai pas de frères), TRỪ sau động từ 'être' (Ce n'est pas un roman) và trong câu phủ định đối lập (không A mà B). Mạo từ xác định (le, la, l', les), sở hữu (mon, ses...) và chỉ định (ce, cette, ces) KHÔNG BAO GIỜ đổi thành 'de'.",
+        "examples": [
+          {
+            "fr": "J'aime le football. → Je n'aime pas le football.",
+            "vi": "Tôi thích bóng đá. → Tôi không thích bóng đá.",
+            "highlight": "Je n'aime pas"
+          },
+          {
+            "fr": "Tu as des frères ? — Non, je n'ai pas de frères.",
+            "vi": "Bạn có anh em trai không? — Không, tôi không có anh em trai.",
+            "highlight": "je n'ai pas de"
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u11_ex01",
+      "exerciseNumber": 1,
+      "type": "sentence_transform",
+      "instructionFr": "Mets les phrases à la forme négative.",
+      "instructionVi": "Chuyển các câu khẳng định sau sang câu phủ định với ne ... pas hoặc n' ... pas.",
+      "sourcePage": 28,
+      "grammarTag": "negative_basic_transform",
+      "difficulty": 1,
+      "points": 10,
+      "hasAudio": false,
+      "example": {
+        "promptFr": "Daniel aime le sport.",
+        "answerFr": "Daniel n'aime pas le sport.",
+        "noteVi": "Đặt 'n'' trước động từ bắt đầu bằng nguyên âm (aime) và 'pas' ngay sau động từ."
+      },
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u11_ex01_i01",
+            "template": "Il joue au tennis.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il ne joue pas au tennis.",
+                  "Il ne joue pas au tennis"
+                ]
+              }
+            ],
+            "explanationVi": "'Joue' bắt đầu bằng phụ âm j → Il ne joue pas au tennis."
+          },
+          {
+            "id": "a1_u11_ex01_i02",
+            "template": "Il est maigre.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il n'est pas maigre.",
+                  "Il n’est pas maigre.",
+                  "Il n'est pas maigre"
+                ]
+              }
+            ],
+            "explanationVi": "'Est' bắt đầu bằng nguyên âm e → lược âm ne thành n': Il n'est pas maigre."
+          },
+          {
+            "id": "a1_u11_ex01_i03",
+            "template": "Il a beaucoup d'amis.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il n'a pas beaucoup d'amis.",
+                  "Il n’a pas beaucoup d’amis.",
+                  "Il n'a pas beaucoup d'amis"
+                ]
+              }
+            ],
+            "explanationVi": "'A' là nguyên âm → Il n'a pas beaucoup d'amis."
+          },
+          {
+            "id": "a1_u11_ex01_i04",
+            "template": "Il va au cinéma.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il ne va pas au cinéma.",
+                  "Il ne va pas au cinéma"
+                ]
+              }
+            ],
+            "explanationVi": "'Va' bắt đầu bằng phụ âm v → Il ne va pas au cinéma."
+          },
+          {
+            "id": "a1_u11_ex01_i05",
+            "template": "Il aime la cuisine exotique.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il n'aime pas la cuisine exotique.",
+                  "Il n’aime pas la cuisine exotique.",
+                  "Il n'aime pas la cuisine exotique"
+                ]
+              }
+            ],
+            "explanationVi": "'Aime' bắt đầu bằng nguyên âm a → Il n'aime pas la cuisine exotique."
+          },
+          {
+            "id": "a1_u11_ex01_i06",
+            "template": "Il voyage.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il ne voyage pas.",
+                  "Il ne voyage pas"
+                ]
+              }
+            ],
+            "explanationVi": "'Voyage' bắt đầu bằng phụ âm v → Il ne voyage pas."
+          },
+          {
+            "id": "a1_u11_ex01_i07",
+            "template": "Il parle anglais.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il ne parle pas anglais.",
+                  "Il ne parle pas anglais"
+                ]
+              }
+            ],
+            "explanationVi": "'Parle' bắt đầu bằng phụ âm p → Il ne parle pas anglais."
+          },
+          {
+            "id": "a1_u11_ex01_i08",
+            "template": "Il habite à Bordeaux.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il n'habite pas à Bordeaux.",
+                  "Il n’habite pas à Bordeaux.",
+                  "Il n'habite pas à Bordeaux"
+                ]
+              }
+            ],
+            "explanationVi": "'Habite' bắt đầu bằng âm h câm → lược âm thành n': Il n'habite pas à Bordeaux."
+          },
+          {
+            "id": "a1_u11_ex01_i09",
+            "template": "Il aide souvent ses amis.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il n'aide pas souvent ses amis.",
+                  "Il n’aide pas souvent ses amis.",
+                  "Il n'aide pas souvent ses amis"
+                ]
+              }
+            ],
+            "explanationVi": "'Aide' bắt đầu bằng nguyên âm a; 'pas' đứng ngay sau động từ và trước trạng từ 'souvent': Il n'aide pas souvent ses amis."
+          },
+          {
+            "id": "a1_u11_ex01_i10",
+            "template": "Il travaille bien.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il ne travaille pas bien.",
+                  "Il ne travaille pas bien"
+                ]
+              }
+            ],
+            "explanationVi": "'Travaille' bắt đầu bằng phụ âm t → Il ne travaille pas bien."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u11_ex02",
+      "exerciseNumber": 2,
+      "type": "sentence_transform",
+      "instructionFr": "Forme des phrases selon le modèle.",
+      "instructionVi": "Viết câu phủ định vế đầu rồi khẳng định lại vế sau theo đúng mẫu.",
+      "sourcePage": 28,
+      "grammarTag": "negative_contrast_transform",
+      "difficulty": 3,
+      "points": 10,
+      "hasAudio": false,
+      "example": {
+        "promptFr": "Marie française / canadienne.",
+        "answerFr": "Marie n'est pas française, elle est canadienne.",
+        "noteVi": "Phủ định thông tin thứ nhất, đặt dấu phẩy rồi khẳng định lại bằng đại từ chủ ngữ tương ứng + thông tin thứ hai."
+      },
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u11_ex02_i01",
+            "template": "Hélène étudie à Paris / Rennes.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Hélène n'étudie pas à Paris, elle étudie à Rennes.",
+                  "Hélène n’étudie pas à Paris, elle étudie à Rennes.",
+                  "Hélène n'étudie pas à Paris, elle étudie à Rennes",
+                  "Hélène n'étudie pas à Paris ; elle étudie à Rennes.",
+                  "Hélène n'étudie pas à Paris ; elle étudie à Rennes"
+                ]
+              }
+            ],
+            "explanationVi": "'Étudie' bắt đầu bằng nguyên âm → Hélène n'étudie pas à Paris, elle étudie à Rennes."
+          },
+          {
+            "id": "a1_u11_ex02_i02",
+            "template": "Nous allons faire du ski / faire de la moto.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous n'allons pas faire du ski, nous allons faire de la moto.",
+                  "Nous n’allons pas faire du ski, nous allons faire de la moto.",
+                  "Nous n'allons pas faire de ski, nous allons faire de la moto.",
+                  "Nous n’allons pas faire de ski, nous allons faire de la moto.",
+                  "Nous n'allons pas faire de ski, nous allons faire de la moto",
+                  "Nous n'allons pas faire du ski, nous allons faire de la moto"
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định kẹp lấy động từ đã chia 'allons': Nous n'allons pas faire du ski, nous allons faire de la moto. (Vì đây là câu phủ định đối lập A / B, ta có thể giữ 'du ski' hoặc đổi thành 'de ski' theo quy tắc phủ định chung.)"
+          },
+          {
+            "id": "a1_u11_ex02_i03",
+            "template": "Maurice est journaliste / photographe.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Maurice n'est pas journaliste, il est photographe.",
+                  "Maurice n’est pas journaliste, il est photographe.",
+                  "Maurice n'est pas journaliste, il est photographe"
+                ]
+              }
+            ],
+            "explanationVi": "Maurice (→ il): Maurice n'est pas journaliste, il est photographe."
+          },
+          {
+            "id": "a1_u11_ex02_i04",
+            "template": "J'ai l'adresse de Martine / d'Hélène.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Je n'ai pas l'adresse de Martine, j'ai l'adresse d'Hélène.",
+                  "Je n’ai pas l’adresse de Martine, j’ai l’adresse d’Hélène.",
+                  "Je n'ai pas l'adresse de Martine, j'ai celle d'Hélène.",
+                  "Je n'ai pas l'adresse de Martine, j'ai celle d'Hélène",
+                  "Je n'ai pas l'adresse de Martine, j'ai l'adresse d'Hélène"
+                ]
+              }
+            ],
+            "explanationVi": "Chú ý đổi 'J'ai' thành 'Je n'ai pas' ở vế phủ định, giữ 'j'ai' ở vế khẳng định."
+          },
+          {
+            "id": "a1_u11_ex02_i05",
+            "template": "C'est un roman / une bande dessinée.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ce n'est pas un roman, c'est une bande dessinée.",
+                  "Ce n’est pas un roman, c’est une bande dessinée.",
+                  "Ce n'est pas un roman, c'est une bande dessinée"
+                ]
+              }
+            ],
+            "explanationVi": "C'est → Ce n'est pas ở vế phủ định (giữ nguyên mạo từ 'un'), c'est ở vế khẳng định."
+          },
+          {
+            "id": "a1_u11_ex02_i06",
+            "template": "J'aime le football / le basket.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Je n'aime pas le football, j'aime le basket.",
+                  "Je n’aime pas le football, j’aime le basket.",
+                  "Je n'aime pas le football, j'aime le basket"
+                ]
+              }
+            ],
+            "explanationVi": "'J'aime' ở dạng phủ định đổi thành 'Je n'aime pas': Je n'aime pas le football, j'aime le basket."
+          },
+          {
+            "id": "a1_u11_ex02_i07",
+            "template": "Tu organises un bal / une boum.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu n'organises pas un bal, tu organises une boum.",
+                  "Tu n’organises pas un bal, tu organises une boum.",
+                  "Tu n'organises pas de bal, tu organises une boum.",
+                  "Tu n’organises pas de bal, tu organises une boum.",
+                  "Tu n'organises pas de bal, tu organises une boum",
+                  "Tu n'organises pas un bal, tu organises une boum"
+                ]
+              }
+            ],
+            "explanationVi": "'Organises' bắt đầu bằng nguyên âm o → Tu n'organises pas un bal, tu organises une boum. (Trong câu phủ định đối lập A / B, ta có thể giữ 'un bal' để nhấn mạnh đối lập, hoặc đổi thành 'de bal' theo quy tắc phủ định chung.)"
+          },
+          {
+            "id": "a1_u11_ex02_i08",
+            "template": "Nous voyageons en train / en avion.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous ne voyageons pas en train, nous voyageons en avion.",
+                  "Nous ne voyageons pas en train, nous voyageons en avion"
+                ]
+              }
+            ],
+            "explanationVi": "'Voyageons' bắt đầu bằng phụ âm → Nous ne voyageons pas en train, nous voyageons en avion."
+          },
+          {
+            "id": "a1_u11_ex02_i09",
+            "template": "Elle regarde Marc / Eric.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle ne regarde pas Marc, elle regarde Eric.",
+                  "Elle ne regarde pas Marc, elle regarde Éric.",
+                  "Elle ne regarde pas Marc, elle regarde Eric",
+                  "Elle ne regarde pas Marc, elle regarde Éric"
+                ]
+              }
+            ],
+            "explanationVi": "'Regarde' bắt đầu bằng phụ âm → Elle ne regarde pas Marc, elle regarde Eric."
+          },
+          {
+            "id": "a1_u11_ex02_i10",
+            "template": "Ils écoutent le cd / la radio.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils n'écoutent pas le cd, ils écoutent la radio.",
+                  "Ils n'écoutent pas le CD, ils écoutent la radio.",
+                  "Ils n’écoutent pas le CD, ils écoutent la radio.",
+                  "Ils n'écoutent pas le cd, ils écoutent la radio"
+                ]
+              }
+            ],
+            "explanationVi": "'Écoutent' bắt đầu bằng nguyên âm é → Ils n'écoutent pas le cd, ils écoutent la radio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u11_ex03",
+      "exerciseNumber": 3,
+      "type": "sentence_transform",
+      "instructionFr": "Mets les phrases à la forme négative.",
+      "instructionVi": "Chuyển các câu dùng 'C'est' sau sang dạng phủ định 'Ce n'est pas'.",
+      "sourcePage": 28,
+      "grammarTag": "negative_ce_nest_pas",
+      "difficulty": 1,
+      "points": 6,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u11_ex03_i01",
+            "template": "C'est un ami.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ce n'est pas un ami.",
+                  "Ce n’est pas un ami.",
+                  "Ce n'est pas un ami"
+                ]
+              }
+            ],
+            "explanationVi": "C'est → Ce n'est pas (giữ nguyên mạo từ 'un'): Ce n'est pas un ami."
+          },
+          {
+            "id": "a1_u11_ex03_i02",
+            "template": "C'est un gendarme.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ce n'est pas un gendarme.",
+                  "Ce n’est pas un gendarme.",
+                  "Ce n'est pas un gendarme"
+                ]
+              }
+            ],
+            "explanationVi": "C'est → Ce n'est pas un gendarme."
+          },
+          {
+            "id": "a1_u11_ex03_i03",
+            "template": "C'est ma chanteuse préférée.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ce n'est pas ma chanteuse préférée.",
+                  "Ce n’est pas ma chanteuse préférée.",
+                  "Ce n'est pas ma chanteuse préférée"
+                ]
+              }
+            ],
+            "explanationVi": "C'est → Ce n'est pas ma chanteuse préférée."
+          },
+          {
+            "id": "a1_u11_ex03_i04",
+            "template": "C'est un bonbon.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ce n'est pas un bonbon.",
+                  "Ce n’est pas un bonbon.",
+                  "Ce n'est pas un bonbon"
+                ]
+              }
+            ],
+            "explanationVi": "C'est → Ce n'est pas un bonbon."
+          },
+          {
+            "id": "a1_u11_ex03_i05",
+            "template": "C'est mon école.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ce n'est pas mon école.",
+                  "Ce n’est pas mon école.",
+                  "Ce n'est pas mon école"
+                ]
+              }
+            ],
+            "explanationVi": "C'est → Ce n'est pas mon école."
+          },
+          {
+            "id": "a1_u11_ex03_i06",
+            "template": "C'est mon anniversaire.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ce n'est pas mon anniversaire.",
+                  "Ce n’est pas mon anniversaire.",
+                  "Ce n'est pas mon anniversaire"
+                ]
+              }
+            ],
+            "explanationVi": "C'est → Ce n'est pas mon anniversaire."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u11_ex04",
+      "exerciseNumber": 4,
+      "type": "inline_choice",
+      "instructionFr": "Choisis la bonne réponse.",
+      "instructionVi": "Chọn đáp án phủ định đúng cho mỗi câu trả lời.",
+      "sourcePage": 29,
+      "grammarTag": "negative_response_choice",
+      "difficulty": 2,
+      "points": 11,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u11_ex04_i01",
+            "beforeBlank": "« Tu es française ? »\n« Non,",
+            "options": [
+              "je n'ai pas",
+              "je suis",
+              "je ne suis pas"
+            ],
+            "correctOption": "je ne suis pas",
+            "afterBlank": "française. »",
+            "explanationVi": "Câu hỏi dùng être (Tu es...) và đáp 'Non' → phủ định đầy đủ 'je ne suis pas'."
+          },
+          {
+            "id": "a1_u11_ex04_i02",
+            "beforeBlank": "« Tu as des frères ? »\n« Non,",
+            "options": [
+              "j'ai",
+              "je n'ai pas",
+              "je ne suis pas"
+            ],
+            "correctOption": "je n'ai pas",
+            "afterBlank": "de frères. »",
+            "explanationVi": "Câu hỏi dùng avoir (Tu as...) và đáp 'Non' → 'je n'ai pas' (để ý 'des' đổi thành 'de')."
+          },
+          {
+            "id": "a1_u11_ex04_i03",
+            "beforeBlank": "« Tu habites à Paris ? »\n« Non,",
+            "options": [
+              "j'habite",
+              "je n'habite",
+              "je n'habite pas"
+            ],
+            "correctOption": "je n'habite pas",
+            "afterBlank": "à Paris. »",
+            "explanationVi": "Phủ định cần đủ 2 phần n' ... pas → 'je n'habite pas'."
+          },
+          {
+            "id": "a1_u11_ex04_i04",
+            "beforeBlank": "« Tu aimes ce chanteur ? »\n« Non,",
+            "options": [
+              "je n'aime pas",
+              "j'aime",
+              "j'aime pas"
+            ],
+            "correctOption": "je n'aime pas",
+            "afterBlank": "ce chanteur. »",
+            "explanationVi": "Câu phủ định chuẩn trong văn viết/bài thi phải có đầy đủ 'n'' và 'pas' → 'je n'aime pas' ('j'aime pas' chỉ là khẩu ngữ thân mật lược bỏ 'ne', không đạt chuẩn)."
+          },
+          {
+            "id": "a1_u11_ex04_i05",
+            "beforeBlank": "« Tu jettes ce carton ? »\n« Non,",
+            "options": [
+              "je jette",
+              "je ne jette",
+              "je ne jette pas"
+            ],
+            "correctOption": "je ne jette pas",
+            "afterBlank": "ce carton. »",
+            "explanationVi": "Phủ định đầy đủ ne ... pas → 'je ne jette pas'."
+          },
+          {
+            "id": "a1_u11_ex04_i06",
+            "beforeBlank": "« Tu invites les Dufour ? »\n« Non,",
+            "options": [
+              "j'invite",
+              "je n'invite",
+              "je n'invite pas"
+            ],
+            "correctOption": "je n'invite pas",
+            "afterBlank": "les Dufour. »",
+            "explanationVi": "'Invite' bắt đầu bằng nguyên âm i và cần đủ n' ... pas → 'je n'invite pas'."
+          },
+          {
+            "id": "a1_u11_ex04_i07",
+            "beforeBlank": "« Tu vas au concert ? »\n« Non,",
+            "options": [
+              "je ne vais pas",
+              "je vais",
+              "je vais pas"
+            ],
+            "correctOption": "je ne vais pas",
+            "afterBlank": "au concert. »",
+            "explanationVi": "Phủ định chuẩn của 'je vais' phải có đủ 'ne' và 'pas' → 'je ne vais pas' ('je vais pas' chỉ là khẩu ngữ thân mật bỏ 'ne', không đạt chuẩn)."
+          },
+          {
+            "id": "a1_u11_ex04_i08",
+            "beforeBlank": "« Tu laisses tes disques ? »\n« Non,",
+            "options": [
+              "je ne laisse",
+              "je laisse",
+              "je ne laisse pas"
+            ],
+            "correctOption": "je ne laisse pas",
+            "afterBlank": "mes disques. »",
+            "explanationVi": "Phủ định đầy đủ ne ... pas → 'je ne laisse pas'."
+          },
+          {
+            "id": "a1_u11_ex04_i09",
+            "beforeBlank": "« Tu aimes marcher ? »\n« Non,",
+            "options": [
+              "j'aime",
+              "je n'aime pas",
+              "je n'aime"
+            ],
+            "correctOption": "je n'aime pas",
+            "afterBlank": "marcher. »",
+            "explanationVi": "Phủ định đầy đủ n' ... pas → 'je n'aime pas'."
+          },
+          {
+            "id": "a1_u11_ex04_i10",
+            "beforeBlank": "« Tu as le temps ? »\n« Non,",
+            "options": [
+              "je n'ai pas",
+              "j'ai",
+              "je suis"
+            ],
+            "correctOption": "je n'ai pas",
+            "afterBlank": "le temps. »",
+            "explanationVi": "Phủ định cụm 'avoir le temps' ở ngôi 1 số ít → 'je n'ai pas'."
+          },
+          {
+            "id": "a1_u11_ex04_i11",
+            "beforeBlank": "« Nous étudions dimanche ? »\n« Non, vous",
+            "options": [
+              "n'étudiez",
+              "n'étudions",
+              "n'étudiez pas"
+            ],
+            "correctOption": "n'étudiez pas",
+            "afterBlank": "dimanche. »",
+            "explanationVi": "Chủ ngữ là 'vous' → chia 'étudiez' và có đủ n' ... pas → 'n'étudiez pas'."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u11_ex05",
+      "exerciseNumber": 5,
+      "type": "word_order",
+      "instructionFr": "Remets les mots dans le bon ordre puis écoute le CD pour vérifier.",
+      "instructionVi": "Sắp xếp các từ theo đúng trật tự câu phủ định rồi nghe CD để kiểm tra.",
+      "sourcePage": 29,
+      "grammarTag": "word_order_negative",
+      "difficulty": 3,
+      "points": 10,
+      "hasAudio": true,
+      "cdTrackNumber": 16,
+      "audioFile": "a1_cd_16.mp3",
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u11_ex05_i01",
+            "tokens": [
+              "pas",
+              "vendredi",
+              "le",
+              "ne",
+              "libre",
+              "je",
+              "suis",
+              "matin"
+            ],
+            "acceptedSentences": [
+              "Je ne suis pas libre le vendredi matin.",
+              "Le vendredi matin, je ne suis pas libre.",
+              "Le vendredi matin je ne suis pas libre."
+            ],
+            "audioTranscriptFr": "Je ne suis pas libre le vendredi matin.",
+            "audioStartSec": 8.74,
+            "audioEndSec": 11.88,
+            "explanationVi": "Trật tự chuẩn: Je + ne suis pas + libre + le vendredi matin."
+          },
+          {
+            "id": "a1_u11_ex05_i02",
+            "tokens": [
+              "pas",
+              "elles",
+              "ne",
+              "anglais",
+              "parlent"
+            ],
+            "acceptedSentences": [
+              "Elles ne parlent pas anglais."
+            ],
+            "audioTranscriptFr": "Elles ne parlent pas anglais.",
+            "audioStartSec": 15.78,
+            "audioEndSec": 17.78,
+            "explanationVi": "Elles + ne parlent pas + anglais."
+          },
+          {
+            "id": "a1_u11_ex05_i03",
+            "tokens": [
+              "devoirs",
+              "ne",
+              "ses",
+              "Marie",
+              "pas",
+              "fait"
+            ],
+            "acceptedSentences": [
+              "Marie ne fait pas ses devoirs."
+            ],
+            "audioTranscriptFr": "Marie ne fait pas ses devoirs.",
+            "audioStartSec": 22.44,
+            "audioEndSec": 24.9,
+            "explanationVi": "Marie + ne fait pas + ses devoirs."
+          },
+          {
+            "id": "a1_u11_ex05_i04",
+            "tokens": [
+              "le",
+              "dans",
+              "jouent",
+              "jardin",
+              "enfants",
+              "ne",
+              "les",
+              "pas"
+            ],
+            "acceptedSentences": [
+              "Les enfants ne jouent pas dans le jardin.",
+              "Dans le jardin, les enfants ne jouent pas.",
+              "Dans le jardin les enfants ne jouent pas."
+            ],
+            "audioTranscriptFr": "Les enfants ne jouent pas dans le jardin.",
+            "audioStartSec": 28.42,
+            "audioEndSec": 31.18,
+            "explanationVi": "Les enfants + ne jouent pas + dans le jardin."
+          },
+          {
+            "id": "a1_u11_ex05_i05",
+            "tokens": [
+              "nous",
+              "tu",
+              "ne",
+              "pas",
+              "restes",
+              "avec"
+            ],
+            "acceptedSentences": [
+              "Tu ne restes pas avec nous."
+            ],
+            "audioTranscriptFr": "Tu ne restes pas avec nous.",
+            "audioStartSec": 36.1,
+            "audioEndSec": 37.92,
+            "explanationVi": "Tu + ne restes pas + avec nous."
+          },
+          {
+            "id": "a1_u11_ex05_i06",
+            "tokens": [
+              "à",
+              "vont",
+              "les",
+              "l'école",
+              "enfants",
+              "ne",
+              "pas",
+              "aujourd'hui"
+            ],
+            "acceptedSentences": [
+              "Les enfants ne vont pas à l'école aujourd'hui.",
+              "Aujourd'hui les enfants ne vont pas à l'école.",
+              "Aujourd'hui, les enfants ne vont pas à l'école.",
+              "Les enfants ne vont pas aujourd'hui à l'école."
+            ],
+            "audioTranscriptFr": "Les enfants ne vont pas à l'école aujourd'hui.",
+            "audioStartSec": 41.48,
+            "audioEndSec": 44.88,
+            "explanationVi": "Les enfants + ne vont pas + à l'école + aujourd'hui."
+          },
+          {
+            "id": "a1_u11_ex05_i07",
+            "tokens": [
+              "ici",
+              "le",
+              "n'",
+              "pas",
+              "médecin",
+              "habite"
+            ],
+            "acceptedSentences": [
+              "Le médecin n'habite pas ici."
+            ],
+            "audioTranscriptFr": "Le médecin n'habite pas ici.",
+            "audioStartSec": 50.7,
+            "audioEndSec": 52.1,
+            "explanationVi": "Le médecin + n'habite pas + ici (h câm nên dùng n')."
+          },
+          {
+            "id": "a1_u11_ex05_i08",
+            "tokens": [
+              "le",
+              "télévision",
+              "la",
+              "soir",
+              "ne",
+              "ils",
+              "pas",
+              "regardent"
+            ],
+            "acceptedSentences": [
+              "Ils ne regardent pas la télévision le soir.",
+              "Le soir, ils ne regardent pas la télévision.",
+              "Le soir ils ne regardent pas la télévision."
+            ],
+            "audioTranscriptFr": "Ils ne regardent pas la télévision le soir.",
+            "audioStartSec": 55.4,
+            "audioEndSec": 58.14,
+            "explanationVi": "Ils + ne regardent pas + la télévision + le soir."
+          },
+          {
+            "id": "a1_u11_ex05_i09",
+            "tokens": [
+              "n'",
+              "je",
+              "la",
+              "aime",
+              "fondue",
+              "pas"
+            ],
+            "acceptedSentences": [
+              "Je n'aime pas la fondue."
+            ],
+            "audioTranscriptFr": "Je n'aime pas la fondue.",
+            "audioStartSec": 62.76,
+            "audioEndSec": 64.32,
+            "explanationVi": "Je + n'aime pas + la fondue."
+          },
+          {
+            "id": "a1_u11_ex05_i10",
+            "tokens": [
+              "en",
+              "rentre",
+              "il",
+              "pas",
+              "ne",
+              "voiture"
+            ],
+            "acceptedSentences": [
+              "Il ne rentre pas en voiture."
+            ],
+            "audioTranscriptFr": "Il ne rentre pas en voiture.",
+            "audioStartSec": 68.12,
+            "audioEndSec": 70.46,
+            "explanationVi": "Il + ne rentre pas + en voiture."
+          }
+        ]
+      }
+    }
+  ]
+}

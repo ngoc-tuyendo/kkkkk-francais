@@ -65,6 +65,52 @@ struct AppBrandIconView: View {
     }
 }
 
+// MARK: - App Photo Background View (iOS Assets.xcassets + macOS Preview)
+
+struct AppBackgroundView: View {
+    @Environment(\.colorScheme) private var colorScheme
+
+    #if MAC_PREVIEW
+    private static let cachedMacImage: NSImage? = {
+        let url = URL(fileURLWithPath: #filePath)
+            .deletingLastPathComponent() // Theme
+            .deletingLastPathComponent() // App
+            .appendingPathComponent("Assets.xcassets/AppBackground.imageset/AppBackground.jpg")
+        return NSImage(contentsOf: url)
+    }()
+    #endif
+
+    var body: some View {
+        GeometryReader { geo in
+            ZStack {
+                photoLayer
+                    .resizable()
+                    .scaledToFill()
+                    .frame(width: geo.size.width, height: geo.size.height)
+                    .clipped()
+
+                // Soft adaptive veil for crisp readability in both Light & Dark modes
+                (colorScheme == .dark
+                    ? Color.hex(0x020617, alpha: 0.56)
+                    : Color.hex(0xF8FAFC, alpha: 0.36))
+            }
+        }
+        .ignoresSafeArea()
+        .allowsHitTesting(false)
+    }
+
+    private var photoLayer: Image {
+        #if MAC_PREVIEW
+        if let ns = Self.cachedMacImage {
+            return Image(nsImage: ns)
+        }
+        return Image(systemName: "photo")
+        #else
+        return Image("AppBackground")
+        #endif
+    }
+}
+
 // MARK: - Profile Avatar View
 
 struct ProfileAvatarView: View {
@@ -445,39 +491,51 @@ struct FilterPillStrip<Value: Hashable>: View {
     let items: [FilterPillItem<Value>]
 
     var body: some View {
-        ScrollView(.horizontal, showsIndicators: false) {
-            HStack(spacing: 6) {
-                ForEach(items) { item in
-                    let isSelected = selection == item.value
-                    Button {
-                        withAnimation(AppTheme.Motion.quick) {
-                            selection = item.value
-                        }
-                    } label: {
-                        HStack(spacing: 5) {
-                            Text(item.label)
-                                .font(AppTheme.FontStyle.control)
-                                .lineLimit(1)
-                            if let count = item.count {
-                                Text("\(count)")
-                                    .font(.system(size: 10.5, weight: .bold).monospacedDigit())
-                                    .opacity(isSelected ? 0.85 : 0.7)
+        ScrollViewReader { proxy in
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 6) {
+                    ForEach(items) { item in
+                        let isSelected = selection == item.value
+                        Button {
+                            withAnimation(AppTheme.Motion.spring) {
+                                selection = item.value
+                                proxy.scrollTo(item.value, anchor: .center)
                             }
+                        } label: {
+                            HStack(spacing: 5) {
+                                Text(item.label)
+                                    .font(AppTheme.FontStyle.control)
+                                    .lineLimit(1)
+                                if let count = item.count {
+                                    Text("\(count)")
+                                        .font(.system(size: 10.5, weight: .bold).monospacedDigit())
+                                        .opacity(isSelected ? 0.85 : 0.7)
+                                }
+                            }
+                            .padding(.horizontal, 11)
+                            .frame(height: 30)
+                            .background(
+                                RoundedRectangle(cornerRadius: AppTheme.Radius.sm, style: .continuous)
+                                    .fill(isSelected ? AppTheme.activePillBg : AppTheme.cardBg)
+                            )
+                            .foregroundStyle(isSelected ? AppTheme.activePillText : AppTheme.textMuted)
+                            .overlay(
+                                RoundedRectangle(cornerRadius: AppTheme.Radius.sm, style: .continuous)
+                                    .stroke(isSelected ? Color.clear : AppTheme.border, lineWidth: 1)
+                            )
                         }
-                        .padding(.horizontal, 11)
-                        .frame(height: 30)
-                        .background(
-                            RoundedRectangle(cornerRadius: AppTheme.Radius.sm, style: .continuous)
-                                .fill(isSelected ? AppTheme.activePillBg : AppTheme.cardBg)
-                        )
-                        .foregroundStyle(isSelected ? AppTheme.activePillText : AppTheme.textMuted)
-                        .overlay(
-                            RoundedRectangle(cornerRadius: AppTheme.Radius.sm, style: .continuous)
-                                .stroke(isSelected ? Color.clear : AppTheme.border, lineWidth: 1)
-                        )
+                        .buttonStyle(.plain)
+                        .id(item.value)
                     }
-                    .buttonStyle(.plain)
                 }
+            }
+            .onChange(of: selection) { _, newValue in
+                withAnimation(AppTheme.Motion.spring) {
+                    proxy.scrollTo(newValue, anchor: .center)
+                }
+            }
+            .onAppear {
+                proxy.scrollTo(selection, anchor: .center)
             }
         }
     }
@@ -1250,10 +1308,137 @@ struct SettingsSheetView: View {
                     .font(AppTheme.FontStyle.microHeader)
                     .foregroundStyle(AppTheme.textMuted)
 
-                // Voice Picker
+                // Speech Engine Mode (Gemini / Cache+Apple / Apple) — protects Gemini quota
+                VStack(alignment: .leading, spacing: 8) {
+                    HStack {
+                        Text("Speech Engine")
+                            .font(AppTheme.FontStyle.sectionTitle)
+                            .foregroundStyle(AppTheme.textPrimary)
+                        Spacer()
+                        if settings.wrappedValue.speechEngine == .gemini {
+                            let hasKey = speech.resolvedGeminiAPIKey() != nil
+                            Text(hasKey ? "3.8 TTS" : "NO KEY")
+                                .font(.system(size: 9.5, weight: .heavy))
+                                .foregroundStyle(hasKey ? DomainPalette.emerald.text : DomainPalette.amber.text)
+                                .padding(.horizontal, 6)
+                                .padding(.vertical, 2)
+                                .background(Capsule().fill(hasKey ? DomainPalette.emerald.softBg : DomainPalette.amber.softBg))
+                        }
+                    }
+
+                    SegmentedPillControl(
+                        selection: settings.speechEngine,
+                        options: SpeechEngineMode.allCases.map {
+                            SegmentedPillOption(value: $0, title: $0.label)
+                        }
+                    )
+
+                    Text(settings.wrappedValue.speechEngine.descriptionText)
+                        .font(AppTheme.FontStyle.caption)
+                        .foregroundStyle(AppTheme.textMuted)
+                        .fixedSize(horizontal: false, vertical: true)
+
+                    if let notice = speech.lastStatusNotice, settings.wrappedValue.speechEngine == .gemini {
+                        HStack(spacing: 8) {
+                            Image(systemName: "exclamationmark.triangle.fill")
+                                .font(.system(size: 11, weight: .bold))
+                                .foregroundStyle(DomainPalette.amber.solid)
+                            Text(notice)
+                                .font(.system(size: 11, weight: .semibold))
+                                .foregroundStyle(DomainPalette.amber.text)
+                                .lineLimit(2)
+                            Spacer(minLength: 4)
+                            if speech.isQuotaCooldownActive {
+                                Button("Retry") {
+                                    speech.resetQuotaCooldown()
+                                }
+                                .font(.system(size: 11, weight: .bold))
+                                .foregroundStyle(AppTheme.accent)
+                                .buttonStyle(.plain)
+                            }
+                        }
+                        .padding(.horizontal, 9)
+                        .padding(.vertical, 7)
+                        .background(
+                            RoundedRectangle(cornerRadius: AppTheme.Radius.sm, style: .continuous)
+                                .fill(DomainPalette.amber.softBg)
+                        )
+                    }
+                }
+                .padding(12)
+                .background(
+                    RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                        .fill(AppTheme.nestedBg)
+                )
+                .overlay(
+                    RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                        .stroke(AppTheme.border, lineWidth: 1)
+                )
+
+                // Gemini Voice Picker + Offline Cache Stats (when engine != .apple)
+                if settings.wrappedValue.speechEngine != .apple {
+                    VStack(alignment: .leading, spacing: 10) {
+                        HStack(spacing: 10) {
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text("Gemini Voice")
+                                    .font(AppTheme.FontStyle.sectionTitle)
+                                    .foregroundStyle(AppTheme.textPrimary)
+                                Text(selectedGeminiVoiceSummary(name: settings.wrappedValue.geminiVoiceName))
+                                    .font(AppTheme.FontStyle.caption)
+                                    .foregroundStyle(AppTheme.textMuted)
+                                    .lineLimit(1)
+                            }
+
+                            Spacer()
+
+                            Picker("Gemini Voice", selection: settings.geminiVoiceName) {
+                                ForEach(GeminiVoicePreset.curatedFrench) { preset in
+                                    Text(preset.displayLabel).tag(preset.id)
+                                }
+                            }
+                            .labelsHidden()
+                            .pickerStyle(.menu)
+                            .tint(AppTheme.accent)
+                        }
+
+                        if speech.cachedClipCount > 0 {
+                            Rectangle()
+                                .fill(AppTheme.divider)
+                                .frame(height: 1)
+
+                            HStack(spacing: 8) {
+                                Image(systemName: "internaldrive")
+                                    .font(.system(size: 11, weight: .semibold))
+                                    .foregroundStyle(DomainPalette.emerald.solid)
+                                Text("Offline cache: \(speech.cachedClipCount) clips (\(speech.formattedCacheSize))")
+                                    .font(AppTheme.FontStyle.caption)
+                                    .foregroundStyle(AppTheme.textMuted)
+                                    .monospacedDigit()
+                                Spacer()
+                                Button("Clear") {
+                                    speech.clearTTSCache()
+                                    toast.show("Cleared TTS cache")
+                                }
+                                .buttonStyle(SubtlePressPillButtonStyle(tone: .danger))
+                                .font(.system(size: 11, weight: .semibold))
+                            }
+                        }
+                    }
+                    .padding(12)
+                    .background(
+                        RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                            .fill(AppTheme.nestedBg)
+                    )
+                    .overlay(
+                        RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                            .stroke(AppTheme.border, lineWidth: 1)
+                    )
+                }
+
+                // Apple Voice Picker (Primary when .apple, Fallback otherwise)
                 HStack(spacing: 10) {
                     VStack(alignment: .leading, spacing: 2) {
-                        Text("Voice")
+                        Text(settings.wrappedValue.speechEngine == .apple ? "Apple Voice" : "Apple Fallback Voice")
                             .font(AppTheme.FontStyle.sectionTitle)
                             .foregroundStyle(AppTheme.textPrimary)
                         Text(selectedVoiceSummary(id: settings.wrappedValue.preferredVoiceId))
@@ -1284,7 +1469,7 @@ struct SettingsSheetView: View {
                         .stroke(AppTheme.border, lineWidth: 1)
                 )
 
-                // Speed Selector (applies to both CD audio & TTS)
+                // Speed Selector (applies to CD audio, Gemini WAV & Apple TTS)
                 VStack(alignment: .leading, spacing: 8) {
                     HStack {
                         Text("Speed")
@@ -1314,7 +1499,12 @@ struct SettingsSheetView: View {
                         .stroke(AppTheme.border, lineWidth: 1)
                 )
 
-                OutlineButton(title: "Test Voice", icon: "speaker.wave.2", compact: true, fullWidth: true) {
+                OutlineButton(
+                    title: speech.isFetchingGeminiTTS ? "Synthesizing..." : "Test Voice",
+                    icon: speech.isFetchingGeminiTTS ? "waveform" : "speaker.wave.2",
+                    compact: true,
+                    fullWidth: true
+                ) {
                     speech.speakFrench("Bonjour ! Le français, simplement.", slow: false)
                 }
             }
@@ -1369,6 +1559,9 @@ struct SettingsSheetView: View {
                     SecureField("Paste GEMINI_API_KEY...", text: settings.geminiApiKey)
                         .font(AppTheme.FontStyle.body)
                         .textFieldStyle(.plain)
+                        .onChange(of: settings.wrappedValue.geminiApiKey) { _, _ in
+                            speech.resetQuotaCooldown()
+                        }
                         .padding(.horizontal, 10)
                         .frame(height: 36)
                         .background(
@@ -1453,6 +1646,13 @@ struct SettingsSheetView: View {
             return "Auto (fr-FR)"
         }
         return speech.availableFrenchVoices.first(where: { $0.id == id })?.displayLabel ?? "Custom voice"
+    }
+
+    private func selectedGeminiVoiceSummary(name: String) -> String {
+        if let preset = GeminiVoicePreset.curatedFrench.first(where: { $0.id == name }) {
+            return preset.displayLabel
+        }
+        return name.isEmpty ? "Kore (Female · Clear)" : name
     }
 
     private var dataManagementSubView: some View {

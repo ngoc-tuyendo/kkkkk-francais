@@ -70,12 +70,12 @@
         "kind": "rule",
         "titleFr": "Articles définis (le, la, l', les)",
         "titleVi": "Khi nào dùng mạo từ xác định?",
-        "bodyFr": "Les articles définis (le, la, les) indiquent des personnes ou choses déterminées.",
-        "bodyVi": "Dùng cho người hoặc vật đã được xác định rõ (thường đi với cụm 'de + chủ sở hữu' như 'la voiture de Mme Blanc').",
+        "bodyFr": "Les articles définis (le, la, l', les) indiquent des personnes ou choses déterminées.",
+        "bodyVi": "Dùng cho người hoặc vật đã được xác định rõ (thường đi với cụm bổ nghĩa 'de + ...' như 'la voiture de Mme Blanc', 'les clés de l'appartement', hoặc tên riêng cụ thể như 'le musée Picasso').",
         "examples": [
           {
             "fr": "C'est la copine de Marie.",
-            "vi": "Đây là bạn gái của Marie (đã xác định rõ).",
+            "vi": "Đây là cô bạn của Marie (đã xác định rõ).",
             "highlight": "la"
           },
           {
@@ -90,8 +90,8 @@
         "kind": "attention",
         "titleFr": "Attention : l'élision (l')",
         "titleVi": "Lưu ý lược âm l'",
-        "bodyFr": "Devant un substantif masculin ou féminin qui commence par une voyelle (a, e, i, o, u, y) ou h muet, on met l'article l'.",
-        "bodyVi": "Trước danh từ số ít (cả đực lẫn cái) bắt đầu bằng nguyên âm (a, e, i, o, u, y) hoặc h câm, luôn đổi le/la thành l' (viết liền với danh từ).",
+        "bodyFr": "Au singulier, devant un mot (masculin ou féminin) qui commence par une voyelle (a, e, i, o, u, y) ou un h muet, on remplace le/la par l' (mais pas devant un h aspiré : le héros, le haricot, le hibou).",
+        "bodyVi": "Ở số ít, trước từ đứng ngay sau (cả giống đực lẫn giống cái) bắt đầu bằng nguyên âm (a, e, i, o, u, y) hoặc h câm (h muet), luôn đổi le/la thành l' (viết liền với danh từ). KHÔNG lược âm ở số nhiều (les hommes), trước h âm hơi / h aspiré (le héros, le haricot, le hibou), hoặc khi có tính từ bắt đầu bằng phụ âm chen giữa (la nouvelle école).",
         "examples": [
           {
             "fr": "l'homme, l'ami, l'école",
@@ -105,8 +105,8 @@
         "kind": "attention",
         "titleFr": "Attention : une ne s'élide jamais",
         "titleVi": "Mạo từ 'une' KHÔNG lược âm",
-        "bodyFr": "Les articles indéfinis (un, une, des) indiquent des personnes ou choses indéterminées. On écrit toujours une même devant une voyelle.",
-        "bodyVi": "Mạo từ bất định chỉ người/vật nói chung chưa xác định. Luôn viết đầy đủ 'une' kể cả trước nguyên âm (KHÔNG viết un'école).",
+        "bodyFr": "Les articles indéfinis (un, une, des) indiquent des personnes ou choses indéterminées. On écrit toujours une même devant une voyelle ou un h muet.",
+        "bodyVi": "Mạo từ bất định chỉ người/vật nói chung chưa xác định. Luôn viết đầy đủ 'une' kể cả trước nguyên âm hoặc h câm (KHÔNG viết un'école, un'heure).",
         "examples": [
           {
             "fr": "une école, une amie",
@@ -579,7 +579,7 @@
                 ]
               }
             ],
-            "explanationVi": "'Ce sont' chỉ số nhiều → les DVD."
+            "explanationVi": "'Ce sont' chỉ số nhiều → les DVD (từ viết tắt DVD không thêm -s ở số nhiều)."
           },
           {
             "id": "a1_u02_ex04_i05",

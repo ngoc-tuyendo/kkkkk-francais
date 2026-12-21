@@ -6,7 +6,6 @@ struct ToolboxView: View {
     @Environment(SpeechService.self) private var speech
     @Environment(AppSettingsStore.self) private var settings
 
-    private enum ToolTab: Hashable { case ipa, conjugaison }
     private enum VerbGroupFilter: Hashable {
         case all
         case group(Int)
@@ -23,7 +22,6 @@ struct ToolboxView: View {
         }
     }
 
-    @State private var selectedTool: ToolTab = .ipa
     @State private var showSearch: Bool = false
     @State private var searchQuery: String = ""
 
@@ -31,7 +29,16 @@ struct ToolboxView: View {
     @State private var openVerbId: String?
     @State private var selectedVerbGroup: VerbGroupFilter = .all
 
+    private var searchPlaceholder: String {
+        switch settings.selectedToolboxTab {
+        case .audio: return "Search CD audio, unit, French text..."
+        case .ipa: return "Search IPA or examples..."
+        case .conjugaison: return "Search verb (e.g. être, aller)..."
+        }
+    }
+
     var body: some View {
+        @Bindable var settings = settings
         VStack(spacing: 0) {
             // Sticky Frosted 2-Row Header
             FrostedHeaderBar {
@@ -55,21 +62,18 @@ struct ToolboxView: View {
                     }
 
                     SegmentedPillControl(
-                        selection: $selectedTool,
+                        selection: $settings.selectedToolboxTab,
                         options: [
+                            SegmentedPillOption(value: .audio, title: "Audio"),
                             SegmentedPillOption(value: .ipa, title: "IPA"),
-                            SegmentedPillOption(
-                                value: .conjugaison,
-                                title: "Verbe",
-                                badge: "\(store.conjugationCatalog?.verbs.count ?? 0)"
-                            )
+                            SegmentedPillOption(value: .conjugaison, title: "Verbe")
                         ]
                     )
 
                     if showSearch {
                         ExpandableSearchBar(
                             text: $searchQuery,
-                            placeholder: selectedTool == .ipa ? "Search IPA or examples..." : "Search verb (e.g. être, aller)..."
+                            placeholder: searchPlaceholder
                         )
                         .transition(.opacity.combined(with: .move(edge: .top)))
                     }
@@ -77,21 +81,32 @@ struct ToolboxView: View {
             }
 
             // Content
-            ScrollView {
-                Group {
-                    if selectedTool == .ipa {
-                        ipaContent
-                    } else {
-                        conjugationContent
+            Group {
+                if settings.selectedToolboxTab == .audio {
+                    BookAudioDeckView(searchQuery: searchQuery)
+                        .frame(maxWidth: 960)
+                        .frame(maxWidth: .infinity, maxHeight: .infinity)
+                } else {
+                    ScrollView {
+                        Group {
+                            switch settings.selectedToolboxTab {
+                            case .audio:
+                                EmptyView()
+                            case .ipa:
+                                ipaContent
+                            case .conjugaison:
+                                conjugationContent
+                            }
+                        }
+                        .padding(16)
+                        .frame(maxWidth: 960)
+                        .frame(maxWidth: .infinity)
                     }
                 }
-                .id(selectedTool)
-                .transition(.opacity.combined(with: .offset(y: 6)))
-                .padding(16)
-                .frame(maxWidth: 960)
-                .frame(maxWidth: .infinity)
             }
-            .background(AppTheme.pageBg)
+            .id(settings.selectedToolboxTab)
+            .transition(.opacity.combined(with: .offset(y: 6)))
+            .background(Color.clear)
         }
         .onAppear {
             if openIPACategoryId == nil {

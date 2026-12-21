@@ -1,0 +1,1778 @@
+{
+  "schemaVersion": "1.0.0",
+  "levelId": "a1",
+  "bookTitle": "Grammaire active A1",
+  "sourcePages": [
+    92,
+    93,
+    94,
+    95
+  ],
+  "tracks": [
+    {
+      "unitNumber": 1,
+      "exerciseNumber": 6,
+      "sourcePage": 92,
+      "items": [
+        "Ils sont grands et forts.",
+        "Je suis secrétaire dans une entreprise importante.",
+        "Mon prénom est Suzanne.",
+        "Marie et Chloé sont françaises."
+      ],
+      "trackNumber": 1,
+      "sourceFile": "01 Traccia 1.mp3",
+      "audioFile": "a1_cd_01.mp3",
+      "durationSec": 32.6,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Ils sont grands et forts.",
+          "startSec": 7.74,
+          "endSec": 9.6
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Je suis secrétaire dans une entreprise importante.",
+          "startSec": 13.24,
+          "endSec": 17.08
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Mon prénom est Suzanne.",
+          "startSec": 20.32,
+          "endSec": 22.5
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Marie et Chloé sont françaises.",
+          "startSec": 25.76,
+          "endSec": 28.36
+        }
+      ]
+    },
+    {
+      "unitNumber": 2,
+      "exerciseNumber": 5,
+      "sourcePage": 92,
+      "items": [
+        "C'est la copine de Marie.",
+        "C'est un chien abandonné.",
+        "Ce sont les camarades de Jean",
+        "Voici les clés de l'appartement.",
+        "Ce sont des chanteurs.",
+        "Voilà l'amie de maman.",
+        "Ce sont les médecins du nouvel hôpital.",
+        "C'est une trousse rouge.",
+        "C'est la maison de ma grand-mère.",
+        "Voici les raquettes de ping-pong."
+      ],
+      "trackNumber": 2,
+      "sourceFile": "02 Traccia 2.mp3",
+      "audioFile": "a1_cd_02.mp3",
+      "durationSec": 71.93,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "C'est la copine de Marie.",
+          "startSec": 7.94,
+          "endSec": 9.58
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "C'est un chien abandonné.",
+          "startSec": 13.54,
+          "endSec": 15.6
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Ce sont les camarades de Jean",
+          "startSec": 20.12,
+          "endSec": 22.54
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Voici les clés de l'appartement.",
+          "startSec": 26.28,
+          "endSec": 28.2
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Ce sont des chanteurs.",
+          "startSec": 32.38,
+          "endSec": 33.94
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "Voilà l'amie de maman.",
+          "startSec": 37.6,
+          "endSec": 39.06
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "Ce sont les médecins du nouvel hôpital.",
+          "startSec": 43.72,
+          "endSec": 46.64
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "C'est une trousse rouge.",
+          "startSec": 50.42,
+          "endSec": 53.1
+        },
+        {
+          "itemIndex": 9,
+          "textFr": "C'est la maison de ma grand-mère.",
+          "startSec": 57.72,
+          "endSec": 59.62
+        },
+        {
+          "itemIndex": 10,
+          "textFr": "Voici les raquettes de ping-pong.",
+          "startSec": 63.36,
+          "endSec": 66.48
+        }
+      ]
+    },
+    {
+      "unitNumber": 2,
+      "exerciseNumber": 7,
+      "sourcePage": 92,
+      "items": [
+        "« C'est une voiture ? » « Oui, c'est la voiture de Mme Blanc. »",
+        "« C'est une fille ? » « Oui, c'est la fille des voisins. »",
+        "« Ce sont des revues ? » « Oui, ce sont les revues de Julien. »",
+        "« C'est un prof ? » « Oui, c'est le professeur de musique. »",
+        "« C'est un pont ? » « Oui, c'est le Pont du Midi. »",
+        "« C'est un château ? » « Oui, c'est le château de Chambord. »",
+        "« C'est un journal ? » « Oui, c'est le journal de mon père. »",
+        "« C'est un journaliste ? » « Oui, c'est le journaliste de 'France-Matin'. »"
+      ],
+      "trackNumber": 3,
+      "sourceFile": "03 Traccia 3.mp3",
+      "audioFile": "a1_cd_03.mp3",
+      "durationSec": 77.95,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "« C'est une voiture ? » « Oui, c'est la voiture de Mme Blanc. »",
+          "startSec": 6.88,
+          "endSec": 12.74
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "« C'est une fille ? » « Oui, c'est la fille des voisins. »",
+          "startSec": 15.84,
+          "endSec": 20.76
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "« Ce sont des revues ? » « Oui, ce sont les revues de Julien. »",
+          "startSec": 23.58,
+          "endSec": 29.32
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "« C'est un prof ? » « Oui, c'est le professeur de musique. »",
+          "startSec": 32,
+          "endSec": 37.66
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "« C'est un pont ? » « Oui, c'est le Pont du Midi. »",
+          "startSec": 40.92,
+          "endSec": 46.36
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "« C'est un château ? » « Oui, c'est le château de Chambord. »",
+          "startSec": 49.36,
+          "endSec": 54.88
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "« C'est un journal ? » « Oui, c'est le journal de mon père. »",
+          "startSec": 57.84,
+          "endSec": 63.92
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "« C'est un journaliste ? » « Oui, c'est le journaliste de 'France-Matin'. »",
+          "startSec": 67.04,
+          "endSec": 73.5
+        }
+      ]
+    },
+    {
+      "unitNumber": 3,
+      "exerciseNumber": 6,
+      "sourcePage": 92,
+      "items": [
+        "heureuse • bon • grand • longue • attentive • roux • petite • âgée • français • sérieux • gentille • étrangère"
+      ],
+      "trackNumber": 4,
+      "sourceFile": "04 Traccia 4.mp3",
+      "audioFile": "a1_cd_04.mp3",
+      "durationSec": 45.22,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "heureuse",
+          "startSec": 7.22,
+          "endSec": 8.18
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "bon",
+          "startSec": 10,
+          "endSec": 10.42
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "grand",
+          "startSec": 12.78,
+          "endSec": 13.42
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "longue",
+          "startSec": 15.3,
+          "endSec": 16.3
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "attentive",
+          "startSec": 18.4,
+          "endSec": 19.58
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "roux",
+          "startSec": 21.46,
+          "endSec": 22
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "petite",
+          "startSec": 24.48,
+          "endSec": 25.34
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "âgée",
+          "startSec": 27.42,
+          "endSec": 28.08
+        },
+        {
+          "itemIndex": 9,
+          "textFr": "français",
+          "startSec": 30.52,
+          "endSec": 31.38
+        },
+        {
+          "itemIndex": 10,
+          "textFr": "sérieux",
+          "startSec": 33.1,
+          "endSec": 33.94
+        },
+        {
+          "itemIndex": 11,
+          "textFr": "gentille",
+          "startSec": 36.06,
+          "endSec": 37.1
+        },
+        {
+          "itemIndex": 12,
+          "textFr": "étrangère",
+          "startSec": 38.54,
+          "endSec": 39.94
+        }
+      ]
+    },
+    {
+      "unitNumber": 4,
+      "exerciseNumber": 4,
+      "sourcePage": 92,
+      "items": [
+        "les magasins fermés",
+        "le beau pantalon",
+        "les animaux sauvages",
+        "les pulls bleus",
+        "l'enfant turbulent",
+        "les nouveaux bureaux",
+        "les brouillards matinaux",
+        "le caillou pointu"
+      ],
+      "trackNumber": 5,
+      "sourceFile": "05 Traccia 5.mp3",
+      "audioFile": "a1_cd_05.mp3",
+      "durationSec": 50.07,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "les magasins fermés",
+          "startSec": 8.3,
+          "endSec": 9.94
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "le beau pantalon",
+          "startSec": 13.06,
+          "endSec": 14.7
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "les animaux sauvages",
+          "startSec": 18.46,
+          "endSec": 20.26
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "les pulls bleus",
+          "startSec": 23.28,
+          "endSec": 24.72
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "l'enfant turbulent",
+          "startSec": 28.56,
+          "endSec": 30.06
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "les nouveaux bureaux",
+          "startSec": 33.46,
+          "endSec": 35.16
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "les brouillards matinaux",
+          "startSec": 38.96,
+          "endSec": 40.92
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "le caillou pointu",
+          "startSec": 44.16,
+          "endSec": 45.8
+        }
+      ]
+    },
+    {
+      "unitNumber": 6,
+      "exerciseNumber": 4,
+      "sourcePage": 92,
+      "items": [
+        "Nous avons trop chaud.",
+        "Ce clown a le nez rouge.",
+        "J'ai douze ans",
+        "Vous avez une semaine de vacances.",
+        "Ils ont une leçon de natation.",
+        "Les enfants ont un nouveau professeur."
+      ],
+      "trackNumber": 6,
+      "sourceFile": "06 Traccia 6.mp3",
+      "audioFile": "a1_cd_06.mp3",
+      "durationSec": 53.98,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Nous avons trop chaud.",
+          "startSec": 7.26,
+          "endSec": 8.88
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Ce clown a le nez rouge.",
+          "startSec": 12.08,
+          "endSec": 14.46
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "J'ai douze ans",
+          "startSec": 20.08,
+          "endSec": 21
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Vous avez une semaine de vacances.",
+          "startSec": 26.8,
+          "endSec": 29.18
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Ils ont une leçon de natation.",
+          "startSec": 35.36,
+          "endSec": 37.8
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "Les enfants ont un nouveau professeur.",
+          "startSec": 44.34,
+          "endSec": 46.18
+        }
+      ]
+    },
+    {
+      "unitNumber": 6,
+      "exerciseNumber": 5,
+      "sourcePage": 92,
+      "items": [
+        "Tu es grand pour ton âge.",
+        "Notre voisin est architecte, il a une belle maison.",
+        "Nous avons envie d'aller à la piscine.",
+        "Ces filles ont huit ans, elles sont grandes.",
+        "Vous êtes très aimable.",
+        "Vous avez le temps d'aller au supermarché ?",
+        "Les enfants ont toujours faim.",
+        "Mes cousins sont encore en vacances.",
+        "Les professeurs de Marc sont sévères.",
+        "Je suis contente d'aller voir Manon.",
+        "Tu as un chat ou un chien ?",
+        "Nous sommes étrangers.",
+        "Tu es libre demain après-midi ?",
+        "J'ai rendez-vous chez le médecin."
+      ],
+      "trackNumber": 7,
+      "sourceFile": "07 Traccia 7.mp3",
+      "audioFile": "a1_cd_07.mp3",
+      "durationSec": 103.44,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Tu es grand pour ton âge.",
+          "startSec": 8.08,
+          "endSec": 9.8
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Notre voisin est architecte, il a une belle maison.",
+          "startSec": 13.3,
+          "endSec": 16.02
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Nous avons envie d'aller à la piscine.",
+          "startSec": 22.96,
+          "endSec": 25.96
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Ces filles ont huit ans, elles sont grandes.",
+          "startSec": 29.28,
+          "endSec": 31.2
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Vous êtes très aimable.",
+          "startSec": 38.12,
+          "endSec": 39.84
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "Vous avez le temps d'aller au supermarché ?",
+          "startSec": 44.34,
+          "endSec": 47.24
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "Les enfants ont toujours faim.",
+          "startSec": 51.54,
+          "endSec": 53.44
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "Mes cousins sont encore en vacances.",
+          "startSec": 57.08,
+          "endSec": 60.18
+        },
+        {
+          "itemIndex": 9,
+          "textFr": "Les professeurs de Marc sont sévères.",
+          "startSec": 64.72,
+          "endSec": 67.66
+        },
+        {
+          "itemIndex": 10,
+          "textFr": "Je suis contente d'aller voir Manon.",
+          "startSec": 71.94,
+          "endSec": 74.52
+        },
+        {
+          "itemIndex": 11,
+          "textFr": "Tu as un chat ou un chien ?",
+          "startSec": 79.12,
+          "endSec": 81.3
+        },
+        {
+          "itemIndex": 12,
+          "textFr": "Nous sommes étrangers.",
+          "startSec": 85.52,
+          "endSec": 86.98
+        },
+        {
+          "itemIndex": 13,
+          "textFr": "Tu es libre demain après-midi ?",
+          "startSec": 90.6,
+          "endSec": 92.9
+        },
+        {
+          "itemIndex": 14,
+          "textFr": "J'ai rendez-vous chez le médecin.",
+          "startSec": 97.22,
+          "endSec": 99.24
+        }
+      ]
+    },
+    {
+      "unitNumber": 7,
+      "exerciseNumber": 3,
+      "sourcePage": 92,
+      "items": [
+        "Grand • 2 triste • 3 petite • 4. blond • 5 grosse • 6 petit • 7 mince • 8 gentil • 9 laide • 10 belle"
+      ],
+      "trackNumber": 8,
+      "sourceFile": "08 Traccia 8.mp3",
+      "audioFile": "a1_cd_08.mp3",
+      "durationSec": 57.29,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Grand",
+          "startSec": 8.84,
+          "endSec": 9.46
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "triste",
+          "startSec": 12.98,
+          "endSec": 13.86
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "petite",
+          "startSec": 17.58,
+          "endSec": 18.32
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "blond",
+          "startSec": 22.22,
+          "endSec": 22.86
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "grosse",
+          "startSec": 26.92,
+          "endSec": 27.88
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "petit",
+          "startSec": 31.82,
+          "endSec": 32.44
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "mince",
+          "startSec": 36.64,
+          "endSec": 37.44
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "gentil",
+          "startSec": 41.3,
+          "endSec": 42.14
+        },
+        {
+          "itemIndex": 9,
+          "textFr": "laide",
+          "startSec": 46.16,
+          "endSec": 47
+        },
+        {
+          "itemIndex": 10,
+          "textFr": "belle",
+          "startSec": 50.58,
+          "endSec": 51.46
+        }
+      ]
+    },
+    {
+      "unitNumber": 7,
+      "exerciseNumber": 4,
+      "sourcePage": 92,
+      "items": [
+        "Bonjour! Je m'appelle Paul. J'ai vingt ans et je suis français. J'habite à Paris. Je suis roux et j'ai les yeux marron. Je suis petit et maigre, je suis très sympathique et j'aime rire. J'ai beaucoup d'amis. J'ai une sœur et un frère."
+      ],
+      "trackNumber": 9,
+      "sourceFile": "09 Traccia 9.mp3",
+      "audioFile": "a1_cd_09.mp3",
+      "durationSec": 29.55,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Bonjour! Je m'appelle Paul. J'ai vingt ans et je suis français. J'habite à Paris. Je suis roux et j'ai les yeux marron. Je suis petit et maigre, je suis très sympathique et j'aime rire. J'ai beaucoup d'amis. J'ai une sœur et un frère.",
+          "startSec": 6.2,
+          "endSec": 24.46
+        }
+      ]
+    },
+    {
+      "unitNumber": 7,
+      "exerciseNumber": 5,
+      "sourcePage": 92,
+      "items": [
+        "Il est grand, brun et il a les cheveux courts. Il a l'air fatigué.",
+        "Elle est brune et a les cheveux courts. Elle est grande et elle est heureuse.",
+        "C'est une femme blonde aux cheveux longs et frisés. Elle a l'air timide.",
+        "C'est un homme petit, il a l'air sympathique. Il a les cheveux bruns, courts et frisés.",
+        "Elle est blonde aux cheveux courts et frisés, elle est petite et elle a l'air méchante."
+      ],
+      "trackNumber": 10,
+      "sourceFile": "10 Traccia 10.mp3",
+      "audioFile": "a1_cd_10.mp3",
+      "durationSec": 64.95,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Il est grand, brun et il a les cheveux courts. Il a l'air fatigué.",
+          "startSec": 7.76,
+          "endSec": 13.54
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Elle est brune et a les cheveux courts. Elle est grande et elle est heureuse.",
+          "startSec": 18.2,
+          "endSec": 24.62
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "C'est une femme blonde aux cheveux longs et frisés. Elle a l'air timide.",
+          "startSec": 29.62,
+          "endSec": 36.2
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "C'est un homme petit, il a l'air sympathique. Il a les cheveux bruns, courts et frisés.",
+          "startSec": 41.46,
+          "endSec": 46.82
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Elle est blonde aux cheveux courts et frisés, elle est petite et elle a l'air méchante.",
+          "startSec": 53.74,
+          "endSec": 60.06
+        }
+      ]
+    },
+    {
+      "unitNumber": 8,
+      "exerciseNumber": 9,
+      "sourcePage": 92,
+      "items": [
+        "Ils aiment le chocolat.",
+        "Elles demandent un jus de fruit.",
+        "Nous entendons du bruit.",
+        "Elles habitent en face de l'école.",
+        "Vous arrivez à quelle heure ?",
+        "Il observe le tableau.",
+        "Nous étudions ensemble.",
+        "Ils racontent une blague."
+      ],
+      "trackNumber": 11,
+      "sourceFile": "11 Traccia 11.mp3",
+      "audioFile": "a1_cd_11.mp3",
+      "durationSec": 53.51,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Ils aiment le chocolat.",
+          "startSec": 7.6,
+          "endSec": 9.28
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Elles demandent un jus de fruit.",
+          "startSec": 12.58,
+          "endSec": 14.8
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Nous entendons du bruit.",
+          "startSec": 18.74,
+          "endSec": 20.34
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Elles habitent en face de l'école.",
+          "startSec": 23.54,
+          "endSec": 26.3
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Vous arrivez à quelle heure ?",
+          "startSec": 30.28,
+          "endSec": 31.78
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "Il observe le tableau.",
+          "startSec": 34.9,
+          "endSec": 36.6
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "Nous étudions ensemble.",
+          "startSec": 40.96,
+          "endSec": 42.88
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "Ils racontent une blague.",
+          "startSec": 45.98,
+          "endSec": 47.94
+        }
+      ]
+    },
+    {
+      "unitNumber": 8,
+      "exerciseNumber": 10,
+      "sourcePage": 92,
+      "items": [
+        "Marie habite à Nice. Elle aime beaucoup la mer et regarde souvent le port. Elle pense faire une longue croisière, un jour! Elle adore écouter le bruit des vagues sur la plage. Elle est un peu romantique !",
+        "Frédéric voyage beaucoup. Il aime découvrir les villes et les gens. Il parle anglais et français. Il raconte ses aventures dans le journal de son école.",
+        "Nous aimons la campagne. Nous habitons un petit village dans le sud de la France. Nous passons beaucoup de temps dehors. Nous marchons trois heures par jour. Nous invitons tous les samedis des amis."
+      ],
+      "trackNumber": 12,
+      "sourceFile": "12 Traccia 12.mp3",
+      "audioFile": "a1_cd_12.mp3",
+      "durationSec": 73.18,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Marie habite à Nice. Elle aime beaucoup la mer et regarde souvent le port. Elle pense faire une longue croisière, un jour! Elle adore écouter le bruit des vagues sur la plage. Elle est un peu romantique !",
+          "startSec": 8.32,
+          "endSec": 28.48
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Frédéric voyage beaucoup. Il aime découvrir les villes et les gens. Il parle anglais et français. Il raconte ses aventures dans le journal de son école.",
+          "startSec": 32.24,
+          "endSec": 46.48
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Nous aimons la campagne. Nous habitons un petit village dans le sud de la France. Nous passons beaucoup de temps dehors. Nous marchons trois heures par jour. Nous invitons tous les samedis des amis.",
+          "startSec": 50.76,
+          "endSec": 68.64
+        }
+      ]
+    },
+    {
+      "unitNumber": 9,
+      "exerciseNumber": 8,
+      "sourcePage": 92,
+      "items": [
+        "Pierre et Justine vont à la piscine le mercredi.",
+        "Nous allons manger une glace avec les filles.",
+        "Tu vas chez le boucher ?",
+        "Nous allons visiter le château de Versailles.",
+        "Dimanche ils vont faire un pique-nique à la campagne.",
+        "Où vont-elles aujourd'hui ?",
+        "Ma maman va faire les courses au supermarché.",
+        "Les Delacroix vont au cinéma.",
+        "Les enfants vont bien.",
+        "Jean va au travail en voiture."
+      ],
+      "trackNumber": 13,
+      "sourceFile": "13 Traccia 13.mp3",
+      "audioFile": "a1_cd_13.mp3",
+      "durationSec": 71.62,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Pierre et Justine vont à la piscine le mercredi.",
+          "startSec": 6.88,
+          "endSec": 8.68
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Nous allons manger une glace avec les filles.",
+          "startSec": 14.18,
+          "endSec": 18.02
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Tu vas chez le boucher ?",
+          "startSec": 21.86,
+          "endSec": 23.3
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Nous allons visiter le château de Versailles.",
+          "startSec": 26.56,
+          "endSec": 29.68
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Dimanche ils vont faire un pique-nique à la campagne.",
+          "startSec": 33.56,
+          "endSec": 37.46
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "Où vont-elles aujourd'hui ?",
+          "startSec": 41.22,
+          "endSec": 42.8
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "Ma maman va faire les courses au supermarché.",
+          "startSec": 46.28,
+          "endSec": 49.62
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "Les Delacroix vont au cinéma.",
+          "startSec": 53.22,
+          "endSec": 55.7
+        },
+        {
+          "itemIndex": 9,
+          "textFr": "Les enfants vont bien.",
+          "startSec": 59.1,
+          "endSec": 60.5
+        },
+        {
+          "itemIndex": 10,
+          "textFr": "Jean va au travail en voiture.",
+          "startSec": 64.58,
+          "endSec": 67.34
+        }
+      ]
+    },
+    {
+      "unitNumber": 10,
+      "exerciseNumber": 5,
+      "sourcePage": 93,
+      "items": [
+        "Est-ce que tu aimes la cuisine italienne ?",
+        "Pourquoi rentrez-vous à la maison ?",
+        "Où est la gare ?",
+        "Manon a-t-elle des amis au Croisic ?",
+        "Où est-ce que nous avons rendez-vous ?",
+        "Comment est-ce que tu prépares cette recette ?",
+        "Les enfants, comment parlent-ils anglais ?",
+        "Pourquoi est-ce que vous aidez Marie ?",
+        "Quand passez-vous chez nous ?",
+        "Comment rentre-t-il chez lui"
+      ],
+      "trackNumber": 14,
+      "sourceFile": "14 Traccia 14.mp3",
+      "audioFile": "a1_cd_14.mp3",
+      "durationSec": 70.24,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Est-ce que tu aimes la cuisine italienne ?",
+          "startSec": 7.86,
+          "endSec": 10.38
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Pourquoi rentrez-vous à la maison ?",
+          "startSec": 14.32,
+          "endSec": 16.08
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Où est la gare ?",
+          "startSec": 20.2,
+          "endSec": 21.28
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Manon a-t-elle des amis au Croisic ?",
+          "startSec": 25.48,
+          "endSec": 28.2
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Où est-ce que nous avons rendez-vous ?",
+          "startSec": 32.5,
+          "endSec": 34.36
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "Comment est-ce que tu prépares cette recette ?",
+          "startSec": 38.98,
+          "endSec": 41.5
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "Les enfants, comment parlent-ils anglais ?",
+          "startSec": 45.9,
+          "endSec": 48.64
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "Pourquoi est-ce que vous aidez Marie ?",
+          "startSec": 52.16,
+          "endSec": 54.24
+        },
+        {
+          "itemIndex": 9,
+          "textFr": "Quand passez-vous chez nous ?",
+          "startSec": 58.58,
+          "endSec": 60
+        },
+        {
+          "itemIndex": 10,
+          "textFr": "Comment rentre-t-il chez lui",
+          "startSec": 63.82,
+          "endSec": 65.22
+        }
+      ]
+    },
+    {
+      "unitNumber": 10,
+      "exerciseNumber": 6,
+      "sourcePage": 93,
+      "items": [
+        "« Salut, Luc !",
+        "Salut, Chloé. Tu vas bien ?",
+        "Ouais, ça va. Tu vas à la bibliothèque ?",
+        "Non, je vais à la piscine. Il fait beau !",
+        "Ton père t'accompagne ?",
+        "Non j'y vais en bus. Tu as envie de venir avec moi ?",
+        "Oui, je remonte chercher mes affaires et demander la permission à ma mère",
+        "Dépêche-toi !",
+        "Oui, oui, j'arrive tout de suite. »"
+      ],
+      "trackNumber": 15,
+      "sourceFile": "15 Traccia 15.mp3",
+      "audioFile": "a1_cd_15.mp3",
+      "durationSec": 33.8,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "« Salut, Luc !",
+          "startSec": 6.88,
+          "endSec": 7.86
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Salut, Chloé. Tu vas bien ?",
+          "startSec": 8.3,
+          "endSec": 10.28
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Ouais, ça va. Tu vas à la bibliothèque ?",
+          "startSec": 10.66,
+          "endSec": 13.12
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Non, je vais à la piscine. Il fait beau !",
+          "startSec": 13.62,
+          "endSec": 16.02
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Ton père t'accompagne ?",
+          "startSec": 16.58,
+          "endSec": 17.78
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "Non j'y vais en bus. Tu as envie de venir avec moi ?",
+          "startSec": 18.08,
+          "endSec": 20.92
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "Oui, je remonte chercher mes affaires et demander la permission à ma mère",
+          "startSec": 21.32,
+          "endSec": 25.4
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "Dépêche-toi !",
+          "startSec": 25.84,
+          "endSec": 26.68
+        },
+        {
+          "itemIndex": 9,
+          "textFr": "Oui, oui, j'arrive tout de suite. »",
+          "startSec": 27,
+          "endSec": 29.02
+        }
+      ]
+    },
+    {
+      "unitNumber": 11,
+      "exerciseNumber": 5,
+      "sourcePage": 93,
+      "items": [
+        "Je ne suis pas libre le vendredi matin",
+        "Elles ne parlent pas anglais",
+        "Marie ne fait pas ses devoirs",
+        "les enfants ne jouent pas dans le jardin",
+        "tu ne restes pas avec nous",
+        "les enfants ne vont pas à l'école aujourd'hui",
+        "le médecin n'habite pas ici",
+        "ils ne regardent pas la télévision le soir",
+        "Je n'aime pas la fondue",
+        "Il ne rentre pas en voiture"
+      ],
+      "trackNumber": 16,
+      "sourceFile": "16 Traccia 16.mp3",
+      "audioFile": "a1_cd_16.mp3",
+      "durationSec": 75.16,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Je ne suis pas libre le vendredi matin",
+          "startSec": 8.74,
+          "endSec": 11.88
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Elles ne parlent pas anglais",
+          "startSec": 15.78,
+          "endSec": 17.78
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Marie ne fait pas ses devoirs",
+          "startSec": 22.44,
+          "endSec": 24.9
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "les enfants ne jouent pas dans le jardin",
+          "startSec": 28.42,
+          "endSec": 31.18
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "tu ne restes pas avec nous",
+          "startSec": 36.1,
+          "endSec": 37.92
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "les enfants ne vont pas à l'école aujourd'hui",
+          "startSec": 41.48,
+          "endSec": 44.88
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "le médecin n'habite pas ici",
+          "startSec": 50.7,
+          "endSec": 52.1
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "ils ne regardent pas la télévision le soir",
+          "startSec": 55.4,
+          "endSec": 58.14
+        },
+        {
+          "itemIndex": 9,
+          "textFr": "Je n'aime pas la fondue",
+          "startSec": 62.76,
+          "endSec": 64.32
+        },
+        {
+          "itemIndex": 10,
+          "textFr": "Il ne rentre pas en voiture",
+          "startSec": 68.12,
+          "endSec": 70.46
+        }
+      ]
+    },
+    {
+      "unitNumber": 13,
+      "exerciseNumber": 2,
+      "sourcePage": 93,
+      "items": [
+        "je m'appelle martine, je suis française et j'ai douze ans. J'habite à paris, 15 Place Denfer Rochereau.",
+        "je m'appelle Yvan, je suis français, j'habite à Paris 8, rue des rosiers.",
+        "je m'appelle Sonia, je suis canadienne, j'ai 20 ans et j'habite à Montréal",
+        "Je m'appelle Raoul. Je suis Belge et j'habite à Bruxelles."
+      ],
+      "trackNumber": 17,
+      "sourceFile": "17 Traccia 17.mp3",
+      "audioFile": "a1_cd_17.mp3",
+      "durationSec": 54.57,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "je m'appelle martine, je suis française et j'ai douze ans. J'habite à paris, 15 Place Denfer Rochereau.",
+          "startSec": 7.54,
+          "endSec": 18.68
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "je m'appelle Yvan, je suis français, j'habite à Paris 8, rue des rosiers.",
+          "startSec": 22.02,
+          "endSec": 31.24
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "je m'appelle Sonia, je suis canadienne, j'ai 20 ans et j'habite à Montréal",
+          "startSec": 33.94,
+          "endSec": 41.46
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Je m'appelle Raoul. Je suis Belge et j'habite à Bruxelles.",
+          "startSec": 44.4,
+          "endSec": 49.42
+        }
+      ]
+    },
+    {
+      "unitNumber": 13,
+      "exerciseNumber": 3,
+      "sourcePage": 93,
+      "items": [
+        "«Salut, Yvan !",
+        "Salut, Charles! Ça va ?",
+        "Bien merci. On se voit au lycée ?",
+        "Oui, à tout à l'heure. »",
+        "«Monsieur Grassin, bonjour !",
+        "Bonjour, Monsieur Duval !",
+        "Comment allez-vous ?",
+        "Bien merci et vous ?",
+        "Très bien. »",
+        "«Bonjour !",
+        "Bonjour, Madame Dufour. Que voulez-vous ce matin ?",
+        "Une baguette et deux croissants s'il vous plaît.",
+        "Voilà, merci, Bonne journée !",
+        "Merci, au revoir. »"
+      ],
+      "trackNumber": 18,
+      "sourceFile": "18 Traccia 18.mp3",
+      "audioFile": "a1_cd_18.mp3",
+      "durationSec": 57.47,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "«Salut, Yvan !",
+          "startSec": 9.12,
+          "endSec": 9.98
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Salut, Charles! Ça va ?",
+          "startSec": 10.72,
+          "endSec": 11.7
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Bien merci. On se voit au lycée ?",
+          "startSec": 12.26,
+          "endSec": 14.44
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Oui, à tout à l'heure. »",
+          "startSec": 15.18,
+          "endSec": 16.6
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "«Monsieur Grassin, bonjour !",
+          "startSec": 24.96,
+          "endSec": 27.22
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "Bonjour, Monsieur Duval !",
+          "startSec": 28.44,
+          "endSec": 29.9
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "Comment allez-vous ?",
+          "startSec": 30.98,
+          "endSec": 32.02
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "Bien merci et vous ?",
+          "startSec": 33.16,
+          "endSec": 35.06
+        },
+        {
+          "itemIndex": 9,
+          "textFr": "Très bien. »",
+          "startSec": 35.92,
+          "endSec": 36.78
+        },
+        {
+          "itemIndex": 10,
+          "textFr": "«Bonjour !",
+          "startSec": 39.8,
+          "endSec": 40.32
+        },
+        {
+          "itemIndex": 11,
+          "textFr": "Bonjour, Madame Dufour. Que voulez-vous ce matin ?",
+          "startSec": 42.08,
+          "endSec": 48.12
+        },
+        {
+          "itemIndex": 12,
+          "textFr": "Une baguette et deux croissants s'il vous plaît.",
+          "startSec": 48.62,
+          "endSec": 49.88
+        },
+        {
+          "itemIndex": 13,
+          "textFr": "Voilà, merci, Bonne journée !",
+          "startSec": 50.14,
+          "endSec": 51.5
+        },
+        {
+          "itemIndex": 14,
+          "textFr": "Merci, au revoir. »",
+          "startSec": 51.5,
+          "endSec": 52.46
+        }
+      ]
+    },
+    {
+      "unitNumber": 13,
+      "exerciseNumber": 4,
+      "sourcePage": 93,
+      "items": [
+        "B: Salut !",
+        "M: Salut",
+        "B: Tu t'appelles comment ?",
+        "M: Marc et toi ?",
+        "B: Moi, Bernard.",
+        "M: Tu es français ?",
+        "B: Non, je suis belge mais j'habite à Paris.",
+        "M: Moi aussi, j'habite à Paris !",
+        "B: Tu habites où ?",
+        "M: 17, rue de Rennes. Et toi ?",
+        "B: 15, rue du Bac.",
+        "M: Quel âge as-tu ?",
+        "B: Quatorze ans, et toi ?",
+        "M: Moi, j'ai quinze ans."
+      ],
+      "trackNumber": 19,
+      "sourceFile": "19 Traccia 19.mp3",
+      "audioFile": "a1_cd_19.mp3",
+      "durationSec": 47.25,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "B: Salut !",
+          "startSec": 7.08,
+          "endSec": 7.72
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "M: Salut",
+          "startSec": 8.46,
+          "endSec": 9.14
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "B: Tu t'appelles comment ?",
+          "startSec": 10.26,
+          "endSec": 11.28
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "M: Marc et toi ?",
+          "startSec": 12.44,
+          "endSec": 14.14
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "B: Moi, Bernard.",
+          "startSec": 15.32,
+          "endSec": 16.32
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "M: Tu es français ?",
+          "startSec": 17.86,
+          "endSec": 18.72
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "B: Non, je suis belge mais j'habite à Paris.",
+          "startSec": 19.88,
+          "endSec": 21.88
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "M: Moi aussi, j'habite à Paris !",
+          "startSec": 22.16,
+          "endSec": 26.16
+        },
+        {
+          "itemIndex": 9,
+          "textFr": "B: Tu habites où ?",
+          "startSec": 27.24,
+          "endSec": 28.04
+        },
+        {
+          "itemIndex": 10,
+          "textFr": "M: 17, rue de Rennes. Et toi ?",
+          "startSec": 29.32,
+          "endSec": 32.16
+        },
+        {
+          "itemIndex": 11,
+          "textFr": "B: 15, rue du Bac.",
+          "startSec": 33.28,
+          "endSec": 34.64
+        },
+        {
+          "itemIndex": 12,
+          "textFr": "M: Quel âge as-tu ?",
+          "startSec": 36.02,
+          "endSec": 36.9
+        },
+        {
+          "itemIndex": 13,
+          "textFr": "B: Quatorze ans, et toi ?",
+          "startSec": 38.02,
+          "endSec": 40.02
+        },
+        {
+          "itemIndex": 14,
+          "textFr": "M: Moi, j'ai quinze ans.",
+          "startSec": 40.96,
+          "endSec": 42.66
+        }
+      ]
+    },
+    {
+      "unitNumber": 14,
+      "exerciseNumber": 6,
+      "sourcePage": 93,
+      "items": [
+        "Ces maisons sont neuves.",
+        "Cet homme marche lentement.",
+        "Ces garages sont trop petits.",
+        "Cet enfant est bruyant.",
+        "Cette amie est serviable.",
+        "Ces montres sont larges.",
+        "Cet ordinateur est trop cher.",
+        "Ce pantalon est trop long.",
+        "Cette émission est bien.",
+        "Cet animal est effrayant."
+      ],
+      "trackNumber": 20,
+      "sourceFile": "20 Traccia 20.mp3",
+      "audioFile": "a1_cd_20.mp3",
+      "durationSec": 69.67
+    },
+    {
+      "unitNumber": 15,
+      "exerciseNumber": 2,
+      "sourcePage": 93,
+      "items": [
+        "1 onze • 2 douze • 3 un • 4 deux • 5 dix-huit • 6 seize",
+        "7 vingt • 8 vingt-trois • 9 soixante • 10 cinquante",
+        "11 soixante-dix • 12 quinze • 13 cinq • 14 cinquante-cinq",
+        "15 quarante-sept • 16 quatre-vingts • 17 dix-neuf • 18 quatre",
+        "19 dix • 20 six"
+      ],
+      "trackNumber": 21,
+      "sourceFile": "21 Traccia 21.mp3",
+      "audioFile": "a1_cd_21.mp3",
+      "durationSec": 102.53
+    },
+    {
+      "unitNumber": 15,
+      "exerciseNumber": 3,
+      "sourcePage": 93,
+      "items": [
+        "1 Un • 2 Onze • 3 Vingt et un • 4 Trente et un • 5 Quarante et",
+        "un Cinquante et un • 6 Soixante et un • 7 Soixante et onze",
+        "Quatre-vingt onze • 8 Cent un"
+      ],
+      "trackNumber": 22,
+      "sourceFile": "22 Traccia 22.mp3",
+      "audioFile": "a1_cd_22.mp3",
+      "durationSec": 60.02
+    },
+    {
+      "unitNumber": 15,
+      "exerciseNumber": 4,
+      "sourcePage": 93,
+      "items": [
+        "1 six • 2 onze • 3 douze • 4 sept • 5 soixante-douze",
+        "6 cent cinq • 7 quatre-vingt treize • 8 soixante-seize"
+      ],
+      "trackNumber": 23,
+      "sourceFile": "23 Traccia 23.mp3",
+      "audioFile": "a1_cd_23.mp3",
+      "durationSec": 48.89
+    },
+    {
+      "unitNumber": 16,
+      "exerciseNumber": 3,
+      "sourcePage": 93,
+      "items": [
+        "Le train de Paris arrive à 16:35",
+        "Marie finit l'école à 17:00",
+        "J'ai un cours de tennis à onze heures moins le quart",
+        "La bibliothèque ouvre au public à 9.30",
+        "La piscine ferme à vingt et une heures quinze",
+        "Elle prend le bus à 13:40"
+      ],
+      "trackNumber": 24,
+      "sourceFile": "24 Traccia 24.mp3",
+      "audioFile": "a1_cd_24.mp3",
+      "durationSec": 54.13
+    },
+    {
+      "unitNumber": 16,
+      "exerciseNumber": 4,
+      "sourcePage": 94,
+      "items": [
+        "«Salut Paul, ça va?",
+        "Oh, salut Hélène! Ça va merci!",
+        "Tu prends le train?",
+        "Oui, je vais à Nice, à propos, quelle heure est-il?",
+        "Mon train est à 07.25.",
+        "Il est sept heures seize...tu n'es pas en retard !.. Et à quelle heure arrives-tu à Nice?",
+        "À 11.45 mais j'ai un changement à 10.20. Mes parents viennent aussi ce soir par le train de 15.55 et nous passons le week-end ensemble.",
+        "C'est super !! Moi je vais à Lyon chez des amis, départ à 7.32 ...",
+        "Bon week-end alors, et à bientôt !",
+        "Oui, à bientôt! Bon week-end à toi aussi !"
+      ],
+      "trackNumber": 25,
+      "sourceFile": "25 Traccia 25.mp3",
+      "audioFile": "a1_cd_25.mp3",
+      "durationSec": 50.33
+    },
+    {
+      "unitNumber": 17,
+      "exerciseNumber": 3,
+      "sourcePage": 94,
+      "items": [
+        "Les exercices sont dans le cahier.",
+        "La voiture est dans le garage.",
+        "la boulangerie est à côté du cinéma.",
+        "Les enfants sont devant la télévision.",
+        "Ton sac à dos est derrière le divan.",
+        "Les verres sont sur la table.",
+        "Les jouets sont sous ta chaise.",
+        "Marc a un beau poster sur le mur."
+      ],
+      "trackNumber": 26,
+      "sourceFile": "26 Traccia 26.mp3",
+      "audioFile": "a1_cd_26.mp3",
+      "durationSec": 62.26
+    },
+    {
+      "unitNumber": 17,
+      "exerciseNumber": 4,
+      "sourcePage": 94,
+      "items": [
+        "Bonjour messieurs-dames. Nous sommes sur l'Hirondelle, bateau-mouche qui vous donne une vue exceptionnelle de Paris. Nous sommes à côté du Pont-Neuf, le plus vieux pont de Paris. Devant vous, l'Île Saint-Louis est un quartier très recherché. Nous passons sous le Pont St-Louis. Sur votre droite admirez l'Hôtel de ville, centre administratif de Paris.",
+        "Derrière, le Louvre où vous pouvez admirer la Joconde de Léonard de Vinci. Entre le Louvre et la Concorde, il y a le jardin des Tuileries. La Place de la Concorde est célèbre pour son obélisque que l'Égypte a offert à Napoléon 1er. De l'autre côté, vous avez le Musée d'Orsay, une ancienne gare transformée en musée. Nous avançons un peu et admirez, devant vous, la magnifique Tour Eiffel."
+      ],
+      "trackNumber": 27,
+      "sourceFile": "27 Traccia 27.mp3",
+      "audioFile": "a1_cd_27.mp3",
+      "durationSec": 93.64
+    },
+    {
+      "unitNumber": 18,
+      "exerciseNumber": 4,
+      "sourcePage": 94,
+      "items": [
+        "Marine est née en janvier.",
+        "Mon mois préféré est le mois de juin.",
+        "En automne on change d'heure.",
+        "En hiver, les journées sont courtes.",
+        "Le printemps commence le 21 mars.",
+        "Décembre est le dernier mois de l'année.",
+        "En février il y a 28 jours.",
+        "Il y a un proverbe qui dit: « En mai, fais ce qu'il te plaît!»"
+      ],
+      "trackNumber": 28,
+      "sourceFile": "28 Traccia 28.mp3",
+      "audioFile": "a1_cd_28.mp3",
+      "durationSec": 73.34
+    },
+    {
+      "unitNumber": 19,
+      "exerciseNumber": 8,
+      "sourcePage": 94,
+      "items": [
+        "Ce soir les Durand viennent à la maison pour dîner. Quand maman invite des amis, elle prépare des bonnes choses! J'aide à préparer la table et, avec ma sœur, nous faisons aussi des gâteaux.",
+        "On adore recevoir des invités le vendredi soir parce qu'on fait la fête et on va dormir tard! Souvent, après le dîner, nous jouons, car Monsieur Durand vient toujours avec des jeux de société ou des cartes. Monsieur et Madame Durand font aussi des tours de",
+        "magie avec les cartes.",
+        "Vous aussi vous faites des soirées avec vos amis ?"
+      ],
+      "trackNumber": 29,
+      "sourceFile": "29 Traccia 29.mp3",
+      "audioFile": "a1_cd_29.mp3",
+      "durationSec": 43.32
+    },
+    {
+      "unitNumber": 20,
+      "exerciseNumber": 4,
+      "sourcePage": 94,
+      "items": [
+        "Aujourd'hui, il y a du brouillard sur le nord de la France et il pleut sur presque tout le pays.",
+        "Souvent, en mars, il grêle.",
+        "L'été il fait chaud, heureusement à la mer il y a du vent.",
+        "Il gèle parce qu'il fait froid et il neige.",
+        "Il fait beau, tu viens marcher avec moi ?",
+        "Quelle tempête! Écoute... Il tonne !"
+      ],
+      "trackNumber": 30,
+      "sourceFile": "30 Traccia 30.mp3",
+      "audioFile": "a1_cd_30.mp3",
+      "durationSec": 60.49
+    },
+    {
+      "unitNumber": 22,
+      "exerciseNumber": 9,
+      "sourcePage": 94,
+      "items": [
+        "Nous avertissons nos amis du danger.",
+        "Le blanc agrandit l'appartement.",
+        "Il faut affranchir cette lettre.",
+        "Tes parents réagissent toujours comme ça ?",
+        "Elle agit rapidement.",
+        "Elle brunit au soleil.",
+        "Ces enfants grandissent bien.",
+        "Je choisis un film.",
+        "Il rougit aussi. animaux.",
+        "Ils finissent leurs devoirs.",
+        "Il réussit tout.",
+        "Vous remplissez une fiche."
+      ],
+      "trackNumber": 31,
+      "sourceFile": "31 Traccia 31.mp3",
+      "audioFile": "a1_cd_31.mp3",
+      "durationSec": 88.12
+    },
+    {
+      "unitNumber": 23,
+      "exerciseNumber": 2,
+      "sourcePage": 94,
+      "items": [
+        "1 onzième • 2 treizième • 3 quinzième • 4 dix-huitième",
+        "5 vingt-deuxième • 6 trente-cinquième • 7 trente-neuvième",
+        "8 quarante et unième • 9 cinquante-quatrième",
+        "10 soixantième"
+      ],
+      "trackNumber": 32,
+      "sourceFile": "32 Traccia 32.mp3",
+      "audioFile": "a1_cd_32.mp3",
+      "durationSec": 58.56
+    },
+    {
+      "unitNumber": 24,
+      "exerciseNumber": 4,
+      "sourcePage": 94,
+      "items": [
+        "Salut Anaïs !",
+        "Salut Chloé !",
+        "Qu'est-ce que tu fais cet après-midi ?",
+        "Je vais à la piscine, tu veux venir ?",
+        "Oui, pourquoi pas, je n'ai rien à faire.. Mais je dois aller chercher mes affaires de piscine chez moi.",
+        "Si tu. veux ma sœur ne veut pas venir, elle peut te passer ses affaires !",
+        "Comme vous voulez.",
+        "Nous devons marcher un peu pour arriver à la piscine..",
+        "C'est plus simple si j'appelle mes parents, ils peuvent nous emmener en voiture !",
+        "Non, je ne veux pas déranger !",
+        "Mais non, ça ne dérange pas.. comme ça, ils emmènent aussi mon sac de piscine !"
+      ],
+      "trackNumber": 33,
+      "sourceFile": "33 Traccia 33.mp3",
+      "audioFile": "a1_cd_33.mp3",
+      "durationSec": 50.56
+    },
+    {
+      "unitNumber": 26,
+      "exerciseNumber": 9,
+      "sourcePage": 94,
+      "items": [
+        "Tu as un peu d'argent pour les glaces ?",
+        "Il a une belle maison à la mer.",
+        "Il est en Italie.",
+        "Elle est petite et très jolie.",
+        "Les enfants ont besoin de toi.",
+        "Son frère est beau !",
+        "Tu veux du miel ou de la confiture ?",
+        "Où est la gare ?",
+        "J'aime bien ces livres.",
+        "On aime bien venir ici en hiver !",
+        "On a de la chance.",
+        "Ses sœurs ont onze ans.",
+        "Ma maman et mon papa sont en ville.",
+        "Ces deux robes sont à Martine.",
+        "Où sont ses amies ?"
+      ],
+      "trackNumber": 34,
+      "sourceFile": "34 Traccia 34.mp3",
+      "audioFile": "a1_cd_34.mp3",
+      "durationSec": 106.05
+    },
+    {
+      "unitNumber": 28,
+      "exerciseNumber": 5,
+      "sourcePage": 95,
+      "items": [
+        "Le matin, je mange un bol de céréales avec un peu de lait et je bois beaucoup de jus d'orange. À midi, je mange un peu de viande ou de poisson et beaucoup de salade. Je bois beaucoup d'eau pendant la journée, au moins deux litres. Vers quatre heures, je mange un fruit et le soir je mange une grande assiette de pâtes avec un peu de jambon."
+      ],
+      "trackNumber": 35,
+      "sourceFile": "35 Traccia 35.mp3",
+      "audioFile": "a1_cd_35.mp3",
+      "durationSec": 49.05
+    },
+    {
+      "unitNumber": 28,
+      "exerciseNumber": 6,
+      "sourcePage": 95,
+      "items": [
+        "Pour faire de bonnes crêpes, il faut 150 grammes de farine, un peu de sel, 25 grammes de sucre et un grand verre de lait. Tu mélanges le tout et tu ajoutes 1 œuf et 2 jaunes d'œufs. Tu mélanges bien et tu ajoutes un peu de beurre et un peu de crème."
+      ],
+      "trackNumber": 36,
+      "sourceFile": "36 Traccia 36.mp3",
+      "audioFile": "a1_cd_36.mp3",
+      "durationSec": 45.19
+    },
+    {
+      "unitNumber": 29,
+      "exerciseNumber": 4,
+      "sourcePage": 95,
+      "items": [
+        "A: Tu vas où cet après-midi ?",
+        "B: Je vais à la piscine, et toi ?",
+        "A: Moi, je dois faire mes devoirs.",
+        "B: Tu ne veux pas venir avec nous ?",
+        "A: Si, mais je ne peux pas.",
+        "B: Moi aussi j'ai des devoirs mais je les fais après avec Luc.",
+        "A: C'est une bonne idée! Je viens aussi, et je fais mes devoirs après, avec vous !",
+        "A: Il est nouveau lui, c'est qui ?",
+        "B: C'est mon cousin Alain.",
+        "A: Il est breton, lui aussi ?",
+        "B: Oui, mais, lui, il habite à Nantes.",
+        "A: Moi aussi, j'ai des cousins à Nantes, mais eux, ils sont plus grands. Ils travaillent.",
+        "A: Regarde! C'est elle ma copine !",
+        "B: Et lui, c'est qui ?",
+        "A: C'est son frère, il s'appelle Maurice.",
+        "B: Moi, je ne le connais pas !",
+        "A: C'est normal il est nouveau! Sa sœur et sympa mais lui, il est très timide."
+      ],
+      "trackNumber": 37,
+      "sourceFile": "37 Traccia 37.mp3",
+      "audioFile": "a1_cd_37.mp3",
+      "durationSec": 67.35
+    },
+    {
+      "unitNumber": 31,
+      "exerciseNumber": 4,
+      "sourcePage": 95,
+      "items": [
+        "CHRISTINE: Demain, je vais aller chez le coiffeur parce que je dois voir Marc. Nous pensons aller au cinéma pour voir le dernier James Bond.",
+        "MARION: Demain, je vais téléphoner à Julie pour aller faire les magasins. Nous allons faire un tour à la FNAC. Après, nous allons retrouver Luc pour aller manger une pizza.",
+        "VINCENT: Moi, demain je vais faire du tennis avec un copain. Après je vais voir Julie et Luc et nous allons manger une pizza ensemble.",
+        "PASCAL: Moi, je dois aller acheter un billet de train. Je vais faire un tour à la FNAC. Je vais écrire à Coralie et téléphoner à Vincent."
+      ],
+      "trackNumber": 38,
+      "sourceFile": "38 Traccia 38.mp3",
+      "audioFile": "a1_cd_38.mp3",
+      "durationSec": 62.16
+    },
+    {
+      "unitNumber": 32,
+      "exerciseNumber": 2,
+      "sourcePage": 95,
+      "items": [
+        "Nous commençons les cours à 8h15.",
+        "Nous avons un moniteur pour nous quatre parce que nous ne nageons pas assez bien.",
+        "Nous effaçons le tableau ?",
+        "Nous lançons un appel par radio.",
+        "Nous ne voyageons jamais en première classe."
+      ],
+      "trackNumber": 39,
+      "sourceFile": "39 Traccia 39.mp3",
+      "audioFile": "a1_cd_39.mp3",
+      "durationSec": 88.2
+    },
+    {
+      "unitNumber": 32,
+      "exerciseNumber": 5,
+      "sourcePage": 95,
+      "items": [
+        "Les gondoliers sont vraiment habiles.",
+        "Nous avons mis des guirlandes sur le sapin.",
+        "J'aime cette garniture.",
+        "Elle a acheté un cake au gingembre.",
+        "Ces enfants dansent la gigue.",
+        "Ce genre de place est pleine de pigeons.",
+        "Ces garçons jouent bien au foot.",
+        "Cette tour est gigantesque.",
+        "Ces navigateurs ont navigué sur un trimaran.",
+        "Ce groupe est en vogue."
+      ],
+      "trackNumber": 40,
+      "sourceFile": "40 Traccia 40.mp3",
+      "audioFile": "a1_cd_40.mp3",
+      "durationSec": 83.92
+    },
+    {
+      "unitNumber": 32,
+      "exerciseNumber": 6,
+      "sourcePage": 95,
+      "items": [
+        "C'est un rongeur.",
+        "Ça me gêne beaucoup.",
+        "Il fait tous les matins sa gymnastique.",
+        "Ça va ?",
+        "Nous berçons notre petite sœur.",
+        "La cigale chante et la fourmi travaille.",
+        "Il fume le cigare mais pas la cigarette.",
+        "Il se déplaçait en se balançant d'une liane à l'autre.",
+        "Elle met du citron sur ses carottes.",
+        "Ce maçon a refait notre façade.",
+        "Nous effaçons le tableau.",
+        "Nous commençons à travailler avec la perceuse de Julien.",
+        "Nous plaçons le poulet farci dans le four.",
+        "Ce tronçon d'autoroute est dangereux."
+      ],
+      "trackNumber": 41,
+      "sourceFile": "41 Traccia 41.mp3",
+      "audioFile": "a1_cd_41.mp3",
+      "durationSec": 119.81
+    },
+    {
+      "unitNumber": 33,
+      "exerciseNumber": 1,
+      "sourcePage": 95,
+      "items": [
+        "je jette • 2 nous jetons • 3 ils achètent • 4 elle gèle • 5 vous levez • 6 nous appelons • 7 tu préfères • 8 nous réglons • 9 vous amenez • 10 elle transfère • 11 je succède • 12 ils répètent • 13 je projette • 14 nous trompetons • 15 vous projetez • 16 elle projette • 17 Nous appelons • 18 tu appelles • 19 nous épelons • 20 elle ficelle"
+      ],
+      "trackNumber": 42,
+      "sourceFile": "42 Traccia 42.mp3",
+      "audioFile": "a1_cd_42.mp3",
+      "durationSec": 114.15
+    }
+  ],
+  "ipaAudio": {
+    "trackNumber": 43,
+    "sourceFile": "43 Traccia 43.mp3",
+    "audioFile": "a1_cd_43.mp3",
+    "durationSec": 166.38
+  }
+}

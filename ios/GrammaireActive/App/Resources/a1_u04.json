@@ -27,7 +27,7 @@
     "a1_ae_03"
   ],
   "grammarLesson": {
-    "summaryVi": "Tìm hiểu quy tắc chung cấu thành số nhiều (thêm -s, giữ nguyên với -s, -x, -z), các ngoại lệ đặc biệt (-al thành -aux, -au/-eu/-eau thêm -x) và các ngoại lệ ngoại lệ.",
+    "summaryVi": "Tìm hiểu quy tắc chung tạo dạng số nhiều (thêm -s; giữ nguyên với -s, -x, -z), các trường hợp đặc biệt (-al → -aux; -au, -eu, -eau → thêm -x), các ngoại lệ quan trọng và quy tắc hợp giống/số của tính từ.",
     "tables": [
       {
         "id": "a1_u04_tbl_01",
@@ -39,7 +39,7 @@
         ],
         "rows": [
           [
-            "La plupart des mots prennent un -s",
+            "La plupart des mots",
             "prennent un -s"
           ],
           [
@@ -74,11 +74,11 @@
         ],
         "rows": [
           [
-            "Les désinences en -al,",
+            "Les désinences en -al",
             "deviennent -aux"
           ],
           [
-            "Journal",
+            "journal",
             "journaux"
           ],
           [
@@ -110,29 +110,47 @@
         "titleVi": "Quy tắc chung",
         "examples": [
           {
-            "fr": "un garçon -> des garçons",
-            "vi": "một cậu bé -> những cậu bé"
+            "fr": "un garçon → des garçons",
+            "vi": "một cậu bé → những cậu bé"
           },
           {
-            "fr": "une souris -> des souris",
-            "vi": "một con chuột -> những con chuột"
+            "fr": "une souris → des souris",
+            "vi": "một con chuột → những con chuột"
           }
         ]
       },
       {
         "id": "a1_u04_rule_02",
         "kind": "attention",
-        "bodyFr": "7 noms en -ou prennent un -x : bijou → bijoux, caillou → cailloux, chou → choux, genou → genoux, hibou → hiboux, joujou → joujoux, pou → poux. Attention aussi : pneu → pneus, bleu → bleus.",
-        "bodyVi": "7 danh từ đuôi -ou đặc biệt thêm -x thay vì -s (bijou, caillou, chou, genou, hibou, joujou, pou). Ngược lại, 'pneu' và 'bleu' thêm -s (pneus, bleus) dù kết thúc bằng -eu.",
+        "bodyFr": "Exceptions importantes : 1) Les mots en -ou prennent -s (un trou → des trous), sauf 7 noms en -oux : bijou, caillou, chou, genou, hibou, joujou, pou. 2) Exceptions en -au/-eu (+s) : pneu → pneus, bleu → bleus, landau → landaus. 3) Exceptions en -al (+s) : bal, carnaval, festival, récital, chacal, régal. 4) Les mots en -ail prennent -s (un détail → des détails), sauf : travail → travaux, corail → coraux, vitrail → vitraux, bail → baux, émail → émaux.",
+        "bodyVi": "Các ngoại lệ bắt buộc nhớ: (1) Đuôi -ou thường thêm -s (trou → trous), trừ 7 danh từ thêm -x: bijou, caillou, chou, genou, hibou, joujou, pou. (2) Ngoại lệ đuôi -au/-eu thêm -s: pneu → pneus, bleu → bleus, landau → landaus. (3) Ngoại lệ đuôi -al thêm -s (không đổi sang -aux): bal, carnaval, festival, récital, chacal, régal. (4) Đuôi -ail thường thêm -s (détail → détails), trừ các từ đổi sang -aux như: travail → travaux, corail → coraux, vitrail → vitraux, bail → baux, émail → émaux.",
         "titleFr": "Attention : exceptions",
         "titleVi": "Lưu ý các ngoại lệ bắt buộc nhớ"
       },
       {
+        "id": "a1_u04_rule_04",
+        "kind": "attention",
+        "bodyFr": "Pluriels irréguliers courants : un œil → des yeux, monsieur → messieurs, madame → mesdames, mademoiselle → mesdemoiselles, un ciel → des cieux. Accord de l'adjectif : beau/bel → beaux, nouveau/nouvel → nouveaux. En français standard, devant un adjectif placé avant le nom pluriel, « des » devient « de » (un nouvel ami → de nouveaux amis, une longue marche → de longues marches), mais « des » reste devant un nom suivi de l'adjectif (des amis nouveaux).",
+        "bodyVi": "Một số số nhiều bất quy tắc hay gặp: un œil → des yeux (mắt), monsieur → messieurs, madame → mesdames, mademoiselle → mesdemoiselles, ciel → cieux. Tính từ hợp số cùng danh từ: beau/bel → beaux, nouveau/nouvel → nouveaux. Trong tiếng Pháp chuẩn, khi tính từ đứng trước danh từ số nhiều, mạo từ 'des' rút gọn thành 'de' (de nouveaux amis, de longues marches); còn khi tính từ đứng sau danh từ vẫn giữ 'des' (des amis nouveaux).",
+        "titleFr": "Irréguliers et accord de l'adjectif",
+        "titleVi": "Danh từ bất quy tắc & hợp số tính từ",
+        "examples": [
+          {
+            "fr": "un œil → des yeux ; un travail → des travaux",
+            "vi": "một con mắt → đôi mắt ; một công việc → các công việc"
+          },
+          {
+            "fr": "un nouvel ami → de nouveaux amis",
+            "vi": "một người bạn mới → những người bạn mới (tính từ đứng trước danh từ)"
+          }
+        ]
+      },
+      {
         "id": "a1_u04_rule_03",
         "kind": "tip_vi",
-        "bodyFr": "En vietnamien, il n'y a pas de marque de pluriel sur les noms. Pensez à bien changer l'article (un/une/le/la -> des/les) et à ajouter -s ou -x à la fin du nom et de l'adjectif.",
+        "bodyFr": "En vietnamien, il n'y a pas de marque de pluriel sur les noms. Pensez à bien changer l'article (un/une/le/la → des/les) et à ajouter -s ou -x à la fin du nom et de l'adjectif.",
         "bodyVi": "Trong tiếng Việt không có biến đổi hình thái danh từ số nhiều. Hãy luôn nhớ đổi cả mạo từ (un/une/le/la thành des/les) và thêm hậu tố -s hoặc -x vào cuối danh từ lẫn tính từ đi kèm.",
-        "titleFr": "Mẹo cho người Việt",
+        "titleFr": "Conseil pour les apprenants vietnamiens",
         "titleVi": "Mẹo học cho người Việt Nam"
       }
     ]
@@ -596,11 +614,12 @@
             "blanks": [
               {
                 "accepted": [
+                  "de longues marches",
                   "des longues marches"
                 ]
               }
             ],
-            "explanationVi": "'une'->'des', 'longue'->'longues', 'marche'->'marches'."
+            "explanationVi": "Tính từ 'longue' → 'longues', danh từ 'marche' → 'marches'. Trong tiếng Pháp chuẩn, trước tính từ đứng đầu cụm danh từ số nhiều, 'des' rút gọn thành 'de' ('de longues marches'); dạng 'des longues marches' dùng trong khẩu ngữ/A1 cơ bản cũng được chấp nhận."
           },
           {
             "id": "a1_u04_ex03_i06",
@@ -648,7 +667,7 @@
                 ]
               }
             ],
-            "explanationVi": "'joujou' thuộc nhóm ngoại lệ đặc biệt nhận -x thành 'joujoux', 'dangereux' giữ nguyên (-x)."
+            "explanationVi": "'joujou' thuộc nhóm 7 danh từ đuôi -ou ngoại lệ thêm -x thành 'joujoux'; 'dangereux' giữ nguyên vì tận cùng bằng -x."
           },
           {
             "id": "a1_u04_ex03_i10",
@@ -660,7 +679,7 @@
                 ]
               }
             ],
-            "explanationVi": "'bijou' ngoại lệ đặc biệt thêm -x thành 'bijoux', 'précieux' giữ nguyên (-x)."
+            "explanationVi": "'bijou' thuộc nhóm 7 danh từ đuôi -ou ngoại lệ thêm -x thành 'bijoux'; 'précieux' giữ nguyên vì tận cùng bằng -x."
           }
         ]
       },
@@ -811,9 +830,9 @@
           "Regarde le dessin et écris quels objets sont en désordre."
         ],
         "referenceAnswersFr": [
-          "les livres, les journaux, les vêtements, les chaussures, les colliers, les coussins"
+          "les livres, les journaux, les bijoux, les vêtements, les chaussures, les colliers, les coussins"
         ],
-        "rubricVi": "Kiểm tra xem các danh từ chỉ đồ vật bừa bãi trong tranh đã được đổi sang dạng số nhiều chính xác chưa (ví dụ: les livres, les journaux)."
+        "rubricVi": "Kiểm tra xem các danh từ chỉ đồ vật bừa bộn trong tranh đã được đổi sang dạng số nhiều chính xác chưa (ví dụ: les livres, les journaux, les bijoux, les chaussures, les coussins)."
       }
     }
   ]

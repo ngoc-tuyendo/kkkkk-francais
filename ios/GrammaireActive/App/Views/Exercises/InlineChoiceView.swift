@@ -14,6 +14,7 @@ struct InlineChoiceView: View {
     @State private var selectedOption: String?
     @State private var evaluation: EvaluationResult?
     @State private var correctCount: Int = 0
+    @State private var hasAttemptedCurrentItem: Bool = false
 
     private var currentItem: InlineChoicePayload.Item {
         payload.items[index]
@@ -106,7 +107,8 @@ struct InlineChoiceView: View {
                         audioStartSec: currentItem.audioStartSec,
                         audioEndSec: currentItem.audioEndSec,
                         onNext: advance,
-                        nextLabel: index + 1 < payload.items.count ? "Next" : "Results"
+                        nextLabel: index + 1 < payload.items.count ? "Next" : "Results",
+                        onRetry: retryCurrentItem
                     )
                 }
             }
@@ -141,15 +143,26 @@ struct InlineChoiceView: View {
         withAnimation(AppTheme.Motion.flip) {
             evaluation = result
         }
-        if result.status == .correct {
-            correctCount += 1
+        if !hasAttemptedCurrentItem {
+            hasAttemptedCurrentItem = true
+            if result.status == .correct {
+                correctCount += 1
+            }
+            onItemEvaluated(
+                currentItem.id,
+                "\(currentItem.beforeBlank) ___ \(currentItem.afterBlank)",
+                option,
+                result
+            )
         }
-        onItemEvaluated(
-            currentItem.id,
-            "\(currentItem.beforeBlank) ___ \(currentItem.afterBlank)",
-            option,
-            result
-        )
+    }
+
+    private func retryCurrentItem() {
+        withAnimation(AppTheme.Motion.quick) {
+            selectedOption = nil
+            evaluation = nil
+        }
+        playCurrentAudioIfNeeded()
     }
 
     private func advance() {
@@ -159,6 +172,7 @@ struct InlineChoiceView: View {
                 index += 1
                 selectedOption = nil
                 evaluation = nil
+                hasAttemptedCurrentItem = false
             }
             playCurrentAudioIfNeeded()
         } else {

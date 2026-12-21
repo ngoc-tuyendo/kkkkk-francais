@@ -1,0 +1,678 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u13",
+  "unitNumber": 13,
+  "moduleId": "a1_m02",
+  "titleFr": "Se présenter, saluer, congédier",
+  "titleVi": "Giới thiệu bản thân, chào hỏi & tạm biệt",
+  "subtitleVi": "Học cách hỏi và giới thiệu tên, tuổi, địa chỉ, quốc tịch, nghề nghiệp; cùng các công thức chào hỏi và tạm biệt theo ngữ cảnh lịch sự hay thân mật.",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    32,
+    33,
+    34,
+    93
+  ],
+  "estimatedMinutes": 25,
+  "conceptIds": [
+    "concept_communication"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u01"
+  ],
+  "nextInSpiralUnitIds": [],
+  "autoEvaluationIds": [
+    "a1_ae_01",
+    "a1_ae_02"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Nắm vững 5 mẫu câu cơ bản để giới thiệu bản thân (tên, tuổi, địa chỉ, quốc tịch, nghề nghiệp) và biết chọn đúng lời chào hỏi (Bonjour, Bonsoir, Salut) cũng như lời tạm biệt (Au revoir, Bonne journée, Bonne soirée, À bientôt, À plus) theo thời điểm và mức độ thân mật.",
+    "tables": [
+      {
+        "id": "a1_u13_tbl_01",
+        "titleFr": "Se présenter",
+        "titleVi": "Các mẫu câu hỏi và trả lời khi giới thiệu bản thân",
+        "headers": [
+          "Information",
+          "Question",
+          "Réponse"
+        ],
+        "rows": [
+          [
+            "Nom (Tên)",
+            "Tu t'appelles comment ?",
+            "Je m'appelle Charles."
+          ],
+          [
+            "Âge (Tuổi)",
+            "Tu as quel âge ?",
+            "J'ai 15 ans."
+          ],
+          [
+            "Adresse (Địa chỉ)",
+            "Quelle est ton adresse ?",
+            "20, rue de la Liberté."
+          ],
+          [
+            "Nationalité (Quốc tịch)",
+            "Quelle est ta nationalité ?",
+            "Je suis belge."
+          ],
+          [
+            "Profession (Nghề nghiệp)",
+            "Quelle est ta profession ?",
+            "Je suis lycéen."
+          ]
+        ]
+      },
+      {
+        "id": "a1_u13_tbl_02",
+        "titleFr": "Saluer et congédier",
+        "titleVi": "Bảng công thức chào hỏi và tạm biệt theo ngữ cảnh",
+        "headers": [
+          "Situation",
+          "Registre courant / formel",
+          "Registre informel"
+        ],
+        "rows": [
+          [
+            "Saluer le jour (Chào ban ngày)",
+            "Bonjour",
+            "Salut !"
+          ],
+          [
+            "Saluer le soir (Chào buổi tối)",
+            "Bonsoir",
+            "Salut !"
+          ],
+          [
+            "Prendre congé / Congédier (Tạm biệt)",
+            "Au revoir / Bonne journée / Bonne soirée / À bientôt / À tout à l'heure",
+            "Salut ! / À plus ! / À tout à l'heure"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a1_u13_rule_01",
+        "kind": "rule",
+        "titleFr": "Se présenter",
+        "titleVi": "Giới thiệu bản thân",
+        "bodyFr": "Pour se présenter, on donne son nom (Je m'appelle...), son âge (J'ai ... ans), son adresse (J'habite...), sa nationalité (Je suis...) et sa profession (Je suis...).",
+        "bodyVi": "Để giới thiệu bản thân, ta nêu tên (Je m'appelle...), tuổi (dùng động từ avoir: J'ai ... ans), địa chỉ (J'habite...), quốc tịch và nghề nghiệp (dùng động từ être, không cần mạo từ).",
+        "examples": [
+          {
+            "fr": "« Tu t'appelles comment ? » « Je m'appelle Charles. »",
+            "vi": "« Cậu tên là gì? » « Mình tên là Charles. »",
+            "highlight": "Je m'appelle"
+          },
+          {
+            "fr": "« Tu as quel âge ? » « J'ai 15 ans. »",
+            "vi": "« Cậu bao nhiêu tuổi? » « Mình 15 tuổi. »",
+            "highlight": "J'ai 15 ans"
+          },
+          {
+            "fr": "« Quelle est ta nationalité ? » « Je suis belge. »",
+            "vi": "« Quốc tịch của cậu là gì? » « Mình là người Bỉ. »",
+            "highlight": "Je suis belge"
+          }
+        ]
+      },
+      {
+        "id": "a1_u13_rule_02",
+        "kind": "rule",
+        "titleFr": "Saluer",
+        "titleVi": "Chào hỏi",
+        "bodyFr": "Pour saluer quelqu'un, on dit « Bonjour » à toutes les heures du matin et de l'après-midi jusqu'à ce qu'il fasse nuit. En fin d'après-midi, quand il commence à faire nuit, on dit « Bonsoir ». Seulement dans les situations informelles, on peut utiliser « Salut ! » le jour et la nuit.",
+        "bodyVi": "Để chào ai đó, ta nói 'Bonjour' vào mọi thời điểm buổi sáng và buổi chiều cho tới khi trời tối. Từ cuối chiều lúc trời bắt đầu tối, ta dùng 'Bonsoir'. Chỉ trong tình huống thân mật (bạn bè, người thân) mới dùng 'Salut !' cho cả ngày lẫn đêm.",
+        "examples": [
+          {
+            "fr": "Bonjour, Monsieur Duval ! Comment allez-vous ?",
+            "vi": "Xin chào ông Duval! Ông có khỏe không ạ?",
+            "highlight": "Bonjour"
+          },
+          {
+            "fr": "Salut, Charles ! Ça va ?",
+            "vi": "Chào Charles! Khỏe không cậu?",
+            "highlight": "Salut"
+          }
+        ]
+      },
+      {
+        "id": "a1_u13_rule_03",
+        "kind": "rule",
+        "titleFr": "Prendre congé (Congédier)",
+        "titleVi": "Chào tạm biệt",
+        "bodyFr": "Pour prendre congé (dire au revoir), on utilise « Au revoir » ou encore « Bonne journée » ou « Bonne soirée » en fonction de l'heure, éventuellement « À bientôt » ou « À tout à l'heure ». Seulement dans les situations informelles, on peut utiliser « Salut ! », éventuellement « À plus ! ».",
+        "bodyVi": "Để chào tạm biệt, ta dùng 'Au revoir', hoặc 'Bonne journée' (chúc một ngày tốt lành) / 'Bonne soirée' (chúc buổi tối vui vẻ) tùy thời điểm, hay 'À bientôt' (hẹn sớm gặp lại), 'À tout à l'heure' (hẹn lát nữa gặp lại trong cùng ngày). Trong ngữ cảnh thân mật có thể dùng 'Salut !' hoặc 'À plus !' (hẹn gặp sau nhé!). Lưu ý từ vựng: cách nói chuẩn trong tiếng Pháp cho \"chào tạm biệt / cáo từ\" là 'prendre congé' hoặc 'dire au revoir' (động từ 'congédier' ở tiêu đề bài theo bản gốc giáo trình thực tế thường mang nghĩa \"cho nghỉ việc / tiễn khách về\").",
+        "examples": [
+          {
+            "fr": "Voilà, merci, bonne journée ! — Merci, au revoir.",
+            "vi": "Của bà đây ạ, cảm ơn, chúc bà một ngày tốt lành! — Cảm ơn, tạm biệt.",
+            "highlight": "bonne journée / au revoir"
+          },
+          {
+            "fr": "Salut ! À plus !",
+            "vi": "Tạm biệt nhé! Hẹn gặp sau!",
+            "highlight": "À plus"
+          }
+        ]
+      },
+      {
+        "id": "a1_u13_rule_04",
+        "kind": "tip_vi",
+        "titleFr": "Astuce pour les apprenants vietnamiens",
+        "titleVi": "Mẹo học tập: Lưu ý tuổi, nghề nghiệp, viết hoa quốc tịch & giới từ nơi ở",
+        "bodyFr": "En français : (1) on utilise « avoir » pour l'âge (J'ai 15 ans) ; (2) on omet l'article devant la profession et la nationalité après « être » (Je suis étudiante, sauf avec un adjectif ou après « C'est » : C'est un bon boulanger) ; (3) l'adjectif de nationalité s'écrit en minuscule (je suis français, je suis belge), mais le nom prend une majuscule (un Français, une Belge) ; (4) on dit « habiter à + ville » (à Paris), « en + pays féminin » (en France), « au + pays masculin » (au Vietnam) ; (5) « Salut ! » sert aussi bien à saluer qu'à dire au revoir entre amis.",
+        "bodyVi": "Có 5 điểm người Việt rất dễ nhầm: (1) Nói tuổi luôn dùng động từ 'avoir' (J'ai 15 ans), KHÔNG dùng 'être'. (2) Trước nghề nghiệp và quốc tịch sau 'être' không dùng mạo từ 'un/une' (Je suis étudiante, Il est boulanger — chỉ thêm un/une khi có tính từ đi kèm hoặc sau 'C'est': C'est un bon boulanger). (3) Quy tắc viết hoa quốc tịch: khi là tính từ sau 'être' phải VIẾT THƯỜNG (je suis français, elle est canadienne, je suis belge); chỉ viết hoa khi là danh từ có mạo từ (un Français, une Belge). (4) Giới từ nơi ở: 'habiter à + thành phố' (J'habite à Paris, à Montréal), 'en + quốc gia giống cái/nguyên âm' (en France), 'au + quốc gia giống đực' (au Vietnam), còn địa chỉ đường phố viết trực tiếp hoặc thêm 'au' trước số nhà (J'habite 15, place... / au 14, rue...). (5) Phân biệt rõ 'tu' + 'Salut' (bạn bè — 'Salut !' vừa là Xin chào vừa là Tạm biệt!) với 'vous' + 'Bonjour, Monsieur/Madame' (người lớn, người lạ, nhân viên cửa hàng)."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u13_ex01",
+      "exerciseNumber": 1,
+      "type": "image_prompt_fill",
+      "instructionFr": "Présente les personnages.",
+      "instructionVi": "Quan sát thông tin của 4 nhân vật và hoàn thành câu giới thiệu (tên, quốc tịch, tuổi, nghề nghiệp ở ngôi thứ 3).",
+      "sourcePage": 32,
+      "grammarTag": "introduce_third_person",
+      "difficulty": 1,
+      "points": 16,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u13_ex01_i01",
+            "visualCue": "👩‍🎓🇯🇵",
+            "visualCaptionVi": "Yoko — nữ sinh viên người Nhật Bản, 16 tuổi",
+            "template": "Yoko (japonaise, 16 ans, étudiante) :\n___ Yoko. ___ japonaise. ___ 16 ans. ___ étudiante.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle s'appelle",
+                  "Elle s’appelle",
+                  "elle s'appelle",
+                  "elle s’appelle",
+                  "C'est",
+                  "C’est",
+                  "Voici"
+                ]
+              },
+              {
+                "accepted": [
+                  "Elle est",
+                  "elle est"
+                ]
+              },
+              {
+                "accepted": [
+                  "Elle a",
+                  "elle a"
+                ]
+              },
+              {
+                "accepted": [
+                  "Elle est",
+                  "elle est"
+                ]
+              }
+            ],
+            "explanationVi": "Yoko là nữ ('japonaise', 'étudiante') → Elle s'appelle Yoko. Elle est japonaise. Elle a 16 ans. Elle est étudiante."
+          },
+          {
+            "id": "a1_u13_ex01_i02",
+            "visualCue": "👩‍⚕️🇨🇦",
+            "visualCaptionVi": "Frédérique — nữ y tá người Canada, 30 tuổi",
+            "template": "Frédérique (canadienne, 30 ans, infirmière) :\n___ Frédérique. ___ canadienne. ___ 30 ans. ___ infirmière.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle s'appelle",
+                  "Elle s’appelle",
+                  "elle s'appelle",
+                  "elle s’appelle",
+                  "C'est",
+                  "C’est",
+                  "Voici"
+                ]
+              },
+              {
+                "accepted": [
+                  "Elle est",
+                  "elle est"
+                ]
+              },
+              {
+                "accepted": [
+                  "Elle a",
+                  "elle a"
+                ]
+              },
+              {
+                "accepted": [
+                  "Elle est",
+                  "elle est"
+                ]
+              }
+            ],
+            "explanationVi": "Frédérique là nữ ('canadienne', 'infirmière') → Elle s'appelle Frédérique. Elle est canadienne. Elle a 30 ans. Elle est infirmière."
+          },
+          {
+            "id": "a1_u13_ex01_i03",
+            "visualCue": "👨‍🍳🇫🇷",
+            "visualCaptionVi": "Roland — nam thợ làm bánh người Pháp, 50 tuổi",
+            "template": "Roland (français, 50 ans, boulanger) :\n___ Roland. ___ français. ___ 50 ans. ___ boulanger.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il s'appelle",
+                  "Il s’appelle",
+                  "il s'appelle",
+                  "il s’appelle",
+                  "C'est",
+                  "C’est",
+                  "Voici"
+                ]
+              },
+              {
+                "accepted": [
+                  "Il est",
+                  "il est"
+                ]
+              },
+              {
+                "accepted": [
+                  "Il a",
+                  "il a"
+                ]
+              },
+              {
+                "accepted": [
+                  "Il est",
+                  "il est"
+                ]
+              }
+            ],
+            "explanationVi": "Roland là nam ('français', 'boulanger') → Il s'appelle Roland. Il est français. Il a 50 ans. Il est boulanger."
+          },
+          {
+            "id": "a1_u13_ex01_i04",
+            "visualCue": "👨‍🔬🇨🇭",
+            "visualCaptionVi": "Marcel — nam kỹ sư người Thụy Sĩ, 30 tuổi",
+            "template": "Marcel (suisse, 30 ans, ingénieur) :\n___ Marcel. ___ suisse. ___ 30 ans. ___ ingénieur.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il s'appelle",
+                  "Il s’appelle",
+                  "il s'appelle",
+                  "il s’appelle",
+                  "C'est",
+                  "C’est",
+                  "Voici"
+                ]
+              },
+              {
+                "accepted": [
+                  "Il est",
+                  "il est"
+                ]
+              },
+              {
+                "accepted": [
+                  "Il a",
+                  "il a"
+                ]
+              },
+              {
+                "accepted": [
+                  "Il est",
+                  "il est"
+                ]
+              }
+            ],
+            "explanationVi": "Marcel là nam ('ingénieur') → Il s'appelle Marcel. Il est suisse. Il a 30 ans. Il est ingénieur."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u13_ex02",
+      "exerciseNumber": 2,
+      "type": "inline_choice",
+      "instructionFr": "Écoute le CD et retrouve le bon dessin pour chaque présentation.",
+      "instructionVi": "Nghe đĩa CD và chọn bức tranh (A, B, C hoặc D) khớp với từng lời tự giới thiệu.",
+      "sourcePage": 33,
+      "grammarTag": "listening_self_introduction",
+      "difficulty": 1,
+      "points": 8,
+      "hasAudio": true,
+      "cdTrackNumber": 17,
+      "audioFile": "a1_cd_17.mp3",
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u13_ex02_i01",
+            "beforeBlank": "Présentation 1 (🎧) → Dessin",
+            "options": [
+              "A (👩🇨🇦 Canada)",
+              "B (👧🗼 Paris)",
+              "C (👦🧢🗼 Paris)",
+              "D (👦🇧🇪 Bruxelles)"
+            ],
+            "correctOption": "B (👧🗼 Paris)",
+            "afterBlank": "",
+            "audioTranscriptFr": "Je m'appelle Martine, je suis française et j'ai douze ans. J'habite à Paris, 15, place Denfert-Rochereau.",
+            "audioStartSec": 7.54,
+            "audioEndSec": 18.68,
+            "explanationVi": "Martine là cô bé 12 tuổi người Pháp, sống ở Paris (15, place Denfert-Rochereau) → tranh B (cô bé tóc dài ngồi cạnh chiếc túi xách nhìn ra Tháp Eiffel)."
+          },
+          {
+            "id": "a1_u13_ex02_i02",
+            "beforeBlank": "Présentation 2 (🎧) → Dessin",
+            "options": [
+              "A (👩🇨🇦 Canada)",
+              "B (👧🗼 Paris)",
+              "C (👦🧢🗼 Paris)",
+              "D (👦🇧🇪 Bruxelles)"
+            ],
+            "correctOption": "C (👦🧢🗼 Paris)",
+            "afterBlank": "",
+            "audioTranscriptFr": "Je m'appelle Yvan, je suis français, j'habite à Paris, 8, rue des Rosiers.",
+            "audioStartSec": 22.02,
+            "audioEndSec": 31.24,
+            "explanationVi": "Yvan là chàng trai người Pháp, sống ở Paris (8, rue des Rosiers) → tranh C (chàng trai đội mũ lưỡi trai đứng tựa lan can trước Tháp Eiffel)."
+          },
+          {
+            "id": "a1_u13_ex02_i03",
+            "beforeBlank": "Présentation 3 (🎧) → Dessin",
+            "options": [
+              "A (👩🇨🇦 Canada)",
+              "B (👧🗼 Paris)",
+              "C (👦🧢🗼 Paris)",
+              "D (👦🇧🇪 Bruxelles)"
+            ],
+            "correctOption": "A (👩🇨🇦 Canada)",
+            "afterBlank": "",
+            "audioTranscriptFr": "Je m'appelle Sonia, je suis canadienne, j'ai 20 ans et j'habite à Montréal.",
+            "audioStartSec": 33.94,
+            "audioEndSec": 41.46,
+            "explanationVi": "Sonia là cô gái 20 tuổi người Canada, sống ở Montréal → tranh A (cô gái đứng trước lá cờ Canada)."
+          },
+          {
+            "id": "a1_u13_ex02_i04",
+            "beforeBlank": "Présentation 4 (🎧) → Dessin",
+            "options": [
+              "A (👩🇨🇦 Canada)",
+              "B (👧🗼 Paris)",
+              "C (👦🧢🗼 Paris)",
+              "D (👦🇧🇪 Bruxelles)"
+            ],
+            "correctOption": "D (👦🇧🇪 Bruxelles)",
+            "afterBlank": "",
+            "audioTranscriptFr": "Je m'appelle Raoul. Je suis belge et j'habite à Bruxelles.",
+            "audioStartSec": 44.4,
+            "audioEndSec": 49.42,
+            "explanationVi": "Raoul là chàng trai người Bỉ, sống ở Bruxelles → tranh D (chàng trai đứng trước công trình Atomium ở Bruxelles)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u13_ex03",
+      "exerciseNumber": 3,
+      "type": "dialogue_fill_blank",
+      "instructionFr": "Complète les dialogues avec les formules de salutation, puis écoute le CD pour vérifier.",
+      "instructionVi": "Hoàn thành 3 đoạn hội thoại với các công thức chào hỏi và tạm biệt thích hợp, sau đó nghe đĩa CD để kiểm tra.",
+      "sourcePage": 33,
+      "grammarTag": "greetings_and_farewells_dialogue",
+      "difficulty": 2,
+      "points": 16,
+      "hasAudio": true,
+      "cdTrackNumber": 18,
+      "audioFile": "a1_cd_18.mp3",
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u13_ex03_i01",
+            "template": "Dialogue 1 :\nCharles : (1) ___, Yvan !\nYvan : (2) ___, Charles ! Ça va ?\nCharles : On se voit au lycée ?\nYvan : Oui, à tout à l'heure.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Salut",
+                  "salut"
+                ]
+              },
+              {
+                "accepted": [
+                  "Salut",
+                  "salut"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "« Salut, Yvan ! — Salut, Charles ! Ça va ? — Bien merci. On se voit au lycée ? — Oui, à tout à l'heure. »",
+            "audioStartSec": 9.12,
+            "audioEndSec": 16.6,
+            "explanationVi": "Hai bạn học sinh cấp 3 ('au lycée', 'Ça va ?') chào nhau thân mật nên dùng 'Salut' cho cả (1) và (2)."
+          },
+          {
+            "id": "a1_u13_ex03_i02",
+            "template": "Dialogue 2 :\nM. Duval : M. Grassin, (3) ___ !\nM. Grassin : (4) ___ M. Duval !\nM. Duval : Comment allez-vous ?\nM. Grassin : Bien merci et vous ?\nM. Duval : Très bien.",
+            "blanks": [
+              {
+                "accepted": [
+                  "bonjour",
+                  "Bonjour",
+                  "bonsoir",
+                  "Bonsoir"
+                ]
+              },
+              {
+                "accepted": [
+                  "Bonjour",
+                  "bonjour",
+                  "Bonjour,",
+                  "bonjour,",
+                  "Bonsoir",
+                  "bonsoir",
+                  "Bonsoir,",
+                  "bonsoir,"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "« Monsieur Grassin, bonjour ! — Bonjour, Monsieur Duval ! — Comment allez-vous ? — Bien merci et vous ? — Très bien. »",
+            "audioStartSec": 24.96,
+            "audioEndSec": 36.78,
+            "explanationVi": "Hai quý ông xưng hô lịch sự (Monsieur, vous, Comment allez-vous ?) nên chào nhau bằng 'bonjour' / 'Bonjour'."
+          },
+          {
+            "id": "a1_u13_ex03_i03",
+            "template": "Dialogue 3 :\nMme Dufour : (5) ___\nLe boulanger : (6) ___ Madame Dufour. Que voulez-vous ce matin ?\nMme Dufour : Une baguette et deux croissants s'il vous plaît.\nLe boulanger : Voilà, merci, (7) ___\nMme Dufour : Merci, (8) ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Bonjour",
+                  "bonjour",
+                  "Bonjour !",
+                  "Bonjour!",
+                  "Bonjour.",
+                  "bonjour !"
+                ]
+              },
+              {
+                "accepted": [
+                  "Bonjour",
+                  "bonjour",
+                  "Bonjour,",
+                  "bonjour,"
+                ]
+              },
+              {
+                "accepted": [
+                  "bonne journée",
+                  "Bonne journée",
+                  "bonne journée !",
+                  "bonne journée!",
+                  "bonne journée.",
+                  "Bonne journée !",
+                  "au revoir",
+                  "au revoir !",
+                  "au revoir!",
+                  "au revoir."
+                ]
+              },
+              {
+                "accepted": [
+                  "au revoir",
+                  "Au revoir",
+                  "au revoir.",
+                  "Au revoir.",
+                  "au revoir !",
+                  "au revoir!",
+                  "bonne journée",
+                  "bonne journée !",
+                  "bonne journée!",
+                  "bonne journée."
+                ]
+              }
+            ],
+            "audioTranscriptFr": "« Bonjour ! — Bonjour, Madame Dufour. Que voulez-vous ce matin ? — Une baguette et deux croissants s'il vous plaît. — Voilà, merci, bonne journée ! — Merci, au revoir. »",
+            "audioStartSec": 39.8,
+            "audioEndSec": 52.46,
+            "explanationVi": "Cuộc trò chuyện buổi sáng ('ce matin') ở tiệm bánh mang tính lịch sự: chào bằng 'Bonjour' (5, 6), người bán chúc 'bonne journée' (7) và khách tạm biệt 'au revoir' (8)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u13_ex04",
+      "exerciseNumber": 4,
+      "type": "word_order",
+      "instructionFr": "Remets les phrases du dialogue dans l'ordre puis écoute le CD pour vérifier.",
+      "instructionVi": "Sắp xếp các lời thoại của Bernard và Marc theo đúng trình tự (chia thành 3 phần: chào & hỏi tên, quốc tịch & địa chỉ, hỏi tuổi), sau đó nghe CD để kiểm tra.",
+      "sourcePage": 33,
+      "grammarTag": "dialogue_ordering",
+      "difficulty": 2,
+      "points": 14,
+      "hasAudio": true,
+      "cdTrackNumber": 19,
+      "audioFile": "a1_cd_19.mp3",
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u13_ex04_i01",
+            "tokens": [
+              "Marc, et toi ?",
+              "Salut !",
+              "Moi, Bernard.",
+              "Tu t'appelles comment ?",
+              "Salut !"
+            ],
+            "acceptedSentences": [
+              "Salut ! Salut ! Tu t'appelles comment ? Marc, et toi ? Moi, Bernard."
+            ],
+            "audioTranscriptFr": "B : Salut ! — M : Salut ! — B : Tu t'appelles comment ? — M : Marc, et toi ? — B : Moi, Bernard.",
+            "audioStartSec": 7.08,
+            "audioEndSec": 16.32,
+            "explanationVi": "Phần 1 (câu 1–5): Hai bạn chào nhau ('Salut !' — 'Salut !'), Bernard hỏi tên ('Tu t'appelles comment ?'), Marc trả lời và hỏi lại ('Marc, et toi ?'), Bernard giới thiệu tên ('Moi, Bernard.')."
+          },
+          {
+            "id": "a1_u13_ex04_i02",
+            "tokens": [
+              "15, rue du Bac.",
+              "Tu es français ?",
+              "Moi aussi, j'habite à Paris !",
+              "17, rue de Rennes. Et toi ?",
+              "Non, je suis belge mais j'habite à Paris.",
+              "Tu habites où ?"
+            ],
+            "acceptedSentences": [
+              "Tu es français ? Non, je suis belge mais j'habite à Paris. Moi aussi, j'habite à Paris ! Tu habites où ? 17, rue de Rennes. Et toi ? 15, rue du Bac."
+            ],
+            "audioTranscriptFr": "M : Tu es français ? — B : Non, je suis belge mais j'habite à Paris. — M : Moi aussi, j'habite à Paris ! — B : Tu habites où ? — M : 17, rue de Rennes. Et toi ? — B : 15, rue du Bac.",
+            "audioStartSec": 17.86,
+            "audioEndSec": 34.64,
+            "explanationVi": "Phần 2 (câu 6–11): Hỏi quốc tịch ('Tu es français ?' → 'Non, je suis belge mais j'habite à Paris.'), nối tiếp bằng 'Moi aussi, j'habite à Paris !', rồi hỏi địa chỉ ('Tu habites où ?' → '17, rue de Rennes. Et toi ?' → '15, rue du Bac.')."
+          },
+          {
+            "id": "a1_u13_ex04_i03",
+            "tokens": [
+              "Moi, j'ai quinze ans...",
+              "Quel âge as-tu ?",
+              "Quatorze ans, et toi ?"
+            ],
+            "acceptedSentences": [
+              "Quel âge as-tu ? Quatorze ans, et toi ? Moi, j'ai quinze ans..."
+            ],
+            "audioTranscriptFr": "M : Quel âge as-tu ? — B : Quatorze ans, et toi ? — M : Moi, j'ai quinze ans.",
+            "audioStartSec": 36.02,
+            "audioEndSec": 42.66,
+            "explanationVi": "Phần 3 (câu 12–14): Hỏi tuổi ('Quel âge as-tu ?') → Bernard trả lời và hỏi lại ('Quatorze ans, et toi ?') → Marc đáp ('Moi, j'ai quinze ans...')."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u13_ex05",
+      "exerciseNumber": 5,
+      "type": "free_writing",
+      "instructionFr": "Mathieu va s'inscrire au club de gym. Invente le dialogue entre Mathieu et la secrétaire. Elle demande son nom, son adresse, son âge, etc.",
+      "instructionVi": "Mathieu đến đăng ký tham gia câu lạc bộ thể dục (gym). Hãy tự viết đoạn hội thoại giữa Mathieu và cô thư ký (cô ấy hỏi tên, địa chỉ, tuổi, quốc tịch...).",
+      "sourcePage": 33,
+      "grammarTag": "free_writing_gym_registration",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "promptsFr": [
+          "Mathieu va s'inscrire au club de gym. Invente le dialogue entre Mathieu et la secrétaire. Elle demande son nom, son adresse, son âge, etc."
+        ],
+        "referenceAnswersFr": [
+          "La secrétaire : Bonjour Monsieur ! Vous voulez vous inscrire au club de gym ?\nMathieu : Bonjour Madame, oui, s'il vous plaît.\nLa secrétaire : Comment vous appelez-vous ?\nMathieu : Je m'appelle Mathieu Moreau.\nLa secrétaire : Quel âge avez-vous ?\nMathieu : J'ai 20 ans.\nLa secrétaire : Quelle est votre adresse ?\nMathieu : J'habite au 14, rue de la République.\nLa secrétaire : Quelle est votre nationalité et quelle est votre profession ?\nMathieu : Je suis français et je suis étudiant.\nLa secrétaire : Très bien, merci ! Bonne journée !\nMathieu : Merci, au revoir Madame !"
+        ],
+        "rubricVi": "Kiểm tra đoạn hội thoại có đủ các yếu tố: (1) Lời chào lịch sự dùng ngôi 'vous' (Bonjour Monsieur / Madame), (2) Câu hỏi và trả lời về tên (Comment vous appelez-vous ? / Je m'appelle Mathieu...), (3) Tuổi với động từ avoir (Quel âge avez-vous ? / J'ai ... ans), (4) Địa chỉ (Quelle est votre adresse ? / J'habite ...), (5) Quốc tịch/nghề nghiệp không dùng mạo từ sau être, và (6) Lời chào tạm biệt (Au revoir / Bonne journée)."
+      }
+    },
+    {
+      "id": "a1_u13_ex06",
+      "exerciseNumber": 6,
+      "type": "free_writing",
+      "instructionFr": "Imagine que tu entres dans une boulangerie en France et complète le dialogue.",
+      "instructionVi": "Tưởng tượng bạn bước vào một tiệm bánh ở Pháp và tự điền 7 lời thoại của khách hàng (1)–(7) vào đoạn hội thoại.",
+      "sourcePage": 34,
+      "grammarTag": "free_writing_bakery_dialogue",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "promptsFr": [
+          "Client : Bonjour.\nBoulanger : Bonjour, vous désirez ?\nClient : (1) ________________________\nBoulanger : Très bien. Avec ceci ?\nClient : (2) ________________________\nBoulanger : Voilà. 5,40 euros, s'il vous plaît.\nClient : (3) ________________________\nBoulanger : Merci et bonnes vacances... Vous êtes en vacances, non ?\nClient : (4) ________________________\nBoulanger : De quelle nationalité êtes-vous ?\nClient : (5) ________________________\nBoulanger : Oh vraiment ? J'adore ce pays... Quelle ville habitez-vous ?\nClient : (6) ________________________\nBoulanger : Très bien... Alors bon séjour ! Au revoir.\nClient : (7) ________________________ !"
+        ],
+        "referenceAnswersFr": [
+          "(1) Je voudrais une baguette et deux croissants, s'il vous plaît.\n(2) Deux pains au chocolat aussi, s'il vous plaît. Ce sera tout.\n(3) Voilà, merci.\n(4) Oui, je suis en vacances en France.\n(5) Je suis vietnamien. (hoặc : Je suis vietnamienne.)\n(6) J'habite à Hanoï. (hoặc : J'habite à Hô Chi Minh-Ville.)\n(7) Merci beaucoup, bonne journée et au revoir !"
+        ],
+        "rubricVi": "Kiểm tra đủ 7 lời thoại theo đúng mạch giao tiếp lịch sự: (1) Gọi món bánh lịch sự kèm 's'il vous plaît', (2) Gọi thêm món hoặc nói 'Non merci, c'est tout', (3) Đưa tiền và cảm ơn ('Voilà, merci'), (4) Xác nhận đang đi du lịch ('Oui, je suis en vacances'), (5) Nêu quốc tịch đúng giống đực/cái không có mạo từ ('Je suis vietnamien / vietnamienne'), (6) Nêu thành phố sinh sống ('J'habite à ...'), (7) Cảm ơn và chào tạm biệt ('Merci, bonne journée ! / Au revoir !')."
+      }
+    },
+    {
+      "id": "a1_u13_ex07",
+      "exerciseNumber": 7,
+      "type": "free_writing",
+      "instructionFr": "Complète le formulaire d'inscription pour trouver un correspondant en langue française sur internet.",
+      "instructionVi": "Hoàn thành phiếu đăng ký trực tuyến để tìm bạn trao đổi thư từ bằng tiếng Pháp với thông tin cá nhân của bạn.",
+      "sourcePage": 34,
+      "grammarTag": "free_writing_registration_form",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "promptsFr": [
+          "Nom :\nPrénom :\nNationalité :\nÂge :\nSexe : homme ? femme ?\nAdresse personnelle :\nPays :\nTéléphone :\nLangue(s) parlée(s) :\nVoyage(s) à l'étranger :\nProfession :\nLoisir(s) :"
+        ],
+        "referenceAnswersFr": [
+          "Nom : Nguyen\nPrénom : Minh\nNationalité : vietnamienne\nÂge : 22 ans\nSexe : homme\nAdresse personnelle : 25, rue Ly Thuong Kiet, Hanoï\nPays : Vietnam\nTéléphone : +84 912 345 678\nLangue(s) parlée(s) : vietnamien, anglais, français\nVoyage(s) à l'étranger : Japon, Thaïlande\nProfession : étudiant\nLoisir(s) : lecture, musique, natation, voyages"
+        ],
+        "rubricVi": "Kiểm tra đã điền đủ 12 mục trong biểu mẫu: Nom (họ), Prénom (tên), Nationalité (quốc tịch — dạng tính từ viết thường; lưu ý trên biểu mẫu tiếng Pháp thường chia giống cái hợp với danh từ 'la nationalité' như 'vietnamienne' / 'française' ngay cả với nam giới), Âge (tuổi + 'ans'), Sexe (homme/femme), Adresse personnelle (địa chỉ), Pays (tên nước viết hoa), Téléphone (số điện thoại), Langue(s) parlée(s) (các ngôn ngữ viết thường), Voyage(s) à l'étranger (các nước từng đi), Profession (nghề nghiệp không cần mạo từ), Loisir(s) (sở thích)."
+      }
+    }
+  ]
+}

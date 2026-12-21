@@ -46,6 +46,59 @@
 		B00000020000000000000015 /* dictionary_fr_vi.sqlite in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000015 /* dictionary_fr_vi.sqlite */; };
 		B00000020000000000000016 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000016 /* Assets.xcassets */; };
 		B00000030000000000000001 /* GrammaireCore in Frameworks */ = {isa = PBXBuildFile; productRef = P00000010000000000000002 /* GrammaireCore */; };
+		B00000010000000000000023 /* BookAudioPlayerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000023 /* BookAudioPlayerService.swift */; };
+		B00000010000000000000024 /* BookAudioDeckView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000024 /* BookAudioDeckView.swift */; };
+		B00000020000000000000017 /* a1_u07.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000017 /* a1_u07.json */; };
+		B00000020000000000000018 /* a1_u08.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000018 /* a1_u08.json */; };
+		B00000020000000000000019 /* a1_u09.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000019 /* a1_u09.json */; };
+		B00000020000000000000020 /* a1_u10.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000020 /* a1_u10.json */; };
+		B00000020000000000000021 /* a1_u11.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000021 /* a1_u11.json */; };
+		B00000020000000000000022 /* a1_u12.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000022 /* a1_u12.json */; };
+		B00000020000000000000023 /* a1_u13.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000023 /* a1_u13.json */; };
+		B00000020000000000000024 /* cd_transcripts_a1.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000024 /* cd_transcripts_a1.json */; };
+		B00000020000000000000101 /* a1_cd_01.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000101 /* a1_cd_01.mp3 */; };
+		B00000020000000000000102 /* a1_cd_02.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000102 /* a1_cd_02.mp3 */; };
+		B00000020000000000000103 /* a1_cd_03.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000103 /* a1_cd_03.mp3 */; };
+		B00000020000000000000104 /* a1_cd_04.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000104 /* a1_cd_04.mp3 */; };
+		B00000020000000000000105 /* a1_cd_05.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000105 /* a1_cd_05.mp3 */; };
+		B00000020000000000000106 /* a1_cd_06.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000106 /* a1_cd_06.mp3 */; };
+		B00000020000000000000107 /* a1_cd_07.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000107 /* a1_cd_07.mp3 */; };
+		B00000020000000000000108 /* a1_cd_08.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000108 /* a1_cd_08.mp3 */; };
+		B00000020000000000000109 /* a1_cd_09.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000109 /* a1_cd_09.mp3 */; };
+		B00000020000000000000110 /* a1_cd_10.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000110 /* a1_cd_10.mp3 */; };
+		B00000020000000000000111 /* a1_cd_11.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000111 /* a1_cd_11.mp3 */; };
+		B00000020000000000000112 /* a1_cd_12.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000112 /* a1_cd_12.mp3 */; };
+		B00000020000000000000113 /* a1_cd_13.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000113 /* a1_cd_13.mp3 */; };
+		B00000020000000000000114 /* a1_cd_14.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000114 /* a1_cd_14.mp3 */; };
+		B00000020000000000000115 /* a1_cd_15.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000115 /* a1_cd_15.mp3 */; };
+		B00000020000000000000116 /* a1_cd_16.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000116 /* a1_cd_16.mp3 */; };
+		B00000020000000000000117 /* a1_cd_17.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000117 /* a1_cd_17.mp3 */; };
+		B00000020000000000000118 /* a1_cd_18.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000118 /* a1_cd_18.mp3 */; };
+		B00000020000000000000119 /* a1_cd_19.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000119 /* a1_cd_19.mp3 */; };
+		B00000020000000000000120 /* a1_cd_20.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000120 /* a1_cd_20.mp3 */; };
+		B00000020000000000000121 /* a1_cd_21.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000121 /* a1_cd_21.mp3 */; };
+		B00000020000000000000122 /* a1_cd_22.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000122 /* a1_cd_22.mp3 */; };
+		B00000020000000000000123 /* a1_cd_23.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000123 /* a1_cd_23.mp3 */; };
+		B00000020000000000000124 /* a1_cd_24.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000124 /* a1_cd_24.mp3 */; };
+		B00000020000000000000125 /* a1_cd_25.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000125 /* a1_cd_25.mp3 */; };
+		B00000020000000000000126 /* a1_cd_26.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000126 /* a1_cd_26.mp3 */; };
+		B00000020000000000000127 /* a1_cd_27.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000127 /* a1_cd_27.mp3 */; };
+		B00000020000000000000128 /* a1_cd_28.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000128 /* a1_cd_28.mp3 */; };
+		B00000020000000000000129 /* a1_cd_29.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000129 /* a1_cd_29.mp3 */; };
+		B00000020000000000000130 /* a1_cd_30.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000130 /* a1_cd_30.mp3 */; };
+		B00000020000000000000131 /* a1_cd_31.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000131 /* a1_cd_31.mp3 */; };
+		B00000020000000000000132 /* a1_cd_32.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000132 /* a1_cd_32.mp3 */; };
+		B00000020000000000000133 /* a1_cd_33.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000133 /* a1_cd_33.mp3 */; };
+		B00000020000000000000134 /* a1_cd_34.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000134 /* a1_cd_34.mp3 */; };
+		B00000020000000000000135 /* a1_cd_35.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000135 /* a1_cd_35.mp3 */; };
+		B00000020000000000000136 /* a1_cd_36.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000136 /* a1_cd_36.mp3 */; };
+		B00000020000000000000137 /* a1_cd_37.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000137 /* a1_cd_37.mp3 */; };
+		B00000020000000000000138 /* a1_cd_38.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000138 /* a1_cd_38.mp3 */; };
+		B00000020000000000000139 /* a1_cd_39.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000139 /* a1_cd_39.mp3 */; };
+		B00000020000000000000140 /* a1_cd_40.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000140 /* a1_cd_40.mp3 */; };
+		B00000020000000000000141 /* a1_cd_41.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000141 /* a1_cd_41.mp3 */; };
+		B00000020000000000000142 /* a1_cd_42.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000142 /* a1_cd_42.mp3 */; };
+		B00000020000000000000143 /* a1_cd_43.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000143 /* a1_cd_43.mp3 */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -89,6 +142,59 @@
 		F00000020000000000000014 /* dictionary_a1.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = App/Resources/dictionary_a1.json; sourceTree = "<group>"; };
 		F00000020000000000000015 /* dictionary_fr_vi.sqlite */ = {isa = PBXFileReference; lastKnownFileType = file; path = App/Resources/dictionary_fr_vi.sqlite; sourceTree = "<group>"; };
 		F00000020000000000000016 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = App/Assets.xcassets; sourceTree = "<group>"; };
+		F00000010000000000000023 /* BookAudioPlayerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Services/BookAudioPlayerService.swift; sourceTree = "<group>"; };
+		F00000010000000000000024 /* BookAudioDeckView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Views/Toolbox/BookAudioDeckView.swift; sourceTree = "<group>"; };
+		F00000020000000000000017 /* a1_u07.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = App/Resources/a1_u07.json; sourceTree = "<group>"; };
+		F00000020000000000000018 /* a1_u08.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = App/Resources/a1_u08.json; sourceTree = "<group>"; };
+		F00000020000000000000019 /* a1_u09.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = App/Resources/a1_u09.json; sourceTree = "<group>"; };
+		F00000020000000000000020 /* a1_u10.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = App/Resources/a1_u10.json; sourceTree = "<group>"; };
+		F00000020000000000000021 /* a1_u11.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = App/Resources/a1_u11.json; sourceTree = "<group>"; };
+		F00000020000000000000022 /* a1_u12.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = App/Resources/a1_u12.json; sourceTree = "<group>"; };
+		F00000020000000000000023 /* a1_u13.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = App/Resources/a1_u13.json; sourceTree = "<group>"; };
+		F00000020000000000000024 /* cd_transcripts_a1.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = App/Resources/cd_transcripts_a1.json; sourceTree = "<group>"; };
+		F00000020000000000000101 /* a1_cd_01.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_01.mp3; sourceTree = "<group>"; };
+		F00000020000000000000102 /* a1_cd_02.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_02.mp3; sourceTree = "<group>"; };
+		F00000020000000000000103 /* a1_cd_03.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_03.mp3; sourceTree = "<group>"; };
+		F00000020000000000000104 /* a1_cd_04.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_04.mp3; sourceTree = "<group>"; };
+		F00000020000000000000105 /* a1_cd_05.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_05.mp3; sourceTree = "<group>"; };
+		F00000020000000000000106 /* a1_cd_06.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_06.mp3; sourceTree = "<group>"; };
+		F00000020000000000000107 /* a1_cd_07.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_07.mp3; sourceTree = "<group>"; };
+		F00000020000000000000108 /* a1_cd_08.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_08.mp3; sourceTree = "<group>"; };
+		F00000020000000000000109 /* a1_cd_09.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_09.mp3; sourceTree = "<group>"; };
+		F00000020000000000000110 /* a1_cd_10.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_10.mp3; sourceTree = "<group>"; };
+		F00000020000000000000111 /* a1_cd_11.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_11.mp3; sourceTree = "<group>"; };
+		F00000020000000000000112 /* a1_cd_12.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_12.mp3; sourceTree = "<group>"; };
+		F00000020000000000000113 /* a1_cd_13.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_13.mp3; sourceTree = "<group>"; };
+		F00000020000000000000114 /* a1_cd_14.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_14.mp3; sourceTree = "<group>"; };
+		F00000020000000000000115 /* a1_cd_15.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_15.mp3; sourceTree = "<group>"; };
+		F00000020000000000000116 /* a1_cd_16.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_16.mp3; sourceTree = "<group>"; };
+		F00000020000000000000117 /* a1_cd_17.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_17.mp3; sourceTree = "<group>"; };
+		F00000020000000000000118 /* a1_cd_18.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_18.mp3; sourceTree = "<group>"; };
+		F00000020000000000000119 /* a1_cd_19.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_19.mp3; sourceTree = "<group>"; };
+		F00000020000000000000120 /* a1_cd_20.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_20.mp3; sourceTree = "<group>"; };
+		F00000020000000000000121 /* a1_cd_21.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_21.mp3; sourceTree = "<group>"; };
+		F00000020000000000000122 /* a1_cd_22.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_22.mp3; sourceTree = "<group>"; };
+		F00000020000000000000123 /* a1_cd_23.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_23.mp3; sourceTree = "<group>"; };
+		F00000020000000000000124 /* a1_cd_24.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_24.mp3; sourceTree = "<group>"; };
+		F00000020000000000000125 /* a1_cd_25.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_25.mp3; sourceTree = "<group>"; };
+		F00000020000000000000126 /* a1_cd_26.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_26.mp3; sourceTree = "<group>"; };
+		F00000020000000000000127 /* a1_cd_27.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_27.mp3; sourceTree = "<group>"; };
+		F00000020000000000000128 /* a1_cd_28.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_28.mp3; sourceTree = "<group>"; };
+		F00000020000000000000129 /* a1_cd_29.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_29.mp3; sourceTree = "<group>"; };
+		F00000020000000000000130 /* a1_cd_30.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_30.mp3; sourceTree = "<group>"; };
+		F00000020000000000000131 /* a1_cd_31.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_31.mp3; sourceTree = "<group>"; };
+		F00000020000000000000132 /* a1_cd_32.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_32.mp3; sourceTree = "<group>"; };
+		F00000020000000000000133 /* a1_cd_33.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_33.mp3; sourceTree = "<group>"; };
+		F00000020000000000000134 /* a1_cd_34.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_34.mp3; sourceTree = "<group>"; };
+		F00000020000000000000135 /* a1_cd_35.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_35.mp3; sourceTree = "<group>"; };
+		F00000020000000000000136 /* a1_cd_36.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_36.mp3; sourceTree = "<group>"; };
+		F00000020000000000000137 /* a1_cd_37.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_37.mp3; sourceTree = "<group>"; };
+		F00000020000000000000138 /* a1_cd_38.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_38.mp3; sourceTree = "<group>"; };
+		F00000020000000000000139 /* a1_cd_39.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_39.mp3; sourceTree = "<group>"; };
+		F00000020000000000000140 /* a1_cd_40.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_40.mp3; sourceTree = "<group>"; };
+		F00000020000000000000141 /* a1_cd_41.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_41.mp3; sourceTree = "<group>"; };
+		F00000020000000000000142 /* a1_cd_42.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_42.mp3; sourceTree = "<group>"; };
+		F00000020000000000000143 /* a1_cd_43.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_43.mp3; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -138,6 +244,8 @@
 				F00000010000000000000017 /* SRSReviewView.swift */,
 				F00000010000000000000018 /* ToolboxView.swift */,
 				F00000010000000000000019 /* SelfEvaluationView.swift */,
+				F00000010000000000000023 /* BookAudioPlayerService.swift */,
+				F00000010000000000000024 /* BookAudioDeckView.swift */,
 				G00000010000000000000002 /* Resources */,
 			);
 			name = App;
@@ -161,6 +269,57 @@
 				F00000020000000000000009 /* conjugations.json */,
 				F00000020000000000000014 /* dictionary_a1.json */,
 				F00000020000000000000015 /* dictionary_fr_vi.sqlite */,
+				F00000020000000000000017 /* a1_u07.json */,
+				F00000020000000000000018 /* a1_u08.json */,
+				F00000020000000000000019 /* a1_u09.json */,
+				F00000020000000000000020 /* a1_u10.json */,
+				F00000020000000000000021 /* a1_u11.json */,
+				F00000020000000000000022 /* a1_u12.json */,
+				F00000020000000000000023 /* a1_u13.json */,
+				F00000020000000000000024 /* cd_transcripts_a1.json */,
+				F00000020000000000000101 /* a1_cd_01.mp3 */,
+				F00000020000000000000102 /* a1_cd_02.mp3 */,
+				F00000020000000000000103 /* a1_cd_03.mp3 */,
+				F00000020000000000000104 /* a1_cd_04.mp3 */,
+				F00000020000000000000105 /* a1_cd_05.mp3 */,
+				F00000020000000000000106 /* a1_cd_06.mp3 */,
+				F00000020000000000000107 /* a1_cd_07.mp3 */,
+				F00000020000000000000108 /* a1_cd_08.mp3 */,
+				F00000020000000000000109 /* a1_cd_09.mp3 */,
+				F00000020000000000000110 /* a1_cd_10.mp3 */,
+				F00000020000000000000111 /* a1_cd_11.mp3 */,
+				F00000020000000000000112 /* a1_cd_12.mp3 */,
+				F00000020000000000000113 /* a1_cd_13.mp3 */,
+				F00000020000000000000114 /* a1_cd_14.mp3 */,
+				F00000020000000000000115 /* a1_cd_15.mp3 */,
+				F00000020000000000000116 /* a1_cd_16.mp3 */,
+				F00000020000000000000117 /* a1_cd_17.mp3 */,
+				F00000020000000000000118 /* a1_cd_18.mp3 */,
+				F00000020000000000000119 /* a1_cd_19.mp3 */,
+				F00000020000000000000120 /* a1_cd_20.mp3 */,
+				F00000020000000000000121 /* a1_cd_21.mp3 */,
+				F00000020000000000000122 /* a1_cd_22.mp3 */,
+				F00000020000000000000123 /* a1_cd_23.mp3 */,
+				F00000020000000000000124 /* a1_cd_24.mp3 */,
+				F00000020000000000000125 /* a1_cd_25.mp3 */,
+				F00000020000000000000126 /* a1_cd_26.mp3 */,
+				F00000020000000000000127 /* a1_cd_27.mp3 */,
+				F00000020000000000000128 /* a1_cd_28.mp3 */,
+				F00000020000000000000129 /* a1_cd_29.mp3 */,
+				F00000020000000000000130 /* a1_cd_30.mp3 */,
+				F00000020000000000000131 /* a1_cd_31.mp3 */,
+				F00000020000000000000132 /* a1_cd_32.mp3 */,
+				F00000020000000000000133 /* a1_cd_33.mp3 */,
+				F00000020000000000000134 /* a1_cd_34.mp3 */,
+				F00000020000000000000135 /* a1_cd_35.mp3 */,
+				F00000020000000000000136 /* a1_cd_36.mp3 */,
+				F00000020000000000000137 /* a1_cd_37.mp3 */,
+				F00000020000000000000138 /* a1_cd_38.mp3 */,
+				F00000020000000000000139 /* a1_cd_39.mp3 */,
+				F00000020000000000000140 /* a1_cd_40.mp3 */,
+				F00000020000000000000141 /* a1_cd_41.mp3 */,
+				F00000020000000000000142 /* a1_cd_42.mp3 */,
+				F00000020000000000000143 /* a1_cd_43.mp3 */,
 			);
 			name = Resources;
 			sourceTree = "<group>";
@@ -249,6 +408,57 @@
 				B00000020000000000000009 /* conjugations.json in Resources */,
 				B00000020000000000000014 /* dictionary_a1.json in Resources */,
 				B00000020000000000000015 /* dictionary_fr_vi.sqlite in Resources */,
+				B00000020000000000000017 /* a1_u07.json in Resources */,
+				B00000020000000000000018 /* a1_u08.json in Resources */,
+				B00000020000000000000019 /* a1_u09.json in Resources */,
+				B00000020000000000000020 /* a1_u10.json in Resources */,
+				B00000020000000000000021 /* a1_u11.json in Resources */,
+				B00000020000000000000022 /* a1_u12.json in Resources */,
+				B00000020000000000000023 /* a1_u13.json in Resources */,
+				B00000020000000000000024 /* cd_transcripts_a1.json in Resources */,
+				B00000020000000000000101 /* a1_cd_01.mp3 in Resources */,
+				B00000020000000000000102 /* a1_cd_02.mp3 in Resources */,
+				B00000020000000000000103 /* a1_cd_03.mp3 in Resources */,
+				B00000020000000000000104 /* a1_cd_04.mp3 in Resources */,
+				B00000020000000000000105 /* a1_cd_05.mp3 in Resources */,
+				B00000020000000000000106 /* a1_cd_06.mp3 in Resources */,
+				B00000020000000000000107 /* a1_cd_07.mp3 in Resources */,
+				B00000020000000000000108 /* a1_cd_08.mp3 in Resources */,
+				B00000020000000000000109 /* a1_cd_09.mp3 in Resources */,
+				B00000020000000000000110 /* a1_cd_10.mp3 in Resources */,
+				B00000020000000000000111 /* a1_cd_11.mp3 in Resources */,
+				B00000020000000000000112 /* a1_cd_12.mp3 in Resources */,
+				B00000020000000000000113 /* a1_cd_13.mp3 in Resources */,
+				B00000020000000000000114 /* a1_cd_14.mp3 in Resources */,
+				B00000020000000000000115 /* a1_cd_15.mp3 in Resources */,
+				B00000020000000000000116 /* a1_cd_16.mp3 in Resources */,
+				B00000020000000000000117 /* a1_cd_17.mp3 in Resources */,
+				B00000020000000000000118 /* a1_cd_18.mp3 in Resources */,
+				B00000020000000000000119 /* a1_cd_19.mp3 in Resources */,
+				B00000020000000000000120 /* a1_cd_20.mp3 in Resources */,
+				B00000020000000000000121 /* a1_cd_21.mp3 in Resources */,
+				B00000020000000000000122 /* a1_cd_22.mp3 in Resources */,
+				B00000020000000000000123 /* a1_cd_23.mp3 in Resources */,
+				B00000020000000000000124 /* a1_cd_24.mp3 in Resources */,
+				B00000020000000000000125 /* a1_cd_25.mp3 in Resources */,
+				B00000020000000000000126 /* a1_cd_26.mp3 in Resources */,
+				B00000020000000000000127 /* a1_cd_27.mp3 in Resources */,
+				B00000020000000000000128 /* a1_cd_28.mp3 in Resources */,
+				B00000020000000000000129 /* a1_cd_29.mp3 in Resources */,
+				B00000020000000000000130 /* a1_cd_30.mp3 in Resources */,
+				B00000020000000000000131 /* a1_cd_31.mp3 in Resources */,
+				B00000020000000000000132 /* a1_cd_32.mp3 in Resources */,
+				B00000020000000000000133 /* a1_cd_33.mp3 in Resources */,
+				B00000020000000000000134 /* a1_cd_34.mp3 in Resources */,
+				B00000020000000000000135 /* a1_cd_35.mp3 in Resources */,
+				B00000020000000000000136 /* a1_cd_36.mp3 in Resources */,
+				B00000020000000000000137 /* a1_cd_37.mp3 in Resources */,
+				B00000020000000000000138 /* a1_cd_38.mp3 in Resources */,
+				B00000020000000000000139 /* a1_cd_39.mp3 in Resources */,
+				B00000020000000000000140 /* a1_cd_40.mp3 in Resources */,
+				B00000020000000000000141 /* a1_cd_41.mp3 in Resources */,
+				B00000020000000000000142 /* a1_cd_42.mp3 in Resources */,
+				B00000020000000000000143 /* a1_cd_43.mp3 in Resources */,
 				B00000020000000000000016 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -281,6 +491,8 @@
 				B00000010000000000000016 /* CrosswordGridView.swift in Sources */,
 				B00000010000000000000017 /* SRSReviewView.swift in Sources */,
 				B00000010000000000000018 /* ToolboxView.swift in Sources */,
+				B00000010000000000000023 /* BookAudioPlayerService.swift in Sources */,
+				B00000010000000000000024 /* BookAudioDeckView.swift in Sources */,
 				B00000010000000000000019 /* SelfEvaluationView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

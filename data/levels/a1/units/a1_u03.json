@@ -36,16 +36,16 @@
         "titleFr": "Règle générale",
         "titleVi": "Quy tắc chung",
         "headers": [
-          "MASCULIN",
-          "FÉMININ",
-          "MASCULIN",
-          "FÉMININ"
+          "Adjectifs (M)",
+          "Adjectifs (F)",
+          "Noms (M)",
+          "Noms (F)"
         ],
         "rows": [
           [
-            "grand + - e",
+            "grand + -e",
             "grande",
-            "un cousin + - e",
+            "un cousin + -e",
             "une cousine"
           ]
         ]
@@ -55,10 +55,10 @@
         "titleFr": "Particularités",
         "titleVi": "Các trường hợp đặc biệt",
         "headers": [
-          "MASCULIN",
-          "FÉMININ",
-          "MASCULIN",
-          "FÉMININ"
+          "Adjectifs (M)",
+          "Adjectifs (F)",
+          "Noms (M)",
+          "Noms (F)"
         ],
         "rows": [
           [
@@ -70,8 +70,8 @@
           [
             "italien /enne",
             "italienne",
-            "un italien",
-            "une italienne"
+            "un Italien",
+            "une Italienne"
           ],
           [
             "mignon /onne",
@@ -130,28 +130,36 @@
       {
         "id": "a1_u03_rule_02",
         "kind": "attention",
-        "bodyFr": "Certains mots changent complètement ou ont des terminaisons spécifiques au féminin (ex. : père → mère, roux → rousse, long → longue).",
-        "bodyVi": "Một số từ thay đổi hoàn toàn hoặc có đuôi biến đổi riêng ở giống cái mà bạn cần học thuộc lòng.",
+        "bodyFr": "Certains mots changent complètement ou ont des terminaisons irrégulières au féminin (ex. : père → mère, frère → sœur, oncle → tante, neveu → nièce, garçon → fille, homme → femme, copain → copine, acteur → actrice, roux → rousse, doux → douce, gentil → gentille, gros → grosse, long → longue, blanc → blanche, bon → bonne).",
+        "bodyVi": "Một số danh từ đổi gốc hoàn toàn (père → mère, frère → sœur, oncle → tante, garçon → fille, homme → femme) và nhiều tính từ/danh từ có đuôi bất quy tắc cần học thuộc lòng (như -teur → -trice: acteur → actrice; blanc → blanche; long → longue; doux → douce; roux → rousse; gentil → gentille; gros → grosse; bon → bonne).",
         "titleFr": "Cas particuliers et irréguliers",
         "titleVi": "Các trường hợp bất quy tắc quan trọng",
         "examples": [
           {
-            "fr": "père → mère",
-            "vi": "bố → mẹ"
+            "fr": "père → mère ; frère → sœur ; oncle → tante ; garçon → fille",
+            "vi": "bố → mẹ ; anh/em trai → chị/em gái ; chú/bác → cô/dì ; bé trai → bé gái"
           },
           {
-            "fr": "long → longue",
-            "vi": "dài (đực) → dài (cái)"
+            "fr": "acteur → actrice ; copain → copine",
+            "vi": "nam diễn viên → nữ diễn viên ; bạn nam → bạn nữ"
+          },
+          {
+            "fr": "long → longue ; blanc → blanche ; doux → douce ; roux → rousse",
+            "vi": "dài ; trắng ; dịu dàng/mềm mại ; tóc hung đỏ"
+          },
+          {
+            "fr": "gentil → gentille ; gros → grosse ; bon → bonne",
+            "vi": "tốt bụng ; to/béo ; ngon/tốt"
           }
         ]
       },
       {
         "id": "a1_u03_rule_03",
         "kind": "tip_vi",
-        "bodyFr": "Attention aux consonnes finales muettes en français (comme le -d de grand ou le -t de petit) qui se prononcent au féminin grâce au -e ajoutés.",
-        "bodyVi": "Hãy chú ý các phụ âm cuối câm trong tiếng Pháp (như -d trong grand hoặc -t trong petit) sẽ được phát âm khi chuyển sang giống cái (grande, petite) do có thêm âm -e phía sau.",
-        "titleFr": "Mẹo cho người Việt",
-        "titleVi": "Mẹo cho người Việt"
+        "bodyFr": "Attention aux consonnes finales muettes en français (comme le -d de grand ou le -t de petit) qui se prononcent au féminin grâce au -e ajouté (grande, petite).",
+        "bodyVi": "Hãy chú ý các phụ âm cuối câm trong tiếng Pháp (như -d trong grand hoặc -t trong petit) sẽ được phát âm khi chuyển sang giống cái (grande, petite) do có thêm chữ -e phía sau (chữ -e cuối vẫn câm, nhưng làm phụ âm đứng trước nó được phát âm). Với bon [bɔ̃] → bonne [bɔn], âm mũi biến mất và nghe rõ âm [n].",
+        "titleFr": "Prononciation du féminin",
+        "titleVi": "Mẹo phát âm cho người Việt"
       }
     ]
   },
@@ -209,7 +217,7 @@
               "rousse"
             ],
             "correctOption": "rousse",
-            "afterBlank": "",
+            "afterBlank": ".",
             "explanationVi": "'La femme' là giống cái, tính từ 'roux' đổi sang giống cái bất quy tắc thành 'rousse'."
           },
           {
@@ -220,7 +228,7 @@
               "grise"
             ],
             "correctOption": "grise",
-            "afterBlank": "",
+            "afterBlank": ".",
             "explanationVi": "'La jupe' là giống cái, dạng giống cái của 'gris' là 'grise'."
           },
           {
@@ -231,7 +239,7 @@
               "noire"
             ],
             "correctOption": "noire",
-            "afterBlank": "",
+            "afterBlank": ".",
             "explanationVi": "'L’écharpe' là giống cái, dùng 'noire'."
           },
           {
@@ -242,7 +250,7 @@
               "bleue"
             ],
             "correctOption": "bleu",
-            "afterBlank": "",
+            "afterBlank": ".",
             "explanationVi": "'Le pantalon' là giống đực, dùng dạng đực 'bleu'."
           },
           {
@@ -371,7 +379,7 @@
                 ]
               }
             ],
-            "explanationVi": "Danh từ kết thúc bằng -e giữ nguyên hình thức ở cả hai giống."
+            "explanationVi": "Nhiều danh từ chỉ người/nghề nghiệp kết thúc bằng -e (như acrobate, journaliste, élève) giữ nguyên hình thức ở cả hai giống (nhưng vẫn có ngoại lệ như un oncle → une tante, un père → une mère)."
           },
           {
             "id": "a1_u03_ex02_i09",
@@ -691,7 +699,7 @@
                 ]
               }
             ],
-            "explanationVi": "Tính từ kết thúc bằng -e giữ nguyên hình thức."
+            "explanationVi": "Tính từ kết thúc bằng -e (không dấu) giữ nguyên hình thức ở giống cái."
           }
         ]
       },
@@ -796,7 +804,7 @@
                 ]
               }
             ],
-            "explanationVi": "Đuôi -ier đổi thành -ère."
+            "explanationVi": "Đuôi -er đổi thành -ère (nên -ier → -ière: dernier → dernière)."
           },
           {
             "id": "a1_u03_ex05_i08",
@@ -840,7 +848,7 @@
       "example": {
         "promptFr": "« Le devoir est facile ; et la leçon ? »",
         "answerFr": "« La leçon est facile. »",
-        "noteVi": "Thay chủ ngữ đực bằng cái và giữ nguyên tính từ."
+        "noteVi": "Chuyển chủ ngữ sang giống cái và chia lại tính từ cho hợp giống (riêng 'facile' đã kết thúc bằng -e nên giữ nguyên)."
       }
     },
     {
@@ -864,7 +872,7 @@
             ],
             "correctOption": "heureuse",
             "afterBlank": "",
-            "explanationVi": "Nghe được dạng giống cái 'heureuse'.",
+            "explanationVi": "Audio CD đọc dạng giống cái 'heureuse' (nghe rõ âm [z] cuối).",
             "audioStartSec": 7.22,
             "audioEndSec": 8.18,
             "audioTranscriptFr": "heureuse"
@@ -962,7 +970,7 @@
             ],
             "correctOption": "âgée",
             "afterBlank": "",
-            "explanationVi": "Transcript CD là 'âgée' (giống cái).",
+            "explanationVi": "Transcript CD là 'âgée' (giống cái; lưu ý trong tiếng Pháp chuẩn, 'âgé' và 'âgée' phát âm giống nhau [aʒe]).",
             "audioStartSec": 27.42,
             "audioEndSec": 28.08,
             "audioTranscriptFr": "âgée"
@@ -1004,7 +1012,7 @@
             ],
             "correctOption": "gentille",
             "afterBlank": "",
-            "explanationVi": "Nghe được dạng giống cái 'gentille'.",
+            "explanationVi": "Audio CD đọc dạng giống cái 'gentille' (nghe rõ âm [j] cuối, còn 'gentil' đọc câm chữ l).",
             "audioStartSec": 36.06,
             "audioEndSec": 37.1,
             "audioTranscriptFr": "gentille"
@@ -1018,7 +1026,7 @@
             ],
             "correctOption": "étrangère",
             "afterBlank": "",
-            "explanationVi": "Nghe được dạng giống cái 'étrangère'.",
+            "explanationVi": "Audio CD đọc dạng giống cái 'étrangère' (nghe rõ âm [ɛʁ] cuối, còn 'étranger' kết thúc bằng âm [e]).",
             "audioStartSec": 38.54,
             "audioEndSec": 39.94,
             "audioTranscriptFr": "étrangère"
@@ -1051,7 +1059,7 @@
                 ]
               }
             ],
-            "explanationVi": "Thêm -e vào 'Français' thành 'Française'."
+            "explanationVi": "Thêm -e vào 'Français' thành 'Française' (danh từ chỉ người/quốc tịch đi với mạo từ un/une luôn viết hoa chữ cái đầu)."
           },
           {
             "id": "a1_u03_ex07_i02",
@@ -1088,7 +1096,7 @@
                 ]
               }
             ],
-            "explanationVi": "'Suisse' đã kết thúc bằng -e nên giữ nguyên ở giống cái là 'Suisse' (hoặc dùng dạng 'Suissesse')."
+            "explanationVi": "Với danh từ chỉ người, giống cái của 'un Suisse' là 'une Suisse' hoặc 'une Suissesse' (khi làm tính từ thì luôn giữ nguyên 'suisse')."
           },
           {
             "id": "a1_u03_ex07_i05",

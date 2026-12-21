@@ -68,14 +68,14 @@ struct ExerciseSessionView: View {
                     }
                 }
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
-                .background(AppTheme.pageBg)
+                .background(Color.clear)
             }
 
             // Floating Quick Dictionary accessible directly inside active exercises
             FloatingDictionaryOverlay()
                 .zIndex(45)
         }
-        .background(AppTheme.pageBg)
+        .background(AppBackgroundView())
         .preferredColorScheme(settings.theme.colorScheme)
         .edgeSwipeBack {
             speech.stop()
@@ -413,6 +413,7 @@ struct FeedbackCardView: View {
     var audioEndSec: Double? = nil
     let onNext: () -> Void
     let nextLabel: String
+    var onRetry: (() -> Void)? = nil
 
     @Environment(SpeechService.self) private var speech
     @Environment(AppSettingsStore.self) private var settings
@@ -475,7 +476,14 @@ struct FeedbackCardView: View {
                 .font(AppTheme.FontStyle.body)
                 .foregroundStyle(AppTheme.textBody)
 
-            PrimaryCTAButton(title: nextLabel, icon: "arrow.right", tint: palette.solid, action: onNext)
+            if result.status != .correct, let onRetry {
+                HStack(spacing: 10) {
+                    OutlineButton(title: "Retry", icon: "arrow.counterclockwise", fullWidth: true, action: onRetry)
+                    PrimaryCTAButton(title: nextLabel, icon: "arrow.right", tint: palette.solid, action: onNext)
+                }
+            } else {
+                PrimaryCTAButton(title: nextLabel, icon: "arrow.right", tint: palette.solid, action: onNext)
+            }
         }
         .padding(14)
         .background(

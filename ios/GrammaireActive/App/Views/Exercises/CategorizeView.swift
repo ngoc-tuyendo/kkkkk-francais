@@ -11,6 +11,7 @@ struct CategorizeView: View {
     @State private var selectedCategoryId: String?
     @State private var evaluation: EvaluationResult?
     @State private var correctCount: Int = 0
+    @State private var hasAttemptedCurrentItem: Bool = false
 
     private var currentItem: CategorizePayload.Item {
         payload.items[index]
@@ -91,7 +92,8 @@ struct CategorizeView: View {
                         result: evaluation,
                         audioTranscript: currentItem.text,
                         onNext: advance,
-                        nextLabel: index + 1 < payload.items.count ? "Next" : "Results"
+                        nextLabel: index + 1 < payload.items.count ? "Next" : "Results",
+                        onRetry: retryCurrentItem
                     )
                 }
             }
@@ -136,10 +138,20 @@ struct CategorizeView: View {
         withAnimation(AppTheme.Motion.flip) {
             evaluation = result
         }
-        if isCorrect {
-            correctCount += 1
+        if !hasAttemptedCurrentItem {
+            hasAttemptedCurrentItem = true
+            if isCorrect {
+                correctCount += 1
+            }
+            onItemEvaluated(currentItem.id, currentItem.text, category.titleFr, result)
         }
-        onItemEvaluated(currentItem.id, currentItem.text, category.titleFr, result)
+    }
+
+    private func retryCurrentItem() {
+        withAnimation(AppTheme.Motion.quick) {
+            selectedCategoryId = nil
+            evaluation = nil
+        }
     }
 
     private func advance() {
@@ -148,6 +160,7 @@ struct CategorizeView: View {
                 index += 1
                 selectedCategoryId = nil
                 evaluation = nil
+                hasAttemptedCurrentItem = false
             }
         } else {
             onFinished(correctCount, payload.items.count)
