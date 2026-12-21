@@ -120,13 +120,14 @@ public struct Exercise: Codable, Identifiable, Sendable {
     public let points: Int?
     public let hasAudio: Bool?
     public let cdTrackNumber: Int?
+    public let audioFile: String?
     public let example: ExerciseExample?
     public let payload: ExercisePayload
 
     private enum CodingKeys: String, CodingKey {
         case id, exerciseNumber, type, instructionFr, instructionVi
         case sourcePage, grammarTag, difficulty, points, hasAudio
-        case cdTrackNumber, example, payload
+        case cdTrackNumber, audioFile, example, payload
     }
 
     public init(from decoder: Decoder) throws {
@@ -142,6 +143,7 @@ public struct Exercise: Codable, Identifiable, Sendable {
         self.points = try c.decodeIfPresent(Int.self, forKey: .points)
         self.hasAudio = try c.decodeIfPresent(Bool.self, forKey: .hasAudio)
         self.cdTrackNumber = try c.decodeIfPresent(Int.self, forKey: .cdTrackNumber)
+        self.audioFile = try c.decodeIfPresent(String.self, forKey: .audioFile)
         self.example = try c.decodeIfPresent(ExerciseExample.self, forKey: .example)
 
         switch self.type {
@@ -175,6 +177,7 @@ public struct Exercise: Codable, Identifiable, Sendable {
         try c.encodeIfPresent(points, forKey: .points)
         try c.encodeIfPresent(hasAudio, forKey: .hasAudio)
         try c.encodeIfPresent(cdTrackNumber, forKey: .cdTrackNumber)
+        try c.encodeIfPresent(audioFile, forKey: .audioFile)
         try c.encodeIfPresent(example, forKey: .example)
         switch payload {
         case .matchingPairs(let p): try c.encode(p, forKey: .payload)
@@ -218,6 +221,9 @@ public struct InlineChoicePayload: Codable, Sendable {
         public let correctOption: String
         public let afterBlank: String
         public let explanationVi: String
+        public let audioTranscriptFr: String?
+        public let audioStartSec: Double?
+        public let audioEndSec: Double?
     }
     public let items: [Item]
 }
@@ -232,6 +238,8 @@ public struct FillInBlankPayload: Codable, Sendable {
         public let blanks: [BlankSpec]
         public let explanationVi: String
         public let audioTranscriptFr: String?
+        public let audioStartSec: Double?
+        public let audioEndSec: Double?
         public let visualCue: String?
         public let visualCaptionVi: String?
     }
@@ -244,6 +252,8 @@ public struct WordOrderPayload: Codable, Sendable {
         public let tokens: [String]
         public let acceptedSentences: [String]
         public let audioTranscriptFr: String?
+        public let audioStartSec: Double?
+        public let audioEndSec: Double?
         public let explanationVi: String
     }
     public let items: [Item]

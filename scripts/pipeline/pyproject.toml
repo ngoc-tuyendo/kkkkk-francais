@@ -1,0 +1,9 @@
+[project]
+name = "grammaire-digitize-pipeline"
+version = "1.0.0"
+description = "PDFKit + Gemini Vision Structured Output digitization pipeline for Grammaire Active (A1–B2)"
+requires-python = ">=3.10"
+dependencies = [
+    "google-genai>=2.25.0",
+    "pydantic>=2.10.0",
+]

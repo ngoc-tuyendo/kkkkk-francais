@@ -2,7 +2,8 @@
 
 Ứng dụng iOS học ngữ pháp tiếng Pháp **xuyên suốt 4 cấp độ CEFR A1 → A2 → B1 → B2**, thiết kế theo kiến trúc **Level Packs** (mở rộng A2, B1, B2 bằng JSON mà không cần sửa code Swift) và **Điều hướng thông minh 4 trục** (Smart Resume, Level Switcher, Xoắn ốc Chủ điểm A1→B2, Global Search).
 
-## Tài liệu thiết kế
+## Tài liệu thiết kế & Lộ trình
+- [`TODO.md`](TODO.md): Danh sách công việc cần làm sau MVP (7 Phases: OCR pipeline, hoàn thiện 34 bài A1, Bilan, Exercise Widgets nâng cao, AI Tutor/Shadowing, mở rộng A2–B2).
 - [`docs/MULTILEVEL_ARCHITECTURE_A1_B2.md`](docs/MULTILEVEL_ARCHITECTURE_A1_B2.md): Kiến trúc đa cấp độ A1–B2, bản đồ Xoắn ốc Ngữ pháp (Grammar Spiral) & quy trình nạp sách A2/B1/B2.
 - [`docs/EXERCISE_TAXONOMY_AND_SCHEMA.md`](docs/EXERCISE_TAXONOMY_AND_SCHEMA.md): Phân loại dạng bài tập & thiết kế Schema/Database.
 - [`docs/IOS_APP_SPEC_AND_WIREFRAMES.md`](docs/IOS_APP_SPEC_AND_WIREFRAMES.md): Spec & Wireframes giao diện iOS.

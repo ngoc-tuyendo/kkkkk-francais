@@ -11,6 +11,17 @@ struct GrammaireValidator {
             .deletingLastPathComponent() // repo root
             .appendingPathComponent("data")
 
+        let args = Array(CommandLine.arguments.dropFirst())
+        if let idx = args.firstIndex(of: "--unit") {
+            guard idx + 1 < args.count else {
+                fputs("ERROR: Missing path after --unit\n", stderr)
+                exit(1)
+            }
+            let unitPath = args[idx + 1]
+            try validateSingleUnitFile(at: URL(fileURLWithPath: unitPath), dataRoot: dataRoot)
+            return
+        }
+
         func check(_ condition: Bool, _ message: String) {
             if !condition {
                 fputs("FAIL: \(message)\n", stderr)
@@ -26,16 +37,18 @@ struct GrammaireValidator {
 
         // 2. Load all 4 Level Manifests
         var manifests: [LevelManifest] = []
+        var manifestsById: [String: LevelManifest] = [:]
         for lvl in catalog.levels {
             let m = try ContentLoader.load(
                 LevelManifest.self,
                 from: dataRoot.appendingPathComponent("levels/\(lvl.id)/level.json")
             )
             manifests.append(m)
+            manifestsById[lvl.id] = m
         }
         check(manifests.count == 4, "All 4 CEFR level manifests (a1, a2, b1, b2) decoded cleanly")
 
-        let a1Manifest = manifests.first(where: { $0.levelId == "a1" })!
+        let a1Manifest = manifestsById["a1"]!
         check(a1Manifest.modules.count == 5, "A1 manifest has 5 modules")
         check(a1Manifest.unitsIndex.count == 34, "A1 manifest indexes all 34 units")
         check(a1Manifest.autoEvaluation.count == 21, "A1 Auto-évaluation has 21 CEFR criteria")
@@ -63,15 +76,15 @@ struct GrammaireValidator {
         let verbs = try ContentLoader.load(ConjugationCatalog.self, from: dataRoot.appendingPathComponent("reference/conjugations.json"))
         check(verbs.verbs.count >= 8, "Conjugation table has \(verbs.verbs.count) core verbs")
 
-        // 5. Load & validate every available unit JSON across all levels
+        // 5. Load & deep-validate every available unit JSON across all levels
         var loadedUnitCount = 0
         for lvl in catalog.levels {
+            let manifest = manifestsById[lvl.id]
             for unitId in lvl.availableUnitIds {
-                let unit = try ContentLoader.load(
-                    GrammarUnit.self,
-                    from: dataRoot.appendingPathComponent("levels/\(lvl.id)/units/\(unitId).json")
-                )
-                check(unit.id == unitId && unit.schemaVersion == "2.0.0", "Unit \(unitId) decoded cleanly (schema 2.0.0, \(unit.exercises.count) exercises)")
+                let unitURL = dataRoot.appendingPathComponent("levels/\(lvl.id)/units/\(unitId).json")
+                let unit = try ContentLoader.load(GrammarUnit.self, from: unitURL)
+                let issues = deepValidateUnit(unit, expectedId: unitId, manifest: manifest)
+                check(issues.isEmpty, "Unit \(unitId) deep-validated cleanly (schema 2.0.0, \(unit.exercises.count) exercises)\(issues.isEmpty ? "" : " -> " + issues.joined(separator: " | "))")
                 loadedUnitCount += 1
 
                 if unitId == "a1_u01",
@@ -100,5 +113,189 @@ struct GrammaireValidator {
               "SM-2 SRS engine intervals verified")
 
         print("\nALL MULTI-LEVEL (A1–B2) VALIDATIONS PASSED!")
+    }
+
+    static func validateSingleUnitFile(at url: URL, dataRoot: URL) throws {
+        let unit = try ContentLoader.load(GrammarUnit.self, from: url)
+        let manifestURL = dataRoot.appendingPathComponent("levels/\(unit.levelId)/level.json")
+        let manifest = try? ContentLoader.load(LevelManifest.self, from: manifestURL)
+        let expectedId = url.deletingPathExtension().lastPathComponent
+        let issues = deepValidateUnit(unit, expectedId: expectedId, manifest: manifest)
+        if !issues.isEmpty {
+            fputs("FAIL: Unit validation failed for \(url.lastPathComponent):\n", stderr)
+            for issue in issues {
+                fputs("  - \(issue)\n", stderr)
+            }
+            exit(1)
+        }
+        print("PASS: Unit \(unit.id) (\(url.lastPathComponent)) decoded & deep-validated cleanly (\(unit.exercises.count) exercises)")
+    }
+
+    static func deepValidateUnit(_ unit: GrammarUnit, expectedId: String?, manifest: LevelManifest?) -> [String] {
+        var issues: [String] = []
+
+        if unit.schemaVersion != "2.0.0" {
+            issues.append("schemaVersion must be '2.0.0', got '\(unit.schemaVersion)'")
+        }
+        if let expectedId, unit.id != expectedId {
+            issues.append("unit.id '\(unit.id)' does not match filename '\(expectedId)'")
+        }
+        if unit.sourcePages.isEmpty {
+            issues.append("sourcePages must not be empty")
+        }
+        if unit.estimatedMinutes <= 0 {
+            issues.append("estimatedMinutes must be > 0")
+        }
+        if unit.grammarLesson.summaryVi.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
+            issues.append("grammarLesson.summaryVi is empty")
+        }
+        for table in unit.grammarLesson.tables {
+            if !table.headers.isEmpty {
+                for (rIdx, row) in table.rows.enumerated() where row.count != table.headers.count {
+                    issues.append("table '\(table.id)' row \(rIdx) has \(row.count) cells, expected \(table.headers.count)")
+                }
+            }
+        }
+
+        if let manifest {
+            if let summary = manifest.unitsIndex.first(where: { $0.id == unit.id }) {
+                if summary.unitNumber != unit.unitNumber {
+                    issues.append("unitNumber \(unit.unitNumber) != manifest \(summary.unitNumber)")
+                }
+                if summary.moduleId != unit.moduleId {
+                    issues.append("moduleId '\(unit.moduleId)' != manifest '\(summary.moduleId)'")
+                }
+            } else {
+                issues.append("unit '\(unit.id)' not found in \(manifest.levelId)/level.json unitsIndex")
+            }
+        }
+
+        if unit.exercises.isEmpty {
+            issues.append("exercises must not be empty")
+        }
+
+        var seenExIds = Set<String>()
+        var seenExNumbers = Set<Int>()
+
+        for ex in unit.exercises {
+            if !seenExIds.insert(ex.id).inserted {
+                issues.append("duplicate exercise id '\(ex.id)'")
+            }
+            if !seenExNumbers.insert(ex.exerciseNumber).inserted {
+                issues.append("duplicate exerciseNumber \(ex.exerciseNumber)")
+            }
+            if !(1...4).contains(ex.difficulty) {
+                issues.append("\(ex.id): difficulty \(ex.difficulty) outside 1...4")
+            }
+
+            switch ex.payload {
+            case .matchingPairs(let p):
+                if p.pairs.isEmpty {
+                    issues.append("\(ex.id): matching_pairs has 0 pairs")
+                }
+                var ids = Set<String>()
+                for pair in p.pairs {
+                    if !ids.insert(pair.id).inserted { issues.append("\(ex.id): duplicate pair id '\(pair.id)'") }
+                    if pair.left.trimmingCharacters(in: .whitespaces).isEmpty || pair.right.trimmingCharacters(in: .whitespaces).isEmpty {
+                        issues.append("\(ex.id)/\(pair.id): empty left or right text")
+                    }
+                }
+
+            case .inlineChoice(let p):
+                if p.items.isEmpty {
+                    issues.append("\(ex.id): inline_choice has 0 items")
+                }
+                var ids = Set<String>()
+                for item in p.items {
+                    if !ids.insert(item.id).inserted { issues.append("\(ex.id): duplicate item id '\(item.id)'") }
+                    if item.options.count < 2 {
+                        issues.append("\(ex.id)/\(item.id): inline_choice requires >= 2 options")
+                    }
+                    if !item.options.contains(item.correctOption) {
+                        issues.append("\(ex.id)/\(item.id): correctOption '\(item.correctOption)' not in options \(item.options)")
+                    }
+                    if let s = item.audioStartSec, let e = item.audioEndSec, !(s >= 0 && e > s) {
+                        issues.append("\(ex.id)/\(item.id): invalid audio range [\(s), \(e)]")
+                    }
+                }
+
+            case .fillInBlank(let p):
+                if p.items.isEmpty {
+                    issues.append("\(ex.id): \(ex.type.rawValue) has 0 items")
+                }
+                var ids = Set<String>()
+                for item in p.items {
+                    if !ids.insert(item.id).inserted { issues.append("\(ex.id): duplicate item id '\(item.id)'") }
+                    let blankCount = item.template.components(separatedBy: "___").count - 1
+                    if blankCount != item.blanks.count {
+                        issues.append("\(ex.id)/\(item.id): template has \(blankCount) '___' markers but blanks array has \(item.blanks.count)")
+                    }
+                    if item.blanks.isEmpty {
+                        issues.append("\(ex.id)/\(item.id): blanks array is empty")
+                    }
+                    for (bIdx, blank) in item.blanks.enumerated() {
+                        if blank.accepted.isEmpty || blank.accepted.allSatisfy({ $0.trimmingCharacters(in: .whitespaces).isEmpty }) {
+                            issues.append("\(ex.id)/\(item.id): blank[\(bIdx)] has no accepted answers")
+                        }
+                    }
+                    if let s = item.audioStartSec, let e = item.audioEndSec, !(s >= 0 && e > s) {
+                        issues.append("\(ex.id)/\(item.id): invalid audio range [\(s), \(e)]")
+                    }
+                }
+
+            case .wordOrder(let p):
+                if p.items.isEmpty {
+                    issues.append("\(ex.id): word_order has 0 items")
+                }
+                var ids = Set<String>()
+                for item in p.items {
+                    if !ids.insert(item.id).inserted { issues.append("\(ex.id): duplicate item id '\(item.id)'") }
+                    if item.tokens.isEmpty { issues.append("\(ex.id)/\(item.id): tokens is empty") }
+                    if item.acceptedSentences.isEmpty { issues.append("\(ex.id)/\(item.id): acceptedSentences is empty") }
+                    if let s = item.audioStartSec, let e = item.audioEndSec, !(s >= 0 && e > s) {
+                        issues.append("\(ex.id)/\(item.id): invalid audio range [\(s), \(e)]")
+                    }
+                }
+
+            case .crosswordGrid(let cw):
+                if cw.rows <= 0 || cw.cols <= 0 || cw.words.isEmpty {
+                    issues.append("\(ex.id): crossword_grid invalid dimensions or empty words")
+                }
+                for word in cw.words {
+                    let len = word.answer.count
+                    let endRow = word.direction == .across ? word.row : word.row + len - 1
+                    let endCol = word.direction == .across ? word.col + len - 1 : word.col
+                    if word.row < 0 || word.col < 0 || endRow >= cw.rows || endCol >= cw.cols {
+                        issues.append("\(ex.id)/\(word.id): word '\(word.answer)' exceeds grid \(cw.rows)x\(cw.cols)")
+                    }
+                }
+                do {
+                    _ = try AnswerEvaluator.buildCrosswordSolution(payload: cw)
+                } catch {
+                    issues.append("\(ex.id): crossword validation failed (\(error))")
+                }
+
+            case .categorize(let p):
+                if p.categories.count < 2 {
+                    issues.append("\(ex.id): categorize requires >= 2 categories")
+                }
+                let catIds = Set(p.categories.map(\.id))
+                if p.items.isEmpty {
+                    issues.append("\(ex.id): categorize has 0 items")
+                }
+                var ids = Set<String>()
+                for item in p.items {
+                    if !ids.insert(item.id).inserted { issues.append("\(ex.id): duplicate item id '\(item.id)'") }
+                    if !catIds.contains(item.categoryId) {
+                        issues.append("\(ex.id)/\(item.id): categoryId '\(item.categoryId)' not in \(catIds)")
+                    }
+                }
+
+            case .unsupportedPlaceholder:
+                break
+            }
+        }
+
+        return issues
     }
 }

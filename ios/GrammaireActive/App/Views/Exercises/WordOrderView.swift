@@ -169,6 +169,9 @@ struct WordOrderView: View {
                     FeedbackCardView(
                         result: evaluation,
                         audioTranscript: currentItem.audioTranscriptFr ?? currentItem.acceptedSentences.first,
+                        audioFile: exercise.audioFile,
+                        audioStartSec: currentItem.audioStartSec,
+                        audioEndSec: currentItem.audioEndSec,
                         onNext: advance,
                         nextLabel: index + 1 < payload.items.count ? "Tiếp" : "Kết quả"
                     )
@@ -192,13 +195,20 @@ struct WordOrderView: View {
         if result.status == .correct {
             correctCount += 1
         }
-        if let audio = currentItem.audioTranscriptFr {
-            speech.speakFrench(audio, slow: settings.slowSpeechDefault)
+        if exercise.audioFile != nil || currentItem.audioTranscriptFr != nil {
+            speech.playExerciseAudio(
+                audioFile: exercise.audioFile,
+                startSec: currentItem.audioStartSec,
+                endSec: currentItem.audioEndSec,
+                fallbackText: currentItem.audioTranscriptFr ?? currentItem.acceptedSentences.first,
+                slow: settings.slowSpeechDefault
+            )
         }
         onItemEvaluated(currentItem.id, currentItem.tokens.joined(separator: " – "), builtSentence, result)
     }
 
     private func advance() {
+        speech.stop()
         if index + 1 < payload.items.count {
             withAnimation(AppTheme.Motion.quick) {
                 index += 1

@@ -178,22 +178,23 @@ public enum AnswerEvaluator {
             }
         }
 
+        let canonicalWords = payload.words.map(\.answer).joined(separator: ", ")
         if wrongCount == 0 && !hasAccentOnlyDiff {
             return EvaluationResult(
                 status: .correct,
-                canonicalAnswer: "SOMMES, SONT, ÊTES, SUIS, ES, EST",
-                feedbackVi: "Xuất sắc! Bạn đã hoàn thành cả 6 dạng chia của động từ être."
+                canonicalAnswer: canonicalWords,
+                feedbackVi: "Xuất sắc! Bạn đã hoàn thành toàn bộ \(payload.words.count) từ trong ô chữ."
             )
         } else if wrongCount == 0 && hasAccentOnlyDiff {
             return EvaluationResult(
                 status: .accentWarning,
-                canonicalAnswer: "ÊTES",
-                feedbackVi: "Đúng toàn bộ chữ cái! Lưu ý chữ Ê có dấu mũ trong 'ÊTES'."
+                canonicalAnswer: canonicalWords,
+                feedbackVi: "Đúng toàn bộ chữ cái! Lưu ý kiểm tra dấu tiếng Pháp (ví dụ: Ê, É, À...) trên các ô chữ."
             )
         } else {
             return EvaluationResult(
                 status: .incorrect,
-                canonicalAnswer: "SOMMES, SONT, ÊTES, SUIS, ES, EST",
+                canonicalAnswer: canonicalWords,
                 feedbackVi: "Còn \(wrongCount) ô chưa chính xác hoặc bị bỏ trống. Hãy kiểm tra lại các hàng giao nhau!"
             )
         }

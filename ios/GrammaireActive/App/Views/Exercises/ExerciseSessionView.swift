@@ -10,6 +10,7 @@ struct ExerciseSessionView: View {
 
     @Environment(\.dismiss) private var dismiss
     @Environment(AppSettingsStore.self) private var settings
+    @Environment(SpeechService.self) private var speech
     @Environment(ToastCenter.self) private var toast
 
     #if MAC_PREVIEW
@@ -70,6 +71,9 @@ struct ExerciseSessionView: View {
         }
         .background(AppTheme.pageBg)
         .preferredColorScheme(settings.theme.colorScheme)
+        .onDisappear {
+            speech.stop()
+        }
     }
 
     @ViewBuilder
@@ -318,6 +322,9 @@ struct ExerciseHeaderBanner: View {
     let progress: Double
     let counterText: String
 
+    @Environment(SpeechService.self) private var speech
+    @Environment(AppSettingsStore.self) private var settings
+
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
             HStack(spacing: 10) {
@@ -325,6 +332,27 @@ struct ExerciseHeaderBanner: View {
                 Text(counterText)
                     .font(.system(size: 11.5, weight: .bold).monospacedDigit())
                     .foregroundStyle(AppTheme.textMuted)
+                if let audioFile = exercise.audioFile {
+                    let isPlayingThisTrack = speech.isPlayingCD && speech.activeAudioFile == audioFile
+                    Button {
+                        speech.playFullTrack(audioFile: audioFile, slow: settings.slowSpeechDefault)
+                    } label: {
+                        HStack(spacing: 4) {
+                            Image(systemName: isPlayingThisTrack ? "stop.fill" : "headphones")
+                                .font(.system(size: 10.5, weight: .bold))
+                            Text(exercise.cdTrackNumber.map { "CD #\($0)" } ?? "CD")
+                                .font(.system(size: 10.5, weight: .bold).monospacedDigit())
+                        }
+                        .padding(.horizontal, 8)
+                        .padding(.vertical, 4)
+                        .background(
+                            Capsule(style: .continuous)
+                                .fill(isPlayingThisTrack ? DomainPalette.rose.softBg : DomainPalette.blue.softBg)
+                        )
+                        .foregroundStyle(isPlayingThisTrack ? DomainPalette.rose.text : DomainPalette.blue.text)
+                    }
+                    .buttonStyle(.plain)
+                }
             }
 
             VStack(alignment: .leading, spacing: 3) {
@@ -370,6 +398,9 @@ struct ExerciseHeaderBanner: View {
 struct FeedbackCardView: View {
     let result: EvaluationResult
     let audioTranscript: String?
+    var audioFile: String? = nil
+    var audioStartSec: Double? = nil
+    var audioEndSec: Double? = nil
     let onNext: () -> Void
     let nextLabel: String
 
@@ -413,9 +444,19 @@ struct FeedbackCardView: View {
 
                 Spacer()
 
-                if let transcript = audioTranscript {
-                    IconActionButton(systemName: "speaker.wave.2", label: "Nghe câu chuẩn", size: 32) {
-                        speech.speakFrench(transcript, slow: settings.slowSpeechDefault)
+                if audioFile != nil || audioTranscript != nil {
+                    IconActionButton(
+                        systemName: audioFile != nil ? "headphones" : "speaker.wave.2",
+                        label: audioFile != nil ? "Nghe audio CD" : "Nghe câu chuẩn",
+                        size: 32
+                    ) {
+                        speech.playExerciseAudio(
+                            audioFile: audioFile,
+                            startSec: audioStartSec,
+                            endSec: audioEndSec,
+                            fallbackText: audioTranscript,
+                            slow: settings.slowSpeechDefault
+                        )
                     }
                 }
             }

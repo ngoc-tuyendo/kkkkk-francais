@@ -52,14 +52,31 @@ struct FillInBlankView: View {
                         )
                     }
 
-                    if exercise.type == .listeningFillBlank, let transcript = currentItem.audioTranscriptFr {
+                    if (exercise.type == .listeningFillBlank || exercise.hasAudio == true),
+                       (exercise.audioFile != nil || currentItem.audioTranscriptFr != nil) {
                         HStack(spacing: 8) {
-                            PrimaryCTAButton(title: "Nghe", icon: "speaker.wave.2.fill", compact: true) {
-                                speech.speakFrench(transcript, slow: false)
+                            PrimaryCTAButton(
+                                title: exercise.audioFile != nil ? "Nghe CD" : "Nghe",
+                                icon: exercise.audioFile != nil ? "headphones" : "speaker.wave.2.fill",
+                                compact: true
+                            ) {
+                                speech.playExerciseAudio(
+                                    audioFile: exercise.audioFile,
+                                    startSec: currentItem.audioStartSec,
+                                    endSec: currentItem.audioEndSec,
+                                    fallbackText: currentItem.audioTranscriptFr,
+                                    slow: false
+                                )
                             }
 
                             OutlineButton(title: "Chậm", icon: "tortoise.fill", compact: true) {
-                                speech.speakFrench(transcript, slow: true)
+                                speech.playExerciseAudio(
+                                    audioFile: exercise.audioFile,
+                                    startSec: currentItem.audioStartSec,
+                                    endSec: currentItem.audioEndSec,
+                                    fallbackText: currentItem.audioTranscriptFr,
+                                    slow: true
+                                )
                             }
                         }
                     }
@@ -146,6 +163,9 @@ struct FillInBlankView: View {
                     FeedbackCardView(
                         result: evaluation,
                         audioTranscript: currentItem.audioTranscriptFr ?? filledSentenceForSpeech(),
+                        audioFile: exercise.audioFile,
+                        audioStartSec: currentItem.audioStartSec,
+                        audioEndSec: currentItem.audioEndSec,
                         onNext: advance,
                         nextLabel: index + 1 < payload.items.count ? "Tiếp" : "Kết quả"
                     )
@@ -168,11 +188,19 @@ struct FillInBlankView: View {
     }
 
     private func resetForCurrentItem() {
+        speech.stop()
         blankInputs = Array(repeating: "", count: currentItem.blanks.count)
         activeBlankIndex = 0
         evaluation = nil
-        if exercise.type == .listeningFillBlank, let transcript = currentItem.audioTranscriptFr {
-            speech.speakFrench(transcript, slow: settings.slowSpeechDefault)
+        if exercise.type == .listeningFillBlank,
+           (exercise.audioFile != nil || currentItem.audioTranscriptFr != nil) {
+            speech.playExerciseAudio(
+                audioFile: exercise.audioFile,
+                startSec: currentItem.audioStartSec,
+                endSec: currentItem.audioEndSec,
+                fallbackText: currentItem.audioTranscriptFr,
+                slow: settings.slowSpeechDefault
+            )
         }
     }
 

@@ -6,6 +6,8 @@
 
 # Reference books / large local media
 books/
+data/audios/
+ios/GrammaireActive/App/Resources/*.mp3
 
 # Swift Package Manager
 .build/
@@ -39,3 +41,9 @@ xcuserdata/
 .env.*
 *.swp
 *~
+
+# Python / uv pipeline artifacts
+__pycache__/
+*.pyc
+.venv/
+scripts/pipeline/.venv/

@@ -7,6 +7,9 @@ struct InlineChoiceView: View {
     let onItemEvaluated: (String, String, String, EvaluationResult) -> Void
     let onFinished: (Int, Int) -> Void
 
+    @Environment(SpeechService.self) private var speech
+    @Environment(AppSettingsStore.self) private var settings
+
     @State private var index: Int = 0
     @State private var selectedOption: String?
     @State private var evaluation: EvaluationResult?
@@ -26,6 +29,35 @@ struct InlineChoiceView: View {
                 )
 
                 VStack(spacing: 18) {
+                    if exercise.hasAudio == true,
+                       (exercise.audioFile != nil || currentItem.audioTranscriptFr != nil) {
+                        HStack(spacing: 8) {
+                            PrimaryCTAButton(
+                                title: exercise.audioFile != nil ? "Nghe CD" : "Nghe",
+                                icon: exercise.audioFile != nil ? "headphones" : "speaker.wave.2.fill",
+                                compact: true
+                            ) {
+                                speech.playExerciseAudio(
+                                    audioFile: exercise.audioFile,
+                                    startSec: currentItem.audioStartSec,
+                                    endSec: currentItem.audioEndSec,
+                                    fallbackText: currentItem.audioTranscriptFr ?? currentItem.correctOption,
+                                    slow: false
+                                )
+                            }
+
+                            OutlineButton(title: "Chậm", icon: "tortoise.fill", compact: true) {
+                                speech.playExerciseAudio(
+                                    audioFile: exercise.audioFile,
+                                    startSec: currentItem.audioStartSec,
+                                    endSec: currentItem.audioEndSec,
+                                    fallbackText: currentItem.audioTranscriptFr ?? currentItem.correctOption,
+                                    slow: true
+                                )
+                            }
+                        }
+                    }
+
                     Text("\(currentItem.beforeBlank)  ___  \(currentItem.afterBlank)")
                         .font(.system(size: 18, weight: .bold))
                         .foregroundStyle(AppTheme.textPrimary)
@@ -69,7 +101,10 @@ struct InlineChoiceView: View {
                 if let evaluation {
                     FeedbackCardView(
                         result: evaluation,
-                        audioTranscript: "\(currentItem.beforeBlank) \(currentItem.correctOption) \(currentItem.afterBlank)",
+                        audioTranscript: currentItem.audioTranscriptFr ?? "\(currentItem.beforeBlank) \(currentItem.correctOption) \(currentItem.afterBlank)",
+                        audioFile: exercise.audioFile,
+                        audioStartSec: currentItem.audioStartSec,
+                        audioEndSec: currentItem.audioEndSec,
                         onNext: advance,
                         nextLabel: index + 1 < payload.items.count ? "Tiếp" : "Kết quả"
                     )
@@ -79,6 +114,21 @@ struct InlineChoiceView: View {
             .frame(maxWidth: 680)
             .frame(maxWidth: .infinity)
         }
+        .onAppear {
+            playCurrentAudioIfNeeded()
+        }
+    }
+
+    private func playCurrentAudioIfNeeded() {
+        guard exercise.hasAudio == true,
+              (exercise.audioFile != nil || currentItem.audioTranscriptFr != nil) else { return }
+        speech.playExerciseAudio(
+            audioFile: exercise.audioFile,
+            startSec: currentItem.audioStartSec,
+            endSec: currentItem.audioEndSec,
+            fallbackText: currentItem.audioTranscriptFr ?? currentItem.correctOption,
+            slow: settings.slowSpeechDefault
+        )
     }
 
     private func submit(option: String) {
@@ -103,12 +153,14 @@ struct InlineChoiceView: View {
     }
 
     private func advance() {
+        speech.stop()
         if index + 1 < payload.items.count {
             withAnimation(AppTheme.Motion.quick) {
                 index += 1
                 selectedOption = nil
                 evaluation = nil
             }
+            playCurrentAudioIfNeeded()
         } else {
             onFinished(correctCount, payload.items.count)
         }

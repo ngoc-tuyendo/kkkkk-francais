@@ -645,7 +645,9 @@
               }
             ],
             "audioTranscriptFr": "C'est la copine de Marie.",
-            "explanationVi": "Xác định (của Marie) → la copine."
+            "explanationVi": "Xác định (của Marie) → la copine.",
+            "audioStartSec": 7.94,
+            "audioEndSec": 9.58
           },
           {
             "id": "a1_u02_ex05_i02",
@@ -658,7 +660,9 @@
               }
             ],
             "audioTranscriptFr": "C'est un chien abandonné.",
-            "explanationVi": "Một chú chó bị bỏ rơi (chưa xác định) → un chien."
+            "explanationVi": "Một chú chó bị bỏ rơi (chưa xác định) → un chien.",
+            "audioStartSec": 13.54,
+            "audioEndSec": 15.6
           },
           {
             "id": "a1_u02_ex05_i03",
@@ -671,7 +675,9 @@
               }
             ],
             "audioTranscriptFr": "Ce sont les camarades de Jean.",
-            "explanationVi": "Xác định số nhiều (bạn của Jean) → les camarades."
+            "explanationVi": "Xác định số nhiều (bạn của Jean) → les camarades.",
+            "audioStartSec": 20.12,
+            "audioEndSec": 22.54
           },
           {
             "id": "a1_u02_ex05_i04",
@@ -684,7 +690,9 @@
               }
             ],
             "audioTranscriptFr": "Voici les clés de l'appartement.",
-            "explanationVi": "Xác định số nhiều (chìa khóa căn hộ) → les clés."
+            "explanationVi": "Xác định số nhiều (chìa khóa căn hộ) → les clés.",
+            "audioStartSec": 26.28,
+            "audioEndSec": 28.2
           },
           {
             "id": "a1_u02_ex05_i05",
@@ -697,7 +705,9 @@
               }
             ],
             "audioTranscriptFr": "Ce sont des chanteurs.",
-            "explanationVi": "Bất định số nhiều (những ca sĩ) → des chanteurs."
+            "explanationVi": "Bất định số nhiều (những ca sĩ) → des chanteurs.",
+            "audioStartSec": 32.38,
+            "audioEndSec": 33.94
           },
           {
             "id": "a1_u02_ex05_i06",
@@ -711,7 +721,9 @@
               }
             ],
             "audioTranscriptFr": "Voilà l'amie de maman.",
-            "explanationVi": "Xác định + bắt đầu bằng nguyên âm a → l'amie."
+            "explanationVi": "Xác định + bắt đầu bằng nguyên âm a → l'amie.",
+            "audioStartSec": 37.6,
+            "audioEndSec": 39.06
           },
           {
             "id": "a1_u02_ex05_i07",
@@ -724,7 +736,9 @@
               }
             ],
             "audioTranscriptFr": "Ce sont les médecins du nouvel hôpital.",
-            "explanationVi": "Xác định số nhiều (bác sĩ bệnh viện mới) → les médecins."
+            "explanationVi": "Xác định số nhiều (bác sĩ bệnh viện mới) → les médecins.",
+            "audioStartSec": 43.72,
+            "audioEndSec": 46.64
           },
           {
             "id": "a1_u02_ex05_i08",
@@ -737,7 +751,9 @@
               }
             ],
             "audioTranscriptFr": "C'est une trousse rouge.",
-            "explanationVi": "Bất định giống cái (một hộp bút màu đỏ) → une trousse."
+            "explanationVi": "Bất định giống cái (một hộp bút màu đỏ) → une trousse.",
+            "audioStartSec": 50.42,
+            "audioEndSec": 53.1
           },
           {
             "id": "a1_u02_ex05_i09",
@@ -750,7 +766,9 @@
               }
             ],
             "audioTranscriptFr": "C'est la maison de ma grand-mère.",
-            "explanationVi": "Xác định (nhà của bà tôi) → la maison."
+            "explanationVi": "Xác định (nhà của bà tôi) → la maison.",
+            "audioStartSec": 57.72,
+            "audioEndSec": 59.62
           },
           {
             "id": "a1_u02_ex05_i10",
@@ -763,10 +781,13 @@
               }
             ],
             "audioTranscriptFr": "Voici les raquettes de ping-pong.",
-            "explanationVi": "Xác định số nhiều → les raquettes."
+            "explanationVi": "Xác định số nhiều → les raquettes.",
+            "audioStartSec": 63.36,
+            "audioEndSec": 66.48
           }
         ]
-      }
+      },
+      "audioFile": "a1_cd_02.mp3"
     },
     {
       "id": "a1_u02_ex06",
@@ -886,7 +907,9 @@
               }
             ],
             "audioTranscriptFr": "C'est une voiture ? Oui, c'est la voiture de Madame Blanc.",
-            "explanationVi": "'une voiture' → xác định của bà Blanc → 'la voiture'."
+            "explanationVi": "'une voiture' → xác định của bà Blanc → 'la voiture'.",
+            "audioStartSec": 6.88,
+            "audioEndSec": 12.74
           },
           {
             "id": "a1_u02_ex07_i02",
@@ -899,7 +922,9 @@
               }
             ],
             "audioTranscriptFr": "C'est une fille ? Oui, c'est la fille des voisins.",
-            "explanationVi": "'une fille' → xác định con gái hàng xóm → 'la fille'."
+            "explanationVi": "'une fille' → xác định con gái hàng xóm → 'la fille'.",
+            "audioStartSec": 15.84,
+            "audioEndSec": 20.76
           },
           {
             "id": "a1_u02_ex07_i03",
@@ -912,7 +937,9 @@
               }
             ],
             "audioTranscriptFr": "Ce sont des revues ? Oui, ce sont les revues de Julien.",
-            "explanationVi": "'des revues' → xác định của Julien → 'les revues'."
+            "explanationVi": "'des revues' → xác định của Julien → 'les revues'.",
+            "audioStartSec": 23.58,
+            "audioEndSec": 29.32
           },
           {
             "id": "a1_u02_ex07_i04",
@@ -925,7 +952,9 @@
               }
             ],
             "audioTranscriptFr": "C'est un prof ? Oui, c'est le professeur de musique.",
-            "explanationVi": "'un prof' → xác định thầy dạy nhạc → 'le professeur'."
+            "explanationVi": "'un prof' → xác định thầy dạy nhạc → 'le professeur'.",
+            "audioStartSec": 32,
+            "audioEndSec": 37.66
           },
           {
             "id": "a1_u02_ex07_i05",
@@ -938,7 +967,9 @@
               }
             ],
             "audioTranscriptFr": "C'est un pont ? Oui, c'est le Pont du Midi.",
-            "explanationVi": "'un pont' → tên cụ thể Pont du Midi → 'le'."
+            "explanationVi": "'un pont' → tên cụ thể Pont du Midi → 'le'.",
+            "audioStartSec": 40.92,
+            "audioEndSec": 46.36
           },
           {
             "id": "a1_u02_ex07_i06",
@@ -951,7 +982,9 @@
               }
             ],
             "audioTranscriptFr": "C'est un château ? Oui, c'est le château de Chambord.",
-            "explanationVi": "'un château' → lâu đài Chambord → 'le château'."
+            "explanationVi": "'un château' → lâu đài Chambord → 'le château'.",
+            "audioStartSec": 49.36,
+            "audioEndSec": 54.88
           },
           {
             "id": "a1_u02_ex07_i07",
@@ -964,7 +997,9 @@
               }
             ],
             "audioTranscriptFr": "C'est un journal ? Oui, c'est le journal de mon père.",
-            "explanationVi": "'un journal' → tờ báo của bố tôi → 'le journal'."
+            "explanationVi": "'un journal' → tờ báo của bố tôi → 'le journal'.",
+            "audioStartSec": 57.84,
+            "audioEndSec": 63.92
           },
           {
             "id": "a1_u02_ex07_i08",
@@ -977,10 +1012,13 @@
               }
             ],
             "audioTranscriptFr": "C'est un journaliste ? Oui, c'est le journaliste de France-Matin.",
-            "explanationVi": "'un journaliste' → phóng viên báo France-Matin → 'le journaliste'."
+            "explanationVi": "'un journaliste' → phóng viên báo France-Matin → 'le journaliste'.",
+            "audioStartSec": 67.04,
+            "audioEndSec": 73.5
           }
         ]
-      }
+      },
+      "audioFile": "a1_cd_03.mp3"
     }
   ],
   "conceptIds": [

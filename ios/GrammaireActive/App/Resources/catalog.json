@@ -13,7 +13,14 @@
       "accentHex": "#1E3A8A",
       "manifestResource": "level_a1",
       "plannedUnitCount": 34,
-      "availableUnitIds": ["a1_u01", "a1_u02"]
+      "availableUnitIds": [
+        "a1_u01",
+        "a1_u02",
+        "a1_u03",
+        "a1_u04",
+        "a1_u05",
+        "a1_u06"
+      ]
     },
     {
       "id": "a2",

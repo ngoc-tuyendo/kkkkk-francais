@@ -1,0 +1,820 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u04",
+  "unitNumber": 4,
+  "moduleId": "a1_m01",
+  "titleFr": "Singulier / pluriel",
+  "titleVi": "Số ít và số nhiều",
+  "subtitleVi": "Cách chuyển đổi danh từ và tính từ từ số ít sang số nhiều trong tiếng Pháp.",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    10,
+    11,
+    92
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_gender_number"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u02",
+    "a1_u03"
+  ],
+  "nextInSpiralUnitIds": [
+    "a2_u01"
+  ],
+  "autoEvaluationIds": [
+    "a1_ae_03"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Tìm hiểu quy tắc chung cấu thành số nhiều (thêm -s, giữ nguyên với -s, -x, -z), các ngoại lệ đặc biệt (-al thành -aux, -au/-eu/-eau thêm -x) và các ngoại lệ ngoại lệ.",
+    "tables": [
+      {
+        "id": "a1_u04_tbl_01",
+        "titleFr": "Règle générale",
+        "titleVi": "Quy tắc chung",
+        "headers": [
+          "SINGULIER",
+          "PLURIEL"
+        ],
+        "rows": [
+          [
+            "La plupart des mots prennent un -s",
+            "prennent un -s"
+          ],
+          [
+            "garçon",
+            "garçons"
+          ],
+          [
+            "Les mots finissant par -s, -x, -z",
+            "Ne changent pas"
+          ],
+          [
+            "souris",
+            "souris"
+          ],
+          [
+            "nez",
+            "nez"
+          ],
+          [
+            "voix",
+            "voix"
+          ]
+        ]
+      },
+      {
+        "id": "a1_u04_tbl_02",
+        "titleFr": "Particularités",
+        "titleVi": "Các trường hợp đặc biệt",
+        "headers": [
+          "SINGULIER",
+          "PLURIEL"
+        ],
+        "rows": [
+          [
+            "Les désinences en -al,",
+            "deviennent -aux"
+          ],
+          [
+            "Journal",
+            "journaux"
+          ],
+          [
+            "Les mots finissant par -au, -eu, -eau",
+            "prennent un -x"
+          ],
+          [
+            "bateau",
+            "bateaux"
+          ],
+          [
+            "cheveu",
+            "cheveux"
+          ],
+          [
+            "noyau",
+            "noyaux"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a1_u04_rule_01",
+        "kind": "rule",
+        "bodyFr": "La plupart des mots prennent un -s au pluriel. Les mots en -s, -x, -z ne changent pas.",
+        "bodyVi": "Hầu hết các từ thêm -s ở số nhiều. Các từ kết thúc bằng -s, -x, -z giữ nguyên không đổi.",
+        "titleFr": "Règle générale",
+        "titleVi": "Quy tắc chung",
+        "examples": [
+          {
+            "fr": "un garçon -> des garçons",
+            "vi": "một cậu bé -> những cậu bé"
+          },
+          {
+            "fr": "une souris -> des souris",
+            "vi": "một con chuột -> những con chuột"
+          }
+        ]
+      },
+      {
+        "id": "a1_u04_rule_02",
+        "kind": "attention",
+        "bodyFr": "7 noms en -ou prennent un -x : bijou → bijoux, caillou → cailloux, chou → choux, genou → genoux, hibou → hiboux, joujou → joujoux, pou → poux. Attention aussi : pneu → pneus, bleu → bleus.",
+        "bodyVi": "7 danh từ đuôi -ou đặc biệt thêm -x thay vì -s (bijou, caillou, chou, genou, hibou, joujou, pou). Ngược lại, 'pneu' và 'bleu' thêm -s (pneus, bleus) dù kết thúc bằng -eu.",
+        "titleFr": "Attention : exceptions",
+        "titleVi": "Lưu ý các ngoại lệ bắt buộc nhớ"
+      },
+      {
+        "id": "a1_u04_rule_03",
+        "kind": "tip_vi",
+        "bodyFr": "En vietnamien, il n'y a pas de marque de pluriel sur les noms. Pensez à bien changer l'article (un/une/le/la -> des/les) et à ajouter -s ou -x à la fin du nom et de l'adjectif.",
+        "bodyVi": "Trong tiếng Việt không có biến đổi hình thái danh từ số nhiều. Hãy luôn nhớ đổi cả mạo từ (un/une/le/la thành des/les) và thêm hậu tố -s hoặc -x vào cuối danh từ lẫn tính từ đi kèm.",
+        "titleFr": "Mẹo cho người Việt",
+        "titleVi": "Mẹo học cho người Việt Nam"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u04_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Mets au pluriel.",
+      "instructionVi": "Chuyển sang dạng số nhiều.",
+      "sourcePage": 10,
+      "grammarTag": "plural_general",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u04_ex01_i01",
+            "template": "1 une fille ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "des filles"
+                ]
+              }
+            ],
+            "explanationVi": "Danh từ giống cái 'une fille' chuyển sang số nhiều thành 'des filles', thêm -s."
+          },
+          {
+            "id": "a1_u04_ex01_i02",
+            "template": "2 le jardin ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "les jardins"
+                ]
+              }
+            ],
+            "explanationVi": "'le' đổi thành 'les', 'jardin' thêm -s thành 'jardins'."
+          },
+          {
+            "id": "a1_u04_ex01_i03",
+            "template": "3 l’enfant ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "les enfants"
+                ]
+              }
+            ],
+            "explanationVi": "'l'' đổi thành 'les', 'enfant' thêm -s thành 'enfants'."
+          },
+          {
+            "id": "a1_u04_ex01_i04",
+            "template": "4 un oncle ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "des oncles"
+                ]
+              }
+            ],
+            "explanationVi": "'un' đổi thành 'des', 'oncle' thêm -s thành 'oncles'."
+          },
+          {
+            "id": "a1_u04_ex01_i05",
+            "template": "5 le pantalon ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "les pantalons"
+                ]
+              }
+            ],
+            "explanationVi": "'le' đổi thành 'les', 'pantalon' thêm -s thành 'pantalons'."
+          },
+          {
+            "id": "a1_u04_ex01_i06",
+            "template": "6 un livre ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "des livres"
+                ]
+              }
+            ],
+            "explanationVi": "'un' đổi thành 'des', 'livre' thêm -s thành 'livres'."
+          },
+          {
+            "id": "a1_u04_ex01_i07",
+            "template": "7 une trousse ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "des trousses"
+                ]
+              }
+            ],
+            "explanationVi": "'une' đổi thành 'des', 'trousse' thêm -s thành 'trousses'."
+          },
+          {
+            "id": "a1_u04_ex01_i08",
+            "template": "8 la gomme ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "les gommes"
+                ]
+              }
+            ],
+            "explanationVi": "'la' đổi thành 'les', 'gomme' thêm -s thành 'gommes'."
+          },
+          {
+            "id": "a1_u04_ex01_i09",
+            "template": "9 un professeur ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "des professeurs"
+                ]
+              }
+            ],
+            "explanationVi": "'un' đổi thành 'des', 'professeur' thêm -s thành 'professeurs'."
+          },
+          {
+            "id": "a1_u04_ex01_i10",
+            "template": "10 une tarte ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "des tartes"
+                ]
+              }
+            ],
+            "explanationVi": "'une' đổi thành 'des', 'tarte' thêm -s thành 'tartes'."
+          },
+          {
+            "id": "a1_u04_ex01_i11",
+            "template": "11 le bus ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "les bus"
+                ]
+              }
+            ],
+            "explanationVi": "'bus' tận cùng bằng -s nên giữ nguyên hình thái ở số nhiều, chỉ đổi 'le' thành 'les'."
+          },
+          {
+            "id": "a1_u04_ex01_i12",
+            "template": "12 une voiture ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "des voitures"
+                ]
+              }
+            ],
+            "explanationVi": "'une' đổi thành 'des', 'voiture' thêm -s thành 'voitures'."
+          }
+        ]
+      },
+      "points": 12
+    },
+    {
+      "id": "a1_u04_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Mets au pluriel.",
+      "instructionVi": "Chuyển sang số nhiều (chú ý các trường hợp đặc biệt như -eau, -al, -eu).",
+      "sourcePage": 10,
+      "grammarTag": "plural_particularities",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u04_ex02_i01",
+            "template": "1 un gâteau ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "des gâteaux"
+                ]
+              }
+            ],
+            "explanationVi": "Từ tận cùng bằng -eau nhận thêm -x ở số nhiều."
+          },
+          {
+            "id": "a1_u04_ex02_i02",
+            "template": "2 le tableau ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "les tableaux"
+                ]
+              }
+            ],
+            "explanationVi": "Kết thúc bằng -eau, thêm -x thành 'tableaux'."
+          },
+          {
+            "id": "a1_u04_ex02_i03",
+            "template": "3 l’esquimau ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "les esquimaux"
+                ]
+              }
+            ],
+            "explanationVi": "Kết thúc bằng -au, thêm -x thành 'esquimaux'."
+          },
+          {
+            "id": "a1_u04_ex02_i04",
+            "template": "4 un jeu ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "des jeux"
+                ]
+              }
+            ],
+            "explanationVi": "Kết thúc bằng -eu, thêm -x thành 'jeux'."
+          },
+          {
+            "id": "a1_u04_ex02_i05",
+            "template": "5 le cheval ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "les chevaux"
+                ]
+              }
+            ],
+            "explanationVi": "Kết thúc bằng -al đổi thành -aux thành 'chevaux'."
+          },
+          {
+            "id": "a1_u04_ex02_i06",
+            "template": "6 un bateau ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "des bateaux"
+                ]
+              }
+            ],
+            "explanationVi": "Kết thúc bằng -eau, thêm -x thành 'bateaux'."
+          },
+          {
+            "id": "a1_u04_ex02_i07",
+            "template": "7 le bureau ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "les bureaux"
+                ]
+              }
+            ],
+            "explanationVi": "Kết thúc bằng -eau, thêm -x thành 'bureaux'."
+          },
+          {
+            "id": "a1_u04_ex02_i08",
+            "template": "8 le château ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "les châteaux"
+                ]
+              }
+            ],
+            "explanationVi": "Kết thúc bằng -eau, thêm -x thành 'châteaux'."
+          },
+          {
+            "id": "a1_u04_ex02_i09",
+            "template": "9 le journal ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "les journaux"
+                ]
+              }
+            ],
+            "explanationVi": "Kết thúc bằng -al đổi thành -aux thành 'journaux'."
+          },
+          {
+            "id": "a1_u04_ex02_i10",
+            "template": "10 un animal ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "des animaux"
+                ]
+              }
+            ],
+            "explanationVi": "Kết thúc bằng -al đổi thành -aux thành 'animaux'."
+          },
+          {
+            "id": "a1_u04_ex02_i11",
+            "template": "11 le cadeau ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "les cadeaux"
+                ]
+              }
+            ],
+            "explanationVi": "Kết thúc bằng -eau, thêm -x thành 'cadeaux'."
+          },
+          {
+            "id": "a1_u04_ex02_i12",
+            "template": "12 le couteau ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "les couteaux"
+                ]
+              }
+            ],
+            "explanationVi": "Kết thúc bằng -eau, thêm -x thành 'couteaux'."
+          },
+          {
+            "id": "a1_u04_ex02_i13",
+            "template": "13 le feu ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "les feux"
+                ]
+              }
+            ],
+            "explanationVi": "Kết thúc bằng -eu, thêm -x thành 'feux'."
+          },
+          {
+            "id": "a1_u04_ex02_i14",
+            "template": "14 le général ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "les généraux"
+                ]
+              }
+            ],
+            "explanationVi": "Kết thúc bằng -al đổi thành -aux thành 'généraux'."
+          },
+          {
+            "id": "a1_u04_ex02_i15",
+            "template": "15 un local ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "des locaux"
+                ]
+              }
+            ],
+            "explanationVi": "Kết thúc bằng -al đổi thành -aux thành 'locaux'."
+          },
+          {
+            "id": "a1_u04_ex02_i16",
+            "template": "16 l’hôpital ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "les hôpitaux"
+                ]
+              }
+            ],
+            "explanationVi": "Kết thúc bằng -al đổi thành -aux thành 'hôpitaux'."
+          },
+          {
+            "id": "a1_u04_ex02_i17",
+            "template": "17 un maréchal ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "des maréchaux"
+                ]
+              }
+            ],
+            "explanationVi": "Kết thúc bằng -al đổi thành -aux thành 'maréchaux'."
+          },
+          {
+            "id": "a1_u04_ex02_i18",
+            "template": "18 un bocal ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "des bocaux"
+                ]
+              }
+            ],
+            "explanationVi": "Kết thúc bằng -al đổi thành -aux thành 'bocaux'."
+          }
+        ]
+      },
+      "points": 18
+    },
+    {
+      "id": "a1_u04_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Mets au pluriel.",
+      "instructionVi": "Chuyển cả cụm danh từ (gồm mạo từ, danh từ và tính từ) sang số nhiều.",
+      "sourcePage": 11,
+      "grammarTag": "plural_noun_adjective",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u04_ex03_i01",
+            "template": "1 une auberge moderne ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "des auberges modernes"
+                ]
+              }
+            ],
+            "explanationVi": "'une' thành 'des', 'auberge' thêm -s, tính từ 'moderne' thêm -s thành 'modernes'."
+          },
+          {
+            "id": "a1_u04_ex03_i02",
+            "template": "2 un tapis ancien ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "des tapis anciens"
+                ]
+              }
+            ],
+            "explanationVi": "'un' thành 'des', 'tapis' giữ nguyên (tận cùng -s), tính từ 'ancien' thêm -s thành 'anciens'."
+          },
+          {
+            "id": "a1_u04_ex03_i03",
+            "template": "3 un garçon capricieux ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "des garçons capricieux"
+                ]
+              }
+            ],
+            "explanationVi": "'un'->'des', 'garçon'->'garçons', 'capricieux' giữ nguyên vì kết thúc bằng -x."
+          },
+          {
+            "id": "a1_u04_ex03_i04",
+            "template": "4 un journal intéressant ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "des journaux intéressants"
+                ]
+              }
+            ],
+            "explanationVi": "'journal' đổi thành 'journaux', tính từ 'intéressant' thêm -s thành 'intéressants'."
+          },
+          {
+            "id": "a1_u04_ex03_i05",
+            "template": "5 une longue marche ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "des longues marches"
+                ]
+              }
+            ],
+            "explanationVi": "'une'->'des', 'longue'->'longues', 'marche'->'marches'."
+          },
+          {
+            "id": "a1_u04_ex03_i06",
+            "template": "6 un animal dangereux ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "des animaux dangereux"
+                ]
+              }
+            ],
+            "explanationVi": "'animal' đổi thành 'animaux', 'dangereux' giữ nguyên vì tận cùng bằng -x."
+          },
+          {
+            "id": "a1_u04_ex03_i07",
+            "template": "7 un ananas mûr ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "des ananas mûrs"
+                ]
+              }
+            ],
+            "explanationVi": "'ananas' giữ nguyên vì tận cùng bằng -s, 'mûr' thêm -s thành 'mûrs'."
+          },
+          {
+            "id": "a1_u04_ex03_i08",
+            "template": "8 une trousse verte ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "des trousses vertes"
+                ]
+              }
+            ],
+            "explanationVi": "'une'->'des', 'trousse'->'trousses', 'verte'->'vertes'."
+          },
+          {
+            "id": "a1_u04_ex03_i09",
+            "template": "9 un joujou dangereux ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "des joujoux dangereux"
+                ]
+              }
+            ],
+            "explanationVi": "'joujou' thuộc nhóm ngoại lệ đặc biệt nhận -x thành 'joujoux', 'dangereux' giữ nguyên (-x)."
+          },
+          {
+            "id": "a1_u04_ex03_i10",
+            "template": "10 un bijou précieux ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "des bijoux précieux"
+                ]
+              }
+            ],
+            "explanationVi": "'bijou' ngoại lệ đặc biệt thêm -x thành 'bijoux', 'précieux' giữ nguyên (-x)."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a1_u04_ex04",
+      "exerciseNumber": 4,
+      "type": "inline_choice",
+      "instructionFr": "Écoute le CD et indique si les phrases sont au singulier ou au pluriel.",
+      "instructionVi": "Nghe CD và chọn dạng số ít (a) hay số nhiều (b).",
+      "sourcePage": 11,
+      "grammarTag": "listening_plural",
+      "difficulty": 2,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u04_ex04_i01",
+            "beforeBlank": "1",
+            "options": [
+              "le magasin fermé",
+              "les magasins fermés"
+            ],
+            "correctOption": "les magasins fermés",
+            "afterBlank": "",
+            "explanationVi": "Bản ghi âm đọc dạng số nhiều 'les magasins fermés'.",
+            "audioStartSec": 8.3,
+            "audioEndSec": 9.94,
+            "audioTranscriptFr": "les magasins fermés"
+          },
+          {
+            "id": "a1_u04_ex04_i02",
+            "beforeBlank": "2",
+            "options": [
+              "le beau pantalon",
+              "les beaux pantalons"
+            ],
+            "correctOption": "le beau pantalon",
+            "afterBlank": "",
+            "explanationVi": "Audio CD đọc số ít 'le beau pantalon' (mạo từ 'le' phát âm [lə]).",
+            "audioStartSec": 13.06,
+            "audioEndSec": 14.7,
+            "audioTranscriptFr": "le beau pantalon"
+          },
+          {
+            "id": "a1_u04_ex04_i03",
+            "beforeBlank": "3",
+            "options": [
+              "l'animal sauvage",
+              "les animaux sauvages"
+            ],
+            "correctOption": "les animaux sauvages",
+            "afterBlank": "",
+            "explanationVi": "Audio CD đọc số nhiều 'les animaux sauvages'.",
+            "audioStartSec": 18.46,
+            "audioEndSec": 20.26,
+            "audioTranscriptFr": "les animaux sauvages"
+          },
+          {
+            "id": "a1_u04_ex04_i04",
+            "beforeBlank": "4",
+            "options": [
+              "le pull bleu",
+              "les pulls bleus"
+            ],
+            "correctOption": "les pulls bleus",
+            "afterBlank": "",
+            "explanationVi": "Audio CD đọc số nhiều 'les pulls bleus'.",
+            "audioStartSec": 23.28,
+            "audioEndSec": 24.72,
+            "audioTranscriptFr": "les pulls bleus"
+          },
+          {
+            "id": "a1_u04_ex04_i05",
+            "beforeBlank": "5",
+            "options": [
+              "l'enfant turbulent",
+              "les enfants turbulents"
+            ],
+            "correctOption": "l'enfant turbulent",
+            "afterBlank": "",
+            "explanationVi": "Audio CD đọc số ít 'l'enfant turbulent'.",
+            "audioStartSec": 28.56,
+            "audioEndSec": 30.06,
+            "audioTranscriptFr": "l'enfant turbulent"
+          },
+          {
+            "id": "a1_u04_ex04_i06",
+            "beforeBlank": "6",
+            "options": [
+              "le nouveau bureau",
+              "les nouveaux bureaux"
+            ],
+            "correctOption": "les nouveaux bureaux",
+            "afterBlank": "",
+            "explanationVi": "Audio CD đọc số nhiều 'les nouveaux bureaux'.",
+            "audioStartSec": 33.46,
+            "audioEndSec": 35.16,
+            "audioTranscriptFr": "les nouveaux bureaux"
+          },
+          {
+            "id": "a1_u04_ex04_i07",
+            "beforeBlank": "7",
+            "options": [
+              "le brouillard matinal",
+              "les brouillards matinaux"
+            ],
+            "correctOption": "les brouillards matinaux",
+            "afterBlank": "",
+            "explanationVi": "Audio CD đọc số nhiều 'les brouillards matinaux'.",
+            "audioStartSec": 38.96,
+            "audioEndSec": 40.92,
+            "audioTranscriptFr": "les brouillards matinaux"
+          },
+          {
+            "id": "a1_u04_ex04_i08",
+            "beforeBlank": "8",
+            "options": [
+              "le caillou pointu",
+              "les cailloux pointus"
+            ],
+            "correctOption": "le caillou pointu",
+            "afterBlank": "",
+            "explanationVi": "Audio CD đọc số ít 'le caillou pointu'.",
+            "audioStartSec": 44.16,
+            "audioEndSec": 45.8,
+            "audioTranscriptFr": "le caillou pointu"
+          }
+        ]
+      },
+      "points": 8,
+      "cdTrackNumber": 5,
+      "audioFile": "a1_cd_05.mp3"
+    },
+    {
+      "id": "a1_u04_ex05",
+      "exerciseNumber": 5,
+      "type": "free_writing",
+      "instructionFr": "Regarde le dessin et écris quels objets sont en désordre.",
+      "instructionVi": "Quan sát bức tranh và viết tên các đồ vật đang bừa bộn ở dạng số nhiều.",
+      "sourcePage": 11,
+      "grammarTag": "free_writing_plural",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "promptsFr": [
+          "Regarde le dessin et écris quels objets sont en désordre."
+        ],
+        "referenceAnswersFr": [
+          "les livres, les journaux, les vêtements, les chaussures, les colliers, les coussins"
+        ],
+        "rubricVi": "Kiểm tra xem các danh từ chỉ đồ vật bừa bãi trong tranh đã được đổi sang dạng số nhiều chính xác chưa (ví dụ: les livres, les journaux)."
+      }
+    }
+  ]
+}

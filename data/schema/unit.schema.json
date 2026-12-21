@@ -172,6 +172,7 @@
         "points": { "type": "integer", "minimum": 1 },
         "hasAudio": { "type": "boolean", "default": false },
         "cdTrackNumber": { "type": "integer" },
+        "audioFile": { "type": "string", "description": "Bundled MP3 filename e.g. 'a1_cd_01.mp3'." },
         "example": {
           "type": "object",
           "properties": {

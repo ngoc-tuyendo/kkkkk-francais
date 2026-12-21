@@ -1,0 +1,1170 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u03",
+  "unitNumber": 3,
+  "moduleId": "a1_m01",
+  "titleFr": "Le féminin des adjectifs et des noms",
+  "titleVi": "Giống cái của tính từ và danh từ",
+  "subtitleVi": "Học cách chuyển đổi tính từ và danh từ sang giống cái trong tiếng Pháp",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    7,
+    8,
+    9,
+    92
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_gender_number"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u02"
+  ],
+  "nextInSpiralUnitIds": [
+    "a1_u04"
+  ],
+  "autoEvaluationIds": [
+    "a1_ae_03",
+    "a1_ae_04",
+    "a1_ae_05"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Quy tắc chung để tạo giống cái là thêm chữ -e vào cuối giống đực. Tuy nhiên, có nhiều trường hợp đặc biệt và các danh từ có gốc hoàn toàn khác nhau.",
+    "tables": [
+      {
+        "id": "a1_u03_tbl_01",
+        "titleFr": "Règle générale",
+        "titleVi": "Quy tắc chung",
+        "headers": [
+          "MASCULIN",
+          "FÉMININ",
+          "MASCULIN",
+          "FÉMININ"
+        ],
+        "rows": [
+          [
+            "grand + - e",
+            "grande",
+            "un cousin + - e",
+            "une cousine"
+          ]
+        ]
+      },
+      {
+        "id": "a1_u03_tbl_02",
+        "titleFr": "Particularités",
+        "titleVi": "Các trường hợp đặc biệt",
+        "headers": [
+          "MASCULIN",
+          "FÉMININ",
+          "MASCULIN",
+          "FÉMININ"
+        ],
+        "rows": [
+          [
+            "jeune",
+            "jeune",
+            "un journaliste",
+            "une journaliste"
+          ],
+          [
+            "italien /enne",
+            "italienne",
+            "un italien",
+            "une italienne"
+          ],
+          [
+            "mignon /onne",
+            "mignonne",
+            "un champion",
+            "une championne"
+          ],
+          [
+            "intellectuel /elle",
+            "intellectuelle",
+            "un intellectuel",
+            "une intellectuelle"
+          ],
+          [
+            "premier /ère",
+            "première",
+            "un boulanger",
+            "une boulangère"
+          ],
+          [
+            "heureux /euse",
+            "heureuse",
+            "un peureux",
+            "une peureuse"
+          ],
+          [
+            "menteur /euse",
+            "menteuse",
+            "un danseur",
+            "une danseuse"
+          ],
+          [
+            "vif /ve",
+            "vive",
+            "un veuf",
+            "une veuve"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a1_u03_rule_01",
+        "kind": "rule",
+        "bodyFr": "En général, on ajoute -e à l'adjectif ou au nom masculin pour former le féminin.",
+        "bodyVi": "Nhìn chung, ta thêm -e vào tính từ hoặc danh từ giống đực để tạo thành giống cái.",
+        "titleFr": "Règle générale",
+        "titleVi": "Quy tắc chung",
+        "examples": [
+          {
+            "fr": "un grand cousin → une grande cousine",
+            "vi": "một người anh họ lớn → một người chị/em họ lớn"
+          }
+        ]
+      },
+      {
+        "id": "a1_u03_rule_02",
+        "kind": "attention",
+        "bodyFr": "Certains mots changent complètement ou ont des terminaisons spécifiques au féminin (ex. : père → mère, roux → rousse, long → longue).",
+        "bodyVi": "Một số từ thay đổi hoàn toàn hoặc có đuôi biến đổi riêng ở giống cái mà bạn cần học thuộc lòng.",
+        "titleFr": "Cas particuliers et irréguliers",
+        "titleVi": "Các trường hợp bất quy tắc quan trọng",
+        "examples": [
+          {
+            "fr": "père → mère",
+            "vi": "bố → mẹ"
+          },
+          {
+            "fr": "long → longue",
+            "vi": "dài (đực) → dài (cái)"
+          }
+        ]
+      },
+      {
+        "id": "a1_u03_rule_03",
+        "kind": "tip_vi",
+        "bodyFr": "Attention aux consonnes finales muettes en français (comme le -d de grand ou le -t de petit) qui se prononcent au féminin grâce au -e ajoutés.",
+        "bodyVi": "Hãy chú ý các phụ âm cuối câm trong tiếng Pháp (như -d trong grand hoặc -t trong petit) sẽ được phát âm khi chuyển sang giống cái (grande, petite) do có thêm âm -e phía sau.",
+        "titleFr": "Mẹo cho người Việt",
+        "titleVi": "Mẹo cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u03_ex01",
+      "exerciseNumber": 1,
+      "type": "inline_choice",
+      "instructionFr": "Choisis la forme correcte et recopie la phrase.",
+      "instructionVi": "Chọn dạng đúng và chép lại câu.",
+      "sourcePage": 7,
+      "grammarTag": "feminine_adjectives",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u03_ex01_i01",
+            "beforeBlank": "Le tableau est",
+            "options": [
+              "noir",
+              "noire"
+            ],
+            "correctOption": "noir",
+            "afterBlank": ".",
+            "explanationVi": "'Le tableau' là danh từ giống đực số ít, nên tính từ đi kèm phải ở giống đực 'noir'."
+          },
+          {
+            "id": "a1_u03_ex01_i02",
+            "beforeBlank": "La chemise est",
+            "options": [
+              "bleue",
+              "bleu"
+            ],
+            "correctOption": "bleue",
+            "afterBlank": ".",
+            "explanationVi": "'La chemise' là danh từ giống cái, nên tính từ phải ở dạng giống cái 'bleue'."
+          },
+          {
+            "id": "a1_u03_ex01_i03",
+            "beforeBlank": "La plante est",
+            "options": [
+              "vert",
+              "verte"
+            ],
+            "correctOption": "verte",
+            "afterBlank": ".",
+            "explanationVi": "'La plante' là giống cái, dùng tính từ giống cái 'verte'."
+          },
+          {
+            "id": "a1_u03_ex01_i04",
+            "beforeBlank": "La femme est",
+            "options": [
+              "roux",
+              "rousse"
+            ],
+            "correctOption": "rousse",
+            "afterBlank": "",
+            "explanationVi": "'La femme' là giống cái, tính từ 'roux' đổi sang giống cái bất quy tắc thành 'rousse'."
+          },
+          {
+            "id": "a1_u03_ex01_i05",
+            "beforeBlank": "La jupe est",
+            "options": [
+              "gris",
+              "grise"
+            ],
+            "correctOption": "grise",
+            "afterBlank": "",
+            "explanationVi": "'La jupe' là giống cái, dạng giống cái của 'gris' là 'grise'."
+          },
+          {
+            "id": "a1_u03_ex01_i06",
+            "beforeBlank": "L’écharpe est",
+            "options": [
+              "noir",
+              "noire"
+            ],
+            "correctOption": "noire",
+            "afterBlank": "",
+            "explanationVi": "'L’écharpe' là giống cái, dùng 'noire'."
+          },
+          {
+            "id": "a1_u03_ex01_i07",
+            "beforeBlank": "Le pantalon est",
+            "options": [
+              "bleu",
+              "bleue"
+            ],
+            "correctOption": "bleu",
+            "afterBlank": "",
+            "explanationVi": "'Le pantalon' là giống đực, dùng dạng đực 'bleu'."
+          },
+          {
+            "id": "a1_u03_ex01_i08",
+            "beforeBlank": "Le garçon est",
+            "options": [
+              "gentil",
+              "gentille"
+            ],
+            "correctOption": "gentil",
+            "afterBlank": ".",
+            "explanationVi": "'Le garçon' là giống đực số ít nên dùng tính từ giống đực 'gentil' (sách gốc in sót chữ l ở 'genti')."
+          }
+        ]
+      },
+      "points": 8,
+      "example": {
+        "promptFr": "Le livre est long / longue.",
+        "answerFr": "Le livre est long.",
+        "noteVi": "Le livre là danh từ giống đực nên tính từ phải dùng dạng đực long."
+      }
+    },
+    {
+      "id": "a1_u03_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Mets les mots au féminin.",
+      "instructionVi": "Chuyển các từ sang giống cái.",
+      "sourcePage": 7,
+      "grammarTag": "feminine_nouns",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u03_ex02_i01",
+            "template": "un ami -> une ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "amie"
+                ]
+              }
+            ],
+            "explanationVi": "Thêm -e vào 'ami' thành 'amie'."
+          },
+          {
+            "id": "a1_u03_ex02_i02",
+            "template": "un voisin -> une ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "voisine"
+                ]
+              }
+            ],
+            "explanationVi": "Thêm -e vào 'voisin' thành 'voisine'."
+          },
+          {
+            "id": "a1_u03_ex02_i03",
+            "template": "un boulanger -> une ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "boulangère"
+                ]
+              }
+            ],
+            "explanationVi": "Đuôi -er đổi thành -ère."
+          },
+          {
+            "id": "a1_u03_ex02_i04",
+            "template": "un copain -> une ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "copine"
+                ]
+              }
+            ],
+            "explanationVi": "Biến đổi bất quy tắc thành 'copine'."
+          },
+          {
+            "id": "a1_u03_ex02_i05",
+            "template": "un marchand -> une ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "marchande"
+                ]
+              }
+            ],
+            "explanationVi": "Thêm -e thành 'marchande'."
+          },
+          {
+            "id": "a1_u03_ex02_i06",
+            "template": "un oncle -> une ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "tante"
+                ]
+              }
+            ],
+            "explanationVi": "Từ vựng gia đình đổi hoàn toàn: 'oncle' (chú/bác) -> 'tante' (cô/dì)."
+          },
+          {
+            "id": "a1_u03_ex02_i07",
+            "template": "un chanteur -> une ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "chanteuse"
+                ]
+              }
+            ],
+            "explanationVi": "Đuôi -eur đổi thành -euse."
+          },
+          {
+            "id": "a1_u03_ex02_i08",
+            "template": "un acrobate -> une ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "acrobate"
+                ]
+              }
+            ],
+            "explanationVi": "Danh từ kết thúc bằng -e giữ nguyên hình thức ở cả hai giống."
+          },
+          {
+            "id": "a1_u03_ex02_i09",
+            "template": "un garçon -> une ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "fille"
+                ]
+              }
+            ],
+            "explanationVi": "Từ đổi hoàn toàn: 'garçon' -> 'fille'."
+          },
+          {
+            "id": "a1_u03_ex02_i10",
+            "template": "un étudiant -> une ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "étudiante"
+                ]
+              }
+            ],
+            "explanationVi": "Thêm -e thành 'étudiante'."
+          },
+          {
+            "id": "a1_u03_ex02_i11",
+            "template": "un étranger -> une ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "étrangère"
+                ]
+              }
+            ],
+            "explanationVi": "Đuôi -er đổi thành -ère."
+          },
+          {
+            "id": "a1_u03_ex02_i12",
+            "template": "un père -> une ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "mère"
+                ]
+              }
+            ],
+            "explanationVi": "Từ đổi hoàn toàn: 'père' -> 'mère'."
+          },
+          {
+            "id": "a1_u03_ex02_i13",
+            "template": "un veuf -> une ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "veuve"
+                ]
+              }
+            ],
+            "explanationVi": "Đuôi -f đổi thành -ve."
+          },
+          {
+            "id": "a1_u03_ex02_i14",
+            "template": "un cousin -> une ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "cousine"
+                ]
+              }
+            ],
+            "explanationVi": "Thêm -e thành 'cousine'."
+          }
+        ]
+      },
+      "points": 14
+    },
+    {
+      "id": "a1_u03_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Mets les mots au masculin.",
+      "instructionVi": "Chuyển các từ sang giống đực.",
+      "sourcePage": 8,
+      "grammarTag": "masculine_nouns",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u03_ex03_i01",
+            "template": "une écolière -> un ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "écolier"
+                ]
+              }
+            ],
+            "explanationVi": "Đuôi -ière đổi ngược lại thành -ier."
+          },
+          {
+            "id": "a1_u03_ex03_i02",
+            "template": "une sorcière -> un ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "sorcier"
+                ]
+              }
+            ],
+            "explanationVi": "Đuôi -ière đổi thành -ier."
+          },
+          {
+            "id": "a1_u03_ex03_i03",
+            "template": "une couturière -> un ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "couturier"
+                ]
+              }
+            ],
+            "explanationVi": "Đuôi -ière đổi thành -ier."
+          },
+          {
+            "id": "a1_u03_ex03_i04",
+            "template": "une laitière -> un ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "laitier"
+                ]
+              }
+            ],
+            "explanationVi": "Đuôi -ière đổi thành -ier."
+          },
+          {
+            "id": "a1_u03_ex03_i05",
+            "template": "une boulangère -> un ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "boulanger"
+                ]
+              }
+            ],
+            "explanationVi": "Đuôi -ère đổi thành -er."
+          },
+          {
+            "id": "a1_u03_ex03_i06",
+            "template": "une bergère -> un ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "berger"
+                ]
+              }
+            ],
+            "explanationVi": "Đuôi -ère đổi thành -er."
+          }
+        ]
+      },
+      "points": 6
+    },
+    {
+      "id": "a1_u03_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Mets l’adjectif au féminin.",
+      "instructionVi": "Chuyển tính từ sang giống cái.",
+      "sourcePage": 8,
+      "grammarTag": "feminine_adjectives",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u03_ex04_i00",
+            "template": "un fruit mûr → une pomme ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "mûre"
+                ]
+              }
+            ],
+            "explanationVi": "Thêm -e vào 'mûr' thành 'mûre'."
+          },
+          {
+            "id": "a1_u03_ex04_i01",
+            "template": "un lac gelé → une rivière ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "gelée"
+                ]
+              }
+            ],
+            "explanationVi": "Thêm -e vào 'gelé' thành 'gelée'."
+          },
+          {
+            "id": "a1_u03_ex04_i02",
+            "template": "un joli garçon → une ___ fille",
+            "blanks": [
+              {
+                "accepted": [
+                  "jolie"
+                ]
+              }
+            ],
+            "explanationVi": "Thêm -e vào 'joli' thành 'jolie'."
+          },
+          {
+            "id": "a1_u03_ex04_i03",
+            "template": "un petit garçon → une ___ fille",
+            "blanks": [
+              {
+                "accepted": [
+                  "petite"
+                ]
+              }
+            ],
+            "explanationVi": "Thêm -e vào 'petit' thành 'petite'."
+          },
+          {
+            "id": "a1_u03_ex04_i04",
+            "template": "un enfant vif → une fille ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "vive"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ đuôi -f chuyển thành -ve."
+          },
+          {
+            "id": "a1_u03_ex04_i05",
+            "template": "un gros livre → une ___ lettre",
+            "blanks": [
+              {
+                "accepted": [
+                  "grosse"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ 'gros' gấp đôi 's' và thêm 'e' thành 'grosse'."
+          },
+          {
+            "id": "a1_u03_ex04_i06",
+            "template": "un livre intéressant → une histoire ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "intéressante"
+                ]
+              }
+            ],
+            "explanationVi": "Thêm -e vào 'intéressant' thành 'intéressante'."
+          },
+          {
+            "id": "a1_u03_ex04_i07",
+            "template": "un grand jardin → une ___ maison",
+            "blanks": [
+              {
+                "accepted": [
+                  "grande"
+                ]
+              }
+            ],
+            "explanationVi": "Thêm -e vào 'grand' thành 'grande'."
+          },
+          {
+            "id": "a1_u03_ex04_i08",
+            "template": "un trou profond → une grotte ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "profonde"
+                ]
+              }
+            ],
+            "explanationVi": "Thêm -e vào 'profond' thành 'profonde'."
+          },
+          {
+            "id": "a1_u03_ex04_i09",
+            "template": "un homme veuf → une femme ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "veuve"
+                ]
+              }
+            ],
+            "explanationVi": "Danh từ/tính từ đuôi -f đổi thành -ve."
+          },
+          {
+            "id": "a1_u03_ex04_i10",
+            "template": "un livre léger → une feuille ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "légère"
+                ]
+              }
+            ],
+            "explanationVi": "Đuôi -er đổi thành -ère."
+          },
+          {
+            "id": "a1_u03_ex04_i11",
+            "template": "un homme triste → une femme ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "triste"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ kết thúc bằng -e giữ nguyên hình thức."
+          }
+        ]
+      },
+      "points": 12,
+      "example": {
+        "promptFr": "un fruit mûr → une pomme mûre",
+        "answerFr": "mûre",
+        "noteVi": "Thêm -e vào tính từ mûr thành mûre."
+      }
+    },
+    {
+      "id": "a1_u03_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Réponds comme dans l’exemple.",
+      "instructionVi": "Trả lời giống như ví dụ.",
+      "sourcePage": 8,
+      "grammarTag": "feminine_agreement",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u03_ex05_i01",
+            "template": "1 « Le pantalon est long ; et la jupe ? »\n« La jupe est ___ . »",
+            "blanks": [
+              {
+                "accepted": [
+                  "longue"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ 'long' đổi sang giống cái là 'longue' để phù hợp với 'la jupe'."
+          },
+          {
+            "id": "a1_u03_ex05_i02",
+            "template": "2 « Le papier est blanc ; et la page ? »\n« La page est ___ . »",
+            "blanks": [
+              {
+                "accepted": [
+                  "blanche"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ 'blanc' đổi sang giống cái là 'blanche'."
+          },
+          {
+            "id": "a1_u03_ex05_i03",
+            "template": "3 « Pierre est fatigué ; et Martine ? »\n« Martine est ___ . »",
+            "blanks": [
+              {
+                "accepted": [
+                  "fatiguée"
+                ]
+              }
+            ],
+            "explanationVi": "Thêm -e vào 'fatigué' thành 'fatiguée' cho chủ ngữ nữ."
+          },
+          {
+            "id": "a1_u03_ex05_i04",
+            "template": "4 « Le dessert est délicieux ; et la glace ? »\n« La glace est ___ . »",
+            "blanks": [
+              {
+                "accepted": [
+                  "délicieuse"
+                ]
+              }
+            ],
+            "explanationVi": "Đuôi -ieux đổi thành -ieuse cho giống cái."
+          },
+          {
+            "id": "a1_u03_ex05_i05",
+            "template": "5 « André est grand ; et Julie ? »\n« Julie est ___ . »",
+            "blanks": [
+              {
+                "accepted": [
+                  "grande"
+                ]
+              }
+            ],
+            "explanationVi": "Thêm -e vào 'grand' thành 'grande'."
+          },
+          {
+            "id": "a1_u03_ex05_i06",
+            "template": "6 « Le poisson est bon ; et la viande ? »\n« La viande est ___ . »",
+            "blanks": [
+              {
+                "accepted": [
+                  "bonne"
+                ]
+              }
+            ],
+            "explanationVi": "'bon' gấp đôi 'n' và thêm 'e' thành 'bonne'."
+          },
+          {
+            "id": "a1_u03_ex05_i07",
+            "template": "7 « Luc est le dernier ; et Manon ? »\n« Manon est la ___ . »",
+            "blanks": [
+              {
+                "accepted": [
+                  "dernière"
+                ]
+              }
+            ],
+            "explanationVi": "Đuôi -ier đổi thành -ère."
+          },
+          {
+            "id": "a1_u03_ex05_i08",
+            "template": "8 « Jean est gentil ; et Camille ? »\n« Camille est ___ . »",
+            "blanks": [
+              {
+                "accepted": [
+                  "gentille"
+                ]
+              }
+            ],
+            "explanationVi": "'gentil' gấp đôi 'l' và thêm 'e' thành 'gentille'."
+          },
+          {
+            "id": "a1_u03_ex05_i09",
+            "template": "9 « Le sac est lourd ; et la valise ? »\n« La valise est ___ . »",
+            "blanks": [
+              {
+                "accepted": [
+                  "lourde"
+                ]
+              }
+            ],
+            "explanationVi": "Thêm -e vào 'lourd' thành 'lourde'."
+          },
+          {
+            "id": "a1_u03_ex05_i10",
+            "template": "10 « Le chien est doux ; et la chatte ? »\n« La chatte est ___ . »",
+            "blanks": [
+              {
+                "accepted": [
+                  "douce"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ 'doux' chuyển sang giống cái là 'douce'."
+          }
+        ]
+      },
+      "points": 10,
+      "example": {
+        "promptFr": "« Le devoir est facile ; et la leçon ? »",
+        "answerFr": "« La leçon est facile. »",
+        "noteVi": "Thay chủ ngữ đực bằng cái và giữ nguyên tính từ."
+      }
+    },
+    {
+      "id": "a1_u03_ex06",
+      "exerciseNumber": 6,
+      "type": "inline_choice",
+      "instructionFr": "Féminin ou masculin ? Écoute le CD et souligne le mot que tu entends.",
+      "instructionVi": "Giống cái hay giống đực? Nghe CD và gạch chân từ bạn nghe được.",
+      "sourcePage": 8,
+      "grammarTag": "listening_practice",
+      "difficulty": 1,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u03_ex06_i01",
+            "beforeBlank": "1",
+            "options": [
+              "heureux",
+              "heureuse"
+            ],
+            "correctOption": "heureuse",
+            "afterBlank": "",
+            "explanationVi": "Nghe được dạng giống cái 'heureuse'.",
+            "audioStartSec": 7.22,
+            "audioEndSec": 8.18,
+            "audioTranscriptFr": "heureuse"
+          },
+          {
+            "id": "a1_u03_ex06_i02",
+            "beforeBlank": "2",
+            "options": [
+              "bon",
+              "bonne"
+            ],
+            "correctOption": "bon",
+            "afterBlank": "",
+            "explanationVi": "Audio CD đọc dạng giống đực 'bon' (nguyên âm mũi [bɔ̃], không phát âm âm n cuối).",
+            "audioStartSec": 10,
+            "audioEndSec": 10.42,
+            "audioTranscriptFr": "bon"
+          },
+          {
+            "id": "a1_u03_ex06_i03",
+            "beforeBlank": "3",
+            "options": [
+              "grand",
+              "grande"
+            ],
+            "correctOption": "grand",
+            "afterBlank": "",
+            "explanationVi": "Audio CD đọc dạng giống đực 'grand' (âm d cuối câm).",
+            "audioStartSec": 12.78,
+            "audioEndSec": 13.42,
+            "audioTranscriptFr": "grand"
+          },
+          {
+            "id": "a1_u03_ex06_i04",
+            "beforeBlank": "4",
+            "options": [
+              "long",
+              "longue"
+            ],
+            "correctOption": "longue",
+            "afterBlank": "",
+            "explanationVi": "Audio CD đọc dạng giống cái 'longue' (phát âm rõ âm [g] cuối).",
+            "audioStartSec": 15.3,
+            "audioEndSec": 16.3,
+            "audioTranscriptFr": "longue"
+          },
+          {
+            "id": "a1_u03_ex06_i05",
+            "beforeBlank": "5",
+            "options": [
+              "attentif",
+              "attentive"
+            ],
+            "correctOption": "attentive",
+            "afterBlank": "",
+            "explanationVi": "Audio CD đọc dạng giống cái 'attentive' (âm [v] cuối).",
+            "audioStartSec": 18.4,
+            "audioEndSec": 19.58,
+            "audioTranscriptFr": "attentive"
+          },
+          {
+            "id": "a1_u03_ex06_i06",
+            "beforeBlank": "6",
+            "options": [
+              "roux",
+              "rousse"
+            ],
+            "correctOption": "roux",
+            "afterBlank": "",
+            "explanationVi": "Audio CD đọc dạng giống đực 'roux' (âm x câm, không có âm [s] cuối).",
+            "audioStartSec": 21.46,
+            "audioEndSec": 22,
+            "audioTranscriptFr": "roux"
+          },
+          {
+            "id": "a1_u03_ex06_i07",
+            "beforeBlank": "7",
+            "options": [
+              "petit",
+              "petite"
+            ],
+            "correctOption": "petite",
+            "afterBlank": "",
+            "explanationVi": "Audio CD đọc dạng giống cái 'petite' (nghe rõ âm [t] cuối).",
+            "audioStartSec": 24.48,
+            "audioEndSec": 25.34,
+            "audioTranscriptFr": "petite"
+          },
+          {
+            "id": "a1_u03_ex06_i08",
+            "beforeBlank": "8",
+            "options": [
+              "âgé",
+              "âgée"
+            ],
+            "correctOption": "âgée",
+            "afterBlank": "",
+            "explanationVi": "Transcript CD là 'âgée' (giống cái).",
+            "audioStartSec": 27.42,
+            "audioEndSec": 28.08,
+            "audioTranscriptFr": "âgée"
+          },
+          {
+            "id": "a1_u03_ex06_i09",
+            "beforeBlank": "9",
+            "options": [
+              "français",
+              "française"
+            ],
+            "correctOption": "français",
+            "afterBlank": "",
+            "explanationVi": "Audio CD đọc dạng giống đực 'français' (âm s cuối câm).",
+            "audioStartSec": 30.52,
+            "audioEndSec": 31.38,
+            "audioTranscriptFr": "français"
+          },
+          {
+            "id": "a1_u03_ex06_i10",
+            "beforeBlank": "10",
+            "options": [
+              "sérieux",
+              "sérieuse"
+            ],
+            "correctOption": "sérieux",
+            "afterBlank": "",
+            "explanationVi": "Audio CD đọc dạng giống đực 'sérieux' (âm x cuối câm).",
+            "audioStartSec": 33.1,
+            "audioEndSec": 33.94,
+            "audioTranscriptFr": "sérieux"
+          },
+          {
+            "id": "a1_u03_ex06_i11",
+            "beforeBlank": "11",
+            "options": [
+              "gentil",
+              "gentille"
+            ],
+            "correctOption": "gentille",
+            "afterBlank": "",
+            "explanationVi": "Nghe được dạng giống cái 'gentille'.",
+            "audioStartSec": 36.06,
+            "audioEndSec": 37.1,
+            "audioTranscriptFr": "gentille"
+          },
+          {
+            "id": "a1_u03_ex06_i12",
+            "beforeBlank": "12",
+            "options": [
+              "étranger",
+              "étrangère"
+            ],
+            "correctOption": "étrangère",
+            "afterBlank": "",
+            "explanationVi": "Nghe được dạng giống cái 'étrangère'.",
+            "audioStartSec": 38.54,
+            "audioEndSec": 39.94,
+            "audioTranscriptFr": "étrangère"
+          }
+        ]
+      },
+      "points": 12,
+      "cdTrackNumber": 4,
+      "audioFile": "a1_cd_04.mp3"
+    },
+    {
+      "id": "a1_u03_ex07",
+      "exerciseNumber": 7,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les nationalités suivantes au féminin.",
+      "instructionVi": "Hoàn thành các quốc tịch sau ở dạng giống cái.",
+      "sourcePage": 9,
+      "grammarTag": "nationalities_feminine",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u03_ex07_i01",
+            "template": "La France : un Français / une ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Française"
+                ]
+              }
+            ],
+            "explanationVi": "Thêm -e vào 'Français' thành 'Française'."
+          },
+          {
+            "id": "a1_u03_ex07_i02",
+            "template": "La Belgique : un Belge / une ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Belge"
+                ]
+              }
+            ],
+            "explanationVi": "'Belge' kết thúc bằng -e nên giữ nguyên ở giống cái."
+          },
+          {
+            "id": "a1_u03_ex07_i03",
+            "template": "L’Italie : un Italien / une ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Italienne"
+                ]
+              }
+            ],
+            "explanationVi": "Đuôi -ien đổi thành -ienne."
+          },
+          {
+            "id": "a1_u03_ex07_i04",
+            "template": "La Suisse : un Suisse / une ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Suisse",
+                  "Suissesse"
+                ]
+              }
+            ],
+            "explanationVi": "'Suisse' đã kết thúc bằng -e nên giữ nguyên ở giống cái là 'Suisse' (hoặc dùng dạng 'Suissesse')."
+          },
+          {
+            "id": "a1_u03_ex07_i05",
+            "template": "L’Angleterre : un Anglais / une ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Anglaise"
+                ]
+              }
+            ],
+            "explanationVi": "Thêm -e thành 'Anglaise'."
+          },
+          {
+            "id": "a1_u03_ex07_i06",
+            "template": "L’Espagne : un Espagnol / une ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Espagnole"
+                ]
+              }
+            ],
+            "explanationVi": "Thêm -e thành 'Espagnole'."
+          },
+          {
+            "id": "a1_u03_ex07_i07",
+            "template": "La Chine : un Chinois / une ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Chinoise"
+                ]
+              }
+            ],
+            "explanationVi": "Thêm -e thành 'Chinoise'."
+          },
+          {
+            "id": "a1_u03_ex07_i08",
+            "template": "L’Allemagne : un Allemand / une ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Allemande"
+                ]
+              }
+            ],
+            "explanationVi": "Thêm -e thành 'Allemande'."
+          },
+          {
+            "id": "a1_u03_ex07_i09",
+            "template": "Le Japon : un Japonais / une ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Japonaise"
+                ]
+              }
+            ],
+            "explanationVi": "Thêm -e thành 'Japonaise'."
+          },
+          {
+            "id": "a1_u03_ex07_i10",
+            "template": "La Norvège : un Norvégien / une ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Norvégienne"
+                ]
+              }
+            ],
+            "explanationVi": "Đuôi -ien đổi thành -ienne."
+          }
+        ]
+      },
+      "points": 10
+    }
+  ]
+}

@@ -623,7 +623,9 @@
               "Ils sont forts et grands."
             ],
             "audioTranscriptFr": "Ils sont grands et forts.",
-            "explanationVi": "Cấu trúc: Chủ ngữ (Ils) + động từ (sont) + tính từ (grands et forts)."
+            "explanationVi": "Cấu trúc: Chủ ngữ (Ils) + động từ (sont) + tính từ (grands et forts).",
+            "audioStartSec": 7.74,
+            "audioEndSec": 9.6
           },
           {
             "id": "a1_u01_ex06_i02",
@@ -641,7 +643,9 @@
               "Je suis secrétaire dans une importante entreprise."
             ],
             "audioTranscriptFr": "Je suis secrétaire dans une entreprise importante.",
-            "explanationVi": "Chủ ngữ (Je) + suis + nghề nghiệp (secrétaire) + nơi làm việc (dans une entreprise importante)."
+            "explanationVi": "Chủ ngữ (Je) + suis + nghề nghiệp (secrétaire) + nơi làm việc (dans une entreprise importante).",
+            "audioStartSec": 13.24,
+            "audioEndSec": 17.08
           },
           {
             "id": "a1_u01_ex06_i03",
@@ -655,7 +659,9 @@
               "Mon prénom est Suzanne."
             ],
             "audioTranscriptFr": "Mon prénom est Suzanne.",
-            "explanationVi": "Cụm chủ ngữ 'Mon prénom' + est + tên riêng 'Suzanne'."
+            "explanationVi": "Cụm chủ ngữ 'Mon prénom' + est + tên riêng 'Suzanne'.",
+            "audioStartSec": 20.32,
+            "audioEndSec": 22.5
           },
           {
             "id": "a1_u01_ex06_i04",
@@ -671,10 +677,13 @@
               "Chloé et Marie sont françaises."
             ],
             "audioTranscriptFr": "Marie et Chloé sont françaises.",
-            "explanationVi": "Hai chủ ngữ (Marie et Chloé) + sont + quốc tịch số nhiều giống cái (françaises)."
+            "explanationVi": "Hai chủ ngữ (Marie et Chloé) + sont + quốc tịch số nhiều giống cái (françaises).",
+            "audioStartSec": 25.76,
+            "audioEndSec": 28.36
           }
         ]
-      }
+      },
+      "audioFile": "a1_cd_01.mp3"
     },
     {
       "id": "a1_u01_ex07",

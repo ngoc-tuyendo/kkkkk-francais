@@ -1,0 +1,559 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u05",
+  "unitNumber": 5,
+  "moduleId": "a1_m01",
+  "titleFr": "Qui c'est ? Qu'est-ce que c'est ?",
+  "titleVi": "Hỏi đây là ai / đây là cái gì",
+  "subtitleVi": "Học cách hỏi và trả lời về danh tính người và vật với 'Qui c'est ?' và 'Qu'est-ce que c'est ?'.",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    12,
+    13
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_sentences"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u01",
+    "a1_u02"
+  ],
+  "nextInSpiralUnitIds": [
+    "a1_u10",
+    "a1_u30"
+  ],
+  "autoEvaluationIds": [
+    "a1_ae_07",
+    "a1_ae_08"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Tìm hiểu cách dùng 'Qui c'est ?' để hỏi về người và 'Qu'est-ce que c'est ?' để hỏi về vật, cùng với quy tắc chia số ít và số nhiều trong câu trả lời.",
+    "tables": [],
+    "rules": [
+      {
+        "id": "a1_u05_rule_01",
+        "kind": "rule",
+        "bodyFr": "Qui c’est ? S’utilise pour demander l’identité des personnes.",
+        "bodyVi": "Dùng 'Qui c'est ?' (Đây là ai?) để hỏi về danh tính của con người.",
+        "titleFr": "Qui c'est ?",
+        "titleVi": "Hỏi về người",
+        "examples": [
+          {
+            "fr": "Qui c’est ? - C’est Pierre.",
+            "vi": "Đây là ai? - Đó là Pierre.",
+            "highlight": "Qui c'est"
+          },
+          {
+            "fr": "Qui c’est ? - Ce sont Pierre et Martine.",
+            "vi": "Đây là ai? - Đó là Pierre và Martine.",
+            "highlight": "Qui c'est"
+          }
+        ]
+      },
+      {
+        "id": "a1_u05_rule_02",
+        "kind": "rule",
+        "bodyFr": "Qu’est-ce que c’est ? S’utilise pour demander l’identité des objets.",
+        "bodyVi": "Dùng 'Qu'est-ce que c'est ?' (Đây là cái gì?) để hỏi về danh tính của đồ vật hoặc sự vật.",
+        "titleFr": "Qu'est-ce que c'est ?",
+        "titleVi": "Hỏi về vật",
+        "examples": [
+          {
+            "fr": "Qu’est-ce que c’est ? - C’est un livre.",
+            "vi": "Đây là cái gì? - Đó là một cuốn sách.",
+            "highlight": "Qu'est-ce que c'est"
+          },
+          {
+            "fr": "Qu’est-ce que c’est ? - Ce sont des livres.",
+            "vi": "Đây là cái gì? - Đó là những cuốn sách.",
+            "highlight": "Qu'est-ce que c'est"
+          }
+        ]
+      },
+      {
+        "id": "a1_u05_rule_03",
+        "kind": "attention",
+        "bodyFr": "La question est invariable mais la réponse s’accorde : Singulier : c’est ; Pluriel : ce sont.",
+        "bodyVi": "Câu hỏi không thay đổi theo số ít/số nhiều nhưng câu trả lời phải phù hợp: Số ít dùng 'c’est', số nhiều dùng 'ce sont'.",
+        "titleFr": "Attention !",
+        "titleVi": "Chú ý !",
+        "examples": [
+          {
+            "fr": "C’est un livre / C’est Pierre.",
+            "vi": "Đó là một cuốn sách / Đó là Pierre. (Số ít)"
+          },
+          {
+            "fr": "Ce sont des livres / Ce sont Pierre et Martine.",
+            "vi": "Đó là những cuốn sách / Đó là Pierre và Martine. (Số nhiều)"
+          }
+        ]
+      },
+      {
+        "id": "a1_u05_rule_04",
+        "kind": "tip_vi",
+        "bodyFr": "Ne pas oublier d'utiliser 'ce sont' au pluriel pour les objets et les personnes, contrairement au vietnamien où le verbe 'là' ne change pas.",
+        "bodyVi": "Người Việt hay quên đổi 'c'est' thành 'ce sont' khi danh từ ở số nhiều. Hãy nhớ luôn kiểm tra xem danh từ là số ít hay số nhiều để chọn cấu trúc trả lời cho đúng.",
+        "titleFr": "Mẹo cho người Việt",
+        "titleVi": "Mẹo học tập"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u05_ex01",
+      "exerciseNumber": 1,
+      "type": "image_prompt_fill",
+      "instructionFr": "Pose la question : Qui c’est ? ou Qu’est-ce que c’est ?",
+      "instructionVi": "Đặt câu hỏi : Qui c’est ? (hỏi người) hoặc Qu’est-ce que c’est ? (hỏi vật).",
+      "sourcePage": 12,
+      "grammarTag": "qui_cest_quest_ce_que_cest",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u05_ex01_i01",
+            "template": "1 ___. (Giỏ táo)",
+            "blanks": [
+              {
+                "accepted": [
+                  "Qu’est-ce que c’est ?",
+                  "Qu'est-ce que c'est ?"
+                ]
+              }
+            ],
+            "explanationVi": "Táo trong giỏ là vật, nên dùng 'Qu’est-ce que c’est ?'.",
+            "visualCue": "🧺🍎",
+            "visualCaptionVi": "Một giỏ đựng đầy táo"
+          },
+          {
+            "id": "a1_u05_ex01_i02",
+            "template": "2 ___. (Nhóm bạn học sinh)",
+            "blanks": [
+              {
+                "accepted": [
+                  "Qui c’est ?",
+                  "Qui c'est ?"
+                ]
+              }
+            ],
+            "explanationVi": "Đây là những người bạn, nên dùng 'Qui c’est ?'.",
+            "visualCue": "🧑‍🤝‍🧑",
+            "visualCaptionVi": "Một nhóm bạn trẻ"
+          },
+          {
+            "id": "a1_u05_ex01_i03",
+            "template": "3 ___. (Những chiếc xe đạp)",
+            "blanks": [
+              {
+                "accepted": [
+                  "Qu’est-ce que c’est ?",
+                  "Qu'est-ce que c'est ?"
+                ]
+              }
+            ],
+            "explanationVi": "Xe đạp là đồ vật, nên dùng 'Qu’est-ce que c’est ?'.",
+            "visualCue": "🚲",
+            "visualCaptionVi": "Những chiếc xe đạp"
+          },
+          {
+            "id": "a1_u05_ex01_i04",
+            "template": "4 ___. (Người đàn ông mặc vest)",
+            "blanks": [
+              {
+                "accepted": [
+                  "Qui c’est ?",
+                  "Qui c'est ?"
+                ]
+              }
+            ],
+            "explanationVi": "Đây là một cá nhân (người), nên dùng 'Qui c’est ?'.",
+            "visualCue": "🤵",
+            "visualCaptionVi": "Một người đàn ông mặc complet"
+          },
+          {
+            "id": "a1_u05_ex01_i05",
+            "template": "5 ___. (Chiếc xe ô tô cổ)",
+            "blanks": [
+              {
+                "accepted": [
+                  "Qu’est-ce que c’est ?",
+                  "Qu'est-ce que c'est ?"
+                ]
+              }
+            ],
+            "explanationVi": "Ô tô là phương tiện/đồ vật, nên dùng 'Qu’est-ce que c’est ?'.",
+            "visualCue": "🚗",
+            "visualCaptionVi": "Một chiếc ô tô cổ màu xanh"
+          },
+          {
+            "id": "a1_u05_ex01_i06",
+            "template": "6 ___. (Chiếc bút bi)",
+            "blanks": [
+              {
+                "accepted": [
+                  "Qu’est-ce que c’est ?",
+                  "Qu'est-ce que c'est ?"
+                ]
+              }
+            ],
+            "explanationVi": "Bút bi là đồ vật, nên dùng 'Qu’est-ce que c’est ?'.",
+            "visualCue": "🖊️",
+            "visualCaptionVi": "Một chiếc bút bi"
+          },
+          {
+            "id": "a1_u05_ex01_i07",
+            "template": "7 ___. (Hai người bạn nam)",
+            "blanks": [
+              {
+                "accepted": [
+                  "Qui c’est ?",
+                  "Qui c'est ?"
+                ]
+              }
+            ],
+            "explanationVi": "Đây là con người, nên dùng 'Qui c’est ?'.",
+            "visualCue": "👬",
+            "visualCaptionVi": "Hai bạn nam đang mỉm cười"
+          },
+          {
+            "id": "a1_u05_ex01_i08",
+            "template": "8 ___. (Người phụ nữ)",
+            "blanks": [
+              {
+                "accepted": [
+                  "Qui c’est ?",
+                  "Qui c'est ?"
+                ]
+              }
+            ],
+            "explanationVi": "Đây là một cá nhân (người), nên dùng 'Qui c’est ?'.",
+            "visualCue": "👩",
+            "visualCaptionVi": "Một phụ nữ mỉm cười"
+          }
+        ]
+      },
+      "points": 8
+    },
+    {
+      "id": "a1_u05_ex02",
+      "exerciseNumber": 2,
+      "type": "categorize",
+      "instructionFr": "Complète le tableau en mettant les réponses sous la question correspondante. Ensuite, associe les bonnes lettres aux photos.",
+      "instructionVi": "Hoàn thành bảng bằng cách đặt các đáp án dưới câu hỏi tương ứng. Sau đó, nối các chữ cái phù hợp với các bức ảnh.",
+      "sourcePage": 13,
+      "grammarTag": "qui_cest_quest_ce_que_cest_table",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "categories": [
+          {
+            "id": "qui_cest",
+            "titleFr": "Qui c’est ?",
+            "subtitleVi": "Hỏi về người"
+          },
+          {
+            "id": "quest_ce_que_cest",
+            "titleFr": "Qu’est-ce que c’est ?",
+            "subtitleVi": "Hỏi về vật"
+          }
+        ],
+        "items": [
+          {
+            "id": "a1_u05_ex02_i01",
+            "text": "a - C’est un gâteau",
+            "categoryId": "quest_ce_que_cest",
+            "explanationVi": "Bánh ngọt là vật -> Qu’est-ce que c’est ?"
+          },
+          {
+            "id": "a1_u05_ex02_i02",
+            "text": "b - Ce sont Claire et Jeanne",
+            "categoryId": "qui_cest",
+            "explanationVi": "Claire và Jeanne là người -> Qui c’est ?"
+          },
+          {
+            "id": "a1_u05_ex02_i03",
+            "text": "c - C’est ma cousine",
+            "categoryId": "qui_cest",
+            "explanationVi": "Em họ/chị họ là người -> Qui c’est ?"
+          },
+          {
+            "id": "a1_u05_ex02_i04",
+            "text": "d - C’est une gomme",
+            "categoryId": "quest_ce_que_cest",
+            "explanationVi": "Cục tẩy là đồ vật -> Qu’est-ce que c’est ?"
+          },
+          {
+            "id": "a1_u05_ex02_i05",
+            "text": "e - Ce sont mes clés",
+            "categoryId": "quest_ce_que_cest",
+            "explanationVi": "Chìa khóa là đồ vật -> Qu’est-ce que c’est ?"
+          },
+          {
+            "id": "a1_u05_ex02_i06",
+            "text": "f - C’est ma maison",
+            "categoryId": "quest_ce_que_cest",
+            "explanationVi": "Nhà cửa là vật/địa điểm (vật thể) -> Qu’est-ce que c’est ?"
+          },
+          {
+            "id": "a1_u05_ex02_i07",
+            "text": "g - C’est ma nouvelle école",
+            "categoryId": "quest_ce_que_cest",
+            "explanationVi": "Trường học là vật/địa điểm -> Qu’est-ce que c’est ?"
+          },
+          {
+            "id": "a1_u05_ex02_i08",
+            "text": "h - Ce sont les amis de Lucie",
+            "categoryId": "qui_cest",
+            "explanationVi": "Bạn bè là người -> Qui c’est ?"
+          },
+          {
+            "id": "a1_u05_ex02_i09",
+            "text": "i - C’est un chien",
+            "categoryId": "quest_ce_que_cest",
+            "explanationVi": "Động vật (chó) trong ngữ pháp tiếng Pháp cơ bản được hỏi bằng Qu’est-ce que c’est ?"
+          },
+          {
+            "id": "a1_u05_ex02_i10",
+            "text": "j - Ce sont des bonbons",
+            "categoryId": "quest_ce_que_cest",
+            "explanationVi": "Kẹo là đồ vật/thực phẩm -> Qu’est-ce que c’est ?"
+          },
+          {
+            "id": "a1_u05_ex02_i11",
+            "text": "k - C’est Martin",
+            "categoryId": "qui_cest",
+            "explanationVi": "Martin là tên người -> Qui c’est ?"
+          },
+          {
+            "id": "a1_u05_ex02_i12",
+            "text": "l - Ce sont mes grands-parents",
+            "categoryId": "qui_cest",
+            "explanationVi": "Ông bà là người -> Qui c’est ?"
+          }
+        ]
+      },
+      "points": 12
+    },
+    {
+      "id": "a1_u05_ex03",
+      "exerciseNumber": 3,
+      "type": "dialogue_fill_blank",
+      "instructionFr": "Pose la question et réponds.",
+      "instructionVi": "Đặt câu hỏi và trả lời dựa theo từ gợi ý.",
+      "sourcePage": 13,
+      "grammarTag": "qui_cest_quest_ce_que_cest_production",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u05_ex03_i01",
+            "template": "1 des amis\n« ___ »\n« ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Qui c’est ?",
+                  "Qui c'est ?"
+                ]
+              },
+              {
+                "accepted": [
+                  "Ce sont des amis.",
+                  "ce sont des amis."
+                ]
+              }
+            ],
+            "explanationVi": "'des amis' chỉ người và ở số nhiều, nên dùng 'Qui c’est ?' và trả lời với 'Ce sont'."
+          },
+          {
+            "id": "a1_u05_ex03_i02",
+            "template": "2 une église\n« ___ »\n« ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Qu’est-ce que c’est ?",
+                  "Qu'est-ce que c'est ?"
+                ]
+              },
+              {
+                "accepted": [
+                  "C’est une église.",
+                  "c’est une église.",
+                  "C'est une église."
+                ]
+              }
+            ],
+            "explanationVi": "'une église' là nhà thờ (vật/công trình), số ít, dùng 'Qu’est-ce que c’est ?' và 'C’est'."
+          },
+          {
+            "id": "a1_u05_ex03_i03",
+            "template": "3 le directeur\n« ___ »\n« ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Qui c’est ?",
+                  "Qui c'est ?"
+                ]
+              },
+              {
+                "accepted": [
+                  "C’est le directeur.",
+                  "c’est le directeur.",
+                  "C'est le directeur."
+                ]
+              }
+            ],
+            "explanationVi": "'le directeur' là người (hiệu trưởng), số ít, dùng 'Qui c’est ?' và 'C’est'."
+          },
+          {
+            "id": "a1_u05_ex03_i04",
+            "template": "4 une moto\n« ___ »\n« ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Qu’est-ce que c’est ?",
+                  "Qu'est-ce que c'est ?"
+                ]
+              },
+              {
+                "accepted": [
+                  "C’est une moto.",
+                  "c’est une moto.",
+                  "C'est une moto."
+                ]
+              }
+            ],
+            "explanationVi": "'une moto' là xe máy (vật), số ít, dùng 'Qu’est-ce que c’est ?' và 'C’est'."
+          },
+          {
+            "id": "a1_u05_ex03_i05",
+            "template": "5 un ballon de foot\n« ___ »\n« ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Qu’est-ce que c’est ?",
+                  "Qu'est-ce que c'est ?"
+                ]
+              },
+              {
+                "accepted": [
+                  "C’est un ballon de foot.",
+                  "c’est un ballon de foot.",
+                  "C'est un ballon de foot."
+                ]
+              }
+            ],
+            "explanationVi": "'un ballon de foot' là quả bóng đá (vật), số ít, dùng 'Qu’est-ce que c’est ?' và 'C’est'."
+          },
+          {
+            "id": "a1_u05_ex03_i06",
+            "template": "6 un camarade de classe\n« ___ »\n« ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Qui c’est ?",
+                  "Qui c'est ?"
+                ]
+              },
+              {
+                "accepted": [
+                  "C’est un camarade de classe.",
+                  "c’est un camarade de classe.",
+                  "C'est un camarade de classe."
+                ]
+              }
+            ],
+            "explanationVi": "'un camarade de classe' là bạn học (người), số ít, dùng 'Qui c’est ?' và 'C’est'."
+          },
+          {
+            "id": "a1_u05_ex03_i07",
+            "template": "7 une copine\n« ___ »\n« ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Qui c’est ?",
+                  "Qui c'est ?"
+                ]
+              },
+              {
+                "accepted": [
+                  "C’est une copine.",
+                  "c’est une copine.",
+                  "C'est une copine."
+                ]
+              }
+            ],
+            "explanationVi": "'une copine' là bạn gái (người), số ít, dùng 'Qui c’est ?' và 'C’est'."
+          },
+          {
+            "id": "a1_u05_ex03_i08",
+            "template": "8 la concierge\n« ___ »\n« ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Qui c’est ?",
+                  "Qui c'est ?"
+                ]
+              },
+              {
+                "accepted": [
+                  "C’est la concierge.",
+                  "c’est la concierge.",
+                  "C'est la concierge."
+                ]
+              }
+            ],
+            "explanationVi": "'la concierge' là người quản tòa nhà/nhân viên gác cổng (người), số ít, dùng 'Qui c’est ?' và 'C’est'."
+          },
+          {
+            "id": "a1_u05_ex03_i09",
+            "template": "9 un jeu\n« ___ »\n« ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Qu’est-ce que c’est ?",
+                  "Qu'est-ce que c'est ?"
+                ]
+              },
+              {
+                "accepted": [
+                  "C’est un jeu.",
+                  "c’est un jeu.",
+                  "C'est un jeu."
+                ]
+              }
+            ],
+            "explanationVi": "'un jeu' là trò chơi (vật), số ít, dùng 'Qu’est-ce que c’est ?' và 'C’est'."
+          },
+          {
+            "id": "a1_u05_ex03_i10",
+            "template": "10 les parents de Chloé\n« ___ »\n« ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Qui c’est ?",
+                  "Qui c'est ?"
+                ]
+              },
+              {
+                "accepted": [
+                  "Ce sont les parents de Chloé.",
+                  "ce sont les parents de Chloé."
+                ]
+              }
+            ],
+            "explanationVi": "'les parents de Chloé' chỉ bố mẹ của Chloé (người) ở số nhiều, nên dùng 'Qui c’est ?' và trả lời với 'Ce sont'."
+          }
+        ]
+      },
+      "points": 20,
+      "example": {
+        "promptFr": "une trousse",
+        "answerFr": "« Qu’est-ce que c’est ? »\n« C’est une trousse. »",
+        "noteVi": "Ví dụ mẫu trong sách."
+      }
+    }
+  ]
+}

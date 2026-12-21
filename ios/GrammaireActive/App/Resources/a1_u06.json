@@ -1,0 +1,1064 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u06",
+  "unitNumber": 6,
+  "moduleId": "a1_m01",
+  "titleFr": "Le verbe avoir",
+  "titleVi": "Động từ avoir (có)",
+  "subtitleVi": "Học cách chia động từ avoir ở thì hiện tại và phân biệt être với avoir.",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    14,
+    15,
+    92
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_verbs_aux"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u01"
+  ],
+  "nextInSpiralUnitIds": [
+    "a2_u01"
+  ],
+  "autoEvaluationIds": [
+    "a1_ae_06",
+    "a1_ae_09"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Avoir là trợ động từ cốt lõi thứ hai sau être. Học thuộc 6 dạng chia ở hiện tại và 3 nhóm nghĩa chính: sở hữu, đặc điểm ngoại hình, cảm giác/tuổi tác.",
+    "tables": [
+      {
+        "id": "a1_u06_tbl_01",
+        "titleFr": "Le verbe avoir au présent",
+        "titleVi": "Bảng chia động từ avoir ở thì hiện tại",
+        "headers": [
+          "Personne",
+          "Singulier",
+          "Pluriel"
+        ],
+        "rows": [
+          [
+            "1ère pers.",
+            "J’ai",
+            "Nous avons"
+          ],
+          [
+            "2ème pers.",
+            "Tu as",
+            "Vous avez"
+          ],
+          [
+            "3ème pers.",
+            "Il a / Elle a",
+            "Ils / Elles ont"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a1_u06_rule_01",
+        "kind": "rule",
+        "titleFr": "Les usages de avoir",
+        "titleVi": "3 cách dùng chính của động từ avoir",
+        "bodyFr": "Le verbe avoir peut s'utiliser pour exprimer : la possession, une caractéristique, une sensation.",
+        "bodyVi": "Động từ avoir dùng để diễn tả: sự sở hữu, đặc điểm ngoại hình/tuổi tác, hoặc cảm giác thể chất (đói, khát, nóng, lạnh, đau...).",
+        "examples": [
+          {
+            "fr": "J’ai une voiture.",
+            "vi": "Tôi có một chiếc xe ô tô. (sở hữu — la possession)",
+            "highlight": "ai"
+          },
+          {
+            "fr": "Il a les yeux bleus.",
+            "vi": "Anh ấy có đôi mắt màu xanh. (đặc điểm — une caractéristique)",
+            "highlight": "a"
+          },
+          {
+            "fr": "Tu as faim.",
+            "vi": "Bạn đang đói. (cảm giác — une sensation)",
+            "highlight": "as"
+          }
+        ]
+      },
+      {
+        "id": "a1_u06_rule_02",
+        "kind": "tip_vi",
+        "titleFr": "Attention : J'ai & avoir + tuổi/cảm giác",
+        "titleVi": "Mẹo cho người Việt",
+        "bodyFr": "Je + ai s'élide toujours en J'ai. En français, on utilise avoir (et non être) pour l'âge (J'ai douze ans) et les sensations (avoir faim, soif, chaud, envie de).",
+        "bodyVi": "Luôn lược âm 'Je ai' thành 'J'ai'. Khác với tiếng Anh/tiếng Việt, tiếng Pháp dùng 'avoir' (KHÔNG dùng être) cho tuổi tác (J'ai 12 ans) và cảm giác (avoir faim = đói, avoir soif = khát, avoir chaud = nóng).",
+        "examples": [
+          {
+            "fr": "J'ai douze ans.",
+            "vi": "Tôi 12 tuổi.",
+            "highlight": "J'ai"
+          },
+          {
+            "fr": "Nous avons trop chaud.",
+            "vi": "Chúng tôi quá nóng.",
+            "highlight": "avons"
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u06_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases avec le verbe avoir.",
+      "instructionVi": "Hoàn thành các câu sau với động từ avoir.",
+      "sourcePage": 14,
+      "grammarTag": "avoir_conjugation",
+      "difficulty": 1,
+      "points": 10,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u06_ex01_i01",
+            "template": "Les Dupont ___ une fille.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ont"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Les Dupont' là ngôi 3 số nhiều (Ils) → ont."
+          },
+          {
+            "id": "a1_u06_ex01_i02",
+            "template": "Marie ___ une belle robe.",
+            "blanks": [
+              {
+                "accepted": [
+                  "a"
+                ]
+              }
+            ],
+            "explanationVi": "Marie là ngôi 3 số ít (Elle) → a."
+          },
+          {
+            "id": "a1_u06_ex01_i03",
+            "template": "___ faim.",
+            "blanks": [
+              {
+                "accepted": [
+                  "J'ai",
+                  "J’ai",
+                  "Il a",
+                  "Elle a",
+                  "Tu as",
+                  "Nous avons",
+                  "Vous avez",
+                  "Ils ont",
+                  "Elles ont"
+                ]
+              }
+            ],
+            "explanationVi": "Câu khuyết cả chủ ngữ và động từ; đáp án tiêu chuẩn là 'J'ai' (Je + ai lược âm thành J'ai faim)."
+          },
+          {
+            "id": "a1_u06_ex01_i04",
+            "template": "Luc ___ un ballon.",
+            "blanks": [
+              {
+                "accepted": [
+                  "a"
+                ]
+              }
+            ],
+            "explanationVi": "Luc là ngôi 3 số ít (Il) → a."
+          },
+          {
+            "id": "a1_u06_ex01_i05",
+            "template": "Nous ___ des billes.",
+            "blanks": [
+              {
+                "accepted": [
+                  "avons"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Nous' đi với 'avons'."
+          },
+          {
+            "id": "a1_u06_ex01_i06",
+            "template": "Tu ___ le livre de français.",
+            "blanks": [
+              {
+                "accepted": [
+                  "as"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Tu' đi với 'as'."
+          },
+          {
+            "id": "a1_u06_ex01_i07",
+            "template": "Vous ___ des vélos modernes.",
+            "blanks": [
+              {
+                "accepted": [
+                  "avez"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Vous' đi với 'avez'."
+          },
+          {
+            "id": "a1_u06_ex01_i08",
+            "template": "Les filles ___ des boucles d'oreille.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ont"
+                ]
+              }
+            ],
+            "explanationVi": "'Les filles' là ngôi 3 số nhiều (Elles) → ont."
+          },
+          {
+            "id": "a1_u06_ex01_i09",
+            "template": "Le bébé ___ soif.",
+            "blanks": [
+              {
+                "accepted": [
+                  "a"
+                ]
+              }
+            ],
+            "explanationVi": "'Le bébé' là số ít (Il) → a."
+          },
+          {
+            "id": "a1_u06_ex01_i10",
+            "template": "Mes amis ___ une grande maison.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ont"
+                ]
+              }
+            ],
+            "explanationVi": "'Mes amis' là số nhiều (Ils) → ont."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u06_ex02",
+      "exerciseNumber": 2,
+      "type": "inline_choice",
+      "instructionFr": "Souligne la forme correcte.",
+      "instructionVi": "Chọn dạng chia đúng của động từ avoir.",
+      "sourcePage": 14,
+      "grammarTag": "avoir_subject_agreement",
+      "difficulty": 1,
+      "points": 10,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u06_ex02_i01",
+            "beforeBlank": "Aujourd'hui, j'",
+            "options": [
+              "as",
+              "ai"
+            ],
+            "correctOption": "ai",
+            "afterBlank": "rendez-vous avec mes amis.",
+            "explanationVi": "Ngôi 1 số ít: j'ai."
+          },
+          {
+            "id": "a1_u06_ex02_i02",
+            "beforeBlank": "Tu",
+            "options": [
+              "as",
+              "a"
+            ],
+            "correctOption": "as",
+            "afterBlank": "faim.",
+            "explanationVi": "Ngôi 2 số ít: tu as."
+          },
+          {
+            "id": "a1_u06_ex02_i03",
+            "beforeBlank": "Nous",
+            "options": [
+              "ont",
+              "avons"
+            ],
+            "correctOption": "avons",
+            "afterBlank": "des billets pour le cirque.",
+            "explanationVi": "Ngôi 1 số nhiều: nous avons."
+          },
+          {
+            "id": "a1_u06_ex02_i04",
+            "beforeBlank": "Marie et Julie",
+            "options": [
+              "ont",
+              "avons"
+            ],
+            "correctOption": "ont",
+            "afterBlank": "un petit frère.",
+            "explanationVi": "Marie et Julie (ngôi 3 số nhiều = elles) → ont."
+          },
+          {
+            "id": "a1_u06_ex02_i05",
+            "beforeBlank": "Avec mes amis, nous",
+            "options": [
+              "ont",
+              "avons"
+            ],
+            "correctOption": "avons",
+            "afterBlank": "des bonnes notes.",
+            "explanationVi": "Chủ ngữ chính là 'nous' → avons."
+          },
+          {
+            "id": "a1_u06_ex02_i06",
+            "beforeBlank": "Pierre, Marc, vous",
+            "options": [
+              "avons",
+              "avez"
+            ],
+            "correctOption": "avez",
+            "afterBlank": "des devoirs pour demain ?",
+            "explanationVi": "Chủ ngữ là 'vous' → avez."
+          },
+          {
+            "id": "a1_u06_ex02_i07",
+            "beforeBlank": "Les enfants",
+            "options": [
+              "avons",
+              "ont"
+            ],
+            "correctOption": "ont",
+            "afterBlank": "une grande chambre.",
+            "explanationVi": "Les enfants (ngôi 3 số nhiều = ils) → ont."
+          },
+          {
+            "id": "a1_u06_ex02_i08",
+            "beforeBlank": "Mon papa",
+            "options": [
+              "as",
+              "a"
+            ],
+            "correctOption": "a",
+            "afterBlank": "mal à la tête.",
+            "explanationVi": "Mon papa (ngôi 3 số ít = il) → a."
+          },
+          {
+            "id": "a1_u06_ex02_i09",
+            "beforeBlank": "Noémie",
+            "options": [
+              "as",
+              "a"
+            ],
+            "correctOption": "a",
+            "afterBlank": "beaucoup de jouets.",
+            "explanationVi": "Noémie (ngôi 3 số ít = elle) → a."
+          },
+          {
+            "id": "a1_u06_ex02_i10",
+            "beforeBlank": "Il",
+            "options": [
+              "a",
+              "ont"
+            ],
+            "correctOption": "a",
+            "afterBlank": "un gros chien blanc.",
+            "explanationVi": "Ngôi 3 số ít 'Il' → a."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u06_ex03",
+      "exerciseNumber": 3,
+      "type": "dialogue_fill_blank",
+      "instructionFr": "Réponds affirmativement aux questions.",
+      "instructionVi": "Trả lời khẳng định cho các câu hỏi (chú ý đổi ngôi chủ ngữ phù hợp).",
+      "sourcePage": 14,
+      "grammarTag": "avoir_qa_dialogue",
+      "difficulty": 2,
+      "points": 14,
+      "hasAudio": false,
+      "example": {
+        "promptFr": "« As-tu faim ? »",
+        "answerFr": "« Oui, j’ai faim. »",
+        "noteVi": "Hỏi 'tu' → đáp 'je' (j'ai)."
+      },
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u06_ex03_i01",
+            "template": "« A-t-elle un frère ? »\n« ___ . »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, elle a un frère",
+                  "Oui, elle a un frère."
+                ]
+              }
+            ],
+            "explanationVi": "Đảo ngữ 'A-t-elle' chuyển về trật tự khẳng định 'elle a'."
+          },
+          {
+            "id": "a1_u06_ex03_i02",
+            "template": "« Vous avez des devoirs ? »\n« ___ . »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, nous avons des devoirs",
+                  "Oui, nous avons des devoirs.",
+                  "Oui, j'ai des devoirs",
+                  "Oui, j'ai des devoirs."
+                ]
+              }
+            ],
+            "explanationVi": "Hỏi 'Vous avez...' → đáp 'Oui, nous avons...' (số nhiều) hoặc 'Oui, j'ai...' (lịch sự 1 người)."
+          },
+          {
+            "id": "a1_u06_ex03_i03",
+            "template": "« As-tu un chien ? »\n« ___ . »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, j'ai un chien",
+                  "Oui, j'ai un chien."
+                ]
+              }
+            ],
+            "explanationVi": "Ngôi 'tu' đổi thành 'j'ai'."
+          },
+          {
+            "id": "a1_u06_ex03_i04",
+            "template": "« A-t-il un pull bleu ? »\n« ___ . »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, il a un pull bleu",
+                  "Oui, il a un pull bleu."
+                ]
+              }
+            ],
+            "explanationVi": "Giữ nguyên ngôi 3 'il a'."
+          },
+          {
+            "id": "a1_u06_ex03_i05",
+            "template": "« Avez-vous des amis français ? »\n« ___ . »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, nous avons des amis français",
+                  "Oui, nous avons des amis français.",
+                  "Oui, j'ai des amis français",
+                  "Oui, j'ai des amis français."
+                ]
+              }
+            ],
+            "explanationVi": "Hỏi 'Avez-vous...' → đáp 'Oui, nous avons...' hoặc 'Oui, j'ai...'."
+          },
+          {
+            "id": "a1_u06_ex03_i06",
+            "template": "« As-tu un chien ou un chat ? »\n« ___ . »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, j'ai un chien",
+                  "Oui, j'ai un chat",
+                  "Oui, j'ai un chien et un chat",
+                  "Oui, j'ai un chien ou un chat",
+                  "Oui, j'ai un chien."
+                ]
+              }
+            ],
+            "explanationVi": "Trả lời khẳng định với 'j'ai...'."
+          },
+          {
+            "id": "a1_u06_ex03_i07",
+            "template": "« Avons-nous un ballon pour jouer ? »\n« ___ . »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, nous avons un ballon pour jouer",
+                  "Oui, vous avez un ballon pour jouer",
+                  "Oui, nous avons un ballon pour jouer.",
+                  "Oui, vous avez un ballon pour jouer."
+                ]
+              }
+            ],
+            "explanationVi": "Hỏi 'Avons-nous...' → đáp 'Oui, nous avons...' (cùng nhóm) hoặc 'Oui, vous avez...'."
+          },
+          {
+            "id": "a1_u06_ex03_i08",
+            "template": "« As-tu un frère ? »\n« ___ . »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, j'ai un frère",
+                  "Oui, j'ai un frère."
+                ]
+              }
+            ],
+            "explanationVi": "Ngôi 'tu' đổi thành 'j'ai'."
+          },
+          {
+            "id": "a1_u06_ex03_i09",
+            "template": "« Ont-ils des CD français ? »\n« ___ . »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, ils ont des CD français",
+                  "Oui, ils ont des CD français."
+                ]
+              }
+            ],
+            "explanationVi": "Giữ nguyên chủ ngữ 'ils ont'."
+          },
+          {
+            "id": "a1_u06_ex03_i10",
+            "template": "« Ont-elles un ordinateur ? »\n« ___ . »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, elles ont un ordinateur",
+                  "Oui, elles ont un ordinateur."
+                ]
+              }
+            ],
+            "explanationVi": "Giữ nguyên chủ ngữ 'elles ont'."
+          },
+          {
+            "id": "a1_u06_ex03_i11",
+            "template": "« As-tu une grande chambre ? »\n« ___ . »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, j'ai une grande chambre",
+                  "Oui, j'ai une grande chambre."
+                ]
+              }
+            ],
+            "explanationVi": "Ngôi 'tu' đổi thành 'j'ai'."
+          },
+          {
+            "id": "a1_u06_ex03_i12",
+            "template": "« Avons-nous le temps ? »\n« ___ . »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, nous avons le temps",
+                  "Oui, vous avez le temps",
+                  "Oui, nous avons le temps.",
+                  "Oui, vous avez le temps."
+                ]
+              }
+            ],
+            "explanationVi": "Đáp với 'nous avons' hoặc 'vous avez'."
+          },
+          {
+            "id": "a1_u06_ex03_i13",
+            "template": "« Avez-vous des stylos pour écrire ? »\n« ___ . »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, nous avons des stylos pour écrire",
+                  "Oui, j'ai des stylos pour écrire",
+                  "Oui, nous avons des stylos pour écrire."
+                ]
+              }
+            ],
+            "explanationVi": "Hỏi 'Avez-vous...' → đáp 'Oui, nous avons...' hoặc 'Oui, j'ai...'."
+          },
+          {
+            "id": "a1_u06_ex03_i14",
+            "template": "« Il a une veste pour sortir ? »\n« ___ . »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, il a une veste pour sortir",
+                  "Oui, il a une veste pour sortir."
+                ]
+              }
+            ],
+            "explanationVi": "Giữ nguyên ngôi 3 'il a'."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u06_ex04",
+      "exerciseNumber": 4,
+      "type": "word_order",
+      "instructionFr": "Remets les mots dans le bon ordre. Écoute le CD pour vérifier.",
+      "instructionVi": "Sắp xếp lại các từ theo đúng trật tự câu, sau đó nghe phát âm để kiểm tra.",
+      "sourcePage": 15,
+      "grammarTag": "word_order_avoir",
+      "difficulty": 2,
+      "points": 6,
+      "hasAudio": true,
+      "cdTrackNumber": 6,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u06_ex04_i01",
+            "tokens": [
+              "trop",
+              "nous",
+              "chaud",
+              "avons"
+            ],
+            "acceptedSentences": [
+              "Nous avons trop chaud."
+            ],
+            "audioTranscriptFr": "Nous avons trop chaud.",
+            "explanationVi": "Trật tự câu chuẩn: Chủ ngữ (Nous) + động từ (avons) + cảm giác (trop chaud).",
+            "audioStartSec": 7.26,
+            "audioEndSec": 8.88
+          },
+          {
+            "id": "a1_u06_ex04_i02",
+            "tokens": [
+              "clown",
+              "nez",
+              "a",
+              "ce",
+              "le",
+              "rouge"
+            ],
+            "acceptedSentences": [
+              "Ce clown a le nez rouge."
+            ],
+            "audioTranscriptFr": "Ce clown a le nez rouge.",
+            "explanationVi": "Chủ ngữ (Ce clown) + động từ (a) + đặc điểm ngoại hình (le nez rouge).",
+            "audioStartSec": 12.08,
+            "audioEndSec": 14.46
+          },
+          {
+            "id": "a1_u06_ex04_i03",
+            "tokens": [
+              "ans",
+              "ai",
+              "douze",
+              "j'"
+            ],
+            "acceptedSentences": [
+              "J'ai douze ans."
+            ],
+            "audioTranscriptFr": "J'ai douze ans.",
+            "explanationVi": "Cấu trúc nói tuổi: J'ai + số đếm + ans.",
+            "audioStartSec": 20.08,
+            "audioEndSec": 21
+          },
+          {
+            "id": "a1_u06_ex04_i04",
+            "tokens": [
+              "une",
+              "vous",
+              "de",
+              "semaine",
+              "vacances",
+              "avez"
+            ],
+            "acceptedSentences": [
+              "Vous avez une semaine de vacances."
+            ],
+            "audioTranscriptFr": "Vous avez une semaine de vacances.",
+            "explanationVi": "Chủ ngữ (Vous) + động từ (avez) + tân ngữ (une semaine de vacances).",
+            "audioStartSec": 26.8,
+            "audioEndSec": 29.18
+          },
+          {
+            "id": "a1_u06_ex04_i05",
+            "tokens": [
+              "ont",
+              "une",
+              "ils",
+              "de",
+              "leçon",
+              "natation"
+            ],
+            "acceptedSentences": [
+              "Ils ont une leçon de natation."
+            ],
+            "audioTranscriptFr": "Ils ont une leçon de natation.",
+            "explanationVi": "Chủ ngữ (Ils) + động từ (ont) + tân ngữ (une leçon de natation).",
+            "audioStartSec": 35.36,
+            "audioEndSec": 37.8
+          },
+          {
+            "id": "a1_u06_ex04_i06",
+            "tokens": [
+              "enfants",
+              "un",
+              "les",
+              "nouveau",
+              "ont",
+              "professeur"
+            ],
+            "acceptedSentences": [
+              "Les enfants ont un nouveau professeur."
+            ],
+            "audioTranscriptFr": "Les enfants ont un nouveau professeur.",
+            "explanationVi": "Chủ ngữ (Les enfants) + động từ (ont) + tân ngữ (un nouveau professeur).",
+            "audioStartSec": 44.34,
+            "audioEndSec": 46.18
+          }
+        ]
+      },
+      "audioFile": "a1_cd_06.mp3"
+    },
+    {
+      "id": "a1_u06_ex05",
+      "exerciseNumber": 5,
+      "type": "listening_fill_blank",
+      "instructionFr": "Complète avec le verbe être ou avoir. Écoute le CD pour vérifier.",
+      "instructionVi": "Điền động từ être hoặc avoir vào chỗ trống, sau đó nghe kiểm tra.",
+      "sourcePage": 15,
+      "grammarTag": "etre_vs_avoir",
+      "difficulty": 3,
+      "points": 16,
+      "hasAudio": true,
+      "cdTrackNumber": 7,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u06_ex05_i01",
+            "template": "Tu ___ grand pour ton âge.",
+            "blanks": [
+              {
+                "accepted": [
+                  "es"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "Tu es grand pour ton âge.",
+            "explanationVi": "Miêu tả vóc dáng với tính từ 'grand' → dùng être (tu es).",
+            "audioStartSec": 8.08,
+            "audioEndSec": 9.8
+          },
+          {
+            "id": "a1_u06_ex05_i02",
+            "template": "Notre voisin ___ architecte, il ___ une belle maison.",
+            "blanks": [
+              {
+                "accepted": [
+                  "est"
+                ]
+              },
+              {
+                "accepted": [
+                  "a"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "Notre voisin est architecte, il a une belle maison.",
+            "explanationVi": "Nghề nghiệp dùng être (est architecte); sở hữu dùng avoir (a une belle maison).",
+            "audioStartSec": 13.3,
+            "audioEndSec": 16.02
+          },
+          {
+            "id": "a1_u06_ex05_i03",
+            "template": "Nous ___ envie d'aller à la piscine.",
+            "blanks": [
+              {
+                "accepted": [
+                  "avons"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "Nous avons envie d'aller à la piscine.",
+            "explanationVi": "Cụm cố định 'avoir envie de' (muốn làm gì) → avons.",
+            "audioStartSec": 22.96,
+            "audioEndSec": 25.96
+          },
+          {
+            "id": "a1_u06_ex05_i04",
+            "template": "Ces filles ___ huit ans, elles ___ grandes.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ont"
+                ]
+              },
+              {
+                "accepted": [
+                  "sont"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "Ces filles ont huit ans, elles sont grandes.",
+            "explanationVi": "Chỉ tuổi dùng avoir (ont huit ans); tính từ 'grandes' dùng être (sont grandes).",
+            "audioStartSec": 29.28,
+            "audioEndSec": 31.2
+          },
+          {
+            "id": "a1_u06_ex05_i05",
+            "template": "Vous ___ très aimable.",
+            "blanks": [
+              {
+                "accepted": [
+                  "êtes"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "Vous êtes très aimable.",
+            "explanationVi": "Tính từ 'aimable' đi với être (vous êtes).",
+            "audioStartSec": 38.12,
+            "audioEndSec": 39.84
+          },
+          {
+            "id": "a1_u06_ex05_i06",
+            "template": "Vous ___ le temps d'aller au supermarché ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "avez"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "Vous avez le temps d'aller au supermarché ?",
+            "explanationVi": "Cụm 'avoir le temps' (có thời gian) → avez.",
+            "audioStartSec": 44.34,
+            "audioEndSec": 47.24
+          },
+          {
+            "id": "a1_u06_ex05_i07",
+            "template": "Les enfants ___ toujours faim.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ont"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "Les enfants ont toujours faim.",
+            "explanationVi": "Cảm giác đói dùng 'avoir faim' → ont.",
+            "audioStartSec": 51.54,
+            "audioEndSec": 53.44
+          },
+          {
+            "id": "a1_u06_ex05_i08",
+            "template": "Mes cousins ___ encore en vacances.",
+            "blanks": [
+              {
+                "accepted": [
+                  "sont"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "Mes cousins sont encore en vacances.",
+            "explanationVi": "Trạng thái 'être en vacances' → sont.",
+            "audioStartSec": 57.08,
+            "audioEndSec": 60.18
+          },
+          {
+            "id": "a1_u06_ex05_i09",
+            "template": "Les professeurs de Marc ___ sévères.",
+            "blanks": [
+              {
+                "accepted": [
+                  "sont"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "Les professeurs de Marc sont sévères.",
+            "explanationVi": "Tính từ 'sévères' đi với être → sont.",
+            "audioStartSec": 64.72,
+            "audioEndSec": 67.66
+          },
+          {
+            "id": "a1_u06_ex05_i10",
+            "template": "Je ___ contente d'aller voir Manon.",
+            "blanks": [
+              {
+                "accepted": [
+                  "suis"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "Je suis contente d'aller voir Manon.",
+            "explanationVi": "Tính từ cảm xúc 'contente' đi với être → suis.",
+            "audioStartSec": 71.94,
+            "audioEndSec": 74.52
+          },
+          {
+            "id": "a1_u06_ex05_i11",
+            "template": "Tu ___ un chat ou un chien ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "as"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "Tu as un chat ou un chien ?",
+            "explanationVi": "Chỉ sở hữu thú cưng dùng avoir → as.",
+            "audioStartSec": 79.12,
+            "audioEndSec": 81.3
+          },
+          {
+            "id": "a1_u06_ex05_i12",
+            "template": "Nous ___ étrangers.",
+            "blanks": [
+              {
+                "accepted": [
+                  "sommes"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "Nous sommes étrangers.",
+            "explanationVi": "Chỉ quốc tịch/bản chất dùng être → sommes.",
+            "audioStartSec": 85.52,
+            "audioEndSec": 86.98
+          },
+          {
+            "id": "a1_u06_ex05_i13",
+            "template": "Tu ___ libre demain après-midi ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "es"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "Tu es libre demain après-midi ?",
+            "explanationVi": "Tính từ 'libre' đi với être → es.",
+            "audioStartSec": 90.6,
+            "audioEndSec": 92.9
+          },
+          {
+            "id": "a1_u06_ex05_i14",
+            "template": "___ rendez-vous chez le médecin.",
+            "blanks": [
+              {
+                "accepted": [
+                  "J'ai",
+                  "j'ai",
+                  "ai"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "J'ai rendez-vous chez le médecin.",
+            "explanationVi": "Cụm 'avoir rendez-vous' (có hẹn); khi ghép Je + ai phải lược âm thành J'ai.",
+            "audioStartSec": 97.22,
+            "audioEndSec": 99.24
+          }
+        ]
+      },
+      "audioFile": "a1_cd_07.mp3"
+    },
+    {
+      "id": "a1_u06_ex06",
+      "exerciseNumber": 6,
+      "type": "crossword_grid",
+      "instructionFr": "Complète la grille.",
+      "instructionVi": "Hoàn thành ô chữ với các dạng chia thì hiện tại của động từ être và avoir.",
+      "sourcePage": 15,
+      "grammarTag": "etre_avoir_crossword",
+      "difficulty": 3,
+      "points": 11,
+      "hasAudio": false,
+      "payload": {
+        "rows": 10,
+        "cols": 7,
+        "words": [
+          {
+            "id": "w1",
+            "direction": "across",
+            "row": 0,
+            "col": 4,
+            "answer": "ES",
+            "clueVi": "H1: verbe être 2ème pers. sing. (Tu ___)"
+          },
+          {
+            "id": "w2",
+            "direction": "across",
+            "row": 2,
+            "col": 3,
+            "answer": "ÊTES",
+            "clueVi": "H2: verbe être 2ème pers. plur. (Vous ___)"
+          },
+          {
+            "id": "w3",
+            "direction": "across",
+            "row": 3,
+            "col": 1,
+            "answer": "AI",
+            "clueVi": "H3: verbe avoir 1ère pers. sing. (J'___)"
+          },
+          {
+            "id": "w4",
+            "direction": "across",
+            "row": 5,
+            "col": 0,
+            "answer": "SONT",
+            "clueVi": "H4: verbe être 3ème pers. plur. (Ils/Elles ___)"
+          },
+          {
+            "id": "w5",
+            "direction": "across",
+            "row": 5,
+            "col": 5,
+            "answer": "AS",
+            "clueVi": "H5: verbe avoir 2ème pers. sing. (Tu ___)"
+          },
+          {
+            "id": "w6",
+            "direction": "across",
+            "row": 7,
+            "col": 1,
+            "answer": "SOMMES",
+            "clueVi": "H6: verbe être 1ère pers. plur. (Nous ___)"
+          },
+          {
+            "id": "w7",
+            "direction": "down",
+            "row": 0,
+            "col": 4,
+            "answer": "EST",
+            "clueVi": "V1: verbe être 3ème pers. sing. (Il/Elle ___)"
+          },
+          {
+            "id": "w8",
+            "direction": "down",
+            "row": 2,
+            "col": 6,
+            "answer": "SUIS",
+            "clueVi": "V2: verbe être 1ère pers. sing. (Je ___)"
+          },
+          {
+            "id": "w9",
+            "direction": "down",
+            "row": 3,
+            "col": 1,
+            "answer": "AVONS",
+            "clueVi": "V3: verbe avoir 1ère pers. plur. (Nous ___)"
+          },
+          {
+            "id": "w10",
+            "direction": "down",
+            "row": 7,
+            "col": 2,
+            "answer": "ONT",
+            "clueVi": "V4: verbe avoir 3ème pers. plur. (Ils/Elles ___)"
+          },
+          {
+            "id": "w11",
+            "direction": "down",
+            "row": 5,
+            "col": 5,
+            "answer": "AVEZ",
+            "clueVi": "V5: verbe avoir 2ème pers. plur. (Vous ___)"
+          }
+        ],
+        "prefilledCells": []
+      }
+    }
+  ]
+}
