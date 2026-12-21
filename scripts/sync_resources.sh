@@ -23,8 +23,11 @@ for lvl_dir in "$ROOT/data/levels/"*; do
   fi
 done
 
-# 3. Shared reference packs (IPA, conjugations)
+# 3. Shared reference packs (IPA, conjugations, offline SQLite dictionary)
 cp "$ROOT/data/reference/"*.json "$DEST/"
+if [[ -f "$ROOT/data/reference/dictionary_fr_vi.sqlite" ]]; then
+  cp "$ROOT/data/reference/dictionary_fr_vi.sqlite" "$DEST/"
+fi
 
 # 4. Book CD audio MP3s (normalized to <level>_cd_<NN>.mp3 via cd_transcripts.json)
 AUDIO_COUNT=$(python3 - "$ROOT" "$DEST" <<'PY'

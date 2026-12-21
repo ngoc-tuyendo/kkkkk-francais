@@ -10,7 +10,8 @@
 		B00000010000000000000001 /* GrammaireActiveApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000001 /* GrammaireActiveApp.swift */; };
 		B00000010000000000000002 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000002 /* AppTheme.swift */; };
 		B00000010000000000000020 /* DesignComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000020 /* DesignComponents.swift */; };
-		B00000010000000000000020 /* DesignComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000020 /* DesignComponents.swift */; };
+		B00000010000000000000021 /* DictionaryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000021 /* DictionaryService.swift */; };
+		B00000010000000000000022 /* FloatingDictionaryOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000022 /* FloatingDictionaryOverlay.swift */; };
 		B00000010000000000000003 /* ProgressModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000003 /* ProgressModels.swift */; };
 		B00000010000000000000004 /* SpeechService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000004 /* SpeechService.swift */; };
 		B00000010000000000000005 /* CurriculumStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000005 /* CurriculumStore.swift */; };
@@ -35,8 +36,14 @@
 		B00000020000000000000005 /* level_b2.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000005 /* level_b2.json */; };
 		B00000020000000000000006 /* a1_u01.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000006 /* a1_u01.json */; };
 		B00000020000000000000007 /* a1_u02.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000007 /* a1_u02.json */; };
+		B00000020000000000000010 /* a1_u03.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000010 /* a1_u03.json */; };
+		B00000020000000000000011 /* a1_u04.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000011 /* a1_u04.json */; };
+		B00000020000000000000012 /* a1_u05.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000012 /* a1_u05.json */; };
+		B00000020000000000000013 /* a1_u06.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000013 /* a1_u06.json */; };
 		B00000020000000000000008 /* ipa_sounds.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000008 /* ipa_sounds.json */; };
 		B00000020000000000000009 /* conjugations.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000009 /* conjugations.json */; };
+		B00000020000000000000014 /* dictionary_a1.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000014 /* dictionary_a1.json */; };
+		B00000020000000000000015 /* dictionary_fr_vi.sqlite in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000015 /* dictionary_fr_vi.sqlite */; };
 		B00000030000000000000001 /* GrammaireCore in Frameworks */ = {isa = PBXBuildFile; productRef = P00000010000000000000002 /* GrammaireCore */; };
 /* End PBXBuildFile section */
 
@@ -46,7 +53,8 @@
 		F00000010000000000000001 /* GrammaireActiveApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/GrammaireActiveApp.swift; sourceTree = "<group>"; };
 		F00000010000000000000002 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Theme/AppTheme.swift; sourceTree = "<group>"; };
 		F00000010000000000000020 /* DesignComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Theme/DesignComponents.swift; sourceTree = "<group>"; };
-		F00000010000000000000020 /* DesignComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Theme/DesignComponents.swift; sourceTree = "<group>"; };
+		F00000010000000000000021 /* DictionaryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Services/DictionaryService.swift; sourceTree = "<group>"; };
+		F00000010000000000000022 /* FloatingDictionaryOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Views/Dictionary/FloatingDictionaryOverlay.swift; sourceTree = "<group>"; };
 		F00000010000000000000003 /* ProgressModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Persistence/ProgressModels.swift; sourceTree = "<group>"; };
 		F00000010000000000000004 /* SpeechService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Services/SpeechService.swift; sourceTree = "<group>"; };
 		F00000010000000000000005 /* CurriculumStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Services/CurriculumStore.swift; sourceTree = "<group>"; };
@@ -71,8 +79,14 @@
 		F00000020000000000000005 /* level_b2.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = App/Resources/level_b2.json; sourceTree = "<group>"; };
 		F00000020000000000000006 /* a1_u01.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = App/Resources/a1_u01.json; sourceTree = "<group>"; };
 		F00000020000000000000007 /* a1_u02.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = App/Resources/a1_u02.json; sourceTree = "<group>"; };
+		F00000020000000000000010 /* a1_u03.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = App/Resources/a1_u03.json; sourceTree = "<group>"; };
+		F00000020000000000000011 /* a1_u04.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = App/Resources/a1_u04.json; sourceTree = "<group>"; };
+		F00000020000000000000012 /* a1_u05.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = App/Resources/a1_u05.json; sourceTree = "<group>"; };
+		F00000020000000000000013 /* a1_u06.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = App/Resources/a1_u06.json; sourceTree = "<group>"; };
 		F00000020000000000000008 /* ipa_sounds.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = App/Resources/ipa_sounds.json; sourceTree = "<group>"; };
 		F00000020000000000000009 /* conjugations.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = App/Resources/conjugations.json; sourceTree = "<group>"; };
+		F00000020000000000000014 /* dictionary_a1.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = App/Resources/dictionary_a1.json; sourceTree = "<group>"; };
+		F00000020000000000000015 /* dictionary_fr_vi.sqlite */ = {isa = PBXFileReference; lastKnownFileType = file; path = App/Resources/dictionary_fr_vi.sqlite; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -102,7 +116,8 @@
 				F00000010000000000000001 /* GrammaireActiveApp.swift */,
 				F00000010000000000000002 /* AppTheme.swift */,
 				F00000010000000000000020 /* DesignComponents.swift */,
-				F00000010000000000000020 /* DesignComponents.swift */,
+				F00000010000000000000021 /* DictionaryService.swift */,
+				F00000010000000000000022 /* FloatingDictionaryOverlay.swift */,
 				F00000010000000000000003 /* ProgressModels.swift */,
 				F00000010000000000000004 /* SpeechService.swift */,
 				F00000010000000000000005 /* CurriculumStore.swift */,
@@ -135,8 +150,14 @@
 				F00000020000000000000005 /* level_b2.json */,
 				F00000020000000000000006 /* a1_u01.json */,
 				F00000020000000000000007 /* a1_u02.json */,
+				F00000020000000000000010 /* a1_u03.json */,
+				F00000020000000000000011 /* a1_u04.json */,
+				F00000020000000000000012 /* a1_u05.json */,
+				F00000020000000000000013 /* a1_u06.json */,
 				F00000020000000000000008 /* ipa_sounds.json */,
 				F00000020000000000000009 /* conjugations.json */,
+				F00000020000000000000014 /* dictionary_a1.json */,
+				F00000020000000000000015 /* dictionary_fr_vi.sqlite */,
 			);
 			name = Resources;
 			sourceTree = "<group>";
@@ -217,8 +238,14 @@
 				B00000020000000000000005 /* level_b2.json in Resources */,
 				B00000020000000000000006 /* a1_u01.json in Resources */,
 				B00000020000000000000007 /* a1_u02.json in Resources */,
+				B00000020000000000000010 /* a1_u03.json in Resources */,
+				B00000020000000000000011 /* a1_u04.json in Resources */,
+				B00000020000000000000012 /* a1_u05.json in Resources */,
+				B00000020000000000000013 /* a1_u06.json in Resources */,
 				B00000020000000000000008 /* ipa_sounds.json in Resources */,
 				B00000020000000000000009 /* conjugations.json in Resources */,
+				B00000020000000000000014 /* dictionary_a1.json in Resources */,
+				B00000020000000000000015 /* dictionary_fr_vi.sqlite in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -232,7 +259,8 @@
 				B00000010000000000000001 /* GrammaireActiveApp.swift in Sources */,
 				B00000010000000000000002 /* AppTheme.swift in Sources */,
 				B00000010000000000000020 /* DesignComponents.swift in Sources */,
-				B00000010000000000000020 /* DesignComponents.swift in Sources */,
+				B00000010000000000000021 /* DictionaryService.swift in Sources */,
+				B00000010000000000000022 /* FloatingDictionaryOverlay.swift in Sources */,
 				B00000010000000000000003 /* ProgressModels.swift in Sources */,
 				B00000010000000000000004 /* SpeechService.swift in Sources */,
 				B00000010000000000000005 /* CurriculumStore.swift in Sources */,

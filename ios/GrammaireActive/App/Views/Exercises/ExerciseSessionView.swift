@@ -30,47 +30,57 @@ struct ExerciseSessionView: View {
     @State private var sessionRunId = UUID()
 
     var body: some View {
-        VStack(spacing: 0) {
-            // Sticky Frosted Session Header
-            FrostedHeaderBar {
-                HStack(spacing: 10) {
-                    IconActionButton(systemName: "xmark", label: "Đóng", size: 32) {
-                        dismiss()
-                    }
+        ZStack {
+            VStack(spacing: 0) {
+                // Sticky Frosted Session Header
+                FrostedHeaderBar {
+                    HStack(spacing: 10) {
+                        IconActionButton(systemName: "xmark", label: "Đóng", size: 32) {
+                            dismiss()
+                        }
 
-                    Rectangle()
-                        .fill(AppTheme.border)
-                        .frame(width: 1, height: 18)
+                        Rectangle()
+                            .fill(AppTheme.border)
+                            .frame(width: 1, height: 18)
 
-                    VStack(alignment: .leading, spacing: 1) {
-                        Text("Bài \(exercise.exerciseNumber) · Unité \(unit.unitNumber)")
-                            .font(AppTheme.FontStyle.cardTitle)
-                            .foregroundStyle(AppTheme.textPrimary)
-                            .monospacedDigit()
-                            .lineLimit(1)
-                        Text(exercise.type.badgeTitleVi)
-                            .font(AppTheme.FontStyle.micro)
-                            .foregroundStyle(AppTheme.textMuted)
-                            .lineLimit(1)
+                        VStack(alignment: .leading, spacing: 1) {
+                            Text("Bài \(exercise.exerciseNumber) · Unité \(unit.unitNumber)")
+                                .font(AppTheme.FontStyle.cardTitle)
+                                .foregroundStyle(AppTheme.textPrimary)
+                                .monospacedDigit()
+                                .lineLimit(1)
+                            Text(exercise.type.badgeTitleVi)
+                                .font(AppTheme.FontStyle.micro)
+                                .foregroundStyle(AppTheme.textMuted)
+                                .lineLimit(1)
+                        }
+                        .frame(maxWidth: .infinity, alignment: .leading)
                     }
-                    .frame(maxWidth: .infinity, alignment: .leading)
                 }
+
+                Group {
+                    if isFinished {
+                        completionSummary
+                            .transition(.opacity.combined(with: .scale(scale: 0.985)))
+                    } else {
+                        exerciseBody
+                            .id(sessionRunId)
+                    }
+                }
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+                .background(AppTheme.pageBg)
             }
 
-            Group {
-                if isFinished {
-                    completionSummary
-                        .transition(.opacity.combined(with: .scale(scale: 0.985)))
-                } else {
-                    exerciseBody
-                        .id(sessionRunId)
-                }
-            }
-            .frame(maxWidth: .infinity, maxHeight: .infinity)
-            .background(AppTheme.pageBg)
+            // Floating Quick Dictionary accessible directly inside active exercises
+            FloatingDictionaryOverlay()
+                .zIndex(45)
         }
         .background(AppTheme.pageBg)
         .preferredColorScheme(settings.theme.colorScheme)
+        .edgeSwipeBack {
+            speech.stop()
+            dismiss()
+        }
         .onDisappear {
             speech.stop()
         }

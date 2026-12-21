@@ -91,7 +91,7 @@ struct UnitDetailView: View {
 
     private var unitBanner: some View {
         VStack(alignment: .leading, spacing: 6) {
-            Text("\(unit.cefrLevel) · UNITÉ \(unit.unitNumber) · TRANG \(unit.sourcePages.map(String.init).joined(separator: ", "))")
+            Text("\(unit.cefrLevel) · UNITÉ \(unit.unitNumber) · \(unit.sourcePages.count > 1 ? "PAGES" : "PAGE") \(unit.sourcePages.map(String.init).joined(separator: ", "))")
                 .font(.system(size: 10.5, weight: .heavy))
                 .foregroundStyle(levelPalette.text)
             Text(unit.titleFr)
@@ -119,7 +119,7 @@ struct UnitDetailView: View {
                 Image(systemName: "arrow.triangle.branch")
                     .font(.system(size: 12, weight: .bold))
                     .foregroundStyle(AppTheme.accent)
-                Text("CHUỖI NGỮ PHÁP XUYÊN CẤP (A1 → B2)")
+                Text("CROSS-LEVEL (A1 → B2)")
                     .font(AppTheme.FontStyle.microHeader)
                     .foregroundStyle(AppTheme.textMuted)
             }

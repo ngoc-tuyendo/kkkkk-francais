@@ -75,6 +75,30 @@ struct GrammaireValidator {
         check(ipa.categories.count == 3, "IPA catalog has 3 categories")
         let verbs = try ContentLoader.load(ConjugationCatalog.self, from: dataRoot.appendingPathComponent("reference/conjugations.json"))
         check(verbs.verbs.count >= 8, "Conjugation table has \(verbs.verbs.count) core verbs")
+        let dict = try ContentLoader.load(DictionaryCatalog.self, from: dataRoot.appendingPathComponent("reference/dictionary_a1.json"))
+        check(dict.entries.count >= 200, "Offline A1 dictionary loaded cleanly (\(dict.entries.count) entries)")
+        check(DictionaryMatcher.search(query: "la voiture", in: dict.entries).first?.headword == "voiture",
+              "DictionaryMatcher resolves French noun with article ('la voiture' -> 'voiture')")
+        check(DictionaryMatcher.search(query: "sommes", in: dict.entries).first?.headword == "être",
+              "DictionaryMatcher resolves conjugated verb form ('sommes' -> 'être')")
+        check(DictionaryMatcher.search(query: "o to", in: dict.entries).first?.headword == "voiture",
+              "DictionaryMatcher resolves Vietnamese diacritic-insensitive query ('o to' -> 'voiture')")
+
+        let sqliteURL = dataRoot.appendingPathComponent("reference/dictionary_fr_vi.sqlite")
+        if let sqliteDict = SQLiteDictionaryStore(databaseURL: sqliteURL) {
+            check(sqliteDict.totalEntries >= 40_000 && sqliteDict.totalInflections >= 50_000,
+                  "SQLite Fr-Vi dictionary (Kaikki + Lexique3) loaded cleanly (\(sqliteDict.totalEntries) entries, \(sqliteDict.totalInflections) inflections)")
+            check(sqliteDict.search(query: "boulangerie").first?.displayFrench == "la boulangerie",
+                  "SQLite dictionary enriches Wiktionary noun with Lexique3 gender ('boulangerie' -> 'la boulangerie')")
+            check(sqliteDict.search(query: "prendrons").first?.headword == "prendre",
+                  "SQLite dictionary resolves Lexique3 verb inflection ('prendrons' -> 'prendre')")
+            check(sqliteDict.search(query: "banh mi", direction: .viToFr).first?.headword == "pain",
+                  "SQLite dictionary resolves Vi->Fr lookup ('banh mi' -> 'pain')")
+            check(sqliteDict.search(query: "voiture", direction: .frToVi).first?.headword == "voiture",
+                  "SQLite dictionary resolves Fr->Vi lookup ('voiture' -> 'voiture')")
+        } else {
+            check(false, "Failed to open reference/dictionary_fr_vi.sqlite")
+        }
 
         // 5. Load & deep-validate every available unit JSON across all levels
         var loadedUnitCount = 0

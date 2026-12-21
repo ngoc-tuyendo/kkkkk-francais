@@ -69,6 +69,10 @@ Danh sách các hạng mục triển khai tập trung hoàn thiện trọn bộ 
 
 ## Phase 4 — Nâng cấp Bộ công cụ Tra cứu (Toolbox) & Audio CD A1
 
+- [x] **Nút Từ điển nổi dịch nhanh Pháp ↔ Việt (`FloatingDictionaryOverlay` — Hybrid Offline + Gemini AI)**
+  - [x] Nút tròn nổi (`Fr·Vi`) kéo thả tự do mọi vị trí (hút dính mép trái/phải, tự làm mờ khi rảnh, nhớ vị trí, hoạt động xuyên suốt cả màn hình chính lẫn trong lúc làm bài tập) + nút bật/tắt & nhập `GEMINI_API_KEY` trong `SettingsSheetView`.
+  - [x] Tầng 1 Offline (SQLite + FTS5): đóng gói trọn bộ dữ liệu mở **Kaikki/Wiktionary (Fr–Vi) + Lexique 3.83 + 267 từ A1 chuẩn hóa** (`data/reference/dictionary_fr_vi.sqlite`, **50.207 mục từ + 76.835 dạng chia động từ/số nhiều**, ~17.5 MB, đọc bằng `SQLite3` native `<3ms` không cần thư viện ngoài).
+  - [x] Tầng 2 Gemini AI + Cache bền vững: dịch câu dài/từ mới qua Gemini Interactions API (`gemini-3.5-flash-lite` + fallback), tự lưu cache offline (`dictionary_cache.json`), kèm nút nghe phát âm (`SpeechService`) & nút 1-chạm lưu từ mới vào hàng đợi ôn tập **Révision (SRS)**.
 - [ ] **Luyện phân biệt cặp âm IPA cho người Việt (Minimal Pairs) + Audio Track 43**
   - [ ] Tích hợp phát Audio CD Track 43 (*Les sons du français*, `a1_cd_43.mp3`) ngay trong tab IPA.
   - [ ] Thêm chế độ nghe & phân biệt cặp âm dễ nhầm: `[y]` vs `[u]` (*tu/tout*, *rue/roue*), `[e]` vs `[ɛ]`, nguyên âm mũi `[ɑ̃]` / `[ɔ̃]` / `[ɛ̃]`, `[s]` vs `[z]` (*poisson/poison*).

@@ -51,6 +51,10 @@ struct RootTabView: View {
             }
             .background(AppTheme.pageBg.ignoresSafeArea())
 
+            // Draggable Floating Quick Dictionary Bubble (Hybrid Offline + Gemini AI)
+            FloatingDictionaryOverlay()
+                .zIndex(45)
+
             // Global Floating Toast above Bottom Nav (Section 5.9)
             ToastOverlay()
                 .padding(.bottom, 66)

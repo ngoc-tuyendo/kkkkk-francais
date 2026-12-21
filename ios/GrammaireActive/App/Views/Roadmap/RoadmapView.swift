@@ -27,45 +27,40 @@ struct RoadmapView: View {
     @State private var searchQuery: String = ""
     @State private var openModuleId: String?
     @State private var selectedConceptId: String = "concept_verbs_aux"
-    @State private var activeUnit: GrammarUnit?
+    @State private var navigationPath: [String] = []
 
     private var totalXP: Int {
         progressRecords.reduce(0) { $0 + $1.xpEarned }
     }
 
-    private var completedUnitIds: Set<String> {
-        Set(
-            progressRecords
-                .filter { $0.totalExercises > 0 && $0.completedExerciseIds.count >= $0.totalExercises }
-                .map(\.unitId)
-        )
-    }
-
-    private var recommendedEntry: UnitIndexEntry? {
-        store.graph?.recommendedUnit(
-            lastStudiedUnitId: progressRecords.first?.unitId,
-            completedUnitIds: completedUnitIds,
-            preferredLevel: store.selectedLevel
-        )
-    }
-
     var body: some View {
-        Group {
-            if let unit = activeUnit {
-                UnitDetailView(unit: unit, onBack: {
-                    withAnimation(AppTheme.Motion.spring) {
-                        activeUnit = nil
+        NavigationStack(path: $navigationPath) {
+            roadmapBody
+                .hideNavigationChrome()
+                .navigationDestination(for: String.self) { unitId in
+                    if let unit = store.unit(for: unitId) {
+                        UnitDetailView(
+                            unit: unit,
+                            onBack: {
+                                if !navigationPath.isEmpty {
+                                    navigationPath.removeLast()
+                                }
+                            },
+                            onJumpToUnit: { target in
+                                navigationPath.append(target.id)
+                            }
+                        )
+                        .hideNavigationChrome()
+                        .enableNativeSwipeBack()
+                        #if os(macOS)
+                        .edgeSwipeBack {
+                            if !navigationPath.isEmpty {
+                                navigationPath.removeLast()
+                            }
+                        }
+                        #endif
                     }
-                }, onJumpToUnit: { target in
-                    withAnimation(AppTheme.Motion.spring) {
-                        activeUnit = target
-                    }
-                })
-                .transition(.move(edge: .trailing).combined(with: .opacity))
-            } else {
-                roadmapBody
-                    .transition(.opacity)
-            }
+                }
         }
         .onAppear {
             if openModuleId == nil {
@@ -84,7 +79,7 @@ struct RoadmapView: View {
                             Text("Grammaire Active")
                                 .font(AppTheme.FontStyle.pageTitle)
                                 .foregroundStyle(AppTheme.textPrimary)
-                            Text("Lộ trình CEFR A1 → B2")
+                            Text("CEFR A1 → B2")
                                 .font(AppTheme.FontStyle.micro)
                                 .foregroundStyle(AppTheme.textMuted)
                         }
@@ -127,8 +122,8 @@ struct RoadmapView: View {
                         SegmentedPillControl(
                             selection: $browseMode,
                             options: [
-                                SegmentedPillOption(value: .byLevel, title: "Theo cấp độ", badge: store.selectedLevel.rawValue),
-                                SegmentedPillOption(value: .bySpiral, title: "Xoắn ốc A1→B2", badge: "\(store.catalog?.concepts.count ?? 0)")
+                                SegmentedPillOption(value: .byLevel, title: "Level", badge: store.selectedLevel.rawValue),
+                                SegmentedPillOption(value: .bySpiral, title: "Shuffle A1→B2", badge: "\(store.catalog?.concepts.count ?? 0)")
                             ]
                         )
                     }
@@ -140,10 +135,6 @@ struct RoadmapView: View {
                     if !searchQuery.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
                         globalSearchResults
                     } else {
-                        if let rec = recommendedEntry, let recUnit = store.unit(for: rec.id) {
-                            smartResumeCard(entry: rec, unit: recUnit)
-                        }
-
                         if browseMode == .byLevel {
                             cefrLevelStrip
                             selectedLevelModules
@@ -160,70 +151,7 @@ struct RoadmapView: View {
         }
     }
 
-    // MARK: - 1. Smart Resume Card
-
-    private func smartResumeCard(entry: UnitIndexEntry, unit: GrammarUnit) -> some View {
-        let palette = DomainPalette.forCEFR(entry.cefr)
-        let record = progressRecords.first(where: { $0.unitId == entry.id })
-        let done = record?.completedExerciseIds.count ?? 0
-        let fraction = Double(done) / Double(max(1, unit.exercises.count))
-
-        return Button {
-            withAnimation(AppTheme.Motion.spring) {
-                activeUnit = unit
-            }
-        } label: {
-            VStack(alignment: .leading, spacing: 10) {
-                HStack(spacing: 8) {
-                    Text(done > 0 ? "TIẾP TỤC HỌC" : "GỢI Ý BẮT ĐẦU")
-                        .font(.system(size: 10, weight: .heavy))
-                        .foregroundStyle(palette.text)
-                        .padding(.horizontal, 8)
-                        .padding(.vertical, 3)
-                        .background(Capsule().fill(palette.softBg))
-                        .overlay(Capsule().stroke(palette.border, lineWidth: 1))
-
-                    Text(entry.shortCode)
-                        .font(.system(size: 10.5, weight: .bold).monospacedDigit())
-                        .foregroundStyle(AppTheme.textMuted)
-
-                    Spacer()
-
-                    Image(systemName: "arrow.right.circle.fill")
-                        .font(.system(size: 20))
-                        .foregroundStyle(palette.solid)
-                }
-
-                VStack(alignment: .leading, spacing: 2) {
-                    Text(entry.titleFr)
-                        .font(AppTheme.FontStyle.cardTitle)
-                        .foregroundStyle(AppTheme.textPrimary)
-                    Text(entry.titleVi)
-                        .font(AppTheme.FontStyle.caption)
-                        .foregroundStyle(AppTheme.textMuted)
-                }
-
-                HStack(spacing: 10) {
-                    FlatProgressBar(value: fraction, color: palette.solid, height: 6)
-                    Text("\(done)/\(unit.exercises.count) bài")
-                        .font(.system(size: 11, weight: .bold).monospacedDigit())
-                        .foregroundStyle(AppTheme.textMuted)
-                }
-            }
-            .padding(14)
-            .background(
-                RoundedRectangle(cornerRadius: AppTheme.Radius.lg, style: .continuous)
-                    .fill(AppTheme.cardBg)
-            )
-            .overlay(
-                RoundedRectangle(cornerRadius: AppTheme.Radius.lg, style: .continuous)
-                    .stroke(palette.border, lineWidth: 1.2)
-            )
-        }
-        .buttonStyle(.plain)
-    }
-
-    // MARK: - 2. CEFR Level Switcher Strip (A1 · A2 · B1 · B2)
+    // MARK: - 1. CEFR Level Switcher Strip (A1 · A2 · B1 · B2)
 
     private var cefrLevelStrip: some View {
         let levels = store.catalog?.levels ?? []
@@ -292,7 +220,7 @@ struct RoadmapView: View {
                         Image(systemName: "doc.badge.plus")
                             .font(.system(size: 13, weight: .semibold))
                             .foregroundStyle(levelPalette.solid)
-                        Text("Khung \(summary.code) đã nối xoắn ốc với A1. Thêm file vào data/levels/\(summary.id)/units/ và chạy sync_resources.sh để mở khóa ngay.")
+                        Text("Khung \(summary.code) đã sẵn sàng. Thêm file vào data/levels/\(summary.id)/units/ và chạy sync_resources.sh để mở khóa ngay.")
                             .font(AppTheme.FontStyle.micro)
                             .foregroundStyle(AppTheme.textBody)
                     }
@@ -462,9 +390,7 @@ struct RoadmapView: View {
 
         Button {
             if let unit = fullUnit {
-                withAnimation(AppTheme.Motion.spring) {
-                    activeUnit = unit
-                }
+                navigationPath.append(unit.id)
             }
         } label: {
             HStack(spacing: 12) {

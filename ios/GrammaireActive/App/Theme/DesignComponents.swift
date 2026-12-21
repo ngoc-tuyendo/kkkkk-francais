@@ -481,21 +481,17 @@ struct SubPageHeaderBar<Trailing: View>: View {
         FrostedHeaderBar {
             HStack(spacing: 10) {
                 Button(action: onBack) {
-                    HStack(spacing: 4) {
-                        Image(systemName: "chevron.left")
-                            .font(.system(size: 13, weight: .bold))
-                        Text("Quay lại")
-                            .font(AppTheme.FontStyle.control)
-                    }
-                    .foregroundStyle(AppTheme.textBody)
-                    .frame(height: 32)
-                    .padding(.horizontal, 8)
-                    .background(
-                        RoundedRectangle(cornerRadius: AppTheme.Radius.sm, style: .continuous)
-                            .fill(AppTheme.subtleBg)
-                    )
+                    Image(systemName: "chevron.left")
+                        .font(.system(size: 13, weight: .bold))
+                        .foregroundStyle(AppTheme.textBody)
+                        .frame(width: 32, height: 32)
+                        .background(
+                            RoundedRectangle(cornerRadius: AppTheme.Radius.sm, style: .continuous)
+                                .fill(AppTheme.subtleBg)
+                        )
                 }
                 .buttonStyle(.plain)
+                .accessibilityLabel("Quay lại")
 
                 Rectangle()
                     .fill(AppTheme.border)
@@ -972,6 +968,78 @@ struct SettingsSheetView: View {
                 OutlineButton(title: "Nghe thử giọng Pháp", icon: "speaker.wave.2", compact: true, fullWidth: true) {
                     speech.speakFrench("Bonjour ! Bienvenue dans Grammaire Active.", slow: settings.wrappedValue.slowSpeechDefault)
                 }
+            }
+
+            // Floating Quick Dictionary (Hybrid Offline + Gemini AI)
+            VStack(alignment: .leading, spacing: 8) {
+                Text("TỪ ĐIỂN NHANH (OFFLINE + GEMINI AI)")
+                    .font(AppTheme.FontStyle.microHeader)
+                    .foregroundStyle(AppTheme.textMuted)
+
+                HStack {
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text("Nút từ điển nổi (Fr·Vi)")
+                            .font(AppTheme.FontStyle.sectionTitle)
+                            .foregroundStyle(AppTheme.textPrimary)
+                        Text("Kéo thả tự do mọi màn hình để tra từ nhanh")
+                            .font(AppTheme.FontStyle.caption)
+                            .foregroundStyle(AppTheme.textMuted)
+                    }
+                    Spacer()
+                    Toggle("", isOn: settings.showFloatingDictionary)
+                        .labelsHidden()
+                        .tint(AppTheme.accent)
+                }
+                .padding(12)
+                .background(
+                    RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                        .fill(AppTheme.nestedBg)
+                )
+                .overlay(
+                    RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                        .stroke(AppTheme.border, lineWidth: 1)
+                )
+
+                VStack(alignment: .leading, spacing: 6) {
+                    HStack {
+                        Text("Gemini API Key (dịch câu & ngữ cảnh)")
+                            .font(AppTheme.FontStyle.caption)
+                            .fontWeight(.semibold)
+                            .foregroundStyle(AppTheme.textBody)
+                        Spacer()
+                        if !settings.wrappedValue.geminiApiKey.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
+                            Text("ĐÃ LƯU")
+                                .font(.system(size: 9.5, weight: .heavy))
+                                .foregroundStyle(DomainPalette.emerald.text)
+                                .padding(.horizontal, 6)
+                                .padding(.vertical, 2)
+                                .background(Capsule().fill(DomainPalette.emerald.softBg))
+                        }
+                    }
+
+                    SecureField("Dán GEMINI_API_KEY cho iPhone...", text: settings.geminiApiKey)
+                        .font(AppTheme.FontStyle.body)
+                        .textFieldStyle(.plain)
+                        .padding(.horizontal, 10)
+                        .frame(height: 36)
+                        .background(
+                            RoundedRectangle(cornerRadius: AppTheme.Radius.sm, style: .continuous)
+                                .fill(AppTheme.inputBg)
+                        )
+                        .overlay(
+                            RoundedRectangle(cornerRadius: AppTheme.Radius.sm, style: .continuous)
+                                .stroke(AppTheme.inputBorder, lineWidth: 1)
+                        )
+                }
+                .padding(12)
+                .background(
+                    RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                        .fill(AppTheme.nestedBg)
+                )
+                .overlay(
+                    RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                        .stroke(AppTheme.border, lineWidth: 1)
+                )
             }
 
             // In-Modal Drill-Down to Data Sub-view

@@ -10,6 +10,7 @@ import AppKit
 struct GrammaireActiveApp: App {
     @State private var store = CurriculumStore()
     @State private var speech = SpeechService()
+    @State private var dictionary = DictionaryService()
     @State private var settings = AppSettingsStore()
     @State private var toast = ToastCenter()
     #if MAC_PREVIEW
@@ -31,6 +32,7 @@ struct GrammaireActiveApp: App {
             RootTabView()
                 .environment(store)
                 .environment(speech)
+                .environment(dictionary)
                 .environment(settings)
                 .environment(toast)
                 .environment(progressStore)
@@ -41,6 +43,7 @@ struct GrammaireActiveApp: App {
             RootTabView()
                 .environment(store)
                 .environment(speech)
+                .environment(dictionary)
                 .environment(settings)
                 .environment(toast)
                 .tint(AppTheme.accent)

@@ -87,6 +87,7 @@ struct SRSReviewView: View {
         }
         .sheet(item: $inspectTheoryUnit) { unit in
             UnitDetailView(unit: unit, onBack: { inspectTheoryUnit = nil })
+                .edgeSwipeBack { inspectTheoryUnit = nil }
                 #if os(macOS)
                 .frame(minWidth: 420, idealWidth: 460, minHeight: 680, idealHeight: 760)
                 #endif

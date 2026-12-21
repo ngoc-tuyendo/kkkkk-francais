@@ -307,6 +307,12 @@ final class AppSettingsStore {
     var slowSpeechDefault: Bool {
         didSet { UserDefaults.standard.set(slowSpeechDefault, forKey: "app_slow_speech") }
     }
+    var showFloatingDictionary: Bool {
+        didSet { UserDefaults.standard.set(showFloatingDictionary, forKey: "app_show_floating_dict") }
+    }
+    var geminiApiKey: String {
+        didSet { UserDefaults.standard.set(geminiApiKey, forKey: "app_gemini_api_key") }
+    }
     var selectedTab: AppTab = .roadmap
     var showSettingsSheet: Bool = false
 
@@ -318,6 +324,12 @@ final class AppSettingsStore {
             self.theme = .system
         }
         self.slowSpeechDefault = UserDefaults.standard.bool(forKey: "app_slow_speech")
+        if UserDefaults.standard.object(forKey: "app_show_floating_dict") == nil {
+            self.showFloatingDictionary = true
+        } else {
+            self.showFloatingDictionary = UserDefaults.standard.bool(forKey: "app_show_floating_dict")
+        }
+        self.geminiApiKey = UserDefaults.standard.string(forKey: "app_gemini_api_key") ?? ""
     }
 }
 
@@ -418,9 +430,132 @@ extension View {
     @ViewBuilder
     func hideNavigationChrome() -> some View {
         #if os(iOS)
-        self.toolbar(.hidden, for: .navigationBar)
+        self
+            .toolbar(.hidden, for: .navigationBar)
+            .navigationBarBackButtonHidden(true)
+        #else
+        self
+            .navigationBarBackButtonHidden(true)
+        #endif
+    }
+
+    /// Re-enables UIKit's native left-edge interactive pop gesture on iOS even when
+    /// the system navigation bar is hidden in favor of a custom header bar.
+    @ViewBuilder
+    func enableNativeSwipeBack() -> some View {
+        #if os(iOS)
+        self.background(NativeInteractivePopEnabler())
         #else
         self
         #endif
+    }
+
+    /// Adds a smooth left-edge swipe-right gesture (standard iOS back direction)
+    /// for fullScreenCover/sheet views and macOS Preview where UIKit's pop gesture isn't present.
+    func edgeSwipeBack(enabled: Bool = true, onBack: @escaping () -> Void) -> some View {
+        self.modifier(InteractiveEdgeSwipeBackModifier(enabled: enabled, onBack: onBack))
+    }
+}
+
+#if os(iOS)
+import UIKit
+
+private struct NativeInteractivePopEnabler: UIViewControllerRepresentable {
+    @MainActor
+    final class Coordinator: NSObject, UIGestureRecognizerDelegate {
+        weak var navigationController: UINavigationController?
+
+        func gestureRecognizerShouldBegin(_ gestureRecognizer: UIGestureRecognizer) -> Bool {
+            (navigationController?.viewControllers.count ?? 0) > 1
+        }
+
+        func gestureRecognizer(
+            _ gestureRecognizer: UIGestureRecognizer,
+            shouldRecognizeSimultaneouslyWith otherGestureRecognizer: UIGestureRecognizer
+        ) -> Bool {
+            false
+        }
+    }
+
+    func makeCoordinator() -> Coordinator {
+        Coordinator()
+    }
+
+    func makeUIViewController(context: Context) -> UIViewController {
+        let vc = UIViewController()
+        vc.view.backgroundColor = .clear
+        vc.view.isUserInteractionEnabled = false
+        return vc
+    }
+
+    func updateUIViewController(_ uiViewController: UIViewController, context: Context) {
+        let coordinator = context.coordinator
+        Task { @MainActor in
+            guard let nav = uiViewController.navigationController else { return }
+            coordinator.navigationController = nav
+            nav.interactivePopGestureRecognizer?.isEnabled = true
+            nav.interactivePopGestureRecognizer?.delegate = coordinator
+        }
+    }
+}
+#endif
+
+private struct InteractiveEdgeSwipeBackModifier: ViewModifier {
+    let enabled: Bool
+    let onBack: () -> Void
+
+    @State private var dragOffset: CGFloat = 0
+    @State private var isEdgeTracking: Bool = false
+
+    private let edgeWidth: CGFloat = 32
+    private let dismissThreshold: CGFloat = 90
+    private let predictedThreshold: CGFloat = 160
+
+    func body(content: Content) -> some View {
+        content
+            .offset(x: dragOffset)
+            .shadow(
+                color: Color.black.opacity(dragOffset > 0 ? 0.14 : 0),
+                radius: 12,
+                x: -4,
+                y: 0
+            )
+            .simultaneousGesture(
+                DragGesture(minimumDistance: 12, coordinateSpace: .local)
+                    .onChanged { value in
+                        guard enabled else { return }
+                        if !isEdgeTracking {
+                            let startedAtLeftEdge = value.startLocation.x <= edgeWidth
+                            let isHorizontalRight = value.translation.width > 0 &&
+                                value.translation.width > abs(value.translation.height) * 1.2
+                            if startedAtLeftEdge && isHorizontalRight {
+                                isEdgeTracking = true
+                            } else {
+                                return
+                            }
+                        }
+                        dragOffset = max(0, value.translation.width)
+                    }
+                    .onEnded { value in
+                        guard isEdgeTracking else { return }
+                        isEdgeTracking = false
+                        let shouldDismiss = value.translation.width > dismissThreshold ||
+                            value.predictedEndTranslation.width > predictedThreshold
+                        if shouldDismiss {
+                            withAnimation(AppTheme.Motion.quick) {
+                                dragOffset = 420
+                            }
+                            Task { @MainActor in
+                                try? await Task.sleep(for: .milliseconds(140))
+                                dragOffset = 0
+                                onBack()
+                            }
+                        } else {
+                            withAnimation(AppTheme.Motion.spring) {
+                                dragOffset = 0
+                            }
+                        }
+                    }
+            )
     }
 }
