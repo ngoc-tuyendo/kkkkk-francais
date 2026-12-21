@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "2.0.0",
+  "levelId": "b2",
+  "cefrLevel": "B2",
+  "bookTitle": "Grammaire active B2",
+  "author": "ELI Collection (Sẵn sàng nạp từ PDF B2)",
+  "modules": [
+    {
+      "id": "b2_m01",
+      "order": 1,
+      "titleFr": "Maîtrise des temps, voix et nuances",
+      "titleVi": "Làm chủ Phối hợp thì, Bị động & Sắc thái B2",
+      "descriptionVi": "Concordance des temps, Subjonctif passé, Voix passive và cấu trúc lập luận nâng cao.",
+      "accentHex": "#9F1239"
+    }
+  ],
+  "unitsIndex": [
+    { "id": "b2_u01", "unitNumber": 1, "levelId": "b2", "moduleId": "b2_m01", "titleFr": "La concordance des temps et le conditionnel passé", "titleVi": "Phối hợp thì nâng cao & Conditionnel quá khứ", "sourcePage": 1, "isAvailable": false, "conceptIds": ["concept_tenses", "concept_prepositions"], "prerequisiteUnitIds": ["a2_u02", "b1_u02", "b1_u03"], "nextInSpiralUnitIds": [] },
+    { "id": "b2_u02", "unitNumber": 2, "levelId": "b2", "moduleId": "b2_m01", "titleFr": "Subjonctif ou Indicatif ? Nuances et subjonctif passé", "titleVi": "Phân biệt sắc thái Subjonctif vs Indicatif & Subjonctif quá khứ", "sourcePage": 1, "isAvailable": false, "conceptIds": ["concept_tenses"], "prerequisiteUnitIds": ["b1_u01"], "nextInSpiralUnitIds": [] },
+    { "id": "b2_u03", "unitNumber": 3, "levelId": "b2", "moduleId": "b2_m01", "titleFr": "Les pronoms doubles et les relatifs composés (lequel, auquel, duquel)", "titleVi": "Đại từ kép & Đại từ quan hệ ghép", "sourcePage": 1, "isAvailable": false, "conceptIds": ["concept_pronouns"], "prerequisiteUnitIds": ["a2_u05", "b1_u04"], "nextInSpiralUnitIds": [] },
+    { "id": "b2_u04", "unitNumber": 4, "levelId": "b2", "moduleId": "b2_m01", "titleFr": "Les connecteurs logiques : concession, opposition et conséquence", "titleVi": "Liên từ lập luận: Nhượng bộ, Đối lập & Hệ quả (bien que, malgré, quoi que...)", "sourcePage": 1, "isAvailable": false, "conceptIds": ["concept_sentences", "concept_communication"], "prerequisiteUnitIds": ["a2_u06", "b1_u01"], "nextInSpiralUnitIds": [] }
+  ],
+  "autoEvaluation": [
+    { "id": "b2_ae_01", "order": 1, "statementFr": "Je maîtrise les nuances entre indicatif et subjonctif dans l'argumentation.", "statementVi": "Tôi làm chủ sắc thái giữa Indicatif và Subjonctif khi lập luận.", "linkedUnitIds": ["b2_u02"] },
+    { "id": "b2_ae_02", "order": 2, "statementFr": "J'articule un discours structuré à l'aide de connecteurs logiques variés.", "statementVi": "Tôi lập luận mạch lạc bằng hệ thống liên từ logic đa dạng.", "linkedUnitIds": ["b2_u04"] }
+  ]
+}

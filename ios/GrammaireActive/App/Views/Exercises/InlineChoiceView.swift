@@ -1,0 +1,137 @@
+import SwiftUI
+import GrammaireCore
+
+struct InlineChoiceView: View {
+    let exercise: Exercise
+    let payload: InlineChoicePayload
+    let onItemEvaluated: (String, String, String, EvaluationResult) -> Void
+    let onFinished: (Int, Int) -> Void
+
+    @State private var index: Int = 0
+    @State private var selectedOption: String?
+    @State private var evaluation: EvaluationResult?
+    @State private var correctCount: Int = 0
+
+    private var currentItem: InlineChoicePayload.Item {
+        payload.items[index]
+    }
+
+    var body: some View {
+        ScrollView {
+            VStack(spacing: 14) {
+                ExerciseHeaderBanner(
+                    exercise: exercise,
+                    progress: Double(index + (evaluation != nil ? 1 : 0)) / Double(max(1, payload.items.count)),
+                    counterText: "\(index + 1)/\(payload.items.count)"
+                )
+
+                VStack(spacing: 18) {
+                    Text("\(currentItem.beforeBlank)  ___  \(currentItem.afterBlank)")
+                        .font(.system(size: 18, weight: .bold))
+                        .foregroundStyle(AppTheme.textPrimary)
+                        .multilineTextAlignment(.center)
+                        .padding(.vertical, 10)
+
+                    HStack(spacing: 10) {
+                        ForEach(currentItem.options, id: \.self) { option in
+                            Button {
+                                guard evaluation == nil else { return }
+                                submit(option: option)
+                            } label: {
+                                Text(option)
+                                    .font(.system(size: 15, weight: .bold))
+                                    .frame(maxWidth: .infinity)
+                                    .frame(height: 44)
+                                    .background(
+                                        RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                                            .fill(optionBackground(option))
+                                    )
+                                    .foregroundStyle(optionForeground(option))
+                                    .overlay(
+                                        RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                                            .stroke(optionBorder(option), lineWidth: 1.5)
+                                    )
+                            }
+                            .buttonStyle(.plain)
+                        }
+                    }
+                }
+                .padding(16)
+                .background(
+                    RoundedRectangle(cornerRadius: AppTheme.Radius.lg, style: .continuous)
+                        .fill(AppTheme.cardBg)
+                )
+                .overlay(
+                    RoundedRectangle(cornerRadius: AppTheme.Radius.lg, style: .continuous)
+                        .stroke(AppTheme.border, lineWidth: 1)
+                )
+
+                if let evaluation {
+                    FeedbackCardView(
+                        result: evaluation,
+                        audioTranscript: "\(currentItem.beforeBlank) \(currentItem.correctOption) \(currentItem.afterBlank)",
+                        onNext: advance,
+                        nextLabel: index + 1 < payload.items.count ? "Tiếp" : "Kết quả"
+                    )
+                }
+            }
+            .padding(16)
+            .frame(maxWidth: 680)
+            .frame(maxWidth: .infinity)
+        }
+    }
+
+    private func submit(option: String) {
+        selectedOption = option
+        let result = AnswerEvaluator.evaluateBlank(
+            userInput: option,
+            acceptedAnswers: [currentItem.correctOption],
+            explanationVi: currentItem.explanationVi
+        )
+        withAnimation(AppTheme.Motion.flip) {
+            evaluation = result
+        }
+        if result.status == .correct {
+            correctCount += 1
+        }
+        onItemEvaluated(
+            currentItem.id,
+            "\(currentItem.beforeBlank) ___ \(currentItem.afterBlank)",
+            option,
+            result
+        )
+    }
+
+    private func advance() {
+        if index + 1 < payload.items.count {
+            withAnimation(AppTheme.Motion.quick) {
+                index += 1
+                selectedOption = nil
+                evaluation = nil
+            }
+        } else {
+            onFinished(correctCount, payload.items.count)
+        }
+    }
+
+    private func optionBackground(_ option: String) -> Color {
+        guard let selectedOption else { return AppTheme.nestedBg }
+        if option == currentItem.correctOption { return DomainPalette.emerald.softBg }
+        if option == selectedOption { return DomainPalette.rose.softBg }
+        return AppTheme.subtleBg
+    }
+
+    private func optionForeground(_ option: String) -> Color {
+        guard let selectedOption else { return AppTheme.textPrimary }
+        if option == currentItem.correctOption { return DomainPalette.emerald.text }
+        if option == selectedOption { return DomainPalette.rose.text }
+        return AppTheme.textSubtle
+    }
+
+    private func optionBorder(_ option: String) -> Color {
+        guard let selectedOption else { return AppTheme.inputBorder }
+        if option == currentItem.correctOption { return DomainPalette.emerald.solid }
+        if option == selectedOption { return DomainPalette.rose.solid }
+        return AppTheme.border
+    }
+}

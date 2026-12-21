@@ -1,0 +1,994 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u02",
+  "unitNumber": 2,
+  "moduleId": "a1_m01",
+  "titleFr": "Les articles définis et indéfinis",
+  "titleVi": "Mạo từ xác định và bất định",
+  "subtitleVi": "Phân biệt le, la, l', les (xác định) và un, une, des (bất định) theo giống, số và nguyên âm.",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    5,
+    6,
+    92
+  ],
+  "estimatedMinutes": 12,
+  "autoEvaluationIds": [
+    "a1_ae_03"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Trong tiếng Pháp, hầu hết danh từ đều đi kèm mạo từ để cho biết giống (đực/cái), số (ít/nhiều) và mức độ xác định.",
+    "tables": [
+      {
+        "id": "a1_u02_tbl_01",
+        "titleFr": "Les articles définis",
+        "titleVi": "Mạo từ xác định (le, la, l', les)",
+        "headers": [
+          "Số",
+          "Masculin (Giống đực)",
+          "Féminin (Giống cái)"
+        ],
+        "rows": [
+          [
+            "Singulier",
+            "le (le stylo) / l' (l'ami)",
+            "la (la gomme) / l' (l'école)"
+          ],
+          [
+            "Pluriel",
+            "les (les stylos)",
+            "les (les gommes)"
+          ]
+        ]
+      },
+      {
+        "id": "a1_u02_tbl_02",
+        "titleFr": "Les articles indéfinis",
+        "titleVi": "Mạo từ bất định (un, une, des)",
+        "headers": [
+          "Số",
+          "Masculin (Giống đực)",
+          "Féminin (Giống cái)"
+        ],
+        "rows": [
+          [
+            "Singulier",
+            "un (un cahier, un homme)",
+            "une (une règle, une amie)"
+          ],
+          [
+            "Pluriel",
+            "des (des cahiers, des hommes)",
+            "des (des règles, des amies)"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a1_u02_rule_01",
+        "kind": "rule",
+        "titleFr": "Articles définis (le, la, l', les)",
+        "titleVi": "Khi nào dùng mạo từ xác định?",
+        "bodyFr": "Les articles définis (le, la, les) indiquent des personnes ou choses déterminées.",
+        "bodyVi": "Dùng cho người hoặc vật đã được xác định rõ (thường đi với cụm 'de + chủ sở hữu' như 'la voiture de Mme Blanc').",
+        "examples": [
+          {
+            "fr": "C'est la copine de Marie.",
+            "vi": "Đây là bạn gái của Marie (đã xác định rõ).",
+            "highlight": "la"
+          },
+          {
+            "fr": "Voici les clés de l'appartement.",
+            "vi": "Đây là chùm chìa khóa của căn hộ.",
+            "highlight": "les"
+          }
+        ]
+      },
+      {
+        "id": "a1_u02_rule_02",
+        "kind": "attention",
+        "titleFr": "Attention : l'élision (l')",
+        "titleVi": "Lưu ý lược âm l'",
+        "bodyFr": "Devant un substantif masculin ou féminin qui commence par une voyelle (a, e, i, o, u, y) ou h muet, on met l'article l'.",
+        "bodyVi": "Trước danh từ số ít (cả đực lẫn cái) bắt đầu bằng nguyên âm (a, e, i, o, u, y) hoặc h câm, luôn đổi le/la thành l' (viết liền với danh từ).",
+        "examples": [
+          {
+            "fr": "l'homme, l'ami, l'école",
+            "vi": "người đàn ông, người bạn, trường học",
+            "highlight": "l'"
+          }
+        ]
+      },
+      {
+        "id": "a1_u02_rule_03",
+        "kind": "attention",
+        "titleFr": "Attention : une ne s'élide jamais",
+        "titleVi": "Mạo từ 'une' KHÔNG lược âm",
+        "bodyFr": "Les articles indéfinis (un, une, des) indiquent des personnes ou choses indéterminées. On écrit toujours une même devant une voyelle.",
+        "bodyVi": "Mạo từ bất định chỉ người/vật nói chung chưa xác định. Luôn viết đầy đủ 'une' kể cả trước nguyên âm (KHÔNG viết un'école).",
+        "examples": [
+          {
+            "fr": "une école, une amie",
+            "vi": "một ngôi trường, một người bạn nữ",
+            "highlight": "une"
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u02_ex01",
+      "exerciseNumber": 1,
+      "type": "image_prompt_fill",
+      "instructionFr": "Complète avec l'article défini (le, la, l', les).",
+      "instructionVi": "Điền mạo từ xác định (le, la, l', les) cho mỗi danh từ.",
+      "sourcePage": 5,
+      "grammarTag": "definite_articles",
+      "difficulty": 1,
+      "points": 12,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u02_ex01_i01",
+            "visualCue": "👨",
+            "visualCaptionVi": "người đàn ông",
+            "template": "___ homme",
+            "blanks": [
+              {
+                "accepted": [
+                  "l'",
+                  "l’"
+                ]
+              }
+            ],
+            "explanationVi": "'homme' bắt đầu bằng h câm (số ít) → l'homme."
+          },
+          {
+            "id": "a1_u02_ex01_i02",
+            "visualCue": "📖",
+            "visualCaptionVi": "cuốn sách",
+            "template": "___ livre",
+            "blanks": [
+              {
+                "accepted": [
+                  "le"
+                ]
+              }
+            ],
+            "explanationVi": "'livre' là danh từ giống đực số ít → le livre."
+          },
+          {
+            "id": "a1_u02_ex01_i03",
+            "visualCue": "📺",
+            "visualCaptionVi": "ti vi",
+            "template": "___ télévision",
+            "blanks": [
+              {
+                "accepted": [
+                  "la"
+                ]
+              }
+            ],
+            "explanationVi": "Danh từ đuôi -sion thường là giống cái → la télévision."
+          },
+          {
+            "id": "a1_u02_ex01_i04",
+            "visualCue": "🪑",
+            "visualCaptionVi": "cái ghế",
+            "template": "___ chaise",
+            "blanks": [
+              {
+                "accepted": [
+                  "la"
+                ]
+              }
+            ],
+            "explanationVi": "'chaise' là giống cái số ít → la chaise."
+          },
+          {
+            "id": "a1_u02_ex01_i05",
+            "visualCue": "🪵",
+            "visualCaptionVi": "cái bàn",
+            "template": "___ table",
+            "blanks": [
+              {
+                "accepted": [
+                  "la"
+                ]
+              }
+            ],
+            "explanationVi": "'table' là giống cái số ít → la table."
+          },
+          {
+            "id": "a1_u02_ex01_i06",
+            "visualCue": "🚗",
+            "visualCaptionVi": "ô tô",
+            "template": "___ voiture",
+            "blanks": [
+              {
+                "accepted": [
+                  "la"
+                ]
+              }
+            ],
+            "explanationVi": "'voiture' là giống cái số ít → la voiture."
+          },
+          {
+            "id": "a1_u02_ex01_i07",
+            "visualCue": "👩",
+            "visualCaptionVi": "người phụ nữ",
+            "template": "___ femme",
+            "blanks": [
+              {
+                "accepted": [
+                  "la"
+                ]
+              }
+            ],
+            "explanationVi": "'femme' là giống cái số ít → la femme."
+          },
+          {
+            "id": "a1_u02_ex01_i08",
+            "visualCue": "🏍️",
+            "visualCaptionVi": "xe mô tô",
+            "template": "___ moto",
+            "blanks": [
+              {
+                "accepted": [
+                  "la"
+                ]
+              }
+            ],
+            "explanationVi": "'moto' (viết tắt của motocyclette) là giống cái → la moto."
+          },
+          {
+            "id": "a1_u02_ex01_i09",
+            "visualCue": "🥐",
+            "visualCaptionVi": "bánh sừng bò",
+            "template": "___ croissant",
+            "blanks": [
+              {
+                "accepted": [
+                  "le"
+                ]
+              }
+            ],
+            "explanationVi": "'croissant' là giống đực số ít → le croissant."
+          },
+          {
+            "id": "a1_u02_ex01_i10",
+            "visualCue": "🏫",
+            "visualCaptionVi": "trường học",
+            "template": "___ école",
+            "blanks": [
+              {
+                "accepted": [
+                  "l'",
+                  "l’"
+                ]
+              }
+            ],
+            "explanationVi": "'école' bắt đầu bằng nguyên âm é → l'école."
+          },
+          {
+            "id": "a1_u02_ex01_i11",
+            "visualCue": "⚽🏀🏐",
+            "visualCaptionVi": "những quả bóng",
+            "template": "___ ballons",
+            "blanks": [
+              {
+                "accepted": [
+                  "les"
+                ]
+              }
+            ],
+            "explanationVi": "'ballons' ở số nhiều → les ballons."
+          },
+          {
+            "id": "a1_u02_ex01_i12",
+            "visualCue": "👭",
+            "visualCaptionVi": "những người bạn nữ",
+            "template": "___ amies",
+            "blanks": [
+              {
+                "accepted": [
+                  "les"
+                ]
+              }
+            ],
+            "explanationVi": "'amies' ở số nhiều → les amies (không lược âm ở số nhiều)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u02_ex02",
+      "exerciseNumber": 2,
+      "type": "image_prompt_fill",
+      "instructionFr": "Complète avec l'article indéfini (un, une, des).",
+      "instructionVi": "Điền mạo từ bất định (un, une, des) cho mỗi danh từ.",
+      "sourcePage": 5,
+      "grammarTag": "indefinite_articles",
+      "difficulty": 1,
+      "points": 8,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u02_ex02_i01",
+            "visualCue": "🏠",
+            "visualCaptionVi": "ngôi nhà",
+            "template": "___ maison",
+            "blanks": [
+              {
+                "accepted": [
+                  "une"
+                ]
+              }
+            ],
+            "explanationVi": "'maison' là giống cái số ít → une maison."
+          },
+          {
+            "id": "a1_u02_ex02_i02",
+            "visualCue": "🎬",
+            "visualCaptionVi": "rạp chiếu phim",
+            "template": "___ cinéma",
+            "blanks": [
+              {
+                "accepted": [
+                  "un"
+                ]
+              }
+            ],
+            "explanationVi": "'cinéma' là giống đực số ít → un cinéma."
+          },
+          {
+            "id": "a1_u02_ex02_i03",
+            "visualCue": "🏫",
+            "visualCaptionVi": "trường học",
+            "template": "___ école",
+            "blanks": [
+              {
+                "accepted": [
+                  "une"
+                ]
+              }
+            ],
+            "explanationVi": "'école' là giống cái; 'une' không lược âm trước nguyên âm → une école."
+          },
+          {
+            "id": "a1_u02_ex02_i04",
+            "visualCue": "🍐",
+            "visualCaptionVi": "quả lê",
+            "template": "___ poire",
+            "blanks": [
+              {
+                "accepted": [
+                  "une"
+                ]
+              }
+            ],
+            "explanationVi": "'poire' là giống cái số ít → une poire."
+          },
+          {
+            "id": "a1_u02_ex02_i05",
+            "visualCue": "📖",
+            "visualCaptionVi": "cuốn sách",
+            "template": "___ livre",
+            "blanks": [
+              {
+                "accepted": [
+                  "un"
+                ]
+              }
+            ],
+            "explanationVi": "'livre' là giống đực số ít → un livre."
+          },
+          {
+            "id": "a1_u02_ex02_i06",
+            "visualCue": "👭",
+            "visualCaptionVi": "những người bạn nữ",
+            "template": "___ amies",
+            "blanks": [
+              {
+                "accepted": [
+                  "des"
+                ]
+              }
+            ],
+            "explanationVi": "'amies' là số nhiều → des amies."
+          },
+          {
+            "id": "a1_u02_ex02_i07",
+            "visualCue": "🏍️",
+            "visualCaptionVi": "xe mô tô",
+            "template": "___ moto",
+            "blanks": [
+              {
+                "accepted": [
+                  "une"
+                ]
+              }
+            ],
+            "explanationVi": "'moto' là giống cái số ít → une moto."
+          },
+          {
+            "id": "a1_u02_ex02_i08",
+            "visualCue": "⚽🏀🏐",
+            "visualCaptionVi": "những quả bóng",
+            "template": "___ ballons",
+            "blanks": [
+              {
+                "accepted": [
+                  "des"
+                ]
+              }
+            ],
+            "explanationVi": "'ballons' là số nhiều → des ballons."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u02_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec un, une ou des.",
+      "instructionVi": "Điền un, une hoặc des vào chỗ trống.",
+      "sourcePage": 6,
+      "grammarTag": "indefinite_articles_sentences",
+      "difficulty": 1,
+      "points": 6,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u02_ex03_i01",
+            "template": "C'est ___ chanteur anglais.",
+            "blanks": [
+              {
+                "accepted": [
+                  "un"
+                ]
+              }
+            ],
+            "explanationVi": "'chanteur' giống đực số ít → un."
+          },
+          {
+            "id": "a1_u02_ex03_i02",
+            "template": "C'est ___ amie.",
+            "blanks": [
+              {
+                "accepted": [
+                  "une"
+                ]
+              }
+            ],
+            "explanationVi": "'amie' (có -e) giống cái số ít → une."
+          },
+          {
+            "id": "a1_u02_ex03_i03",
+            "template": "Ce sont ___ jeunes sympathiques.",
+            "blanks": [
+              {
+                "accepted": [
+                  "des"
+                ]
+              }
+            ],
+            "explanationVi": "'Ce sont' + 'jeunes' (số nhiều) → des."
+          },
+          {
+            "id": "a1_u02_ex03_i04",
+            "template": "C'est ___ concert super.",
+            "blanks": [
+              {
+                "accepted": [
+                  "un"
+                ]
+              }
+            ],
+            "explanationVi": "'concert' giống đực số ít → un."
+          },
+          {
+            "id": "a1_u02_ex03_i05",
+            "template": "C'est ___ fille française.",
+            "blanks": [
+              {
+                "accepted": [
+                  "une"
+                ]
+              }
+            ],
+            "explanationVi": "'fille' giống cái số ít → une."
+          },
+          {
+            "id": "a1_u02_ex03_i06",
+            "template": "Ce sont ___ actrices peu connues.",
+            "blanks": [
+              {
+                "accepted": [
+                  "des"
+                ]
+              }
+            ],
+            "explanationVi": "'actrices' số nhiều → des."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u02_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec le, la ou les.",
+      "instructionVi": "Điền le, la hoặc les vào chỗ trống.",
+      "sourcePage": 6,
+      "grammarTag": "definite_articles_sentences",
+      "difficulty": 1,
+      "points": 7,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u02_ex04_i01",
+            "template": "Ce sont ___ élèves de M. Durand.",
+            "blanks": [
+              {
+                "accepted": [
+                  "les"
+                ]
+              }
+            ],
+            "explanationVi": "'élèves' số nhiều → les."
+          },
+          {
+            "id": "a1_u02_ex04_i02",
+            "template": "C'est ___ fille du directeur.",
+            "blanks": [
+              {
+                "accepted": [
+                  "la"
+                ]
+              }
+            ],
+            "explanationVi": "'fille' giống cái số ít → la."
+          },
+          {
+            "id": "a1_u02_ex04_i03",
+            "template": "C'est ___ travail de Pierre.",
+            "blanks": [
+              {
+                "accepted": [
+                  "le"
+                ]
+              }
+            ],
+            "explanationVi": "'travail' giống đực số ít → le."
+          },
+          {
+            "id": "a1_u02_ex04_i04",
+            "template": "Ce sont ___ DVD des enfants.",
+            "blanks": [
+              {
+                "accepted": [
+                  "les"
+                ]
+              }
+            ],
+            "explanationVi": "'Ce sont' chỉ số nhiều → les DVD."
+          },
+          {
+            "id": "a1_u02_ex04_i05",
+            "template": "C'est ___ ballon de Michel.",
+            "blanks": [
+              {
+                "accepted": [
+                  "le"
+                ]
+              }
+            ],
+            "explanationVi": "'ballon' giống đực số ít → le."
+          },
+          {
+            "id": "a1_u02_ex04_i06",
+            "template": "C'est ___ nouvelle école de Catherine.",
+            "blanks": [
+              {
+                "accepted": [
+                  "la"
+                ]
+              }
+            ],
+            "explanationVi": "Do có tính từ 'nouvelle' đứng trước 'école' (không bắt đầu bằng nguyên âm) nên dùng 'la', KHÔNG dùng l'!"
+          },
+          {
+            "id": "a1_u02_ex04_i07",
+            "template": "C'est ___ frère de Marc.",
+            "blanks": [
+              {
+                "accepted": [
+                  "le"
+                ]
+              }
+            ],
+            "explanationVi": "'frère' giống đực số ít → le."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u02_ex05",
+      "exerciseNumber": 5,
+      "type": "listening_fill_blank",
+      "instructionFr": "Écoute le CD et complète les phrases.",
+      "instructionVi": "Nghe câu tiếng Pháp và điền đúng mạo từ nghe được.",
+      "sourcePage": 6,
+      "grammarTag": "articles_listening_discrimination",
+      "difficulty": 2,
+      "points": 10,
+      "hasAudio": true,
+      "cdTrackNumber": 2,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u02_ex05_i01",
+            "template": "C'est ___ copine de Marie.",
+            "blanks": [
+              {
+                "accepted": [
+                  "la"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "C'est la copine de Marie.",
+            "explanationVi": "Xác định (của Marie) → la copine."
+          },
+          {
+            "id": "a1_u02_ex05_i02",
+            "template": "C'est ___ chien abandonné.",
+            "blanks": [
+              {
+                "accepted": [
+                  "un"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "C'est un chien abandonné.",
+            "explanationVi": "Một chú chó bị bỏ rơi (chưa xác định) → un chien."
+          },
+          {
+            "id": "a1_u02_ex05_i03",
+            "template": "Ce sont ___ camarades de Jean.",
+            "blanks": [
+              {
+                "accepted": [
+                  "les"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "Ce sont les camarades de Jean.",
+            "explanationVi": "Xác định số nhiều (bạn của Jean) → les camarades."
+          },
+          {
+            "id": "a1_u02_ex05_i04",
+            "template": "Voici ___ clés de l'appartement.",
+            "blanks": [
+              {
+                "accepted": [
+                  "les"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "Voici les clés de l'appartement.",
+            "explanationVi": "Xác định số nhiều (chìa khóa căn hộ) → les clés."
+          },
+          {
+            "id": "a1_u02_ex05_i05",
+            "template": "Ce sont ___ chanteurs.",
+            "blanks": [
+              {
+                "accepted": [
+                  "des"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "Ce sont des chanteurs.",
+            "explanationVi": "Bất định số nhiều (những ca sĩ) → des chanteurs."
+          },
+          {
+            "id": "a1_u02_ex05_i06",
+            "template": "Voilà ___ amie de maman.",
+            "blanks": [
+              {
+                "accepted": [
+                  "l'",
+                  "l’"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "Voilà l'amie de maman.",
+            "explanationVi": "Xác định + bắt đầu bằng nguyên âm a → l'amie."
+          },
+          {
+            "id": "a1_u02_ex05_i07",
+            "template": "Ce sont ___ médecins du nouvel hôpital.",
+            "blanks": [
+              {
+                "accepted": [
+                  "les"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "Ce sont les médecins du nouvel hôpital.",
+            "explanationVi": "Xác định số nhiều (bác sĩ bệnh viện mới) → les médecins."
+          },
+          {
+            "id": "a1_u02_ex05_i08",
+            "template": "C'est ___ trousse rouge.",
+            "blanks": [
+              {
+                "accepted": [
+                  "une"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "C'est une trousse rouge.",
+            "explanationVi": "Bất định giống cái (một hộp bút màu đỏ) → une trousse."
+          },
+          {
+            "id": "a1_u02_ex05_i09",
+            "template": "C'est ___ maison de ma grand-mère.",
+            "blanks": [
+              {
+                "accepted": [
+                  "la"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "C'est la maison de ma grand-mère.",
+            "explanationVi": "Xác định (nhà của bà tôi) → la maison."
+          },
+          {
+            "id": "a1_u02_ex05_i10",
+            "template": "Voici ___ raquettes de ping-pong.",
+            "blanks": [
+              {
+                "accepted": [
+                  "les"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "Voici les raquettes de ping-pong.",
+            "explanationVi": "Xác định số nhiều → les raquettes."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u02_ex06",
+      "exerciseNumber": 6,
+      "type": "categorize",
+      "instructionFr": "Classe les phrases de l'exercice 5 dans les deux groupes (A, B) suivants. Fais attention à la structure des phrases.",
+      "instructionVi": "Phân loại các câu ở bài 5 vào 2 nhóm: Nhóm A (Mạo từ xác định — có sở hữu/xác định rõ) và Nhóm B (Mạo từ bất định).",
+      "sourcePage": 6,
+      "grammarTag": "definite_vs_indefinite_contrast",
+      "difficulty": 2,
+      "points": 10,
+      "hasAudio": false,
+      "payload": {
+        "categories": [
+          {
+            "id": "cat_A",
+            "titleFr": "Groupe A — Articles définis",
+            "subtitleVi": "Ví dụ: C'est la copine de Marie."
+          },
+          {
+            "id": "cat_B",
+            "titleFr": "Groupe B — Articles indéfinis",
+            "subtitleVi": "Ví dụ: C'est un chien abandonné."
+          }
+        ],
+        "items": [
+          {
+            "id": "a1_u02_ex06_i01",
+            "text": "C'est la copine de Marie.",
+            "categoryId": "cat_A",
+            "explanationVi": "Dùng 'la' (xác định — có 'de Marie')."
+          },
+          {
+            "id": "a1_u02_ex06_i02",
+            "text": "C'est un chien abandonné.",
+            "categoryId": "cat_B",
+            "explanationVi": "Dùng 'un' (bất định — không rõ của ai)."
+          },
+          {
+            "id": "a1_u02_ex06_i03",
+            "text": "Ce sont les camarades de Jean.",
+            "categoryId": "cat_A",
+            "explanationVi": "Dùng 'les' (xác định — của Jean)."
+          },
+          {
+            "id": "a1_u02_ex06_i04",
+            "text": "Voici les clés de l'appartement.",
+            "categoryId": "cat_A",
+            "explanationVi": "Dùng 'les' (xác định — của căn hộ)."
+          },
+          {
+            "id": "a1_u02_ex06_i05",
+            "text": "Ce sont des chanteurs.",
+            "categoryId": "cat_B",
+            "explanationVi": "Dùng 'des' (bất định số nhiều)."
+          },
+          {
+            "id": "a1_u02_ex06_i06",
+            "text": "Voilà l'amie de maman.",
+            "categoryId": "cat_A",
+            "explanationVi": "Dùng l' (xác định — của mẹ)."
+          },
+          {
+            "id": "a1_u02_ex06_i07",
+            "text": "Ce sont les médecins du nouvel hôpital.",
+            "categoryId": "cat_A",
+            "explanationVi": "Dùng 'les' (xác định — của bệnh viện mới)."
+          },
+          {
+            "id": "a1_u02_ex06_i08",
+            "text": "C'est une trousse rouge.",
+            "categoryId": "cat_B",
+            "explanationVi": "Dùng 'une' (bất định — một chiếc hộp bút đỏ)."
+          },
+          {
+            "id": "a1_u02_ex06_i09",
+            "text": "C'est la maison de ma grand-mère.",
+            "categoryId": "cat_A",
+            "explanationVi": "Dùng 'la' (xác định — của bà tôi)."
+          },
+          {
+            "id": "a1_u02_ex06_i10",
+            "text": "Voici les raquettes de ping-pong.",
+            "categoryId": "cat_A",
+            "explanationVi": "Dùng 'les' (xác định — vợt bóng bàn cụ thể)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u02_ex07",
+      "exerciseNumber": 7,
+      "type": "dialogue_fill_blank",
+      "instructionFr": "Transforme les phrases comme dans l'exemple et écoute le CD pour vérifier tes réponses.",
+      "instructionVi": "Chuyển từ mạo từ bất định sang mạo từ xác định như mẫu, rồi nghe để kiểm tra.",
+      "sourcePage": 6,
+      "grammarTag": "indefinite_to_definite_shift",
+      "difficulty": 2,
+      "points": 8,
+      "hasAudio": true,
+      "cdTrackNumber": 3,
+      "example": {
+        "promptFr": "« C'est un musée ? »",
+        "answerFr": "« Oui, c'est le musée Picasso. »",
+        "noteVi": "Khi đã nêu rõ của ai / tên gì, mạo từ un/une/des đổi sang le/la/les."
+      },
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u02_ex07_i01",
+            "template": "« C'est une voiture ? »\n« Oui, c'est ___ voiture de Mme Blanc. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "la"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "C'est une voiture ? Oui, c'est la voiture de Madame Blanc.",
+            "explanationVi": "'une voiture' → xác định của bà Blanc → 'la voiture'."
+          },
+          {
+            "id": "a1_u02_ex07_i02",
+            "template": "« C'est une fille ? »\n« Oui, c'est ___ fille des voisins. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "la"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "C'est une fille ? Oui, c'est la fille des voisins.",
+            "explanationVi": "'une fille' → xác định con gái hàng xóm → 'la fille'."
+          },
+          {
+            "id": "a1_u02_ex07_i03",
+            "template": "« Ce sont des revues ? »\n« Oui, ce sont ___ revues de Julien. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "les"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "Ce sont des revues ? Oui, ce sont les revues de Julien.",
+            "explanationVi": "'des revues' → xác định của Julien → 'les revues'."
+          },
+          {
+            "id": "a1_u02_ex07_i04",
+            "template": "« C'est un prof ? »\n« Oui, c'est ___ professeur de musique. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "le"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "C'est un prof ? Oui, c'est le professeur de musique.",
+            "explanationVi": "'un prof' → xác định thầy dạy nhạc → 'le professeur'."
+          },
+          {
+            "id": "a1_u02_ex07_i05",
+            "template": "« C'est un pont ? »\n« Oui, c'est ___ Pont du Midi. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "le"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "C'est un pont ? Oui, c'est le Pont du Midi.",
+            "explanationVi": "'un pont' → tên cụ thể Pont du Midi → 'le'."
+          },
+          {
+            "id": "a1_u02_ex07_i06",
+            "template": "« C'est un château ? »\n« Oui, c'est ___ château de Chambord. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "le"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "C'est un château ? Oui, c'est le château de Chambord.",
+            "explanationVi": "'un château' → lâu đài Chambord → 'le château'."
+          },
+          {
+            "id": "a1_u02_ex07_i07",
+            "template": "« C'est un journal ? »\n« Oui, c'est ___ journal de mon père. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "le"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "C'est un journal ? Oui, c'est le journal de mon père.",
+            "explanationVi": "'un journal' → tờ báo của bố tôi → 'le journal'."
+          },
+          {
+            "id": "a1_u02_ex07_i08",
+            "template": "« C'est un journaliste ? »\n« Oui, c'est ___ journaliste de France-Matin. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "le"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "C'est un journaliste ? Oui, c'est le journaliste de France-Matin.",
+            "explanationVi": "'un journaliste' → phóng viên báo France-Matin → 'le journaliste'."
+          }
+        ]
+      }
+    }
+  ],
+  "conceptIds": [
+    "concept_articles"
+  ],
+  "prerequisiteUnitIds": [],
+  "nextInSpiralUnitIds": [
+    "a1_u28",
+    "a2_u04"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "2.0.0",
+  "levelId": "a2",
+  "cefrLevel": "A2",
+  "bookTitle": "Grammaire active A2",
+  "author": "ELI Collection (Sẵn sàng nạp từ PDF A2)",
+  "modules": [
+    {
+      "id": "a2_m01",
+      "order": 1,
+      "titleFr": "Les temps du passé et du futur",
+      "titleVi": "Các thì Quá khứ & Tương lai",
+      "descriptionVi": "Passé composé, Imparfait, đối chiếu kể chuyện và Futur simple.",
+      "accentHex": "#0F766E"
+    },
+    {
+      "id": "a2_m02",
+      "order": 2,
+      "titleFr": "Articles, pronoms & négations",
+      "titleVi": "Mạo từ mở rộng, Đại từ COD/COI & Phủ định",
+      "descriptionVi": "Mạo từ bộ phận nâng cao, đại từ bổ ngữ trực tiếp/gián tiếp, y/en và phủ định đặc biệt.",
+      "accentHex": "#0284C7"
+    }
+  ],
+  "unitsIndex": [
+    { "id": "a2_u01", "unitNumber": 1, "levelId": "a2", "moduleId": "a2_m01", "titleFr": "Le passé composé (avoir et être)", "titleVi": "Quá khứ kép với avoir và être", "sourcePage": 1, "isAvailable": false, "conceptIds": ["concept_verbs_aux", "concept_tenses", "concept_gender_number"], "prerequisiteUnitIds": ["a1_u01", "a1_u06", "a1_u31"], "nextInSpiralUnitIds": ["a2_u02", "b1_u03"] },
+    { "id": "a2_u02", "unitNumber": 2, "levelId": "a2", "moduleId": "a2_m01", "titleFr": "L'imparfait et le contraste passé composé / imparfait", "titleVi": "Quá khứ chưa hoàn thành & phân biệt với Passé composé", "sourcePage": 1, "isAvailable": false, "conceptIds": ["concept_tenses"], "prerequisiteUnitIds": ["a2_u01"], "nextInSpiralUnitIds": ["b1_u03", "b2_u01"] },
+    { "id": "a2_u03", "unitNumber": 3, "levelId": "a2", "moduleId": "a2_m01", "titleFr": "Le futur simple", "titleVi": "Thì tương lai đơn", "sourcePage": 1, "isAvailable": false, "conceptIds": ["concept_tenses"], "prerequisiteUnitIds": ["a1_u09", "a1_u31"], "nextInSpiralUnitIds": ["b1_u02"] },
+    { "id": "a2_u04", "unitNumber": 4, "levelId": "a2", "moduleId": "a2_m02", "titleFr": "Les articles partitifs et la négation (pas de)", "titleVi": "Mạo từ bộ phận & biến đổi sang 'de' khi phủ định", "sourcePage": 1, "isAvailable": false, "conceptIds": ["concept_articles"], "prerequisiteUnitIds": ["a1_u02", "a1_u28"], "nextInSpiralUnitIds": ["b1_u05"] },
+    { "id": "a2_u05", "unitNumber": 5, "levelId": "a2", "moduleId": "a2_m02", "titleFr": "Les pronoms compléments COD, COI, y et en", "titleVi": "Đại từ bổ ngữ trực tiếp, gián tiếp, y và en", "sourcePage": 1, "isAvailable": false, "conceptIds": ["concept_pronouns"], "prerequisiteUnitIds": ["a1_u14", "a1_u25", "a1_u29"], "nextInSpiralUnitIds": ["b1_u04", "b2_u03"] },
+    { "id": "a2_u06", "unitNumber": 6, "levelId": "a2", "moduleId": "a2_m02", "titleFr": "La négation complexe (ne... jamais, plus, rien, personne)", "titleVi": "Các cấu trúc phủ định nâng cao", "sourcePage": 1, "isAvailable": false, "conceptIds": ["concept_sentences"], "prerequisiteUnitIds": ["a1_u11"], "nextInSpiralUnitIds": ["b2_u04"] },
+    { "id": "a2_u07", "unitNumber": 7, "levelId": "a2", "moduleId": "a2_m02", "titleFr": "Les marqueurs temporels (depuis, pendant, il y a, dans)", "titleVi": "Giới từ chỉ khoảng thời gian", "sourcePage": 1, "isAvailable": false, "conceptIds": ["concept_prepositions"], "prerequisiteUnitIds": ["a1_u18"], "nextInSpiralUnitIds": ["b2_u01"] }
+  ],
+  "autoEvaluation": [
+    { "id": "a2_ae_01", "order": 1, "statementFr": "Je sais raconter un événement au passé (passé composé / imparfait).", "statementVi": "Tôi biết kể lại một sự kiện trong quá khứ.", "linkedUnitIds": ["a2_u01", "a2_u02"] },
+    { "id": "a2_ae_02", "order": 2, "statementFr": "Je sais exprimer mes projets au futur simple.", "statementVi": "Tôi biết diễn đạt kế hoạch tương lai bằng Futur simple.", "linkedUnitIds": ["a2_u03"] },
+    { "id": "a2_ae_03", "order": 3, "statementFr": "J'utilise les pronoms COD, COI, y et en pour éviter les répétitions.", "statementVi": "Tôi biết dùng đại từ COD, COI, y, en để tránh lặp từ.", "linkedUnitIds": ["a2_u05"] }
+  ]
+}

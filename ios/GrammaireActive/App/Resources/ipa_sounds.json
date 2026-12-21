@@ -1,0 +1,47 @@
+{
+  "sourcePage": 89,
+  "titleFr": "Les sons du français",
+  "titleVi": "Bảng phiên âm tiếng Pháp (IPA)",
+  "categories": [
+    {
+      "id": "voyelles",
+      "titleFr": "Les voyelles",
+      "titleVi": "Nguyên âm",
+      "sounds": [
+        { "id": "v_i", "ipa": "[i]", "examples": ["hypocrite", "ami", "lit"], "tipVi": "Miệng kéo ngang như chữ 'i' tiếng Việt." },
+        { "id": "v_y", "ipa": "[y]", "examples": ["du sucre", "tu", "rue"], "tipVi": "Tròn môi như nói 'u' nhưng lưỡi giữ ở vị trí chữ 'i' (âm khó với người Việt)." },
+        { "id": "v_u", "ipa": "[u]", "examples": ["nous", "vous", "rouge"], "tipVi": "Tròn môi sâu như chữ 'u' tiếng Việt." },
+        { "id": "v_e", "ipa": "[e] / [ɛ]", "examples": ["déjeuner", "faire", "sept", "tête", "collège"], "tipVi": "[e] khép giống 'ê', [ɛ] mở giống 'e'." },
+        { "id": "v_oe", "ipa": "[ø] / [œ] / [ə]", "examples": ["deux", "beurre", "je"], "tipVi": "Tròn môi khi đọc giống 'ơ' tiếng Việt." },
+        { "id": "v_o", "ipa": "[o] / [ɔ]", "examples": ["Hugo", "faux", "beau", "quatorze"], "tipVi": "[o] khép giống 'ô', [ɔ] mở giống 'o'." },
+        { "id": "v_a", "ipa": "[a]", "examples": ["pâte", "la", "table"], "tipVi": "Mở miệng tự nhiên như chữ 'a'." },
+        { "id": "v_an", "ipa": "[ɑ̃]", "examples": ["trente", "an", "France"], "tipVi": "Nguyên âm mũi: đọc 'a' nhưng đẩy luồng hơi qua mũi, không đóng đầu lưỡi." },
+        { "id": "v_on", "ipa": "[ɔ̃]", "examples": ["onze", "sont", "bon"], "tipVi": "Nguyên âm mũi: tròn môi 'o' đẩy hơi qua mũi." },
+        { "id": "v_in", "ipa": "[ɛ̃] / [œ̃]", "examples": ["vingt", "main", "un"], "tipVi": "Nguyên âm mũi: miệng hơi mở như 'e' đẩy hơi qua mũi." }
+      ]
+    },
+    {
+      "id": "semi_voyelles",
+      "titleFr": "Les semi-voyelles",
+      "titleVi": "Bán nguyên âm",
+      "sounds": [
+        { "id": "sv_ui", "ipa": "[ɥ]", "examples": ["huit", "suis", "nuit"], "tipVi": "Lướt nhanh từ [y] sang nguyên âm sau (ví dụ 'je suis')." },
+        { "id": "sv_w", "ipa": "[w]", "examples": ["toi", "moi", "voiture"], "tipVi": "Âm 'oa' lướt nhẹ như 'w' trong tiếng Anh." },
+        { "id": "sv_j", "ipa": "[j]", "examples": ["fille", "avion", "crayon"], "tipVi": "Lướt nhẹ như 'i-ơ' / 'y' trong 'yes'." }
+      ]
+    },
+    {
+      "id": "consonnes",
+      "titleFr": "Les consonnes",
+      "titleVi": "Phụ âm tiêu biểu",
+      "sounds": [
+        { "id": "c_r", "ipa": "[ʀ]", "examples": ["rendre", "arriver", "Paris"], "tipVi": "Âm 'r' rung nhẹ ở cuống họng (lưỡi gà), không cong lưỡi như tiếng Việt." },
+        { "id": "c_ch", "ipa": "[ʃ]", "examples": ["chat", "chaise", "chanteur"], "tipVi": "Chu môi thổi hơi như 'sh' trong tiếng Anh." },
+        { "id": "c_j", "ipa": "[ʒ]", "examples": ["gendre", "bonjour", "je"], "tipVi": "Giống [ʃ] nhưng có rung dây thanh quản." },
+        { "id": "c_gn", "ipa": "[ɲ]", "examples": ["montagne", "espagnol"], "tipVi": "Đọc gần giống phụ âm 'nh' tiếng Việt." },
+        { "id": "c_s", "ipa": "[s]", "examples": ["sœur", "croissant", "cent", "français"], "tipVi": "Âm 'x' nhẹ, không rung." },
+        { "id": "c_z", "ipa": "[z]", "examples": ["onze", "musique", "les amis"], "tipVi": "Âm 'z' rung (hay gặp khi nối âm liaison 'les amis')." }
+      ]
+    }
+  ]
+}

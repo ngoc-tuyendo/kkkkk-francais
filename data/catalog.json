@@ -1,0 +1,121 @@
+{
+  "schemaVersion": "2.0.0",
+  "appTitle": "Grammaire Active A1–B2",
+  "seriesAuthor": "Carine Mercier-Pontec & ELI Collection",
+  "levels": [
+    {
+      "id": "a1",
+      "code": "A1",
+      "order": 1,
+      "bookTitle": "Grammaire active A1",
+      "subtitleFr": "Débutant · Découverte",
+      "subtitleVi": "Sơ cấp 1 — Nền tảng câu, động từ hiện tại & giao tiếp cơ bản",
+      "accentHex": "#1E3A8A",
+      "manifestResource": "level_a1",
+      "plannedUnitCount": 34,
+      "availableUnitIds": ["a1_u01", "a1_u02"]
+    },
+    {
+      "id": "a2",
+      "code": "A2",
+      "order": 2,
+      "bookTitle": "Grammaire active A2",
+      "subtitleFr": "Élémentaire · Survie",
+      "subtitleVi": "Sơ cấp 2 — Quá khứ (Passé composé / Imparfait), Tương lai & Đại từ COD/COI",
+      "accentHex": "#0F766E",
+      "manifestResource": "level_a2",
+      "plannedUnitCount": 32,
+      "availableUnitIds": []
+    },
+    {
+      "id": "b1",
+      "code": "B1",
+      "order": 3,
+      "bookTitle": "Grammaire active B1",
+      "subtitleFr": "Intermédiaire · Seuil",
+      "subtitleVi": "Trung cấp 1 — Subjonctif, Conditionnel, Mệnh đề quan hệ & Câu gián tiếp",
+      "accentHex": "#B45309",
+      "manifestResource": "level_b1",
+      "plannedUnitCount": 30,
+      "availableUnitIds": []
+    },
+    {
+      "id": "b2",
+      "code": "B2",
+      "order": 4,
+      "bookTitle": "Grammaire active B2",
+      "subtitleFr": "Avancé · Indépendant",
+      "subtitleVi": "Trung cao cấp — Phối hợp thì, Bị động, Liên từ lập luận & Sắc thái tu từ",
+      "accentHex": "#9F1239",
+      "manifestResource": "level_b2",
+      "plannedUnitCount": 28,
+      "availableUnitIds": []
+    }
+  ],
+  "concepts": [
+    {
+      "id": "concept_verbs_aux",
+      "order": 1,
+      "titleFr": "Auxiliaires & Présent",
+      "titleVi": "Trợ động từ (être/avoir) & Thì hiện tại",
+      "iconSymbol": "bolt.fill",
+      "descriptionVi": "Từ être/avoir nền tảng (A1) → dùng làm trợ động từ Passé composé (A2) → Plus-que-parfait (B1) → Voix passive (B2)."
+    },
+    {
+      "id": "concept_articles",
+      "order": 2,
+      "titleFr": "Articles & Déterminants",
+      "titleVi": "Mạo từ & Từ hạn định",
+      "iconSymbol": "tag.fill",
+      "descriptionVi": "Xác định/bất định (A1) → Bộ phận & phủ định de (A2) → Lược bỏ mạo từ (B1) → Sắc thái tu từ & khái quát (B2)."
+    },
+    {
+      "id": "concept_gender_number",
+      "order": 3,
+      "titleFr": "Genre, Nombre & Accords",
+      "titleVi": "Giống, Số & Hợp giống số",
+      "iconSymbol": "textformat.abc",
+      "descriptionVi": "Giống cái/số nhiều cơ bản (A1) → Hợp phân từ quá khứ (A2–B1) → Trường hợp đặc biệt & động từ phản thân (B2)."
+    },
+    {
+      "id": "concept_tenses",
+      "order": 4,
+      "titleFr": "Temps & Modes verbaux",
+      "titleVi": "Hệ thống Thì & Thức động từ",
+      "iconSymbol": "clock.arrow.circlepath",
+      "descriptionVi": "Présent & Gallicismes (A1) → Passé composé/Imparfait/Futur (A2) → Subjonctif & Conditionnel (B1) → Concordance des temps (B2)."
+    },
+    {
+      "id": "concept_pronouns",
+      "order": 5,
+      "titleFr": "Pronoms",
+      "titleVi": "Hệ thống Đại từ",
+      "iconSymbol": "person.2.fill",
+      "descriptionVi": "Đại từ chủ ngữ & nhấn mạnh (A1) → COD, COI, y, en (A2) → Đại từ quan hệ qui/que/dont/où (B1) → Đại từ kép & quan hệ ghép (B2)."
+    },
+    {
+      "id": "concept_sentences",
+      "order": 6,
+      "titleFr": "Types de phrases & Syntaxe",
+      "titleVi": "Cấu trúc câu & Liên kết mệnh đề",
+      "iconSymbol": "arrow.triangle.branch",
+      "descriptionVi": "Nghi vấn & Phủ định (A1) → So sánh & Nguyên nhân (A2) → Gián tiếp & Điều kiện (B1) → Nhượng bộ, Hệ quả & Đảo ngữ văn viết (B2)."
+    },
+    {
+      "id": "concept_prepositions",
+      "order": 7,
+      "titleFr": "Espace, Temps & Prépositions",
+      "titleVi": "Giới từ Không gian & Thời gian",
+      "iconSymbol": "map.fill",
+      "descriptionVi": "à/au/chez/en & định vị cơ bản (A1) → depuis/pendant/il y a (A2) → Mốc thời gian phức (B1) → Giới từ sắc thái học thuật (B2)."
+    },
+    {
+      "id": "concept_communication",
+      "order": 8,
+      "titleFr": "Savoir-faire & Discours",
+      "titleVi": "Giao tiếp thực tế & Diễn ngôn",
+      "iconSymbol": "bubble.left.and.bubble.right.fill",
+      "descriptionVi": "Chào hỏi, miêu tả, mời (A1) → Kể chuyện, đề xuất (A2) → Bày tỏ quan điểm (B1) → Tranh luận & văn phong trang trọng (B2)."
+    }
+  ]
+}

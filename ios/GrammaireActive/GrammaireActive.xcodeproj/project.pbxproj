@@ -1,0 +1,366 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B00000010000000000000001 /* GrammaireActiveApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000001 /* GrammaireActiveApp.swift */; };
+		B00000010000000000000002 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000002 /* AppTheme.swift */; };
+		B00000010000000000000020 /* DesignComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000020 /* DesignComponents.swift */; };
+		B00000010000000000000020 /* DesignComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000020 /* DesignComponents.swift */; };
+		B00000010000000000000003 /* ProgressModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000003 /* ProgressModels.swift */; };
+		B00000010000000000000004 /* SpeechService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000004 /* SpeechService.swift */; };
+		B00000010000000000000005 /* CurriculumStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000005 /* CurriculumStore.swift */; };
+		B00000010000000000000006 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000006 /* RootTabView.swift */; };
+		B00000010000000000000007 /* RoadmapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000007 /* RoadmapView.swift */; };
+		B00000010000000000000008 /* UnitDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000008 /* UnitDetailView.swift */; };
+		B00000010000000000000009 /* FrenchAccentBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000009 /* FrenchAccentBar.swift */; };
+		B00000010000000000000010 /* ExerciseSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000010 /* ExerciseSessionView.swift */; };
+		B00000010000000000000011 /* InlineChoiceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000011 /* InlineChoiceView.swift */; };
+		B00000010000000000000012 /* FillInBlankView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000012 /* FillInBlankView.swift */; };
+		B00000010000000000000013 /* MatchingPairsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000013 /* MatchingPairsView.swift */; };
+		B00000010000000000000014 /* WordOrderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000014 /* WordOrderView.swift */; };
+		B00000010000000000000015 /* CategorizeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000015 /* CategorizeView.swift */; };
+		B00000010000000000000016 /* CrosswordGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000016 /* CrosswordGridView.swift */; };
+		B00000010000000000000017 /* SRSReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000017 /* SRSReviewView.swift */; };
+		B00000010000000000000018 /* ToolboxView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000018 /* ToolboxView.swift */; };
+		B00000010000000000000019 /* SelfEvaluationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000019 /* SelfEvaluationView.swift */; };
+		B00000020000000000000001 /* catalog.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000001 /* catalog.json */; };
+		B00000020000000000000002 /* level_a1.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000002 /* level_a1.json */; };
+		B00000020000000000000003 /* level_a2.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000003 /* level_a2.json */; };
+		B00000020000000000000004 /* level_b1.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000004 /* level_b1.json */; };
+		B00000020000000000000005 /* level_b2.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000005 /* level_b2.json */; };
+		B00000020000000000000006 /* a1_u01.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000006 /* a1_u01.json */; };
+		B00000020000000000000007 /* a1_u02.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000007 /* a1_u02.json */; };
+		B00000020000000000000008 /* ipa_sounds.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000008 /* ipa_sounds.json */; };
+		B00000020000000000000009 /* conjugations.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000009 /* conjugations.json */; };
+		B00000030000000000000001 /* GrammaireCore in Frameworks */ = {isa = PBXBuildFile; productRef = P00000010000000000000002 /* GrammaireCore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		F00000000000000000000001 /* GrammaireActive.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GrammaireActive.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F00000000000000000000002 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = App/Info.plist; sourceTree = "<group>"; };
+		F00000010000000000000001 /* GrammaireActiveApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/GrammaireActiveApp.swift; sourceTree = "<group>"; };
+		F00000010000000000000002 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Theme/AppTheme.swift; sourceTree = "<group>"; };
+		F00000010000000000000020 /* DesignComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Theme/DesignComponents.swift; sourceTree = "<group>"; };
+		F00000010000000000000020 /* DesignComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Theme/DesignComponents.swift; sourceTree = "<group>"; };
+		F00000010000000000000003 /* ProgressModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Persistence/ProgressModels.swift; sourceTree = "<group>"; };
+		F00000010000000000000004 /* SpeechService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Services/SpeechService.swift; sourceTree = "<group>"; };
+		F00000010000000000000005 /* CurriculumStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Services/CurriculumStore.swift; sourceTree = "<group>"; };
+		F00000010000000000000006 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Views/RootTabView.swift; sourceTree = "<group>"; };
+		F00000010000000000000007 /* RoadmapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Views/Roadmap/RoadmapView.swift; sourceTree = "<group>"; };
+		F00000010000000000000008 /* UnitDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Views/Roadmap/UnitDetailView.swift; sourceTree = "<group>"; };
+		F00000010000000000000009 /* FrenchAccentBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Views/Exercises/FrenchAccentBar.swift; sourceTree = "<group>"; };
+		F00000010000000000000010 /* ExerciseSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Views/Exercises/ExerciseSessionView.swift; sourceTree = "<group>"; };
+		F00000010000000000000011 /* InlineChoiceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Views/Exercises/InlineChoiceView.swift; sourceTree = "<group>"; };
+		F00000010000000000000012 /* FillInBlankView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Views/Exercises/FillInBlankView.swift; sourceTree = "<group>"; };
+		F00000010000000000000013 /* MatchingPairsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Views/Exercises/MatchingPairsView.swift; sourceTree = "<group>"; };
+		F00000010000000000000014 /* WordOrderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Views/Exercises/WordOrderView.swift; sourceTree = "<group>"; };
+		F00000010000000000000015 /* CategorizeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Views/Exercises/CategorizeView.swift; sourceTree = "<group>"; };
+		F00000010000000000000016 /* CrosswordGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Views/Exercises/CrosswordGridView.swift; sourceTree = "<group>"; };
+		F00000010000000000000017 /* SRSReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Views/Review/SRSReviewView.swift; sourceTree = "<group>"; };
+		F00000010000000000000018 /* ToolboxView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Views/Toolbox/ToolboxView.swift; sourceTree = "<group>"; };
+		F00000010000000000000019 /* SelfEvaluationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Views/Profile/SelfEvaluationView.swift; sourceTree = "<group>"; };
+		F00000020000000000000001 /* catalog.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = App/Resources/catalog.json; sourceTree = "<group>"; };
+		F00000020000000000000002 /* level_a1.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = App/Resources/level_a1.json; sourceTree = "<group>"; };
+		F00000020000000000000003 /* level_a2.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = App/Resources/level_a2.json; sourceTree = "<group>"; };
+		F00000020000000000000004 /* level_b1.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = App/Resources/level_b1.json; sourceTree = "<group>"; };
+		F00000020000000000000005 /* level_b2.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = App/Resources/level_b2.json; sourceTree = "<group>"; };
+		F00000020000000000000006 /* a1_u01.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = App/Resources/a1_u01.json; sourceTree = "<group>"; };
+		F00000020000000000000007 /* a1_u02.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = App/Resources/a1_u02.json; sourceTree = "<group>"; };
+		F00000020000000000000008 /* ipa_sounds.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = App/Resources/ipa_sounds.json; sourceTree = "<group>"; };
+		F00000020000000000000009 /* conjugations.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = App/Resources/conjugations.json; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A00000030000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000030000000000000001 /* GrammaireCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G00000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				G00000010000000000000001 /* App */,
+				G00000020000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G00000010000000000000001 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000002 /* Info.plist */,
+				F00000010000000000000001 /* GrammaireActiveApp.swift */,
+				F00000010000000000000002 /* AppTheme.swift */,
+				F00000010000000000000020 /* DesignComponents.swift */,
+				F00000010000000000000020 /* DesignComponents.swift */,
+				F00000010000000000000003 /* ProgressModels.swift */,
+				F00000010000000000000004 /* SpeechService.swift */,
+				F00000010000000000000005 /* CurriculumStore.swift */,
+				F00000010000000000000006 /* RootTabView.swift */,
+				F00000010000000000000007 /* RoadmapView.swift */,
+				F00000010000000000000008 /* UnitDetailView.swift */,
+				F00000010000000000000009 /* FrenchAccentBar.swift */,
+				F00000010000000000000010 /* ExerciseSessionView.swift */,
+				F00000010000000000000011 /* InlineChoiceView.swift */,
+				F00000010000000000000012 /* FillInBlankView.swift */,
+				F00000010000000000000013 /* MatchingPairsView.swift */,
+				F00000010000000000000014 /* WordOrderView.swift */,
+				F00000010000000000000015 /* CategorizeView.swift */,
+				F00000010000000000000016 /* CrosswordGridView.swift */,
+				F00000010000000000000017 /* SRSReviewView.swift */,
+				F00000010000000000000018 /* ToolboxView.swift */,
+				F00000010000000000000019 /* SelfEvaluationView.swift */,
+				G00000010000000000000002 /* Resources */,
+			);
+			name = App;
+			sourceTree = "<group>";
+		};
+		G00000010000000000000002 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				F00000020000000000000001 /* catalog.json */,
+				F00000020000000000000002 /* level_a1.json */,
+				F00000020000000000000003 /* level_a2.json */,
+				F00000020000000000000004 /* level_b1.json */,
+				F00000020000000000000005 /* level_b2.json */,
+				F00000020000000000000006 /* a1_u01.json */,
+				F00000020000000000000007 /* a1_u02.json */,
+				F00000020000000000000008 /* ipa_sounds.json */,
+				F00000020000000000000009 /* conjugations.json */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		G00000020000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000001 /* GrammaireActive.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T00000010000000000000001 /* GrammaireActive */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C00000020000000000000001 /* Build configuration list for PBXNativeTarget "GrammaireActive" */;
+			buildPhases = (
+				A00000010000000000000001 /* Sources */,
+				A00000030000000000000001 /* Frameworks */,
+				A00000020000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GrammaireActive;
+			packageProductDependencies = (
+				P00000010000000000000002 /* GrammaireCore */,
+			);
+			productName = GrammaireActive;
+			productReference = F00000000000000000000001 /* GrammaireActive.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		R00000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = C00000010000000000000001 /* Build configuration list for PBXProject "GrammaireActive" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				fr,
+				vi,
+				Base,
+			);
+			mainGroup = G00000000000000000000001;
+			packageReferences = (
+				P00000010000000000000001 /* XCLocalSwiftPackageReference ".." */,
+			);
+			productRefGroup = G00000020000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				T00000010000000000000001 /* GrammaireActive */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A00000020000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000020000000000000001 /* catalog.json in Resources */,
+				B00000020000000000000002 /* level_a1.json in Resources */,
+				B00000020000000000000003 /* level_a2.json in Resources */,
+				B00000020000000000000004 /* level_b1.json in Resources */,
+				B00000020000000000000005 /* level_b2.json in Resources */,
+				B00000020000000000000006 /* a1_u01.json in Resources */,
+				B00000020000000000000007 /* a1_u02.json in Resources */,
+				B00000020000000000000008 /* ipa_sounds.json in Resources */,
+				B00000020000000000000009 /* conjugations.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00000010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000010000000000000001 /* GrammaireActiveApp.swift in Sources */,
+				B00000010000000000000002 /* AppTheme.swift in Sources */,
+				B00000010000000000000020 /* DesignComponents.swift in Sources */,
+				B00000010000000000000020 /* DesignComponents.swift in Sources */,
+				B00000010000000000000003 /* ProgressModels.swift in Sources */,
+				B00000010000000000000004 /* SpeechService.swift in Sources */,
+				B00000010000000000000005 /* CurriculumStore.swift in Sources */,
+				B00000010000000000000006 /* RootTabView.swift in Sources */,
+				B00000010000000000000007 /* RoadmapView.swift in Sources */,
+				B00000010000000000000008 /* UnitDetailView.swift in Sources */,
+				B00000010000000000000009 /* FrenchAccentBar.swift in Sources */,
+				B00000010000000000000010 /* ExerciseSessionView.swift in Sources */,
+				B00000010000000000000011 /* InlineChoiceView.swift in Sources */,
+				B00000010000000000000012 /* FillInBlankView.swift in Sources */,
+				B00000010000000000000013 /* MatchingPairsView.swift in Sources */,
+				B00000010000000000000014 /* WordOrderView.swift in Sources */,
+				B00000010000000000000015 /* CategorizeView.swift in Sources */,
+				B00000010000000000000016 /* CrosswordGridView.swift in Sources */,
+				B00000010000000000000017 /* SRSReviewView.swift in Sources */,
+				B00000010000000000000018 /* ToolboxView.swift in Sources */,
+				B00000010000000000000019 /* SelfEvaluationView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		D00000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		D00000010000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		D00000020000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.grammaireactive.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D00000020000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.grammaireactive.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C00000010000000000000001 /* Build configuration list for PBXProject "GrammaireActive" */ = {
+			isa = XCBuildConfiguration;
+			buildConfigurations = (
+				D00000010000000000000001 /* Debug */,
+				D00000010000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C00000020000000000000001 /* Build configuration list for PBXNativeTarget "GrammaireActive" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D00000020000000000000001 /* Debug */,
+				D00000020000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		P00000010000000000000001 /* XCLocalSwiftPackageReference ".." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ..;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		P00000010000000000000002 /* GrammaireCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = P00000010000000000000001 /* XCLocalSwiftPackageReference ".." */;
+			productName = GrammaireCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = R00000010000000000000001 /* Project object */;
+}

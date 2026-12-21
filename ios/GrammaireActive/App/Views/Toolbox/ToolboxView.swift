@@ -1,0 +1,381 @@
+import SwiftUI
+import GrammaireCore
+
+struct ToolboxView: View {
+    @Environment(CurriculumStore.self) private var store
+    @Environment(SpeechService.self) private var speech
+    @Environment(AppSettingsStore.self) private var settings
+
+    private enum ToolTab: Hashable { case ipa, conjugaison }
+    @State private var selectedTool: ToolTab = .ipa
+    @State private var showSearch: Bool = false
+    @State private var searchQuery: String = ""
+
+    @State private var openIPACategoryId: String?
+    @State private var openVerbId: String?
+    @State private var selectedVerbGroup: Int = 0 // 0 = All, 1/2/3 = group
+
+    var body: some View {
+        VStack(spacing: 0) {
+            // Sticky Frosted 2-Row Header
+            FrostedHeaderBar {
+                VStack(spacing: 10) {
+                    HStack {
+                        Text("Outils A1–B2")
+                            .font(AppTheme.FontStyle.pageTitle)
+                            .foregroundStyle(AppTheme.textPrimary)
+                        Spacer()
+                        IconActionButton(
+                            systemName: showSearch ? "xmark" : "magnifyingglass",
+                            label: showSearch ? "Đóng tìm kiếm" : "Tìm kiếm",
+                            isActive: showSearch,
+                            size: 32
+                        ) {
+                            withAnimation(AppTheme.Motion.spring) {
+                                showSearch.toggle()
+                                if !showSearch { searchQuery = "" }
+                            }
+                        }
+                    }
+
+                    SegmentedPillControl(
+                        selection: $selectedTool,
+                        options: [
+                            SegmentedPillOption(value: .ipa, title: "IPA"),
+                            SegmentedPillOption(
+                                value: .conjugaison,
+                                title: "Động từ",
+                                badge: "\(store.conjugationCatalog?.verbs.count ?? 0)"
+                            )
+                        ]
+                    )
+
+                    if showSearch {
+                        ExpandableSearchBar(
+                            text: $searchQuery,
+                            placeholder: selectedTool == .ipa ? "Tìm âm IPA hoặc từ ví dụ..." : "Tìm động từ (vd: être, aller)..."
+                        )
+                        .transition(.opacity.combined(with: .move(edge: .top)))
+                    }
+                }
+            }
+
+            // Content
+            ScrollView {
+                Group {
+                    if selectedTool == .ipa {
+                        ipaContent
+                    } else {
+                        conjugationContent
+                    }
+                }
+                .id(selectedTool)
+                .transition(.opacity.combined(with: .offset(y: 6)))
+                .padding(16)
+                .frame(maxWidth: 960)
+                .frame(maxWidth: .infinity)
+            }
+            .background(AppTheme.pageBg)
+        }
+        .onAppear {
+            if openIPACategoryId == nil {
+                openIPACategoryId = store.ipaCatalog?.categories.first?.id
+            }
+            if openVerbId == nil {
+                openVerbId = store.conjugationCatalog?.verbs.first?.id
+            }
+        }
+    }
+
+    // MARK: - IPA View (Single-Focus AccordionCards)
+
+    @ViewBuilder
+    private var ipaContent: some View {
+        if let catalog = store.ipaCatalog {
+            let isSearching = !searchQuery.trimmingCharacters(in: .whitespaces).isEmpty
+            let filteredCategories: [(IPACategory, [IPASound])] = catalog.categories.compactMap { cat in
+                let sounds = cat.sounds.filter { sound in
+                    !isSearching ||
+                    sound.ipa.matchesQuery(searchQuery) ||
+                    sound.tipVi.matchesQuery(searchQuery) ||
+                    sound.examples.contains(where: { $0.matchesQuery(searchQuery) })
+                }
+                return sounds.isEmpty ? nil : (cat, sounds)
+            }
+
+            if filteredCategories.isEmpty {
+                EmptyDashedState(
+                    icon: "waveform",
+                    title: "Không tìm thấy âm IPA",
+                    ctaTitle: "Xóa bộ lọc",
+                    onCTA: { searchQuery = "" }
+                )
+            } else {
+                VStack(spacing: 12) {
+                    ForEach(Array(filteredCategories.enumerated()), id: \.element.0.id) { idx, pair in
+                        let category = pair.0
+                        let sounds = pair.1
+                        let palette = DomainPalette.forModuleOrder(idx + 1)
+                        let isOpen = isSearching || openIPACategoryId == category.id
+
+                        AccordionCard(
+                            isOpen: isOpen,
+                            onToggle: {
+                                openIPACategoryId = (openIPACategoryId == category.id) ? nil : category.id
+                            },
+                            header: {
+                                HStack(spacing: 10) {
+                                    Circle()
+                                        .fill(palette.dot)
+                                        .frame(width: 8, height: 8)
+                                    VStack(alignment: .leading, spacing: 2) {
+                                        Text(category.titleFr)
+                                            .font(AppTheme.FontStyle.sectionTitle)
+                                            .foregroundStyle(AppTheme.textPrimary)
+                                            .lineLimit(1)
+                                        Text(category.titleVi)
+                                            .font(AppTheme.FontStyle.caption)
+                                            .foregroundStyle(AppTheme.textMuted)
+                                            .lineLimit(1)
+                                    }
+                                }
+                            },
+                            trailing: {
+                                Text("\(sounds.count)")
+                                    .font(.system(size: 11, weight: .bold).monospacedDigit())
+                                    .foregroundStyle(AppTheme.textMuted)
+                                    .padding(.horizontal, 7)
+                                    .padding(.vertical, 3)
+                                    .background(Capsule().fill(AppTheme.subtleBg))
+                            },
+                            content: {
+                                VStack(spacing: 10) {
+                                    ForEach(sounds) { sound in
+                                        ipaSoundCard(sound, palette: palette)
+                                    }
+                                }
+                            }
+                        )
+                    }
+                }
+            }
+        } else {
+            EmptyDashedState(icon: "waveform", title: "Chưa có dữ liệu IPA")
+        }
+    }
+
+    private func ipaSoundCard(_ sound: IPASound, palette: DomainPalette) -> some View {
+        VStack(alignment: .leading, spacing: 10) {
+            HStack {
+                Text(sound.ipa)
+                    .font(.system(size: 16, weight: .heavy).monospaced())
+                    .foregroundStyle(palette.text)
+                    .padding(.horizontal, 10)
+                    .padding(.vertical, 4)
+                    .background(
+                        RoundedRectangle(cornerRadius: AppTheme.Radius.sm, style: .continuous)
+                            .fill(palette.softBg)
+                    )
+                    .overlay(
+                        RoundedRectangle(cornerRadius: AppTheme.Radius.sm, style: .continuous)
+                            .stroke(palette.border, lineWidth: 1)
+                    )
+
+                Spacer()
+
+                IconActionButton(systemName: "speaker.wave.2", label: "Nghe mẫu chậm", size: 32) {
+                    speech.speakFrench(sound.examples.joined(separator: ", "), slow: true)
+                }
+            }
+
+            FlowChipLayout(spacing: 6) {
+                ForEach(sound.examples, id: \.self) { word in
+                    Button {
+                        speech.speakFrench(word, slow: settings.slowSpeechDefault)
+                    } label: {
+                        Text(word)
+                            .font(AppTheme.FontStyle.bodyMedium)
+                            .foregroundStyle(AppTheme.textPrimary)
+                            .padding(.horizontal, 10)
+                            .frame(height: 32)
+                            .background(
+                                RoundedRectangle(cornerRadius: AppTheme.Radius.sm, style: .continuous)
+                                    .fill(AppTheme.cardBg)
+                            )
+                            .overlay(
+                                RoundedRectangle(cornerRadius: AppTheme.Radius.sm, style: .continuous)
+                                    .stroke(AppTheme.inputBorder, lineWidth: 1)
+                            )
+                    }
+                    .buttonStyle(.plain)
+                }
+            }
+
+            Text(sound.tipVi)
+                .font(AppTheme.FontStyle.caption)
+                .foregroundStyle(AppTheme.textMuted)
+        }
+        .padding(12)
+        .background(
+            RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                .fill(AppTheme.nestedBg)
+        )
+        .overlay(
+            RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                .stroke(AppTheme.border, lineWidth: 1)
+        )
+    }
+
+    // MARK: - Conjugaison View (Group Filter + Single-Focus AccordionCards)
+
+    private var conjugationContent: some View {
+        let allVerbs = store.conjugationCatalog?.verbs ?? []
+        let isSearching = !searchQuery.trimmingCharacters(in: .whitespaces).isEmpty
+        let verbs = allVerbs.filter { verb in
+            let matchesGroup = selectedVerbGroup == 0 || verb.group == selectedVerbGroup
+            let matchesText = !isSearching ||
+                verb.infinitive.matchesQuery(searchQuery) ||
+                verb.meaningVi.matchesQuery(searchQuery)
+            return matchesGroup && matchesText
+        }
+
+        let groups = Array(Set(allVerbs.map(\.group))).sorted()
+        let filterItems: [FilterPillItem<Int>] = [
+            FilterPillItem(value: 0, label: "Tất cả", count: allVerbs.count)
+        ] + groups.map { g in
+            FilterPillItem(
+                value: g,
+                label: "Nhóm \(g)",
+                count: allVerbs.filter { $0.group == g }.count
+            )
+        }
+
+        return VStack(alignment: .leading, spacing: 12) {
+            FilterPillStrip(selection: $selectedVerbGroup, items: filterItems)
+
+            if verbs.isEmpty {
+                EmptyDashedState(
+                    icon: "text.magnifyingglass",
+                    title: "Không tìm thấy động từ",
+                    ctaTitle: "Đặt lại",
+                    onCTA: {
+                        searchQuery = ""
+                        selectedVerbGroup = 0
+                    }
+                )
+            } else {
+                VStack(spacing: 10) {
+                    ForEach(verbs) { verb in
+                        let isOpen = isSearching || openVerbId == verb.id
+                        AccordionCard(
+                            isOpen: isOpen,
+                            onToggle: {
+                                openVerbId = (openVerbId == verb.id) ? nil : verb.id
+                            },
+                            header: {
+                                HStack(spacing: 10) {
+                                    VStack(alignment: .leading, spacing: 2) {
+                                        HStack(spacing: 6) {
+                                            Text(verb.infinitive)
+                                                .font(AppTheme.FontStyle.cardTitle)
+                                                .foregroundStyle(AppTheme.textPrimary)
+                                            Text("U\(verb.unitRef)")
+                                                .font(.system(size: 10, weight: .bold).monospacedDigit())
+                                                .foregroundStyle(DomainPalette.blue.text)
+                                                .padding(.horizontal, 6)
+                                                .padding(.vertical, 2)
+                                                .background(
+                                                    RoundedRectangle(cornerRadius: AppTheme.Radius.xs, style: .continuous)
+                                                        .fill(DomainPalette.blue.softBg)
+                                                )
+                                        }
+                                        Text(verb.meaningVi)
+                                            .font(AppTheme.FontStyle.caption)
+                                            .foregroundStyle(AppTheme.textMuted)
+                                            .lineLimit(1)
+                                    }
+                                }
+                            },
+                            trailing: {
+                                IconActionButton(systemName: "speaker.wave.2", label: "Nghe bảng chia", size: 30) {
+                                    let spoken = verb.present.orderedRows.map(\.form).joined(separator: ", ")
+                                    speech.speakFrench(spoken, slow: settings.slowSpeechDefault)
+                                }
+                            },
+                            content: {
+                                verbBody(verb)
+                            }
+                        )
+                    }
+                }
+            }
+        }
+    }
+
+    private func verbBody(_ verb: VerbConjugation) -> some View {
+        VStack(alignment: .leading, spacing: 10) {
+            VStack(spacing: 0) {
+                ForEach(Array(verb.present.orderedRows.enumerated()), id: \.element.pronoun) { idx, row in
+                    if idx > 0 {
+                        Rectangle()
+                            .fill(AppTheme.divider)
+                            .frame(height: 1)
+                    }
+                    Button {
+                        speech.speakFrench(
+                            row.form.replacingOccurrences(of: "/", with: ", "),
+                            slow: settings.slowSpeechDefault
+                        )
+                    } label: {
+                        HStack {
+                            Text(row.pronoun)
+                                .font(.system(size: 12, weight: .semibold))
+                                .foregroundStyle(AppTheme.textMuted)
+                                .frame(width: 96, alignment: .leading)
+                            Text(row.form)
+                                .font(AppTheme.FontStyle.bodyMedium)
+                                .foregroundStyle(AppTheme.textPrimary)
+                            Spacer()
+                            Image(systemName: "speaker.wave.1")
+                                .font(.system(size: 10))
+                                .foregroundStyle(AppTheme.textSubtle)
+                        }
+                        .padding(.horizontal, 10)
+                        .padding(.vertical, 8)
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(.plain)
+                }
+            }
+            .background(
+                RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                    .fill(AppTheme.nestedBg)
+            )
+            .overlay(
+                RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                    .stroke(AppTheme.border, lineWidth: 1)
+            )
+
+            if !verb.imperatif.isEmpty {
+                HStack(spacing: 6) {
+                    Text("IMPÉRATIF")
+                        .font(.system(size: 10, weight: .bold))
+                        .foregroundStyle(DomainPalette.violet.text)
+                        .padding(.horizontal, 6)
+                        .padding(.vertical, 3)
+                        .background(
+                            RoundedRectangle(cornerRadius: AppTheme.Radius.xs, style: .continuous)
+                                .fill(DomainPalette.violet.softBg)
+                        )
+                    Text(verb.imperatif.joined(separator: " · "))
+                        .font(AppTheme.FontStyle.control)
+                        .foregroundStyle(AppTheme.textBody)
+                }
+            }
+
+            Text(verb.notesVi)
+                .font(AppTheme.FontStyle.caption)
+                .foregroundStyle(AppTheme.textMuted)
+        }
+    }
+}

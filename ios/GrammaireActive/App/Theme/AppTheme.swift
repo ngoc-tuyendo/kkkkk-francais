@@ -1,0 +1,426 @@
+import SwiftUI
+import Observation
+import GrammaireCore
+#if os(iOS)
+import UIKit
+#elseif os(macOS)
+import AppKit
+#endif
+
+// MARK: - Adaptive Color Helper (100% Light + Dark Parity)
+
+extension Color {
+    static func hex(_ hex: UInt32, alpha: Double = 1.0) -> Color {
+        let r = Double((hex >> 16) & 0xFF) / 255.0
+        let g = Double((hex >> 8) & 0xFF) / 255.0
+        let b = Double(hex & 0xFF) / 255.0
+        return Color(.sRGB, red: r, green: g, blue: b, opacity: alpha)
+    }
+
+    static func adaptive(
+        light: UInt32,
+        lightAlpha: Double = 1.0,
+        dark: UInt32,
+        darkAlpha: Double = 1.0
+    ) -> Color {
+        #if os(iOS)
+        return Color(UIColor { traits in
+            let isDark = traits.userInterfaceStyle == .dark
+            let hex = isDark ? dark : light
+            let alpha = isDark ? darkAlpha : lightAlpha
+            return UIColor(
+                red: CGFloat((hex >> 16) & 0xFF) / 255.0,
+                green: CGFloat((hex >> 8) & 0xFF) / 255.0,
+                blue: CGFloat(hex & 0xFF) / 255.0,
+                alpha: CGFloat(alpha)
+            )
+        })
+        #elseif os(macOS)
+        return Color(NSColor(name: nil) { appearance in
+            let match = appearance.bestMatch(from: [.darkAqua, .aqua])
+            let isDark = match == .darkAqua
+            let hex = isDark ? dark : light
+            let alpha = isDark ? darkAlpha : lightAlpha
+            return NSColor(
+                srgbRed: CGFloat((hex >> 16) & 0xFF) / 255.0,
+                green: CGFloat((hex >> 8) & 0xFF) / 255.0,
+                blue: CGFloat(hex & 0xFF) / 255.0,
+                alpha: CGFloat(alpha)
+            )
+        })
+        #else
+        return Color.hex(light, alpha: lightAlpha)
+        #endif
+    }
+}
+
+// MARK: - Semantic Domain Palette (Centralized — Section 2.4)
+
+struct DomainPalette: Sendable {
+    let softBg: Color
+    let text: Color
+    let border: Color
+    let solid: Color
+    let dot: Color
+
+    static let blue = DomainPalette(
+        softBg: .adaptive(light: 0xEFF6FF, dark: 0x172554, darkAlpha: 0.55),
+        text: .adaptive(light: 0x1E40AF, dark: 0xBFDBFE),
+        border: .adaptive(light: 0xBFDBFE, lightAlpha: 0.85, dark: 0x1E40AF, darkAlpha: 0.75),
+        solid: .adaptive(light: 0x2563EB, dark: 0x3B82F6),
+        dot: .adaptive(light: 0x3B82F6, dark: 0x60A5FA)
+    )
+
+    static let violet = DomainPalette(
+        softBg: .adaptive(light: 0xF5F3FF, dark: 0x2E1065, darkAlpha: 0.55),
+        text: .adaptive(light: 0x5B21B6, dark: 0xDDD6FE),
+        border: .adaptive(light: 0xDDD6FE, lightAlpha: 0.85, dark: 0x5B21B6, darkAlpha: 0.75),
+        solid: .adaptive(light: 0x7C3AED, dark: 0x8B5CF6),
+        dot: .adaptive(light: 0x8B5CF6, dark: 0xA78BFA)
+    )
+
+    static let orange = DomainPalette(
+        softBg: .adaptive(light: 0xFFF7ED, dark: 0x431407, darkAlpha: 0.55),
+        text: .adaptive(light: 0x9A3412, dark: 0xFED7AA),
+        border: .adaptive(light: 0xFED7AA, lightAlpha: 0.85, dark: 0x9A3412, darkAlpha: 0.75),
+        solid: .adaptive(light: 0xEA580C, dark: 0xF97316),
+        dot: .adaptive(light: 0xF97316, dark: 0xFB923C)
+    )
+
+    static let teal = DomainPalette(
+        softBg: .adaptive(light: 0xF0FDFA, dark: 0x042F2E, darkAlpha: 0.55),
+        text: .adaptive(light: 0x115E59, dark: 0x99F6E4),
+        border: .adaptive(light: 0x99F6E4, lightAlpha: 0.85, dark: 0x115E59, darkAlpha: 0.75),
+        solid: .adaptive(light: 0x0D9488, dark: 0x14B8A6),
+        dot: .adaptive(light: 0x14B8A6, dark: 0x2DD4BF)
+    )
+
+    static let indigo = DomainPalette(
+        softBg: .adaptive(light: 0xEEF2FF, dark: 0x1E1B4B, darkAlpha: 0.55),
+        text: .adaptive(light: 0x3730A3, dark: 0xC7D2FE),
+        border: .adaptive(light: 0xC7D2FE, lightAlpha: 0.85, dark: 0x3730A3, darkAlpha: 0.75),
+        solid: .adaptive(light: 0x4F46E5, dark: 0x6366F1),
+        dot: .adaptive(light: 0x6366F1, dark: 0x818CF8)
+    )
+
+    static let emerald = DomainPalette(
+        softBg: .adaptive(light: 0xECFDF5, dark: 0x022C22, darkAlpha: 0.6),
+        text: .adaptive(light: 0x047857, dark: 0x6EE7B7),
+        border: .adaptive(light: 0xA7F3D0, dark: 0x065F46),
+        solid: .adaptive(light: 0x059669, dark: 0x10B981),
+        dot: .adaptive(light: 0x10B981, dark: 0x34D399)
+    )
+
+    static let amber = DomainPalette(
+        softBg: .adaptive(light: 0xFFFBEB, dark: 0x451A03, darkAlpha: 0.45),
+        text: .adaptive(light: 0x92400E, dark: 0xFDE68A),
+        border: .adaptive(light: 0xFDE68A, dark: 0x92400E),
+        solid: .adaptive(light: 0xD97706, dark: 0xF59E0B),
+        dot: .adaptive(light: 0xF59E0B, dark: 0xFBBF24)
+    )
+
+    static let rose = DomainPalette(
+        softBg: .adaptive(light: 0xFFF1F2, dark: 0x4C0519, darkAlpha: 0.5),
+        text: .adaptive(light: 0x9F1239, dark: 0xFECDD3),
+        border: .adaptive(light: 0xFECDD3, dark: 0x9F1239, darkAlpha: 0.8),
+        solid: .adaptive(light: 0xE11D48, dark: 0xF43F5E),
+        dot: .adaptive(light: 0xF43F5E, dark: 0xFB7185)
+    )
+
+    static func forCEFR(_ level: CEFRLevel) -> DomainPalette {
+        switch level {
+        case .a1: return .blue
+        case .a2: return .teal
+        case .b1: return .amber
+        case .b2: return .rose
+        }
+    }
+
+    static func forModuleOrder(_ order: Int) -> DomainPalette {
+        switch (order - 1) % 5 {
+        case 0: return .blue
+        case 1: return .violet
+        case 2: return .orange
+        case 3: return .teal
+        default: return .indigo
+        }
+    }
+
+    static func forScore(_ percent: Double) -> DomainPalette {
+        switch percent {
+        case 80...: return .emerald
+        case 65..<80: return .blue
+        case 45..<65: return .amber
+        default: return .rose
+        }
+    }
+}
+
+// MARK: - Universal Design System Tokens (UI_UX_GUIDE.md)
+
+enum AppTheme {
+    // 2.1 Neutral Surfaces
+    static let pageBg = Color.adaptive(light: 0xF8FAFC, dark: 0x020617)           // slate-50 / slate-950
+    static let cardBg = Color.adaptive(light: 0xFFFFFF, dark: 0x0F172A)           // white / slate-900
+    static let barBg = Color.adaptive(light: 0xFFFFFF, lightAlpha: 0.95, dark: 0x0F172A, darkAlpha: 0.95)
+    static let subtleBg = Color.adaptive(light: 0xF1F5F9, dark: 0x1E293B)         // slate-100 / slate-800
+    static let nestedBg = Color.adaptive(light: 0xF8FAFC, lightAlpha: 0.85, dark: 0x1E293B, darkAlpha: 0.45)
+    static let inputBg = Color.adaptive(light: 0xFFFFFF, dark: 0x020617)          // white / slate-950
+    static let backdrop = Color.hex(0x020617, alpha: 0.50)                        // slate-950/50
+
+    // 2.1 Borders & Dividers
+    static let border = Color.adaptive(light: 0xE2E8F0, dark: 0x1E293B)           // slate-200 / slate-800
+    static let inputBorder = Color.adaptive(light: 0xE2E8F0, dark: 0x334155)      // slate-200 / slate-700
+    static let divider = Color.adaptive(light: 0xF1F5F9, dark: 0x1E293B)          // slate-100 / slate-800
+    static let activeBorder = Color.adaptive(light: 0xCBD5E1, dark: 0x334155)     // slate-300 / slate-700
+
+    // 2.1 Text Hierarchy (Levels 1–4)
+    static let textPrimary = Color.adaptive(light: 0x0F172A, dark: 0xF8FAFC)      // slate-900 / slate-50
+    static let textBody = Color.adaptive(light: 0x334155, dark: 0xE2E8F0)         // slate-700 / slate-200
+    static let textMuted = Color.adaptive(light: 0x64748B, dark: 0x94A3B8)        // slate-500 / slate-400
+    static let textSubtle = Color.adaptive(light: 0x94A3B8, dark: 0x64748B)       // slate-400 / slate-500
+
+    // 2.2 Action & Status Tokens
+    static let primaryCtaBg = Color.adaptive(light: 0x0F172A, dark: 0x2563EB)     // slate-900 / blue-600
+    static let primaryCtaText = Color.white
+    static let disabledBg = Color.adaptive(light: 0xE2E8F0, dark: 0x334155)       // slate-200 / slate-700
+    static let disabledText = Color.adaptive(light: 0x94A3B8, dark: 0x64748B)     // slate-400 / slate-500
+
+    static let activePillBg = Color.adaptive(light: 0x0F172A, dark: 0xF1F5F9)     // slate-900 / slate-100
+    static let activePillText = Color.adaptive(light: 0xFFFFFF, dark: 0x0F172A)   // white / slate-900
+
+    static let accent = Color.adaptive(light: 0x2563EB, dark: 0x60A5FA)           // blue-600 / blue-400
+    static let selectedBg = Color.adaptive(light: 0xEFF6FF, lightAlpha: 0.7, dark: 0x172554, darkAlpha: 0.45)
+    static let selectedBorder = Color.adaptive(light: 0x60A5FA, dark: 0x3B82F6)   // blue-400 / blue-500
+
+    static let success = Color.adaptive(light: 0x059669, dark: 0x10B981)          // emerald-600 / emerald-500
+    static let warning = Color.adaptive(light: 0xD97706, dark: 0xF59E0B)          // amber-600 / amber-500
+    static let danger = Color.adaptive(light: 0xE11D48, dark: 0xF43F5E)           // rose-600 / rose-500
+
+    static let toastBg = Color.adaptive(light: 0x0F172A, dark: 0x1E293B)          // slate-900 / slate-800
+    static let toastErrorBg = Color.hex(0xBE123C)                                 // rose-700
+    static let toastBorder = Color.hex(0x334155, alpha: 0.65)
+    static let toastUndo = Color.hex(0xFCD34D)                                    // amber-300
+
+    // 2.5 Radius Scale
+    enum Radius {
+        static let xs: CGFloat = 6   // rounded-md (chips, inline badge)
+        static let sm: CGFloat = 8   // rounded-lg (buttons, icon buttons, segmented tab)
+        static let md: CGFloat = 12  // rounded-xl (inputs, segmented track, toast)
+        static let lg: CGFloat = 16  // rounded-2xl (main cards, accordions, empty box)
+        static let sheet: CGFloat = 24 // rounded-t-3xl (mobile bottom sheet)
+    }
+
+    // 6.1 Motion Curves
+    enum Motion {
+        static let spring = Animation.spring(response: 0.30, dampingFraction: 0.86)
+        static let sheet = Animation.spring(response: 0.34, dampingFraction: 0.88)
+        static let quick = Animation.easeOut(duration: 0.20)
+        static let flip = Animation.spring(response: 0.26, dampingFraction: 0.84)
+    }
+
+    // 2.5 Typography Helpers (Plus Jakarta Sans fallback to clean rounded/sans system font)
+    enum FontStyle {
+        static let hero = Font.system(size: 22, weight: .heavy, design: .default)
+        static let pageTitle = Font.system(size: 18, weight: .heavy, design: .default)
+        static let cardTitle = Font.system(size: 15, weight: .bold, design: .default)
+        static let sectionTitle = Font.system(size: 14, weight: .bold, design: .default)
+        static let body = Font.system(size: 13.5, weight: .regular, design: .default)
+        static let bodyMedium = Font.system(size: 13.5, weight: .medium, design: .default)
+        static let control = Font.system(size: 12, weight: .semibold, design: .default)
+        static let caption = Font.system(size: 12, weight: .regular, design: .default)
+        static let micro = Font.system(size: 11, weight: .semibold, design: .default)
+        static let microHeader = Font.system(size: 11, weight: .bold, design: .default)
+    }
+}
+
+// MARK: - App Navigation Tabs
+
+enum AppTab: String, CaseIterable, Identifiable, Sendable {
+    case roadmap
+    case review
+    case toolbox
+    case profile
+
+    var id: String { rawValue }
+
+    var label: String {
+        switch self {
+        case .roadmap: return "Parcours"
+        case .review: return "Révision"
+        case .toolbox: return "Outils"
+        case .profile: return "Profil"
+        }
+    }
+
+    var icon: String {
+        switch self {
+        case .roadmap: return "map"
+        case .review: return "rectangle.stack"
+        case .toolbox: return "book.closed"
+        case .profile: return "checkmark.seal"
+        }
+    }
+
+    var activeIcon: String {
+        switch self {
+        case .roadmap: return "map.fill"
+        case .review: return "rectangle.stack.fill"
+        case .toolbox: return "book.closed.fill"
+        case .profile: return "checkmark.seal.fill"
+        }
+    }
+}
+
+// MARK: - Theme & App Preferences Manager
+
+enum ThemePreference: String, CaseIterable, Identifiable {
+    case system
+    case light
+    case dark
+
+    var id: String { rawValue }
+
+    var label: String {
+        switch self {
+        case .system: return "Auto"
+        case .light: return "Sáng"
+        case .dark: return "Tối"
+        }
+    }
+
+    var colorScheme: ColorScheme? {
+        switch self {
+        case .system: return nil
+        case .light: return .light
+        case .dark: return .dark
+        }
+    }
+}
+
+@MainActor
+@Observable
+final class AppSettingsStore {
+    var theme: ThemePreference {
+        didSet { UserDefaults.standard.set(theme.rawValue, forKey: "app_theme_pref") }
+    }
+    var slowSpeechDefault: Bool {
+        didSet { UserDefaults.standard.set(slowSpeechDefault, forKey: "app_slow_speech") }
+    }
+    var selectedTab: AppTab = .roadmap
+    var showSettingsSheet: Bool = false
+
+    init() {
+        if let raw = UserDefaults.standard.string(forKey: "app_theme_pref"),
+           let pref = ThemePreference(rawValue: raw) {
+            self.theme = pref
+        } else {
+            self.theme = .system
+        }
+        self.slowSpeechDefault = UserDefaults.standard.bool(forKey: "app_slow_speech")
+    }
+}
+
+// MARK: - Global Toast Center (Section 5.9)
+
+struct ToastMessage: Identifiable, Equatable {
+    let id = UUID()
+    let text: String
+    let isError: Bool
+    let undoLabel: String?
+
+    static func == (lhs: ToastMessage, rhs: ToastMessage) -> Bool {
+        lhs.id == rhs.id
+    }
+}
+
+@MainActor
+@Observable
+final class ToastCenter {
+    var current: ToastMessage?
+    private var undoAction: (() -> Void)?
+    private var dismissTask: Task<Void, Never>?
+
+    func show(_ text: String, isError: Bool = false, undoLabel: String? = nil, onUndo: (() -> Void)? = nil) {
+        dismissTask?.cancel()
+        undoAction = onUndo
+        withAnimation(AppTheme.Motion.spring) {
+            current = ToastMessage(text: text, isError: isError, undoLabel: undoLabel)
+        }
+        dismissTask = Task { [weak self] in
+            try? await Task.sleep(for: .seconds(4))
+            guard !Task.isCancelled else { return }
+            await MainActor.run {
+                self?.dismiss()
+            }
+        }
+    }
+
+    func triggerUndo() {
+        let action = undoAction
+        dismiss()
+        action?()
+    }
+
+    func dismiss() {
+        dismissTask?.cancel()
+        undoAction = nil
+        withAnimation(AppTheme.Motion.quick) {
+            current = nil
+        }
+    }
+}
+
+// MARK: - Cross-Platform View Helpers
+
+extension String {
+    /// Diacritic- and case-insensitive search (Section 5.6: NFD strip + đ -> d)
+    func normalizedForSearch() -> String {
+        let folded = self
+            .replacingOccurrences(of: "đ", with: "d")
+            .replacingOccurrences(of: "Đ", with: "D")
+            .folding(options: [.diacriticInsensitive, .caseInsensitive], locale: .current)
+        return folded
+    }
+
+    func matchesQuery(_ query: String) -> Bool {
+        let q = query.trimmingCharacters(in: .whitespacesAndNewlines)
+        if q.isEmpty { return true }
+        return self.normalizedForSearch().contains(q.normalizedForSearch())
+    }
+}
+
+extension View {
+    @ViewBuilder
+    func disableAutocapitalization() -> some View {
+        #if os(iOS)
+        self.textInputAutocapitalization(.never)
+        #else
+        self
+        #endif
+    }
+
+    @ViewBuilder
+    func presentExercise<Item: Identifiable, Content: View>(
+        item: Binding<Item?>,
+        @ViewBuilder content: @escaping (Item) -> Content
+    ) -> some View {
+        #if os(iOS)
+        self.fullScreenCover(item: item, content: content)
+        #else
+        self.sheet(item: item) { value in
+            content(value)
+                .frame(minWidth: 420, idealWidth: 440, minHeight: 700, idealHeight: 800)
+        }
+        #endif
+    }
+
+    @ViewBuilder
+    func hideNavigationChrome() -> some View {
+        #if os(iOS)
+        self.toolbar(.hidden, for: .navigationBar)
+        #else
+        self
+        #endif
+    }
+}

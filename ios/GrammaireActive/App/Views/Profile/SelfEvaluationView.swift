@@ -1,0 +1,200 @@
+import SwiftUI
+#if !MAC_PREVIEW
+import SwiftData
+#endif
+import GrammaireCore
+
+struct SelfEvaluationView: View {
+    @Environment(CurriculumStore.self) private var store
+
+    #if MAC_PREVIEW
+    @Environment(LocalProgressStore.self) private var modelContext
+    private var evalRecords: [AutoEvaluationRecord] { modelContext.evalRecords }
+    private var progressRecords: [UnitProgressRecord] { modelContext.progressRecords }
+    #else
+    @Environment(\.modelContext) private var modelContext
+    @Query private var evalRecords: [AutoEvaluationRecord]
+    @Query private var progressRecords: [UnitProgressRecord]
+    #endif
+
+    @State private var selectedLevel: CEFRLevel = .a1
+
+    private var criteria: [AutoEvaluationCriterion] {
+        store.manifest(for: selectedLevel)?.autoEvaluation ?? []
+    }
+
+    private var masteredCount: Int {
+        criteria.filter { currentLevel(for: $0.id) == .toujours }.count
+    }
+
+    private var familiarCount: Int {
+        criteria.filter { currentLevel(for: $0.id) == .souvent }.count
+    }
+
+    private var readinessPercent: Double {
+        guard !criteria.isEmpty else { return 0 }
+        let total = criteria.reduce(0.0) { $0 + currentLevel(for: $1.id).scoreWeight }
+        return (total / Double(criteria.count)) * 100.0
+    }
+
+    private var totalXP: Int {
+        progressRecords.reduce(0) { $0 + $1.xpEarned }
+    }
+
+    var body: some View {
+        VStack(spacing: 0) {
+            FrostedHeaderBar {
+                VStack(spacing: 10) {
+                    HStack {
+                        VStack(alignment: .leading, spacing: 1) {
+                            Text("Profil CEFR A1–B2")
+                                .font(AppTheme.FontStyle.pageTitle)
+                                .foregroundStyle(AppTheme.textPrimary)
+                            Text("Auto-évaluation theo từng cấp độ")
+                                .font(AppTheme.FontStyle.micro)
+                                .foregroundStyle(AppTheme.textMuted)
+                        }
+                        Spacer()
+                        Text("\(totalXP) XP")
+                            .font(.system(size: 11.5, weight: .bold).monospacedDigit())
+                            .foregroundStyle(DomainPalette.orange.text)
+                            .padding(.horizontal, 9)
+                            .padding(.vertical, 4)
+                            .background(Capsule().fill(DomainPalette.orange.softBg))
+                    }
+
+                    SegmentedPillControl(
+                        selection: $selectedLevel,
+                        options: CEFRLevel.allCases.map { lvl in
+                            let count = store.manifest(for: lvl)?.autoEvaluation.count ?? 0
+                            return SegmentedPillOption(value: lvl, title: lvl.rawValue, badge: "\(count)")
+                        }
+                    )
+                }
+            }
+
+            ScrollView {
+                VStack(alignment: .leading, spacing: 14) {
+                    readinessSummaryCard
+
+                    Text("TIÊU CHÍ CEFR \(selectedLevel.rawValue) (\(criteria.count))")
+                        .font(AppTheme.FontStyle.microHeader)
+                        .foregroundStyle(AppTheme.textMuted)
+
+                    ForEach(criteria) { criterion in
+                        criterionCard(criterion)
+                    }
+                }
+                .padding(16)
+                .frame(maxWidth: 960)
+                .frame(maxWidth: .infinity)
+            }
+            .background(AppTheme.pageBg)
+        }
+    }
+
+    private var readinessSummaryCard: some View {
+        let total = max(1, criteria.count)
+        return HStack(spacing: 16) {
+            CircularScoreGauge(percent: readinessPercent, size: 78, lineWidth: 7, subtitle: selectedLevel.rawValue)
+
+            VStack(alignment: .leading, spacing: 8) {
+                Text("Mức độ sẵn sàng \(selectedLevel.rawValue)")
+                    .font(AppTheme.FontStyle.cardTitle)
+                    .foregroundStyle(AppTheme.textPrimary)
+
+                MultiSegmentProgressBar(
+                    primaryFraction: Double(masteredCount) / Double(total),
+                    secondaryFraction: Double(familiarCount) / Double(total),
+                    height: 6
+                )
+
+                HStack(spacing: 12) {
+                    Label("\(masteredCount) Thành thạo", systemImage: "circle.fill")
+                        .font(.system(size: 11, weight: .semibold))
+                        .foregroundStyle(DomainPalette.emerald.text)
+                    Label("\(familiarCount) Khá ổn", systemImage: "circle.fill")
+                        .font(.system(size: 11, weight: .semibold))
+                        .foregroundStyle(DomainPalette.amber.text)
+                }
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+        }
+        .padding(16)
+        .background(
+            RoundedRectangle(cornerRadius: AppTheme.Radius.lg, style: .continuous)
+                .fill(AppTheme.cardBg)
+        )
+        .overlay(
+            RoundedRectangle(cornerRadius: AppTheme.Radius.lg, style: .continuous)
+                .stroke(AppTheme.border, lineWidth: 1)
+        )
+    }
+
+    private func criterionCard(_ criterion: AutoEvaluationCriterion) -> some View {
+        let level = currentLevel(for: criterion.id)
+        return VStack(alignment: .leading, spacing: 10) {
+            Text(criterion.statementFr)
+                .font(AppTheme.FontStyle.bodyMedium)
+                .foregroundStyle(AppTheme.textPrimary)
+            Text(criterion.statementVi)
+                .font(AppTheme.FontStyle.caption)
+                .foregroundStyle(AppTheme.textMuted)
+
+            HStack(spacing: 6) {
+                ForEach(SelfEvaluationLevel.allCases, id: \.self) { option in
+                    let isSelected = option == level
+                    let palette = paletteForLevel(option)
+                    Button {
+                        withAnimation(AppTheme.Motion.quick) {
+                            setLevel(option, for: criterion.id)
+                        }
+                    } label: {
+                        Text(option.labelFr)
+                            .font(.system(size: 11.5, weight: .semibold))
+                            .frame(maxWidth: .infinity)
+                            .padding(.vertical, 7)
+                            .background(
+                                RoundedRectangle(cornerRadius: AppTheme.Radius.sm, style: .continuous)
+                                    .fill(isSelected ? palette.solid : AppTheme.subtleBg)
+                            )
+                            .foregroundStyle(isSelected ? .white : AppTheme.textMuted)
+                    }
+                    .buttonStyle(.plain)
+                }
+            }
+        }
+        .padding(14)
+        .background(
+            RoundedRectangle(cornerRadius: AppTheme.Radius.lg, style: .continuous)
+                .fill(AppTheme.cardBg)
+        )
+        .overlay(
+            RoundedRectangle(cornerRadius: AppTheme.Radius.lg, style: .continuous)
+                .stroke(AppTheme.border, lineWidth: 1)
+        )
+    }
+
+    private func currentLevel(for id: String) -> SelfEvaluationLevel {
+        evalRecords.first(where: { $0.criterionId == id })?.level ?? .pasEncore
+    }
+
+    private func setLevel(_ level: SelfEvaluationLevel, for id: String) {
+        if let existing = evalRecords.first(where: { $0.criterionId == id }) {
+            existing.level = level
+        } else {
+            modelContext.insert(
+                AutoEvaluationRecord(criterionId: id, levelId: selectedLevel.levelId, level: level)
+            )
+        }
+        try? modelContext.save()
+    }
+
+    private func paletteForLevel(_ level: SelfEvaluationLevel) -> DomainPalette {
+        switch level {
+        case .pasEncore: return .indigo
+        case .souvent: return .amber
+        case .toujours: return .emerald
+        }
+    }
+}

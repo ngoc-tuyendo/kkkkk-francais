@@ -1,0 +1,135 @@
+{
+  "sourcePages": [90, 91],
+  "titleFr": "Tableau des conjugaisons",
+  "titleVi": "Bảng chia động từ thiết yếu A1",
+  "verbs": [
+    {
+      "infinitive": "être",
+      "group": 0,
+      "meaningVi": "thì, là, ở",
+      "unitRef": 1,
+      "present": {
+        "je": "je suis",
+        "tu": "tu es",
+        "il": "il / elle / on est",
+        "nous": "nous sommes",
+        "vous": "vous êtes",
+        "ils": "ils / elles sont"
+      },
+      "imperatif": ["Sois !", "Soyons !", "Soyez !"],
+      "notesVi": "Trợ động từ cốt lõi, bất quy tắc hoàn toàn."
+    },
+    {
+      "infinitive": "avoir",
+      "group": 0,
+      "meaningVi": "có (cũng dùng chỉ tuổi, đói, khát, nóng, lạnh)",
+      "unitRef": 6,
+      "present": {
+        "je": "j'ai",
+        "tu": "tu as",
+        "il": "il / elle / on a",
+        "nous": "nous avons",
+        "vous": "vous avez",
+        "ils": "ils / elles ont"
+      },
+      "imperatif": ["Aie !", "Ayons !", "Ayez !"],
+      "notesVi": "Chú ý lược âm j'ai và nối âm nous avons [nuzavɔ̃]."
+    },
+    {
+      "infinitive": "aller",
+      "group": 3,
+      "meaningVi": "đi (cũng dùng tạo tương lai gần: aller + V)",
+      "unitRef": 9,
+      "present": {
+        "je": "je vais",
+        "tu": "tu vas",
+        "il": "il / elle / on va",
+        "nous": "nous allons",
+        "vous": "vous allez",
+        "ils": "ils / elles vont"
+      },
+      "imperatif": ["Va !", "Allons !", "Allez !"],
+      "notesVi": "Tuy kết thúc bằng -er nhưng là động từ bất quy tắc nhóm 3."
+    },
+    {
+      "infinitive": "faire",
+      "group": 3,
+      "meaningVi": "làm",
+      "unitRef": 19,
+      "present": {
+        "je": "je fais",
+        "tu": "tu fais",
+        "il": "il / elle / on fait",
+        "nous": "nous faisons",
+        "vous": "vous faites",
+        "ils": "ils / elles font"
+      },
+      "imperatif": ["Fais !", "Faisons !", "Faites !"],
+      "notesVi": "Ngôi vous là 'vous faites' (không phải faisez!)."
+    },
+    {
+      "infinitive": "appeler",
+      "group": 1,
+      "meaningVi": "gọi (s'appeler: tên là)",
+      "unitRef": 33,
+      "present": {
+        "je": "j'appelle",
+        "tu": "tu appelles",
+        "il": "il / elle / on appelle",
+        "nous": "nous appelons",
+        "vous": "vous appelez",
+        "ils": "ils / elles appellent"
+      },
+      "imperatif": ["Appelle !", "Appelons !", "Appelez !"],
+      "notesVi": "Gấp đôi chữ 'l' ở các ngôi je, tu, il, ils."
+    },
+    {
+      "infinitive": "commencer",
+      "group": 1,
+      "meaningVi": "bắt đầu",
+      "unitRef": 32,
+      "present": {
+        "je": "je commence",
+        "tu": "tu commences",
+        "il": "il / elle / on commence",
+        "nous": "nous commençons",
+        "vous": "vous commencez",
+        "ils": "ils / elles commencent"
+      },
+      "imperatif": ["Commence !", "Commençons !", "Commencez !"],
+      "notesVi": "Thêm dấu móc ç ở ngôi nous (commençons) để giữ âm [s]."
+    },
+    {
+      "infinitive": "devoir",
+      "group": 3,
+      "meaningVi": "phải",
+      "unitRef": 24,
+      "present": {
+        "je": "je dois",
+        "tu": "tu dois",
+        "il": "il / elle / on doit",
+        "nous": "nous devons",
+        "vous": "vous devez",
+        "ils": "ils / elles doivent"
+      },
+      "imperatif": [],
+      "notesVi": "Động từ khiếm khuyết thường đi kèm động từ nguyên mẫu."
+    },
+    {
+      "infinitive": "écrire",
+      "group": 3,
+      "meaningVi": "viết",
+      "unitRef": 27,
+      "present": {
+        "je": "j'écris",
+        "tu": "tu écris",
+        "il": "il / elle / on écrit",
+        "nous": "nous écrivons",
+        "vous": "vous écrivez",
+        "ils": "ils / elles écrivent"
+      },
+      "imperatif": ["Écris !", "Écrivons !", "Écrivez !"],
+      "notesVi": "Số nhiều thêm âm 'v' (écriv-)."
+    }
+  ]
+}

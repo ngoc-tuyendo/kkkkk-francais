@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "2.0.0",
+  "levelId": "b1",
+  "cefrLevel": "B1",
+  "bookTitle": "Grammaire active B1",
+  "author": "ELI Collection (Sẵn sàng nạp từ PDF B1)",
+  "modules": [
+    {
+      "id": "b1_m01",
+      "order": 1,
+      "titleFr": "Les modes : Subjonctif & Conditionnel",
+      "titleVi": "Thức Giả định (Subjonctif) & Điều kiện (Conditionnel)",
+      "descriptionVi": "Diễn đạt cảm xúc, bắt buộc, giả thuyết và lời khuyên lịch sự ở trình độ B1.",
+      "accentHex": "#B45309"
+    },
+    {
+      "id": "b1_m02",
+      "order": 2,
+      "titleFr": "Phrase complexe & Discours",
+      "titleVi": "Câu phức, Mệnh đề quan hệ & Câu gián tiếp",
+      "descriptionVi": "Kết nối câu mạch lạc với qui/que/dont/où, Plus-que-parfait và Discours indirect.",
+      "accentHex": "#D97706"
+    }
+  ],
+  "unitsIndex": [
+    { "id": "b1_u01", "unitNumber": 1, "levelId": "b1", "moduleId": "b1_m01", "titleFr": "Le subjonctif présent (obligation, sentiment, doute)", "titleVi": "Thức Subjonctif hiện tại", "sourcePage": 1, "isAvailable": false, "conceptIds": ["concept_tenses"], "prerequisiteUnitIds": ["a1_u20"], "nextInSpiralUnitIds": ["b2_u02"] },
+    { "id": "b1_u02", "unitNumber": 2, "levelId": "b1", "moduleId": "b1_m01", "titleFr": "Le conditionnel présent et l'hypothèse avec si", "titleVi": "Conditionnel hiện tại & câu điều kiện với si", "sourcePage": 1, "isAvailable": false, "conceptIds": ["concept_tenses", "concept_sentences"], "prerequisiteUnitIds": ["a1_u24", "a2_u03"], "nextInSpiralUnitIds": ["b2_u01"] },
+    { "id": "b1_u03", "unitNumber": 3, "levelId": "b1", "moduleId": "b1_m02", "titleFr": "Le plus-que-parfait et la chronologie du passé", "titleVi": "Quá khứ hoàn thành & trình tự thời gian", "sourcePage": 1, "isAvailable": false, "conceptIds": ["concept_verbs_aux", "concept_tenses"], "prerequisiteUnitIds": ["a2_u01", "a2_u02"], "nextInSpiralUnitIds": ["b2_u01"] },
+    { "id": "b1_u04", "unitNumber": 4, "levelId": "b1", "moduleId": "b1_m02", "titleFr": "Les pronoms relatifs simples (qui, que, dont, où) et le discours indirect", "titleVi": "Đại từ quan hệ đơn & Câu tường thuật gián tiếp", "sourcePage": 1, "isAvailable": false, "conceptIds": ["concept_pronouns", "concept_sentences"], "prerequisiteUnitIds": ["a1_u10", "a2_u05"], "nextInSpiralUnitIds": ["b2_u03"] },
+    { "id": "b1_u05", "unitNumber": 5, "levelId": "b1", "moduleId": "b1_m02", "titleFr": "L'omission de l'article et les indéfinis", "titleVi": "Các trường hợp lược bỏ mạo từ & từ bất định", "sourcePage": 1, "isAvailable": false, "conceptIds": ["concept_articles"], "prerequisiteUnitIds": ["a2_u04"], "nextInSpiralUnitIds": [] }
+  ],
+  "autoEvaluation": [
+    { "id": "b1_ae_01", "order": 1, "statementFr": "Je sais exprimer un souhait, un doute ou une nécessité au subjonctif.", "statementVi": "Tôi biết dùng Subjonctif để diễn đạt mong muốn, nghi ngờ hoặc bắt buộc.", "linkedUnitIds": ["b1_u01"] },
+    { "id": "b1_ae_02", "order": 2, "statementFr": "Je sais construire des phrases complexes avec qui, que, dont, où.", "statementVi": "Tôi biết nối câu phức bằng đại từ quan hệ.", "linkedUnitIds": ["b1_u04"] }
+  ]
+}

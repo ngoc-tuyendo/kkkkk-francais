@@ -1,0 +1,912 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u01",
+  "unitNumber": 1,
+  "moduleId": "a1_m01",
+  "titleFr": "Le verbe être",
+  "titleVi": "Động từ être (thì, là, ở)",
+  "subtitleVi": "Chia động từ être ở thì hiện tại và dùng để chỉ bản chất, trạng thái, nghề nghiệp.",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    3,
+    4,
+    92
+  ],
+  "estimatedMinutes": 10,
+  "autoEvaluationIds": [
+    "a1_ae_01",
+    "a1_ae_06"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Être là động từ quan trọng bậc nhất trong tiếng Pháp (tương đương 'to be'). Cần nhớ 6 dạng chia ở thì hiện tại theo đại từ nhân xưng.",
+    "tables": [
+      {
+        "id": "a1_u01_tbl_01",
+        "titleFr": "Conjugaison au présent",
+        "titleVi": "Bảng chia động từ être ở hiện tại",
+        "headers": [
+          "Personne",
+          "Singulier",
+          "Pluriel"
+        ],
+        "rows": [
+          [
+            "1ère pers.",
+            "Je suis",
+            "Nous sommes"
+          ],
+          [
+            "2ème pers.",
+            "Tu es",
+            "Vous êtes"
+          ],
+          [
+            "3ème pers.",
+            "Il est / Elle est",
+            "Ils sont / Elles sont"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a1_u01_rule_01",
+        "kind": "rule",
+        "titleFr": "Emploi du verbe être",
+        "titleVi": "3 cách dùng chính của être",
+        "bodyFr": "Le verbe être peut se référer à une personne ou un objet et peut désigner : la nature, l'état, la fonction.",
+        "bodyVi": "Động từ être dùng cho người hoặc vật để chỉ: bản chất (tính chất), trạng thái/cảm xúc, hoặc nghề nghiệp/chức vụ.",
+        "examples": [
+          {
+            "fr": "Je suis petit.",
+            "vi": "Tôi thấp / nhỏ bé. (bản chất — la nature)",
+            "highlight": "suis"
+          },
+          {
+            "fr": "Tu es heureux.",
+            "vi": "Bạn hạnh phúc. (trạng thái — l'état)",
+            "highlight": "es"
+          },
+          {
+            "fr": "Il est médecin.",
+            "vi": "Anh ấy là bác sĩ. (nghề nghiệp — la fonction)",
+            "highlight": "est"
+          }
+        ]
+      },
+      {
+        "id": "a1_u01_rule_02",
+        "kind": "tip_vi",
+        "titleFr": "Attention aux professions & à la prononciation",
+        "titleVi": "Mẹo cho người Việt",
+        "bodyFr": "Pas d'article devant une profession après être (Il est médecin). Attention : tu es / il est se prononcent [ɛ], mais ils sont se prononce [sɔ̃].",
+        "bodyVi": "Sau être + nghề nghiệp KHÔNG dùng mạo từ un/une (nói 'Il est médecin', không nói 'Il est un médecin'). Chú ý dấu mũ trong 'Vous êtes'!",
+        "examples": [
+          {
+            "fr": "Elle est boulangère.",
+            "vi": "Cô ấy là thợ làm bánh.",
+            "highlight": "est"
+          },
+          {
+            "fr": "Vous êtes en retard.",
+            "vi": "Bạn/Các bạn đến muộn.",
+            "highlight": "êtes"
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u01_ex01",
+      "exerciseNumber": 1,
+      "type": "matching_pairs",
+      "instructionFr": "Relie chaque forme conjuguée du verbe être au pronom qui convient.",
+      "instructionVi": "Nối mỗi dạng chia của động từ être với đại từ nhân xưng tương ứng.",
+      "sourcePage": 3,
+      "grammarTag": "etre_conjugation",
+      "difficulty": 1,
+      "points": 6,
+      "hasAudio": false,
+      "example": {
+        "promptFr": "je ↔ suis",
+        "answerFr": "je suis"
+      },
+      "payload": {
+        "pairs": [
+          {
+            "id": "a1_u01_ex01_p1",
+            "left": "je",
+            "right": "suis",
+            "explanationVi": "Ngôi 1 số ít: je suis."
+          },
+          {
+            "id": "a1_u01_ex01_p2",
+            "left": "tu",
+            "right": "es",
+            "explanationVi": "Ngôi 2 số ít: tu es."
+          },
+          {
+            "id": "a1_u01_ex01_p3",
+            "left": "elle",
+            "right": "est",
+            "explanationVi": "Ngôi 3 số ít: il / elle est."
+          },
+          {
+            "id": "a1_u01_ex01_p4",
+            "left": "nous",
+            "right": "sommes",
+            "explanationVi": "Ngôi 1 số nhiều: nous sommes."
+          },
+          {
+            "id": "a1_u01_ex01_p5",
+            "left": "vous",
+            "right": "êtes",
+            "explanationVi": "Ngôi 2 số nhiều / lịch sự: vous êtes."
+          },
+          {
+            "id": "a1_u01_ex01_p6",
+            "left": "ils",
+            "right": "sont",
+            "explanationVi": "Ngôi 3 số nhiều: ils / elles sont."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u01_ex02",
+      "exerciseNumber": 2,
+      "type": "inline_choice",
+      "instructionFr": "Souligne la forme verbale correcte.",
+      "instructionVi": "Chọn dạng động từ đúng cho mỗi câu.",
+      "sourcePage": 3,
+      "grammarTag": "etre_subject_agreement",
+      "difficulty": 1,
+      "points": 8,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u01_ex02_i01",
+            "beforeBlank": "Monsieur Blanc",
+            "options": [
+              "est",
+              "es"
+            ],
+            "correctOption": "est",
+            "afterBlank": "journaliste.",
+            "explanationVi": "Monsieur Blanc tương ứng ngôi 'il' (số ít) → est."
+          },
+          {
+            "id": "a1_u01_ex02_i02",
+            "beforeBlank": "Je",
+            "options": [
+              "suis",
+              "sommes"
+            ],
+            "correctOption": "suis",
+            "afterBlank": "fatigué.",
+            "explanationVi": "Chủ ngữ 'Je' luôn đi với 'suis'."
+          },
+          {
+            "id": "a1_u01_ex02_i03",
+            "beforeBlank": "Nous",
+            "options": [
+              "sommes",
+              "êtes"
+            ],
+            "correctOption": "sommes",
+            "afterBlank": "en France en été.",
+            "explanationVi": "Chủ ngữ 'Nous' luôn đi với 'sommes'."
+          },
+          {
+            "id": "a1_u01_ex02_i04",
+            "beforeBlank": "Anne",
+            "options": [
+              "êtes",
+              "est"
+            ],
+            "correctOption": "est",
+            "afterBlank": "en classe.",
+            "explanationVi": "Anne tương ứng ngôi 'elle' → est."
+          },
+          {
+            "id": "a1_u01_ex02_i05",
+            "beforeBlank": "Les livres",
+            "options": [
+              "sommes",
+              "sont"
+            ],
+            "correctOption": "sont",
+            "afterBlank": "sur la table.",
+            "explanationVi": "Les livres (số nhiều, ngôi 3 → ils) → sont."
+          },
+          {
+            "id": "a1_u01_ex02_i06",
+            "beforeBlank": "La voiture",
+            "options": [
+              "es",
+              "est"
+            ],
+            "correctOption": "est",
+            "afterBlank": "dans le garage.",
+            "explanationVi": "La voiture (số ít, ngôi 3 → elle) → est."
+          },
+          {
+            "id": "a1_u01_ex02_i07",
+            "beforeBlank": "Vous",
+            "options": [
+              "est",
+              "êtes"
+            ],
+            "correctOption": "êtes",
+            "afterBlank": "Mademoiselle Blanc ?",
+            "explanationVi": "Chủ ngữ 'Vous' luôn đi với 'êtes'."
+          },
+          {
+            "id": "a1_u01_ex02_i08",
+            "beforeBlank": "Tu",
+            "options": [
+              "es",
+              "est"
+            ],
+            "correctOption": "es",
+            "afterBlank": "pilote ?",
+            "explanationVi": "Chủ ngữ 'Tu' luôn đi với 'es'."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u01_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases suivantes.",
+      "instructionVi": "Điền dạng chia đúng của động từ être vào chỗ trống.",
+      "sourcePage": 3,
+      "grammarTag": "etre_present_fill",
+      "difficulty": 1,
+      "points": 6,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u01_ex03_i01",
+            "template": "Je ___ anglais.",
+            "blanks": [
+              {
+                "accepted": [
+                  "suis"
+                ]
+              }
+            ],
+            "explanationVi": "Je + suis."
+          },
+          {
+            "id": "a1_u01_ex03_i02",
+            "template": "Vous ___ en retard.",
+            "blanks": [
+              {
+                "accepted": [
+                  "êtes"
+                ]
+              }
+            ],
+            "explanationVi": "Vous + êtes (chú ý dấu mũ ê)."
+          },
+          {
+            "id": "a1_u01_ex03_i03",
+            "template": "Il ___ sympathique.",
+            "blanks": [
+              {
+                "accepted": [
+                  "est"
+                ]
+              }
+            ],
+            "explanationVi": "Il + est."
+          },
+          {
+            "id": "a1_u01_ex03_i04",
+            "template": "Nous ___ en vacances.",
+            "blanks": [
+              {
+                "accepted": [
+                  "sommes"
+                ]
+              }
+            ],
+            "explanationVi": "Nous + sommes."
+          },
+          {
+            "id": "a1_u01_ex03_i05",
+            "template": "Elles ___ à la maison.",
+            "blanks": [
+              {
+                "accepted": [
+                  "sont"
+                ]
+              }
+            ],
+            "explanationVi": "Elles + sont."
+          },
+          {
+            "id": "a1_u01_ex03_i06",
+            "template": "Marc, tu ___ de Paris ou de Tours ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "es"
+                ]
+              }
+            ],
+            "explanationVi": "Tu + es."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u01_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases avec le pronom sujet.",
+      "instructionVi": "Điền đại từ nhân xưng chủ ngữ phù hợp (Je, Tu, Il, Elle, Nous, Vous, Ils, Elles).",
+      "sourcePage": 3,
+      "grammarTag": "subject_pronouns",
+      "difficulty": 2,
+      "points": 8,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u01_ex04_i01",
+            "template": "___ sommes à l'école.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous",
+                  "nous"
+                ]
+              }
+            ],
+            "explanationVi": "'sommes' chỉ đi với 'Nous'."
+          },
+          {
+            "id": "a1_u01_ex04_i02",
+            "template": "___ es devant la fenêtre.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu",
+                  "tu"
+                ]
+              }
+            ],
+            "explanationVi": "'es' chỉ đi với 'Tu'."
+          },
+          {
+            "id": "a1_u01_ex04_i03",
+            "template": "___ suis Fabienne.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Je",
+                  "je"
+                ]
+              }
+            ],
+            "explanationVi": "'suis' chỉ đi với 'Je'."
+          },
+          {
+            "id": "a1_u01_ex04_i04",
+            "template": "___ sont à l'heure.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils",
+                  "Elles",
+                  "ils",
+                  "elles"
+                ]
+              }
+            ],
+            "explanationVi": "'sont' không rõ giống nên cả 'Ils' hoặc 'Elles' đều đúng."
+          },
+          {
+            "id": "a1_u01_ex04_i05",
+            "template": "___ est au bureau.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il",
+                  "Elle",
+                  "On",
+                  "il",
+                  "elle",
+                  "on"
+                ]
+              }
+            ],
+            "explanationVi": "'est' không rõ giống nên 'Il' hoặc 'Elle' đều đúng."
+          },
+          {
+            "id": "a1_u01_ex04_i06",
+            "template": "___ êtes américaines.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous",
+                  "vous"
+                ]
+              }
+            ],
+            "explanationVi": "'êtes' chỉ đi với 'Vous'."
+          },
+          {
+            "id": "a1_u01_ex04_i07",
+            "template": "___ est française.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle",
+                  "elle"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ 'française' ở giống cái số ít → chủ ngữ phải là 'Elle'."
+          },
+          {
+            "id": "a1_u01_ex04_i08",
+            "template": "___ sont acteurs.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils",
+                  "ils"
+                ]
+              }
+            ],
+            "explanationVi": "Danh từ 'acteurs' ở giống đực số nhiều → chủ ngữ là 'Ils'."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u01_ex05",
+      "exerciseNumber": 5,
+      "type": "dialogue_fill_blank",
+      "instructionFr": "Complète les questions avec le verbe être et les réponses avec le pronom + le verbe être.",
+      "instructionVi": "Hoàn thành câu hỏi với động từ être và câu trả lời với đại từ + être.",
+      "sourcePage": 3,
+      "grammarTag": "etre_qa_dialogue",
+      "difficulty": 2,
+      "points": 12,
+      "hasAudio": false,
+      "example": {
+        "promptFr": "« John ___ américain ? » « Oui, ___ de New York. »",
+        "answerFr": "est / il est"
+      },
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u01_ex05_i01",
+            "template": "« Alice ___ médecin ? »\n« Oui, ___ pédiatre. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "est"
+                ]
+              },
+              {
+                "accepted": [
+                  "elle est"
+                ]
+              }
+            ],
+            "explanationVi": "Alice là nữ (số ít) → hỏi 'est', đáp 'elle est'."
+          },
+          {
+            "id": "a1_u01_ex05_i02",
+            "template": "« Pierre et Jean ___ français ? »\n« Oui, ___ de Paris. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "sont"
+                ]
+              },
+              {
+                "accepted": [
+                  "ils sont"
+                ]
+              }
+            ],
+            "explanationVi": "Pierre et Jean (2 người nam → ils) → 'sont' / 'ils sont'."
+          },
+          {
+            "id": "a1_u01_ex05_i03",
+            "template": "« La banque ___ ouverte ? »\n« Oui, ___ ouverte de 8h00 à 12h30. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "est"
+                ]
+              },
+              {
+                "accepted": [
+                  "elle est"
+                ]
+              }
+            ],
+            "explanationVi": "La banque là danh từ giống cái số ít → thay bằng 'elle est'."
+          },
+          {
+            "id": "a1_u01_ex05_i04",
+            "template": "« Nous ___ en Provence ? »\n« Non, ___ dans les Alpes-Maritimes. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "sommes"
+                ]
+              },
+              {
+                "accepted": [
+                  "nous sommes",
+                  "vous êtes"
+                ]
+              }
+            ],
+            "explanationVi": "Hỏi 'Nous sommes...' → trả lời 'nous sommes' (cùng nhóm) hoặc 'vous êtes'."
+          },
+          {
+            "id": "a1_u01_ex05_i05",
+            "template": "« Vous ___ au lycée ? »\n« Non, ___ au collège. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "êtes"
+                ]
+              },
+              {
+                "accepted": [
+                  "nous sommes",
+                  "je suis"
+                ]
+              }
+            ],
+            "explanationVi": "Hỏi 'Vous êtes...' → đáp bằng 'nous sommes' (số nhiều) hoặc 'je suis' (lịch sự 1 người)."
+          },
+          {
+            "id": "a1_u01_ex05_i06",
+            "template": "« Ils ___ étrangers ? »\n« Oui, ___ de Budapest. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "sont"
+                ]
+              },
+              {
+                "accepted": [
+                  "ils sont"
+                ]
+              }
+            ],
+            "explanationVi": "Ils + sont."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u01_ex06",
+      "exerciseNumber": 6,
+      "type": "word_order",
+      "instructionFr": "Mets les mots dans le bon ordre, puis écoute le CD pour vérifier.",
+      "instructionVi": "Sắp xếp các từ theo đúng trật tự câu, sau đó nghe phát âm để kiểm tra.",
+      "sourcePage": 4,
+      "grammarTag": "sentence_word_order",
+      "difficulty": 2,
+      "points": 8,
+      "hasAudio": true,
+      "cdTrackNumber": 1,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u01_ex06_i01",
+            "tokens": [
+              "sont",
+              "grands",
+              "ils",
+              "et",
+              "forts"
+            ],
+            "acceptedSentences": [
+              "Ils sont grands et forts.",
+              "Ils sont forts et grands."
+            ],
+            "audioTranscriptFr": "Ils sont grands et forts.",
+            "explanationVi": "Cấu trúc: Chủ ngữ (Ils) + động từ (sont) + tính từ (grands et forts)."
+          },
+          {
+            "id": "a1_u01_ex06_i02",
+            "tokens": [
+              "secrétaire",
+              "suis",
+              "une",
+              "entreprise",
+              "je",
+              "importante",
+              "dans"
+            ],
+            "acceptedSentences": [
+              "Je suis secrétaire dans une entreprise importante.",
+              "Je suis secrétaire dans une importante entreprise."
+            ],
+            "audioTranscriptFr": "Je suis secrétaire dans une entreprise importante.",
+            "explanationVi": "Chủ ngữ (Je) + suis + nghề nghiệp (secrétaire) + nơi làm việc (dans une entreprise importante)."
+          },
+          {
+            "id": "a1_u01_ex06_i03",
+            "tokens": [
+              "prénom",
+              "Suzanne",
+              "mon",
+              "est"
+            ],
+            "acceptedSentences": [
+              "Mon prénom est Suzanne."
+            ],
+            "audioTranscriptFr": "Mon prénom est Suzanne.",
+            "explanationVi": "Cụm chủ ngữ 'Mon prénom' + est + tên riêng 'Suzanne'."
+          },
+          {
+            "id": "a1_u01_ex06_i04",
+            "tokens": [
+              "françaises",
+              "et",
+              "Marie",
+              "sont",
+              "Chloé"
+            ],
+            "acceptedSentences": [
+              "Marie et Chloé sont françaises.",
+              "Chloé et Marie sont françaises."
+            ],
+            "audioTranscriptFr": "Marie et Chloé sont françaises.",
+            "explanationVi": "Hai chủ ngữ (Marie et Chloé) + sont + quốc tịch số nhiều giống cái (françaises)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u01_ex07",
+      "exerciseNumber": 7,
+      "type": "crossword_grid",
+      "instructionFr": "Complète la grille avec les formes du verbe être.",
+      "instructionVi": "Hoàn thành ô chữ với cả 6 dạng chia của động từ être ở thì hiện tại.",
+      "sourcePage": 4,
+      "grammarTag": "etre_spelling_grid",
+      "difficulty": 2,
+      "points": 12,
+      "hasAudio": false,
+      "payload": {
+        "rows": 7,
+        "cols": 6,
+        "words": [
+          {
+            "id": "w1",
+            "direction": "across",
+            "row": 1,
+            "col": 0,
+            "answer": "SOMMES",
+            "clueVi": "Nous ___"
+          },
+          {
+            "id": "w2",
+            "direction": "down",
+            "row": 0,
+            "col": 1,
+            "answer": "SONT",
+            "clueVi": "Ils / Elles ___"
+          },
+          {
+            "id": "w3",
+            "direction": "across",
+            "row": 3,
+            "col": 0,
+            "answer": "ÊTES",
+            "clueVi": "Vous ___"
+          },
+          {
+            "id": "w4",
+            "direction": "down",
+            "row": 1,
+            "col": 5,
+            "answer": "SUIS",
+            "clueVi": "Je ___"
+          },
+          {
+            "id": "w5",
+            "direction": "across",
+            "row": 4,
+            "col": 4,
+            "answer": "ES",
+            "clueVi": "Tu ___"
+          },
+          {
+            "id": "w6",
+            "direction": "down",
+            "row": 4,
+            "col": 4,
+            "answer": "EST",
+            "clueVi": "Il / Elle ___"
+          }
+        ],
+        "prefilledCells": [
+          {
+            "row": 1,
+            "col": 0,
+            "letter": "S"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "letter": "T"
+          },
+          {
+            "row": 3,
+            "col": 5,
+            "letter": "I"
+          },
+          {
+            "row": 6,
+            "col": 4,
+            "letter": "T"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u01_ex08",
+      "exerciseNumber": 8,
+      "type": "image_prompt_fill",
+      "instructionFr": "Complète en conjuguant le verbe être à la 3ème personne du singulier ou du pluriel.",
+      "instructionVi": "Nhìn gợi ý hình ảnh và điền đại từ ngôi 3 + động từ être (Il est / Elle est / Ils sont / Elles sont).",
+      "sourcePage": 4,
+      "grammarTag": "etre_3rd_person_visual",
+      "difficulty": 2,
+      "points": 8,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u01_ex08_i01",
+            "visualCue": "👨‍⚕️",
+            "visualCaptionVi": "1 bác sĩ nam",
+            "template": "___ médecin",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il est",
+                  "il est"
+                ]
+              }
+            ],
+            "explanationVi": "1 người nam → Il est médecin."
+          },
+          {
+            "id": "a1_u01_ex08_i02",
+            "visualCue": "👩‍🎓👩‍🎓",
+            "visualCaptionVi": "2 nữ sinh viên",
+            "template": "___ étudiantes",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elles sont",
+                  "elles sont"
+                ]
+              }
+            ],
+            "explanationVi": "2 nữ (étudiantes — giống cái số nhiều) → Elles sont."
+          },
+          {
+            "id": "a1_u01_ex08_i03",
+            "visualCue": "⚽🏃‍♂️🏃‍♂️",
+            "visualCaptionVi": "2 nam cầu thủ bóng đá",
+            "template": "___ footballeurs",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils sont",
+                  "ils sont"
+                ]
+              }
+            ],
+            "explanationVi": "2 nam (footballeurs — giống đực số nhiều) → Ils sont."
+          },
+          {
+            "id": "a1_u01_ex08_i04",
+            "visualCue": "📸👩",
+            "visualCaptionVi": "1 nữ nhiếp ảnh gia",
+            "template": "___ photographe",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle est",
+                  "elle est"
+                ]
+              }
+            ],
+            "explanationVi": "Trong ảnh sách gốc là 1 nữ nhiếp ảnh gia → Elle est photographe."
+          },
+          {
+            "id": "a1_u01_ex08_i05",
+            "visualCue": "👩‍🏫",
+            "visualCaptionVi": "1 cô giáo đứng trước bảng",
+            "template": "___ professeur",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle est",
+                  "elle est"
+                ]
+              }
+            ],
+            "explanationVi": "Trong ảnh là 1 nữ giáo viên → Elle est professeur."
+          },
+          {
+            "id": "a1_u01_ex08_i06",
+            "visualCue": "👩‍🍳🥖",
+            "visualCaptionVi": "1 nữ thợ làm bánh",
+            "template": "___ boulangère",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle est",
+                  "elle est"
+                ]
+              }
+            ],
+            "explanationVi": "boulangère là giống cái số ít → Elle est boulangère."
+          },
+          {
+            "id": "a1_u01_ex08_i07",
+            "visualCue": "👩‍💼👩‍💼",
+            "visualCaptionVi": "2 nữ nhân viên bán hàng",
+            "template": "___ vendeuses",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elles sont",
+                  "elles sont"
+                ]
+              }
+            ],
+            "explanationVi": "vendeuses là giống cái số nhiều → Elles sont vendeuses."
+          },
+          {
+            "id": "a1_u01_ex08_i08",
+            "visualCue": "🎺👨‍🎤👨‍🎤",
+            "visualCaptionVi": "Các nam nhạc công dàn nhạc",
+            "template": "___ musiciens",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils sont",
+                  "ils sont"
+                ]
+              }
+            ],
+            "explanationVi": "musiciens là giống đực số nhiều → Ils sont musiciens."
+          }
+        ]
+      }
+    }
+  ],
+  "conceptIds": [
+    "concept_verbs_aux"
+  ],
+  "prerequisiteUnitIds": [],
+  "nextInSpiralUnitIds": [
+    "a1_u06",
+    "a2_u01"
+  ]
+}

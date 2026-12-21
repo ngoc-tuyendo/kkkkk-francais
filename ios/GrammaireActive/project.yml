@@ -1,0 +1,33 @@
+name: GrammaireActive
+options:
+  bundleIdPrefix: com.grammaireactive
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "16.0"
+
+packages:
+  GrammaireCore:
+    path: ..
+
+targets:
+  GrammaireActive:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: App
+        excludes:
+          - Info.plist
+    resources:
+      - path: App/Resources
+    info:
+      path: App/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.grammaireactive.app
+        SWIFT_VERSION: "6.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: NO
+    dependencies:
+      - package: GrammaireCore
+        product: GrammaireCore
