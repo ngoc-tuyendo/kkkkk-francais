@@ -39,7 +39,7 @@ struct CrosswordGridView: View {
     }
 
     var body: some View {
-        ScrollView {
+        ResettableScrollView(trigger: exercise.id) {
             VStack(spacing: 14) {
                 ExerciseHeaderBanner(
                     exercise: exercise,

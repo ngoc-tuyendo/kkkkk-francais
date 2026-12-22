@@ -87,7 +87,7 @@ struct ToolboxView: View {
                         .frame(maxWidth: 960)
                         .frame(maxWidth: .infinity, maxHeight: .infinity)
                 } else {
-                    ScrollView {
+                    ResettableScrollView(trigger: "\(settings.selectedToolboxTab.rawValue)|\(selectedVerbGroup)") {
                         Group {
                             switch settings.selectedToolboxTab {
                             case .audio:
@@ -371,30 +371,43 @@ struct ToolboxView: View {
                             slow: settings.slowSpeechDefault
                         )
                     } label: {
-                        HStack {
+                        ProportionalTableRowLayout(weights: [0.34, 0.66]) {
                             Text(row.pronoun)
                                 .font(.system(size: 12, weight: .semibold))
                                 .foregroundStyle(AppTheme.textMuted)
-                                .frame(width: 96, alignment: .leading)
-                            Text(row.form)
-                                .font(AppTheme.FontStyle.bodyMedium)
-                                .foregroundStyle(AppTheme.textPrimary)
-                            Spacer()
-                            Image(systemName: "speaker.wave.1")
-                                .font(.system(size: 10))
-                                .foregroundStyle(AppTheme.textSubtle)
+                                .multilineTextAlignment(.leading)
+                                .fixedSize(horizontal: false, vertical: true)
+                                .padding(.horizontal, 10)
+                                .padding(.vertical, 8)
+                                .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
+                                .overlay(alignment: .trailing) {
+                                    Rectangle()
+                                        .fill(AppTheme.divider)
+                                        .frame(width: 1)
+                                }
+
+                            HStack(spacing: 8) {
+                                Text(row.form)
+                                    .font(AppTheme.FontStyle.bodyMedium)
+                                    .foregroundStyle(AppTheme.textPrimary)
+                                    .multilineTextAlignment(.leading)
+                                    .fixedSize(horizontal: false, vertical: true)
+                                Spacer(minLength: 4)
+                                Image(systemName: "speaker.wave.1")
+                                    .font(.system(size: 10))
+                                    .foregroundStyle(AppTheme.textSubtle)
+                            }
+                            .padding(.horizontal, 10)
+                            .padding(.vertical, 8)
+                            .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
                         }
-                        .padding(.horizontal, 10)
-                        .padding(.vertical, 8)
+                        .background(idx.isMultiple(of: 2) ? AppTheme.nestedBg : AppTheme.cardBg)
                         .contentShape(Rectangle())
                     }
                     .buttonStyle(.plain)
                 }
             }
-            .background(
-                RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
-                    .fill(AppTheme.nestedBg)
-            )
+            .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous))
             .overlay(
                 RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
                     .stroke(AppTheme.border, lineWidth: 1)

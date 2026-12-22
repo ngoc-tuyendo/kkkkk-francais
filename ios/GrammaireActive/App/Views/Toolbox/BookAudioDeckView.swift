@@ -239,7 +239,9 @@ struct BookAudioDeckView: View {
             }
 
             // SCROLLABLE PLAYLIST BELOW THE PINNED CARD
-            ScrollView {
+            ResettableScrollView(
+                trigger: "\(selectedLevel.rawValue)|\(selectedModule)|\(selectedUnit)|\(exactChunksOnly)|\(displayMode)"
+            ) {
                 VStack(alignment: .leading, spacing: 10) {
                     if levelCards.isEmpty {
                         comingSoonLevelCard
@@ -459,7 +461,7 @@ struct BookAudioDeckView: View {
                     .foregroundStyle(AppTheme.textMuted)
             }
 
-            // Row 2: Swipeable French Transcript Surface (Tap to hide / reveal)
+            // Row 2: French Transcript Surface (Tap to hide/reveal; double-tap word or drag-select phrase -> Speak)
             Group {
                 if hideText {
                     HStack(spacing: 8) {
@@ -472,16 +474,46 @@ struct BookAudioDeckView: View {
                     }
                     .frame(maxWidth: .infinity)
                     .frame(minHeight: 54)
+                    .contentShape(Rectangle())
+                    .onTapGesture {
+                        withAnimation(AppTheme.Motion.quick) {
+                            audio.blindListeningMode = false
+                        }
+                    }
+                    .gesture(
+                        DragGesture(minimumDistance: 24)
+                            .onChanged { value in
+                                if abs(value.translation.width) > abs(value.translation.height) {
+                                    cardDragOffset = value.translation.width * 0.35
+                                }
+                            }
+                            .onEnded { value in
+                                let threshold: CGFloat = 55
+                                withAnimation(AppTheme.Motion.spring) {
+                                    cardDragOffset = 0
+                                }
+                                if value.translation.width < -threshold {
+                                    advanceDeckForward()
+                                } else if value.translation.width > threshold {
+                                    advanceDeckBackward()
+                                }
+                            }
+                    )
                 } else if card.isExactChunk {
-                    Text(card.textFr)
-                        .font(.system(size: 16.5, weight: .bold))
-                        .foregroundStyle(AppTheme.textPrimary)
-                        .multilineTextAlignment(.leading)
-                        .lineLimit(3)
-                        .fixedSize(horizontal: false, vertical: true)
-                        .frame(maxWidth: .infinity, minHeight: 52, alignment: .leading)
+                    SelectableFrenchText(
+                        text: card.textFr,
+                        fontSize: 16.5,
+                        weight: .bold,
+                        color: AppTheme.textPrimary,
+                        onSingleTap: {
+                            withAnimation(AppTheme.Motion.quick) {
+                                audio.blindListeningMode = true
+                            }
+                        }
+                    )
+                    .frame(maxWidth: .infinity, minHeight: 52, alignment: .leading)
                 } else {
-                    ScrollView {
+                    ResettableScrollView(trigger: card.id) {
                         VStack(alignment: .leading, spacing: 4) {
                             ForEach(Array(card.linesFr.enumerated()), id: \.offset) { idx, line in
                                 HStack(alignment: .top, spacing: 5) {
@@ -491,10 +523,17 @@ struct BookAudioDeckView: View {
                                             .foregroundStyle(palette.text)
                                             .frame(width: 20, alignment: .trailing)
                                     }
-                                    Text(line)
-                                        .font(AppTheme.FontStyle.bodyMedium)
-                                        .foregroundStyle(AppTheme.textPrimary)
-                                        .fixedSize(horizontal: false, vertical: true)
+                                    SelectableFrenchText(
+                                        text: line,
+                                        fontSize: 13.5,
+                                        weight: .medium,
+                                        color: AppTheme.textPrimary,
+                                        onSingleTap: {
+                                            withAnimation(AppTheme.Motion.quick) {
+                                                audio.blindListeningMode = true
+                                            }
+                                        }
+                                    )
                                 }
                             }
                         }
@@ -513,32 +552,7 @@ struct BookAudioDeckView: View {
                 RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
                     .stroke(isThisPlaying ? palette.border : AppTheme.border, lineWidth: isThisPlaying ? 1.5 : 1)
             )
-            .contentShape(RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous))
-            .onTapGesture {
-                withAnimation(AppTheme.Motion.quick) {
-                    audio.blindListeningMode.toggle()
-                }
-            }
             .offset(x: cardDragOffset)
-            .gesture(
-                DragGesture(minimumDistance: 24)
-                    .onChanged { value in
-                        if abs(value.translation.width) > abs(value.translation.height) {
-                            cardDragOffset = value.translation.width * 0.35
-                        }
-                    }
-                    .onEnded { value in
-                        let threshold: CGFloat = 55
-                        withAnimation(AppTheme.Motion.spring) {
-                            cardDragOffset = 0
-                        }
-                        if value.translation.width < -threshold {
-                            advanceDeckForward()
-                        } else if value.translation.width > threshold {
-                            advanceDeckBackward()
-                        }
-                    }
-            )
 
             // Row 3: Slim Scrubber + Compact Time / Active Repeat Badge
             VStack(spacing: 3) {

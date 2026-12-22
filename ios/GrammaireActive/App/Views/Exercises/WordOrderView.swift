@@ -25,7 +25,7 @@ struct WordOrderView: View {
     }
 
     var body: some View {
-        ScrollView {
+        ResettableScrollView(trigger: index) {
             VStack(spacing: 14) {
                 ExerciseHeaderBanner(
                     exercise: exercise,

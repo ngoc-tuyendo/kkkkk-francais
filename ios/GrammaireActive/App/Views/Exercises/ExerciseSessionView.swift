@@ -150,7 +150,7 @@ struct ExerciseSessionView: View {
         let accuracyPct = finalTotal > 0 ? (Double(finalCorrect) / Double(finalTotal)) * 100.0 : 100.0
         let scorePalette = DomainPalette.forScore(accuracyPct)
 
-        return ScrollView {
+        return ResettableScrollView(trigger: isFinished) {
             VStack(spacing: 16) {
                 VStack(spacing: 16) {
                     CircularScoreGauge(
@@ -366,16 +366,19 @@ struct ExerciseHeaderBanner: View {
             }
 
             VStack(alignment: .leading, spacing: 3) {
-                Text(exercise.instructionFr)
-                    .font(AppTheme.FontStyle.sectionTitle)
-                    .foregroundStyle(AppTheme.textPrimary)
+                SelectableFrenchText(
+                    text: exercise.instructionFr,
+                    fontSize: 14,
+                    weight: .bold,
+                    color: AppTheme.textPrimary
+                )
                 Text(exercise.instructionVi)
                     .font(AppTheme.FontStyle.caption)
                     .foregroundStyle(AppTheme.textMuted)
             }
 
             if let ex = exercise.example, let p = ex.promptFr, let a = ex.answerFr {
-                HStack(spacing: 6) {
+                HStack(alignment: .top, spacing: 6) {
                     Text("EXAMPLE")
                         .font(.system(size: 10, weight: .bold))
                         .foregroundStyle(DomainPalette.blue.text)
@@ -385,10 +388,12 @@ struct ExerciseHeaderBanner: View {
                             RoundedRectangle(cornerRadius: AppTheme.Radius.xs, style: .continuous)
                                 .fill(DomainPalette.blue.softBg)
                         )
-                    Text("\(p) → \(a)")
-                        .font(AppTheme.FontStyle.caption)
-                        .foregroundStyle(AppTheme.textBody)
-                        .lineLimit(2)
+                    SelectableFrenchText(
+                        text: "\(p) → \(a)",
+                        fontSize: 12,
+                        weight: .regular,
+                        color: AppTheme.textBody
+                    )
                 }
             }
         }
@@ -472,9 +477,12 @@ struct FeedbackCardView: View {
                 }
             }
 
-            Text(result.feedbackVi)
-                .font(AppTheme.FontStyle.body)
-                .foregroundStyle(AppTheme.textBody)
+            SelectableFrenchText(
+                text: result.feedbackVi,
+                fontSize: 13.5,
+                weight: .regular,
+                color: AppTheme.textBody
+            )
 
             if result.status != .correct, let onRetry {
                 HStack(spacing: 10) {

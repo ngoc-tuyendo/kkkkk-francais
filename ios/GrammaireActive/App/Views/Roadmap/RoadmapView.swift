@@ -126,7 +126,9 @@ struct RoadmapView: View {
                 }
             }
 
-            ScrollView {
+            ResettableScrollView(
+                trigger: "\(browseMode)|\(store.selectedLevel.rawValue)|\(selectedConceptId)|\(searchQuery.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)"
+            ) {
                 VStack(alignment: .leading, spacing: 14) {
                     if !searchQuery.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
                         globalSearchResults

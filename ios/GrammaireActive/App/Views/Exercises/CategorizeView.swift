@@ -18,7 +18,7 @@ struct CategorizeView: View {
     }
 
     var body: some View {
-        ScrollView {
+        ResettableScrollView(trigger: index) {
             VStack(spacing: 14) {
                 ExerciseHeaderBanner(
                     exercise: exercise,
@@ -30,10 +30,13 @@ struct CategorizeView: View {
                     Text("CATEGORIZE")
                         .font(AppTheme.FontStyle.microHeader)
                         .foregroundStyle(AppTheme.textMuted)
-                    Text(currentItem.text)
-                        .font(.system(size: 18, weight: .bold))
-                        .foregroundStyle(AppTheme.textPrimary)
-                        .multilineTextAlignment(.center)
+                    SelectableFrenchText(
+                        text: currentItem.text,
+                        fontSize: 18,
+                        weight: .bold,
+                        color: AppTheme.textPrimary,
+                        alignment: .center
+                    )
                 }
                 .padding(.horizontal, 18)
                 .padding(.vertical, 24)

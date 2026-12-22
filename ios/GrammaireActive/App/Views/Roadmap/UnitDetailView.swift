@@ -56,7 +56,7 @@ struct UnitDetailView: View {
                     .background(Capsule().fill(levelPalette.softBg))
             }
 
-            ScrollView {
+            ResettableScrollView(trigger: "\(unit.id)|\(segment)") {
                 VStack(alignment: .leading, spacing: 14) {
                     unitBanner
 
@@ -95,9 +95,12 @@ struct UnitDetailView: View {
             Text("\(unit.cefrLevel) · UNITÉ \(unit.unitNumber) · \(unit.sourcePages.count > 1 ? "PAGES" : "PAGE") \(unit.sourcePages.map(String.init).joined(separator: ", "))")
                 .font(.system(size: 10.5, weight: .heavy))
                 .foregroundStyle(levelPalette.text)
-            Text(unit.titleFr)
-                .font(AppTheme.FontStyle.hero)
-                .foregroundStyle(AppTheme.textPrimary)
+            SelectableFrenchText(
+                text: unit.titleFr,
+                fontSize: 22,
+                weight: .heavy,
+                color: AppTheme.textPrimary
+            )
             Text(unit.titleVi)
                 .font(AppTheme.FontStyle.body)
                 .foregroundStyle(AppTheme.textMuted)
@@ -190,10 +193,13 @@ struct UnitDetailView: View {
 
     private var theoryContent: some View {
         VStack(alignment: .leading, spacing: 14) {
-            Text(unit.grammarLesson.summaryVi)
-                .font(AppTheme.FontStyle.body)
-                .foregroundStyle(AppTheme.textBody)
-                .padding(14)
+            SelectableFrenchText(
+                text: unit.grammarLesson.summaryVi,
+                fontSize: 13.5,
+                weight: .regular,
+                color: AppTheme.textBody
+            )
+            .padding(14)
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .background(
                     RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
@@ -217,56 +223,107 @@ struct UnitDetailView: View {
         }
     }
 
-    private func grammarTableCard(_ table: GrammarTable) -> some View {
-        VStack(alignment: .leading, spacing: 10) {
-            Text(table.titleFr)
-                .font(AppTheme.FontStyle.sectionTitle)
-                .foregroundStyle(AppTheme.textPrimary)
-            Text(table.titleVi)
-                .font(AppTheme.FontStyle.caption)
-                .foregroundStyle(AppTheme.textMuted)
+    private func columnWeights(for table: GrammarTable, colCount: Int) -> [CGFloat] {
+        guard colCount > 0 else { return [] }
+        return (0..<colCount).map { col in
+            let headerLen = col < table.headers.count ? table.headers[col].count : 0
+            let maxCellLen = table.rows.reduce(headerLen) { best, row in
+                guard col < row.count else { return best }
+                return max(best, row[col].count)
+            }
+            let clamped = min(42, max(8, maxCellLen))
+            return sqrt(CGFloat(clamped))
+        }
+    }
 
-            Grid(alignment: .leading, horizontalSpacing: 6, verticalSpacing: 6) {
-                GridRow {
-                    ForEach(table.headers, id: \.self) { header in
-                        Text(header)
-                            .font(.system(size: 11, weight: .bold))
-                            .foregroundStyle(.white)
-                            .padding(.vertical, 6)
-                            .padding(.horizontal, 8)
-                            .frame(maxWidth: .infinity, alignment: .leading)
-                            .background(levelPalette.solid)
-                    }
-                }
-                ForEach(Array(table.rows.enumerated()), id: \.offset) { idx, row in
-                    GridRow {
-                        ForEach(Array(row.enumerated()), id: \.offset) { colIdx, cell in
-                            Button {
-                                if colIdx > 0 {
-                                    speech.speakFrench(
-                                        cell.replacingOccurrences(of: "/", with: ", "),
-                                        slow: settings.slowSpeechDefault
-                                    )
+    private func grammarTableCard(_ table: GrammarTable) -> some View {
+        let colCount = max(table.headers.count, table.rows.map(\.count).max() ?? 0)
+        let weights = columnWeights(for: table, colCount: colCount)
+        let paddedHeaders: [String] = (0..<colCount).map { idx in
+            idx < table.headers.count ? table.headers[idx] : ""
+        }
+
+        return VStack(alignment: .leading, spacing: 10) {
+            VStack(alignment: .leading, spacing: 2) {
+                Text(table.titleFr)
+                    .font(AppTheme.FontStyle.sectionTitle)
+                    .foregroundStyle(AppTheme.textPrimary)
+                Text(table.titleVi)
+                    .font(AppTheme.FontStyle.caption)
+                    .foregroundStyle(AppTheme.textMuted)
+            }
+
+            if colCount > 0 {
+                VStack(spacing: 0) {
+                    // Unified Header Row
+                    ProportionalTableRowLayout(weights: weights) {
+                        ForEach(Array(paddedHeaders.enumerated()), id: \.offset) { colIdx, header in
+                            Text(header)
+                                .font(.system(size: 11, weight: .bold))
+                                .foregroundStyle(.white)
+                                .multilineTextAlignment(.leading)
+                                .fixedSize(horizontal: false, vertical: true)
+                                .padding(.vertical, 8)
+                                .padding(.horizontal, 8)
+                                .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
+                                .overlay(alignment: .trailing) {
+                                    if colIdx < colCount - 1 {
+                                        Rectangle()
+                                            .fill(Color.white.opacity(0.20))
+                                            .frame(width: 1)
+                                    }
                                 }
-                            } label: {
-                                Text(cell)
-                                    .font(colIdx == 0 ? AppTheme.FontStyle.microHeader : AppTheme.FontStyle.bodyMedium)
-                                    .foregroundStyle(AppTheme.textPrimary)
-                                    .padding(.vertical, 6)
-                                    .padding(.horizontal, 8)
-                                    .frame(maxWidth: .infinity, alignment: .leading)
-                                    .background(idx.isMultiple(of: 2) ? AppTheme.nestedBg : AppTheme.cardBg)
-                            }
-                            .buttonStyle(.plain)
                         }
                     }
+                    .background(levelPalette.solid)
+
+                    // Unified Body Rows (full-width continuous background + aligned vertical dividers)
+                    ForEach(Array(table.rows.enumerated()), id: \.offset) { rowIdx, row in
+                        let paddedRow: [String] = (0..<colCount).map { idx in
+                            idx < row.count ? row[idx] : ""
+                        }
+
+                        Rectangle()
+                            .fill(AppTheme.divider)
+                            .frame(height: 1)
+
+                        ProportionalTableRowLayout(weights: weights) {
+                            ForEach(Array(paddedRow.enumerated()), id: \.offset) { colIdx, cell in
+                                SelectableFrenchText(
+                                    text: cell,
+                                    fontSize: colIdx == 0 ? 11 : 13.5,
+                                    weight: colIdx == 0 ? .bold : .medium,
+                                    color: AppTheme.textPrimary,
+                                    onSingleTap: colIdx > 0 && !cell.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+                                        ? {
+                                            speech.speakFrench(
+                                                cell.replacingOccurrences(of: "/", with: ", "),
+                                                slow: settings.slowSpeechDefault
+                                            )
+                                        }
+                                        : nil
+                                )
+                                .padding(.vertical, 8)
+                                .padding(.horizontal, 8)
+                                .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
+                                .overlay(alignment: .trailing) {
+                                    if colIdx < colCount - 1 {
+                                        Rectangle()
+                                            .fill(AppTheme.divider)
+                                            .frame(width: 1)
+                                    }
+                                }
+                            }
+                        }
+                        .background(rowIdx.isMultiple(of: 2) ? AppTheme.nestedBg : AppTheme.cardBg)
+                    }
                 }
+                .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.sm, style: .continuous))
+                .overlay(
+                    RoundedRectangle(cornerRadius: AppTheme.Radius.sm, style: .continuous)
+                        .stroke(AppTheme.border, lineWidth: 1)
+                )
             }
-            .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.sm, style: .continuous))
-            .overlay(
-                RoundedRectangle(cornerRadius: AppTheme.Radius.sm, style: .continuous)
-                    .stroke(AppTheme.border, lineWidth: 1)
-            )
 
             Text("Tap any French cell to listen.")
                 .font(AppTheme.FontStyle.micro)
@@ -303,21 +360,31 @@ struct UnitDetailView: View {
                     .foregroundStyle(palette.text)
             }
 
-            Text(rule.bodyFr)
-                .font(AppTheme.FontStyle.bodyMedium.italic())
-                .foregroundStyle(AppTheme.textPrimary)
-            Text(rule.bodyVi)
-                .font(AppTheme.FontStyle.body)
-                .foregroundStyle(AppTheme.textMuted)
+            SelectableFrenchText(
+                text: rule.bodyFr,
+                fontSize: 13.5,
+                weight: .medium,
+                italic: true,
+                color: AppTheme.textPrimary
+            )
+            SelectableFrenchText(
+                text: rule.bodyVi,
+                fontSize: 13.5,
+                weight: .regular,
+                color: AppTheme.textMuted
+            )
 
             if let examples = rule.examples, !examples.isEmpty {
                 Rectangle().fill(AppTheme.divider).frame(height: 1)
                 ForEach(examples, id: \.self) { ex in
                     HStack {
                         VStack(alignment: .leading, spacing: 2) {
-                            Text(ex.fr)
-                                .font(AppTheme.FontStyle.bodyMedium)
-                                .foregroundStyle(AppTheme.textPrimary)
+                            SelectableFrenchText(
+                                text: ex.fr,
+                                fontSize: 13.5,
+                                weight: .medium,
+                                color: AppTheme.textPrimary
+                            )
                             Text(ex.vi)
                                 .font(AppTheme.FontStyle.caption)
                                 .foregroundStyle(AppTheme.textMuted)

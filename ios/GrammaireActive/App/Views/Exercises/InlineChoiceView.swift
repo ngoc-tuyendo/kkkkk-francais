@@ -21,7 +21,7 @@ struct InlineChoiceView: View {
     }
 
     var body: some View {
-        ScrollView {
+        ResettableScrollView(trigger: index) {
             VStack(spacing: 14) {
                 ExerciseHeaderBanner(
                     exercise: exercise,
@@ -59,11 +59,14 @@ struct InlineChoiceView: View {
                         }
                     }
 
-                    Text("\(currentItem.beforeBlank)  ___  \(currentItem.afterBlank)")
-                        .font(.system(size: 18, weight: .bold))
-                        .foregroundStyle(AppTheme.textPrimary)
-                        .multilineTextAlignment(.center)
-                        .padding(.vertical, 10)
+                    SelectableFrenchText(
+                        text: "\(currentItem.beforeBlank)  ___  \(currentItem.afterBlank)",
+                        fontSize: 18,
+                        weight: .bold,
+                        color: AppTheme.textPrimary,
+                        alignment: .center
+                    )
+                    .padding(.vertical, 10)
 
                     HStack(spacing: 10) {
                         ForEach(currentItem.options, id: \.self) { option in

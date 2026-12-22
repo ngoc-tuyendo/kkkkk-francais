@@ -99,6 +99,7 @@
 		B00000020000000000000141 /* a1_cd_41.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000141 /* a1_cd_41.mp3 */; };
 		B00000020000000000000142 /* a1_cd_42.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000142 /* a1_cd_42.mp3 */; };
 		B00000020000000000000143 /* a1_cd_43.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000143 /* a1_cd_43.mp3 */; };
+		B00000010000000000000025 /* SelectableFrenchText.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000025 /* SelectableFrenchText.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -195,6 +196,7 @@
 		F00000020000000000000141 /* a1_cd_41.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_41.mp3; sourceTree = "<group>"; };
 		F00000020000000000000142 /* a1_cd_42.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_42.mp3; sourceTree = "<group>"; };
 		F00000020000000000000143 /* a1_cd_43.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = App/Resources/a1_cd_43.mp3; sourceTree = "<group>"; };
+		F00000010000000000000025 /* SelectableFrenchText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Theme/SelectableFrenchText.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -246,6 +248,7 @@
 				F00000010000000000000019 /* SelfEvaluationView.swift */,
 				F00000010000000000000023 /* BookAudioPlayerService.swift */,
 				F00000010000000000000024 /* BookAudioDeckView.swift */,
+				F00000010000000000000025 /* SelectableFrenchText.swift */,
 				G00000010000000000000002 /* Resources */,
 			);
 			name = App;
@@ -493,6 +496,7 @@
 				B00000010000000000000018 /* ToolboxView.swift in Sources */,
 				B00000010000000000000023 /* BookAudioPlayerService.swift in Sources */,
 				B00000010000000000000024 /* BookAudioDeckView.swift in Sources */,
+				B00000010000000000000025 /* SelectableFrenchText.swift in Sources */,
 				B00000010000000000000019 /* SelfEvaluationView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

@@ -677,7 +677,7 @@ struct FrostedHeaderBar<Content: View>: View {
                 .fill(AppTheme.border)
                 .frame(height: 1)
         }
-        .background(AppTheme.barBg)
+        .background(AppTheme.barBg.ignoresSafeArea(edges: .top))
     }
 }
 
@@ -742,15 +742,19 @@ struct UnifiedBottomBar: View {
                     .fill(AppTheme.border)
                     .frame(height: 1)
 
-                if isDesktop {
-                    desktopDock
-                } else {
-                    mobileBar
+                Group {
+                    if isDesktop {
+                        desktopDock
+                    } else {
+                        mobileBar
+                    }
                 }
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
             }
-            .background(AppTheme.barBg)
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
         }
         .frame(height: 54)
+        .background(AppTheme.barBg.ignoresSafeArea(edges: .bottom))
     }
 
     private var mobileBar: some View {
@@ -856,6 +860,98 @@ struct UnifiedBottomBar: View {
         .padding(.horizontal, 16)
         .frame(maxWidth: 1120)
         .frame(maxWidth: .infinity)
+    }
+}
+
+// MARK: - Auto-Scroll-to-Top ScrollView Wrapper
+
+struct ResettableScrollView<Trigger: Equatable, Content: View>: View {
+    let trigger: Trigger
+    var showsIndicators: Bool = true
+    @ViewBuilder let content: () -> Content
+
+    private let topAnchorId = "resettable_scroll_top_anchor"
+
+    var body: some View {
+        ScrollViewReader { proxy in
+            ScrollView(showsIndicators: showsIndicators) {
+                VStack(spacing: 0) {
+                    Color.clear
+                        .frame(maxWidth: .infinity)
+                        .frame(height: 1)
+                        .id(topAnchorId)
+                    content()
+                }
+                .padding(.top, -1)
+            }
+            .onAppear {
+                Task { @MainActor in
+                    proxy.scrollTo(topAnchorId, anchor: .top)
+                }
+            }
+            .onChange(of: trigger) { _, _ in
+                withAnimation(AppTheme.Motion.quick) {
+                    proxy.scrollTo(topAnchorId, anchor: .top)
+                }
+            }
+        }
+    }
+}
+
+// MARK: - Pixel-Aligned Proportional Table Row Layout
+
+struct ProportionalTableRowLayout: Layout {
+    let weights: [CGFloat]
+
+    private func resolvedColumnWidths(totalWidth: CGFloat, count: Int) -> [CGFloat] {
+        guard count > 0, totalWidth > 0 else { return [] }
+        let safeWeights: [CGFloat] = (0..<count).map { idx in
+            let w = idx < weights.count ? weights[idx] : 1.0
+            return max(0.2, w)
+        }
+        let sum = safeWeights.reduce(0, +)
+        var widths: [CGFloat] = []
+        widths.reserveCapacity(count)
+        var used: CGFloat = 0
+        for i in 0..<count {
+            if i == count - 1 {
+                widths.append(max(0, totalWidth - used))
+            } else {
+                let w = (totalWidth * (safeWeights[i] / sum)).rounded(.down)
+                widths.append(w)
+                used += w
+            }
+        }
+        return widths
+    }
+
+    func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {
+        let count = subviews.count
+        guard count > 0 else { return .zero }
+        let totalWidth = proposal.width ?? 320
+        let colWidths = resolvedColumnWidths(totalWidth: totalWidth, count: count)
+        var maxHeight: CGFloat = 0
+        for (idx, view) in subviews.enumerated() {
+            let size = view.sizeThatFits(ProposedViewSize(width: colWidths[idx], height: nil))
+            maxHeight = max(maxHeight, size.height)
+        }
+        return CGSize(width: totalWidth, height: maxHeight)
+    }
+
+    func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) {
+        let count = subviews.count
+        guard count > 0 else { return }
+        let colWidths = resolvedColumnWidths(totalWidth: bounds.width, count: count)
+        var x = bounds.minX
+        for (idx, view) in subviews.enumerated() {
+            let w = colWidths[idx]
+            view.place(
+                at: CGPoint(x: x, y: bounds.minY),
+                anchor: .topLeading,
+                proposal: ProposedViewSize(width: w, height: bounds.height)
+            )
+            x += w
+        }
     }
 }
 
@@ -1112,7 +1208,7 @@ struct SettingsSheetView: View {
                 .frame(height: 1)
 
             // Body
-            ScrollView {
+            ResettableScrollView(trigger: page) {
                 Group {
                     if page == .main {
                         mainSettingsContent(settings: $settings)

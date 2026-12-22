@@ -22,7 +22,7 @@ struct FillInBlankView: View {
     }
 
     var body: some View {
-        ScrollView {
+        ResettableScrollView(trigger: index) {
             VStack(spacing: 14) {
                 ExerciseHeaderBanner(
                     exercise: exercise,
@@ -82,12 +82,15 @@ struct FillInBlankView: View {
                         }
                     }
 
-                    Text(currentItem.template)
-                        .font(.system(size: 17, weight: .bold))
-                        .foregroundStyle(AppTheme.textPrimary)
-                        .multilineTextAlignment(.center)
-                        .frame(maxWidth: .infinity)
-                        .padding(.vertical, 8)
+                    SelectableFrenchText(
+                        text: currentItem.template,
+                        fontSize: 17,
+                        weight: .bold,
+                        color: AppTheme.textPrimary,
+                        alignment: .center
+                    )
+                    .frame(maxWidth: .infinity)
+                    .padding(.vertical, 8)
 
                     VStack(spacing: 10) {
                         ForEach(0..<currentItem.blanks.count, id: \.self) { bIdx in

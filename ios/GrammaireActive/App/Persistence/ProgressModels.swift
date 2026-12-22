@@ -174,6 +174,27 @@ struct LocalProgressBackup {
     let evalRecords: [AutoEvaluationRecord]
 }
 
+private struct LocalProgressDiskSnapshot: Codable {
+    struct AttemptSnapshot: Codable {
+        let id: UUID
+        let levelId: String
+        let unitId: String
+        let exerciseId: String
+        let itemId: String
+        let grammarTag: String
+        let userAnswer: String
+        let gradeStatusRaw: String
+        let attemptedAt: Date
+    }
+
+    let schemaVersion: Int
+    let savedAt: Date
+    let progressRecords: [AppBackupPayload.UnitProgressSnapshot]
+    let attempts: [AttemptSnapshot]
+    let srsCards: [AppBackupPayload.SRSCardSnapshot]
+    let evalRecords: [AppBackupPayload.AutoEvalSnapshot]
+}
+
 @MainActor
 @Observable
 final class LocalProgressStore {
@@ -182,26 +203,184 @@ final class LocalProgressStore {
     var srsCards: [SRSCardRecord] = []
     var evalRecords: [AutoEvaluationRecord] = []
 
+    private let maxPersistedAttempts = 2000
+
+    init() {
+        loadFromDisk()
+    }
+
+    private var storageFileURL: URL? {
+        guard let base = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask).first else {
+            return nil
+        }
+        let dir = base.appendingPathComponent("GrammaireActive", isDirectory: true)
+        try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+        return dir.appendingPathComponent("local_progress.json")
+    }
+
     func insert(_ record: UnitProgressRecord) {
         progressRecords.removeAll { $0.unitId == record.unitId }
         progressRecords.append(record)
+        try? save()
     }
 
     func insert(_ attempt: ExerciseAttemptRecord) {
         attempts.append(attempt)
+        if attempts.count > maxPersistedAttempts {
+            attempts = Array(attempts.suffix(maxPersistedAttempts))
+        }
+        try? save()
     }
 
     func insert(_ card: SRSCardRecord) {
         srsCards.removeAll { $0.itemId == card.itemId }
         srsCards.append(card)
+        try? save()
+    }
+
+    func delete(_ card: SRSCardRecord) {
+        srsCards.removeAll { $0.itemId == card.itemId }
+        try? save()
     }
 
     func insert(_ eval: AutoEvaluationRecord) {
         evalRecords.removeAll { $0.criterionId == eval.criterionId }
         evalRecords.append(eval)
+        try? save()
     }
 
-    func save() throws {}
+    func save() throws {
+        guard let url = storageFileURL else { return }
+        let snapshot = LocalProgressDiskSnapshot(
+            schemaVersion: 1,
+            savedAt: Date(),
+            progressRecords: progressRecords.map {
+                AppBackupPayload.UnitProgressSnapshot(
+                    unitId: $0.unitId,
+                    levelId: $0.levelId,
+                    theoryCompleted: $0.theoryCompleted,
+                    completedExerciseIds: $0.completedExerciseIds,
+                    totalExercises: $0.totalExercises,
+                    bestAccuracy: $0.bestAccuracy,
+                    xpEarned: $0.xpEarned,
+                    lastStudiedAt: $0.lastStudiedAt
+                )
+            },
+            attempts: attempts.suffix(maxPersistedAttempts).map {
+                LocalProgressDiskSnapshot.AttemptSnapshot(
+                    id: $0.id,
+                    levelId: $0.levelId,
+                    unitId: $0.unitId,
+                    exerciseId: $0.exerciseId,
+                    itemId: $0.itemId,
+                    grammarTag: $0.grammarTag,
+                    userAnswer: $0.userAnswer,
+                    gradeStatusRaw: $0.gradeStatusRaw,
+                    attemptedAt: $0.attemptedAt
+                )
+            },
+            srsCards: srsCards.map {
+                AppBackupPayload.SRSCardSnapshot(
+                    itemId: $0.itemId,
+                    levelId: $0.levelId,
+                    unitId: $0.unitId,
+                    exerciseId: $0.exerciseId,
+                    grammarTag: $0.grammarTag,
+                    promptFr: $0.promptFr,
+                    expectedAnswer: $0.expectedAnswer,
+                    explanationVi: $0.explanationVi,
+                    easeFactor: $0.easeFactor,
+                    intervalDays: $0.intervalDays,
+                    repetitions: $0.repetitions,
+                    lapses: $0.lapses,
+                    nextReviewDate: $0.nextReviewDate,
+                    lastReviewedAt: $0.lastReviewedAt
+                )
+            },
+            evalRecords: evalRecords.map {
+                AppBackupPayload.AutoEvalSnapshot(
+                    criterionId: $0.criterionId,
+                    levelId: $0.levelId,
+                    levelRaw: $0.levelRaw,
+                    updatedAt: $0.updatedAt
+                )
+            }
+        )
+
+        let encoder = JSONEncoder()
+        encoder.dateEncodingStrategy = .iso8601
+        encoder.outputFormatting = [.prettyPrinted, .sortedKeys]
+        let data = try encoder.encode(snapshot)
+        try data.write(to: url, options: .atomic)
+    }
+
+    private func loadFromDisk() {
+        guard let url = storageFileURL,
+              let data = try? Data(contentsOf: url) else { return }
+
+        let decoder = JSONDecoder()
+        decoder.dateDecodingStrategy = .iso8601
+        guard let snapshot = try? decoder.decode(LocalProgressDiskSnapshot.self, from: data) else {
+            return
+        }
+
+        self.progressRecords = snapshot.progressRecords.map { snap in
+            UnitProgressRecord(
+                unitId: snap.unitId,
+                levelId: snap.levelId,
+                theoryCompleted: snap.theoryCompleted,
+                completedExerciseIds: snap.completedExerciseIds,
+                totalExercises: snap.totalExercises,
+                bestAccuracy: snap.bestAccuracy,
+                xpEarned: snap.xpEarned,
+                lastStudiedAt: snap.lastStudiedAt
+            )
+        }
+
+        self.attempts = snapshot.attempts.map { snap in
+            let rec = ExerciseAttemptRecord(
+                levelId: snap.levelId,
+                unitId: snap.unitId,
+                exerciseId: snap.exerciseId,
+                itemId: snap.itemId,
+                grammarTag: snap.grammarTag,
+                userAnswer: snap.userAnswer,
+                status: GradeStatus(rawValue: snap.gradeStatusRaw) ?? .incorrect,
+                attemptedAt: snap.attemptedAt
+            )
+            rec.id = snap.id
+            return rec
+        }
+
+        self.srsCards = snapshot.srsCards.map { snap in
+            let card = SRSCardRecord(
+                itemId: snap.itemId,
+                levelId: snap.levelId,
+                unitId: snap.unitId,
+                exerciseId: snap.exerciseId,
+                grammarTag: snap.grammarTag,
+                promptFr: snap.promptFr,
+                expectedAnswer: snap.expectedAnswer,
+                explanationVi: snap.explanationVi,
+                nextReviewDate: snap.nextReviewDate
+            )
+            card.easeFactor = snap.easeFactor
+            card.intervalDays = snap.intervalDays
+            card.repetitions = snap.repetitions
+            card.lapses = snap.lapses
+            card.lastReviewedAt = snap.lastReviewedAt
+            return card
+        }
+
+        self.evalRecords = snapshot.evalRecords.map { snap in
+            AutoEvaluationRecord(
+                criterionId: snap.criterionId,
+                levelId: snap.levelId,
+                level: SelfEvaluationLevel(rawValue: snap.levelRaw) ?? .pasEncore,
+                updatedAt: snap.updatedAt
+            )
+        }
+    }
 
     func captureBackup() -> LocalProgressBackup {
         LocalProgressBackup(
@@ -217,6 +396,7 @@ final class LocalProgressStore {
         attempts = backup.attempts
         srsCards = backup.srsCards
         evalRecords = backup.evalRecords
+        try? save()
     }
 
     func resetAll() {
@@ -224,6 +404,7 @@ final class LocalProgressStore {
         attempts.removeAll()
         srsCards.removeAll()
         evalRecords.removeAll()
+        try? save()
     }
 }
 

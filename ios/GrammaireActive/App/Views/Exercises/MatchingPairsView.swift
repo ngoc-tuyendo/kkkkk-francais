@@ -19,7 +19,7 @@ struct MatchingPairsView: View {
     @State private var statusIsError: Bool = false
 
     var body: some View {
-        ScrollView {
+        ResettableScrollView(trigger: exercise.id) {
             VStack(spacing: 14) {
                 ExerciseHeaderBanner(
                     exercise: exercise,
@@ -120,8 +120,11 @@ struct MatchingPairsView: View {
         Button(action: action) {
             Text(title)
                 .font(.system(size: 14, weight: .semibold))
-                .frame(maxWidth: .infinity)
-                .frame(height: 42)
+                .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
+                .padding(.horizontal, 10)
+                .padding(.vertical, 8)
+                .frame(maxWidth: .infinity, minHeight: 42)
                 .background(
                     RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
                         .fill(

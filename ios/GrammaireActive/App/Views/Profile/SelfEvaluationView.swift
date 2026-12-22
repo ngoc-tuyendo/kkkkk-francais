@@ -74,14 +74,13 @@ struct SelfEvaluationView: View {
                     SegmentedPillControl(
                         selection: $selectedLevel,
                         options: CEFRLevel.allCases.map { lvl in
-                            let count = store.manifest(for: lvl)?.autoEvaluation.count ?? 0
-                            return SegmentedPillOption(value: lvl, title: lvl.rawValue, badge: "\(count)")
+                            SegmentedPillOption(value: lvl, title: lvl.rawValue)
                         }
                     )
                 }
             }
 
-            ScrollView {
+            ResettableScrollView(trigger: selectedLevel) {
                 VStack(alignment: .leading, spacing: 14) {
                     readinessSummaryCard
 
@@ -142,9 +141,12 @@ struct SelfEvaluationView: View {
     private func criterionCard(_ criterion: AutoEvaluationCriterion) -> some View {
         let level = currentLevel(for: criterion.id)
         return VStack(alignment: .leading, spacing: 10) {
-            Text(criterion.statementFr)
-                .font(AppTheme.FontStyle.bodyMedium)
-                .foregroundStyle(AppTheme.textPrimary)
+            SelectableFrenchText(
+                text: criterion.statementFr,
+                fontSize: 13.5,
+                weight: .medium,
+                color: AppTheme.textPrimary
+            )
             Text(criterion.statementVi)
                 .font(AppTheme.FontStyle.caption)
                 .foregroundStyle(AppTheme.textMuted)

@@ -308,7 +308,7 @@ struct QuickDictionarySheetView: View {
             Rectangle().fill(AppTheme.divider).frame(height: 1)
 
             // Results Body
-            ScrollView {
+            ResettableScrollView(trigger: "\(direction.rawValue)|\(trimmedQuery)|\(dictionary.cachedAIEntries.first?.id ?? "")") {
                 VStack(alignment: .leading, spacing: 12) {
                     if trimmedQuery.isEmpty {
                         emptyPromptSection
@@ -640,24 +640,30 @@ struct QuickDictionarySheetView: View {
                 .foregroundStyle(AppTheme.textPrimary)
 
             if let forms = entry.formsNote, !forms.isEmpty {
-                Text(forms)
-                    .font(AppTheme.FontStyle.caption)
-                    .foregroundStyle(DomainPalette.amber.text)
-                    .padding(.horizontal, 8)
-                    .padding(.vertical, 5)
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .background(
-                        RoundedRectangle(cornerRadius: AppTheme.Radius.xs, style: .continuous)
-                            .fill(DomainPalette.amber.softBg)
-                    )
+                SelectableFrenchText(
+                    text: forms,
+                    fontSize: 12,
+                    weight: .regular,
+                    color: DomainPalette.amber.text
+                )
+                .padding(.horizontal, 8)
+                .padding(.vertical, 5)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .background(
+                    RoundedRectangle(cornerRadius: AppTheme.Radius.xs, style: .continuous)
+                        .fill(DomainPalette.amber.softBg)
+                )
             }
 
             if let exFr = entry.exampleFr {
                 HStack(spacing: 8) {
                     VStack(alignment: .leading, spacing: 2) {
-                        Text(exFr)
-                            .font(AppTheme.FontStyle.caption)
-                            .fontWeight(.semibold)
+                        SelectableFrenchText(
+                            text: exFr,
+                            fontSize: 12,
+                            weight: .semibold,
+                            color: AppTheme.textPrimary
+                        )
                             .foregroundStyle(AppTheme.textBody)
                         if let exVi = entry.exampleVi {
                             Text(exVi)
