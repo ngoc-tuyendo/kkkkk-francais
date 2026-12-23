@@ -280,6 +280,23 @@ enum ToolboxTab: String, CaseIterable, Identifiable, Hashable, Sendable {
     var id: String { rawValue }
 }
 
+enum ReviewTab: String, CaseIterable, Identifiable, Hashable, Sendable {
+    case vocab
+    case grammar
+
+    var id: String { rawValue }
+}
+
+enum RoadmapBrowseMode: String, Hashable, Sendable {
+    case byLevel
+    case bySpiral
+}
+
+enum UnitDetailSegment: String, Hashable, Sendable {
+    case theory
+    case exercises
+}
+
 // MARK: - Theme & App Preferences Manager
 
 enum ThemePreference: String, CaseIterable, Identifiable {
@@ -405,10 +422,31 @@ final class AppSettingsStore {
     var avatarImageData: Data?
     var selectedTab: AppTab = .roadmap
     var selectedToolboxTab: ToolboxTab = .audio
+    var selectedReviewTab: ReviewTab = .vocab
+    var activeStudyUnitCode: String? = nil
     var selectedAudioLevel: CEFRLevel {
         didSet { UserDefaults.standard.set(selectedAudioLevel.rawValue, forKey: "app_selected_audio_level") }
     }
     var showSettingsSheet: Bool = false
+
+    // Preserved Roadmap sub-navigation state across tab switches
+    var roadmapNavigationPath: [String] = []
+    var roadmapBrowseMode: RoadmapBrowseMode = .byLevel
+    var roadmapShowSearch: Bool = false
+    var roadmapSearchQuery: String = ""
+    var roadmapOpenModuleId: String? = nil
+    var roadmapSelectedConceptId: String = "concept_verbs_aux"
+    var roadmapUnitSegments: [String: UnitDetailSegment] = [:]
+    var roadmapResetToken: Int = 0
+
+    func resetRoadmapToRoot() {
+        roadmapNavigationPath.removeAll()
+        roadmapShowSearch = false
+        roadmapSearchQuery = ""
+        roadmapBrowseMode = .byLevel
+        roadmapUnitSegments.removeAll()
+        roadmapResetToken += 1
+    }
 
     var displayName: String {
         let trimmed = userName.trimmingCharacters(in: .whitespacesAndNewlines)

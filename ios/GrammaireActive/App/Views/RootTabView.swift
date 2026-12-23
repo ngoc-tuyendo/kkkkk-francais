@@ -6,7 +6,11 @@ import SwiftData
 struct RootTabView: View {
     @Environment(AppSettingsStore.self) private var settings
     @Environment(BookAudioPlayerService.self) private var bookAudio
+    @Environment(DictionaryService.self) private var dictionary
+    @Environment(VocabularyStore.self) private var vocab
     @Environment(ToastCenter.self) private var toast
+
+    @State private var lastRoadmapTapAt: Date? = nil
 
     #if MAC_PREVIEW
     @Environment(LocalProgressStore.self) private var progressStore
@@ -17,7 +21,10 @@ struct RootTabView: View {
 
     private var dueCount: Int {
         let now = Date()
-        return srsCards.filter { $0.nextReviewDate <= now }.count
+        let grammarDue = srsCards.filter {
+            $0.exerciseId != "dictionary_quick" && $0.nextReviewDate <= now
+        }.count
+        return vocab.dueCount + grammarDue
     }
 
     private var shouldShowMiniAudioBar: Bool {
@@ -60,8 +67,9 @@ struct RootTabView: View {
 
                 // Unified Responsive Bottom Bar (Section 3.2)
                 UnifiedBottomBar(
-                    selectedTab: $settings.selectedTab,
+                    selectedTab: settings.selectedTab,
                     dueCount: dueCount,
+                    onSelectTab: handleTabSelection,
                     onOpenSettings: {
                         settings.showSettingsSheet = true
                     }
@@ -78,6 +86,12 @@ struct RootTabView: View {
                 .padding(.bottom, 66)
                 .zIndex(50)
         }
+        .onAppear {
+            vocab.seedFromExistingHistoryIfNeeded(
+                cachedAIEntries: dictionary.cachedAIEntries,
+                legacyDictionarySRSCards: srsCards
+            )
+        }
         .sheet(isPresented: $settings.showSettingsSheet) {
             SettingsSheetView()
                 .presentationDetents([.medium, .large])
@@ -85,6 +99,35 @@ struct RootTabView: View {
                 #if os(macOS)
                 .frame(minWidth: 380, idealWidth: 420, minHeight: 460, idealHeight: 520)
                 #endif
+        }
+    }
+
+    private func handleTabSelection(_ tab: AppTab) {
+        if tab == .roadmap {
+            let now = Date()
+            let isDoubleTap = lastRoadmapTapAt.map { now.timeIntervalSince($0) <= 0.45 } ?? false
+
+            if settings.selectedTab != .roadmap {
+                // 1st press from another tab: return to preserved sub-screen in Roadmap
+                withAnimation(AppTheme.Motion.quick) {
+                    settings.selectedTab = .roadmap
+                }
+                lastRoadmapTapAt = now
+            } else if isDoubleTap {
+                // 2nd consecutive press: pop all the way back to Roadmap start screen
+                lastRoadmapTapAt = nil
+                withAnimation(AppTheme.Motion.spring) {
+                    settings.resetRoadmapToRoot()
+                }
+            } else {
+                // 1st press while already on Roadmap: wait for a possible 2nd consecutive press
+                lastRoadmapTapAt = now
+            }
+        } else {
+            lastRoadmapTapAt = nil
+            withAnimation(AppTheme.Motion.quick) {
+                settings.selectedTab = tab
+            }
         }
     }
 }

@@ -5,13 +5,9 @@ import SwiftData
 import GrammaireCore
 
 struct RoadmapView: View {
-    private enum BrowseMode: Hashable {
-        case byLevel
-        case bySpiral
-    }
-
     @Environment(CurriculumStore.self) private var store
     @Environment(AppSettingsStore.self) private var settings
+    @Environment(VocabularyStore.self) private var vocab
 
     #if MAC_PREVIEW
     @Environment(LocalProgressStore.self) private var progressStore
@@ -26,19 +22,13 @@ struct RoadmapView: View {
     @Query private var srsCards: [SRSCardRecord]
     #endif
 
-    @State private var browseMode: BrowseMode = .byLevel
-    @State private var showSearch: Bool = false
-    @State private var searchQuery: String = ""
-    @State private var openModuleId: String?
-    @State private var selectedConceptId: String = "concept_verbs_aux"
-    @State private var navigationPath: [String] = []
-
     private var totalXP: Int {
         progressRecords.reduce(0) { $0 + $1.xpEarned }
     }
 
     var body: some View {
-        NavigationStack(path: $navigationPath) {
+        @Bindable var settings = settings
+        NavigationStack(path: $settings.roadmapNavigationPath) {
             roadmapBody
                 .hideNavigationChrome()
                 .navigationDestination(for: String.self) { unitId in
@@ -46,20 +36,20 @@ struct RoadmapView: View {
                         UnitDetailView(
                             unit: unit,
                             onBack: {
-                                if !navigationPath.isEmpty {
-                                    navigationPath.removeLast()
+                                if !settings.roadmapNavigationPath.isEmpty {
+                                    settings.roadmapNavigationPath.removeLast()
                                 }
                             },
                             onJumpToUnit: { target in
-                                navigationPath.append(target.id)
+                                settings.roadmapNavigationPath.append(target.id)
                             }
                         )
                         .hideNavigationChrome()
                         .enableNativeSwipeBack()
                         #if os(macOS)
                         .edgeSwipeBack {
-                            if !navigationPath.isEmpty {
-                                navigationPath.removeLast()
+                            if !settings.roadmapNavigationPath.isEmpty {
+                                settings.roadmapNavigationPath.removeLast()
                             }
                         }
                         #endif
@@ -67,14 +57,15 @@ struct RoadmapView: View {
                 }
         }
         .onAppear {
-            if openModuleId == nil {
-                openModuleId = store.manifest(for: store.selectedLevel)?.modules.first?.id
+            if settings.roadmapOpenModuleId == nil {
+                settings.roadmapOpenModuleId = store.manifest(for: store.selectedLevel)?.modules.first?.id
             }
         }
     }
 
     private var roadmapBody: some View {
-        VStack(spacing: 0) {
+        @Bindable var settings = settings
+        return VStack(spacing: 0) {
             // Sticky Frosted Header with Global Search & Mode Toggle
             FrostedHeaderBar {
                 VStack(spacing: 10) {
@@ -104,21 +95,21 @@ struct RoadmapView: View {
                         .overlay(Capsule().stroke(DomainPalette.orange.border, lineWidth: 1))
 
                         IconActionButton(
-                            systemName: showSearch ? "xmark" : "magnifyingglass",
-                            label: showSearch ? "Close search" : "Search A1–B2",
-                            isActive: showSearch,
+                            systemName: settings.roadmapShowSearch ? "xmark" : "magnifyingglass",
+                            label: settings.roadmapShowSearch ? "Close search" : "Search A1–B2",
+                            isActive: settings.roadmapShowSearch,
                             size: 32
                         ) {
                             withAnimation(AppTheme.Motion.spring) {
-                                showSearch.toggle()
-                                if !showSearch { searchQuery = "" }
+                                settings.roadmapShowSearch.toggle()
+                                if !settings.roadmapShowSearch { settings.roadmapSearchQuery = "" }
                             }
                         }
                     }
 
-                    if showSearch {
+                    if settings.roadmapShowSearch {
                         ExpandableSearchBar(
-                            text: $searchQuery,
+                            text: $settings.roadmapSearchQuery,
                             placeholder: "Search A1–B2 (e.g. être, subjonctif...)"
                         )
                         .transition(.opacity.combined(with: .move(edge: .top)))
@@ -127,23 +118,23 @@ struct RoadmapView: View {
             }
 
             ResettableScrollView(
-                trigger: "\(browseMode)|\(store.selectedLevel.rawValue)|\(selectedConceptId)|\(searchQuery.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)"
+                trigger: "\(settings.roadmapResetToken)|\(settings.roadmapBrowseMode)|\(store.selectedLevel.rawValue)|\(settings.roadmapSelectedConceptId)|\(settings.roadmapSearchQuery.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)"
             ) {
                 VStack(alignment: .leading, spacing: 14) {
-                    if !searchQuery.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
+                    if !settings.roadmapSearchQuery.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
                         globalSearchResults
                     } else {
                         profileStatusCard
 
                         SegmentedPillControl(
-                            selection: $browseMode,
+                            selection: $settings.roadmapBrowseMode,
                             options: [
                                 SegmentedPillOption(value: .byLevel, title: "Level", badge: store.selectedLevel.rawValue),
                                 SegmentedPillOption(value: .bySpiral, title: "Shuffle A1→B2", badge: "\(store.catalog?.concepts.count ?? 0)")
                             ]
                         )
 
-                        if browseMode == .byLevel {
+                        if settings.roadmapBrowseMode == .byLevel {
                             cefrLevelStrip
                             selectedLevelModules
                         } else {
@@ -172,7 +163,11 @@ struct RoadmapView: View {
             let sum = criteria.reduce(0.0) { $0 + evalLevel(for: $1.id).scoreWeight }
             return (sum / Double(criteria.count)) * 100.0
         }()
-        let dueCount = srsCards.filter { $0.nextReviewDate <= Date() }.count
+        let now = Date()
+        let grammarDue = srsCards.filter {
+            $0.exerciseId != "dictionary_quick" && $0.nextReviewDate <= now
+        }.count
+        let dueCount = vocab.dueCount + grammarDue
         let stats = levelCompletionStats(for: level)
 
         return Button {
@@ -249,7 +244,7 @@ struct RoadmapView: View {
                 Button {
                     withAnimation(AppTheme.Motion.spring) {
                         store.selectedLevel = level.cefr
-                        openModuleId = store.manifest(for: level.cefr)?.modules.first?.id
+                        settings.roadmapOpenModuleId = store.manifest(for: level.cefr)?.modules.first?.id
                     }
                 } label: {
                     ZStack {
@@ -381,13 +376,13 @@ struct RoadmapView: View {
             ForEach(manifest.modules) { module in
                 let units = manifest.unitsIndex.filter { $0.moduleId == module.id }
                 let palette = DomainPalette.forModuleOrder(module.order)
-                let isOpen = openModuleId == module.id
+                let isOpen = settings.roadmapOpenModuleId == module.id
                 let readyInMod = units.filter(\.isAvailable).count
 
                 AccordionCard(
                     isOpen: isOpen,
                     onToggle: {
-                        openModuleId = isOpen ? nil : module.id
+                        settings.roadmapOpenModuleId = isOpen ? nil : module.id
                     },
                     header: {
                         VStack(alignment: .leading, spacing: 3) {
@@ -440,12 +435,13 @@ struct RoadmapView: View {
     // MARK: - 4. Cross-Level Spiral Grammar Map (A1 -> A2 -> B1 -> B2)
 
     private var spiralConceptBrowser: some View {
+        @Bindable var settings = settings
         let concepts = store.catalog?.concepts ?? []
-        let activeConcept = concepts.first(where: { $0.id == selectedConceptId }) ?? concepts.first
+        let activeConcept = concepts.first(where: { $0.id == settings.roadmapSelectedConceptId }) ?? concepts.first
 
         return VStack(alignment: .leading, spacing: 12) {
             FilterPillStrip(
-                selection: $selectedConceptId,
+                selection: $settings.roadmapSelectedConceptId,
                 items: concepts.map { c in
                     let count = store.graph?.units(forConcept: c.id).count ?? 0
                     return FilterPillItem(value: c.id, label: c.titleFr, count: count)
@@ -490,7 +486,7 @@ struct RoadmapView: View {
     // MARK: - 5. Global Multi-Level Search
 
     private var globalSearchResults: some View {
-        let hits = store.graph?.search(query: searchQuery) ?? []
+        let hits = store.graph?.search(query: settings.roadmapSearchQuery) ?? []
         return VStack(alignment: .leading, spacing: 10) {
             Text("RESULTS A1–B2 (\(hits.count))")
                 .font(AppTheme.FontStyle.microHeader)
@@ -499,10 +495,10 @@ struct RoadmapView: View {
             if hits.isEmpty {
                 EmptyDashedState(
                     icon: "magnifyingglass",
-                    title: "No topic found for « \(searchQuery) »",
+                    title: "No topic found for « \(settings.roadmapSearchQuery) »",
                     subtitle: "Try searching in French or Vietnamese (e.g. etre, subjonctif, mao tu).",
                     ctaTitle: "Clear search",
-                    onCTA: { searchQuery = "" }
+                    onCTA: { settings.roadmapSearchQuery = "" }
                 )
             } else {
                 VStack(spacing: 8) {
@@ -524,7 +520,7 @@ struct RoadmapView: View {
 
         Button {
             if let unit = fullUnit {
-                navigationPath.append(unit.id)
+                settings.roadmapNavigationPath.append(unit.id)
             }
         } label: {
             HStack(spacing: 12) {

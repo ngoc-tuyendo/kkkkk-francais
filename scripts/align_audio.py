@@ -36,9 +36,10 @@ from book_utils import (  # noqa: E402
     load_dotenv,
     load_json,
     save_json,
+    verify_cd_transcripts_timings,
 )
 
-TRACK_NUM_RE = re.compile(r"^(\d+)\b")
+TRACK_NUM_RE = re.compile(r"(?:^|[\s_\-])(?:traccia|track|piste|cd\d*[_\-\s]*)?0*(\d{1,3})\b", re.IGNORECASE)
 
 ALIGN_SYSTEM_INSTRUCTION = """\
 You are a precision French audio alignment engineer aligning textbook CD recordings
@@ -76,10 +77,58 @@ def find_audio_files(audio_dir: Path) -> dict[int, Path]:
     for entry in sorted(audio_dir.iterdir()):
         if entry.suffix.lower() not in {".mp3", ".m4a", ".wav"}:
             continue
-        m = TRACK_NUM_RE.match(entry.name)
+        # Prefer leading digits ("01 Traccia 1.mp3"), otherwise match "Track 01" / "Piste 01"
+        m_lead = re.match(r"^0*(\d{1,3})\b", entry.stem)
+        if m_lead:
+            tracks[int(m_lead.group(1))] = entry
+            continue
+        m = TRACK_NUM_RE.search(entry.stem)
         if m:
             tracks[int(m.group(1))] = entry
     return tracks
+
+
+def align_single_track_heuristic(
+    audio_path: Path,
+    track: dict[str, Any],
+    intro_cutoff_sec: float = 5.4,
+) -> list[dict[str, Any]] | None:
+    """
+    Zero-token waveform-only chunker using AVFoundation silence bursts.
+    Succeeds automatically when post-intro speech bursts cleanly match item count (N or 2*N with digit prompts).
+    Returns None if manual/Gemini alignment is safer.
+    """
+    items = expand_track_items(track)
+    if not items:
+        return None
+    min_silence = 0.25 if len(items) >= 10 and all(len(x.split()) <= 2 for x in items) else 0.40
+    analysis = analyze_audio_segments(audio_path, min_silence=min_silence)
+    segs = [s for s in analysis["segments"] if float(s["endSec"]) >= intro_cutoff_sec]
+    n = len(items)
+    if len(segs) == n:
+        return [
+            {
+                "itemIndex": idx,
+                "textFr": items[idx - 1],
+                "startSec": round(float(s["startSec"]), 2),
+                "endSec": round(float(s["endSec"]), 2),
+            }
+            for idx, s in enumerate(segs, start=1)
+        ]
+    # Common ELI pattern: short spoken digit (<0.9s) followed by spoken French sentence
+    if len(segs) == 2 * n:
+        pairs_ok = all(float(segs[2 * i]["durationSec"]) <= 1.0 for i in range(n))
+        if pairs_ok:
+            return [
+                {
+                    "itemIndex": i + 1,
+                    "textFr": items[i],
+                    "startSec": round(float(segs[2 * i + 1]["startSec"]), 2),
+                    "endSec": round(float(segs[2 * i + 1]["endSec"]), 2),
+                }
+                for i in range(n)
+            ]
+    return None
 
 
 def analyze_audio_segments(audio_path: Path, min_silence: float = 0.40) -> dict[str, Any]:
@@ -234,25 +283,32 @@ def align_single_track(
     used_model = model
     for idx, cand in enumerate(candidates):
         used_model = cand
+        create_kwargs: dict[str, Any] = {
+            "model": cand,
+            "system_instruction": ALIGN_SYSTEM_INSTRUCTION,
+            "input": input_content,
+            "response_format": {
+                "type": "text",
+                "mime_type": "application/json",
+                "schema": TrackAlignment.model_json_schema(),
+            },
+            "store": False,
+            "timeout": 120.0,
+        }
+        if cand.startswith(("gemini-2.", "gemini-3.0", "gemini-3.1")):
+            create_kwargs["generation_config"] = {"temperature": 0.0}
+        else:
+            create_kwargs["generation_config"] = {"thinking_level": "low"}
         try:
-            interaction = client.interactions.create(
-                model=cand,
-                system_instruction=ALIGN_SYSTEM_INSTRUCTION,
-                input=input_content,
-                response_format={
-                    "type": "text",
-                    "mime_type": "application/json",
-                    "schema": TrackAlignment.model_json_schema(),
-                },
-                generation_config={"temperature": 0.0},
-                store=False,
-                timeout=120.0,
-            )
+            interaction = client.interactions.create(**create_kwargs)
             break
         except Exception as exc:
             err = str(exc).lower()
-            is_transient = any(k in err for k in ("503", "service_unavailable", "high demand", "timeout", "timed out", "429"))
-            if is_transient and idx + 1 < len(candidates):
+            is_recoverable = any(
+                k in err
+                for k in ("500", "503", "internal", "service_unavailable", "high demand", "timeout", "timed out", "429", "404", "not_found", "not found")
+            )
+            if is_recoverable and idx + 1 < len(candidates):
                 print(f"   WARN: {cand} unavailable, falling back to {candidates[idx + 1]}...", flush=True)
                 continue
             raise
@@ -348,18 +404,51 @@ def main() -> int:
     p.add_argument("--level", default="a1", choices=["a1", "a2", "b1", "b2"])
     p.add_argument("--map-tracks", action="store_true", help="Map MP3 files and durations into cd_transcripts.json")
     p.add_argument("--align-items", action="store_true", help="Align item-level [startSec, endSec] timestamps using AVFoundation + Gemini")
-    p.add_argument("--tracks", default="1-7", help="Track numbers to align, e.g. '1-7', '1,4,5', or 'all'")
+    p.add_argument("--align-heuristic", action="store_true", help="Zero-token waveform-only chunking when speech bursts cleanly match item counts")
+    p.add_argument("--verify-timings", action="store_true", help="Zero-token integrity check of all [startSec, endSec] chunk timings")
+    p.add_argument("--tracks", default="all", help="Track numbers to align, e.g. '20-42', '1,4,5', or 'all'")
     p.add_argument("--force-align", action="store_true", help="Re-align tracks that already have itemTimings")
     p.add_argument("--inject-units", action="store_true", help="Inject audioFile & item timestamps into existing unit JSON files")
     p.add_argument("--model", default="gemini-3.5-flash-lite", help="Gemini model for audio alignment")
     p.add_argument(
         "--fallback-models",
-        default=",".join(cfg.get("fallbackModels", ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite"])),
+        default=",".join(cfg.get("fallbackModels", ["gemini-3.8-flash", "gemini-3.5-flash-lite"])),
     )
     args = p.parse_args()
 
-    if args.map_tracks or not (args.align_items or args.inject_units):
+    if args.map_tracks or not (args.align_items or args.align_heuristic or args.inject_units or args.verify_timings):
         map_tracks_to_manifest(args.level)
+
+    if args.align_heuristic:
+        book = get_book_config(args.level)
+        audio_dir = REPO_ROOT / book.get("audioDir", f"data/audios/{args.level}")
+        transcripts_path = REPO_ROOT / book["cdTranscriptsPath"]
+        doc = load_json(transcripts_path)
+        audio_files = find_audio_files(audio_dir)
+        tracks = doc.get("tracks", [])
+        target_nums = set(parse_track_spec(args.tracks, len(tracks)))
+        aligned_cnt = 0
+        skipped_cnt = 0
+        for track in tracks:
+            tnum = int(track.get("trackNumber", 0))
+            if tnum not in target_nums:
+                continue
+            if track.get("itemTimings") and not args.force_align:
+                continue
+            audio_path = audio_files.get(tnum)
+            if not audio_path:
+                continue
+            timings = align_single_track_heuristic(audio_path, track)
+            if timings:
+                track["itemTimings"] = timings
+                aligned_cnt += 1
+                print(f"PASS [Heuristic] Track {tnum:02d} -> {len(timings)} items")
+            else:
+                skipped_cnt += 1
+                print(f"DEFER [Heuristic] Track {tnum:02d}: burst pattern ambiguous -> use --align-items")
+        if aligned_cnt > 0:
+            save_json(transcripts_path, doc)
+        print(f"Heuristic chunking summary: {aligned_cnt} aligned (0 tokens), {skipped_cnt} deferred to Gemini.")
 
     if args.align_items:
         load_dotenv()
@@ -398,6 +487,24 @@ def main() -> int:
 
     if args.inject_units:
         inject_audio_into_units(args.level)
+
+    if args.verify_timings:
+        book = get_book_config(args.level)
+        transcripts_path = REPO_ROOT / book["cdTranscriptsPath"]
+        doc = load_json(transcripts_path)
+        issues = verify_cd_transcripts_timings(doc)
+        total_tracks = len(doc.get("tracks", []))
+        chunked_tracks = sum(1 for t in doc.get("tracks", []) if t.get("itemTimings"))
+        total_chunks = sum(len(t.get("itemTimings") or []) for t in doc.get("tracks", []))
+        if issues:
+            print(f"FAIL [Audio Timings {args.level.upper()}]: {len(issues)} issue(s):")
+            for iss in issues[:20]:
+                print(f"  - {iss}")
+            return 1
+        print(
+            f"PASS [Audio Timings {args.level.upper()}]: "
+            f"{chunked_tracks}/{total_tracks} tracks chunked ({total_chunks} items), 0 timing issues."
+        )
 
     return 0
 

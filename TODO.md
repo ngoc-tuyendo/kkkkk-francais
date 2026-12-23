@@ -1,137 +1,117 @@
-# TODO Roadmap — Grammaire Active A1 (Bản iPhone cá nhân)
+# TODO Roadmap — Grammaire Active (A1 → B2 · iPhone & macOS)
 
-Danh sách các hạng mục triển khai tập trung hoàn thiện trọn bộ cuốn ***Grammaire active A1*** (34 Unités + Bilan + Auto-évaluation + IPA + Chia động từ + 43 track Audio CD gốc) để cài đặt và học trực tiếp trên **iPhone cá nhân**.
+Lộ trình hoàn thiện ứng dụng học ngữ pháp tiếng Pháp **Grammaire Active** xuyên suốt trọn bộ 4 cuốn sách gốc NXB ELI (**A1 · A2 · B1 · B2** + *Corrigés / Answer Keys* + Audio CD gốc) để học hàng ngày trên **iPhone cá nhân** và **macOS Preview**.
 
-> **Định hướng phạm vi**:
-> - **Ưu tiên 100% cho A1** từ Phase 1 → Phase 6 (cài đặt và dùng hoàn chỉnh trên iPhone cá nhân; không phát hành App Store nên giữ nguyên toàn bộ nội dung, hình ảnh và audio CD gốc của sách).
-> - **A2 · B1 · B2** được gom gọn xuống **Phase 7** (tùy chọn mở rộng sau khi học xong A1; nền kiến trúc Level Packs đã sẵn sàng).
+> **Tài nguyên gốc hiện có trong `books/` & `data/audios/`**:
+> - **A1:** `Grammaire active A1.pdf` (95 tr.) + `Grammaire active A1 answer key.pdf` (20 tr., full text → `data/levels/a1/answer_key.json`, **34 Unités / 214 bài + 25 bài Bilan**) + **44 track MP3 CD** (`data/audios/a1/`).
+> - **A2:** `Grammaire active A2.pdf` (95 tr.) + `Grammaire active A2 answer key.pdf` (20 tr., full text → `data/levels/a2/answer_key.json`, **31 Unités / 188 bài + 22 bài Bilan**). *(Chưa có folder audio MP3 A2)*
+> - **B1:** `Grammaire active B1.pdf` (109 tr.) + `Grammaire active B1 answer key.pdf` (21 tr., full text → `data/levels/b1/answer_key.json`, **38 Unités / 199 bài + 38 bài Bilan**, gồm cả *Transcription et solution*). *(Chưa có folder audio MP3 B1)*
+> - **B2:** `Grammaire active B2.pdf` (125 tr.) + `Grammaire active B2 answer key.pdf` (30 tr., full text → `data/levels/b2/answer_key.json`, **36 Unités / 233 bài + 36 bài Bilan**, gồm cả *Transcription et solution*). *(Chưa có folder audio MP3 B2)*
 >
-> **Đã hoàn thành trong MVP**:
-> - Kiến trúc Level Packs (`data/catalog.json`, `data/levels/a1/`), Schema JSON v2.0 & SQLite/SwiftData DDL v2.0.
-> - Điều hướng thông minh (`CurriculumGraph`: Smart Resume, Global Search, liên kết chủ điểm).
-> - Dữ liệu mẫu trọn bộ **A1 · Unité 1 (*être*, 8 bài)** & **A1 · Unité 2 (*articles*, 7 bài)** + Bảng IPA (tr. 89) + 8 động từ mẫu (tr. 90–91).
-> - 6 Exercise Widgets tương tác (phủ 9/13 loại bài A1) + `FrenchAccentBar` + Chấm điểm 3 mức (`correct` / `accentWarning` / `incorrect`) + Hàng đợi ôn tập SM-2 SRS + Auto-évaluation A1 + TTS `AVSpeechSynthesizer` (`fr-FR`, 1.0x & chậm).
-> - Native iOS Xcode project (`ios/GrammaireActive/`) + macOS Preview (`./scripts/run_mac_preview.sh`) + CLI Validator (`swift run GrammaireValidator`).
+> **Đã hoàn thành trên App (iOS + macOS Preview)**:
+> - Kiến trúc Level Packs A1–B2 (`data/catalog.json`, `data/levels/{a1..b2}/`), Schema JSON v2.0 & SwiftData / `LocalProgressStore` (tự lưu bền vững `~/Library/Application Support/GrammaireActive/local_progress.json`, export/import backup v2 + Undo reset).
+> - Điều hướng 4 trục (`CurriculumGraph`: Level Switcher, Shuffle A1→B2, Global Search, giữ trạng thái bài đang học khi chuyển tab & double-tap icon Roadmap về màn đầu).
+> - **Trọn bộ trải nghiệm đọc & nghe tự nhiên:**
+>   - **Book CD Audio Deck (`Tools → Audio`, tab mặc định):** phân tầng `Level A1–B2 → Module → Unit`, phát từng chunk `[startSec, endSec]` khớp transcript, tap-to-hide/reveal, lặp `1×/2×/3×/5×`, shadowing pause, Lock Screen / AirPods (`MediaPlayer`) + mini-player khi chuyển màn.
+>   - **Gemini 3.8 TTS + Cache WAV offline LRU** (500 clip / 60 MB, bảo vệ quota tự chuyển Apple voice + cooldown 10 phút, chọn chế độ `Gemini` / `Cache+Apple` / `Apple` và 9 giọng trong Settings).
+>   - **Double-tap từ / Bôi đen cụm → Speak / 0.75×** (`SelectableFrenchText` trên cả iOS & macOS) + chạm bất kỳ ô tiếng Pháp nào trong bảng ngữ pháp để nghe.
+> - **Review Studio đồng bộ (Vocab + Grammar):**
+>   - **Vocab Studio (`VocabularyStore`):** tự lưu mọi từ tra cứu kèm ngữ cảnh bài học, bộ lọc `All · Due · Frequent · Pinned · Mastered · Nouns · Verbs · Adj · Phrases`, 3 chế độ luyện (Quick Quiz, Active Recall, Audio Loop), lịch nhắc SM-2 chi tiết (`Due now` / `Tomorrow` / `In Xd`), ôn sớm từng từ & xoá có Undo.
+>   - **Grammar Review (`SRSReviewView`):** hiển thị đầy đủ ngữ cảnh bài tập tương tác gốc, chế độ `Due` & `All Cards` (kể cả thẻ chưa đến hạn), tìm kiếm, ôn sớm từng thẻ, thanh tiến độ 3 trạng thái & xoá có Undo.
+> - **Từ điển nổi Fr·Vi (`FloatingDictionaryOverlay`):** Hybrid SQLite FTS5 offline (50.207 mục từ + 76.835 dạng biến thể, `<3ms`) + Gemini AI + cache bền vững.
+> - **Exercise Engine hiện tại:** 6 widget tương tác + `FrenchAccentBar` + chấm 3 mức (`correct` / `accentWarning` / `incorrect`) + làm lại ngay (`Retry`) hoặc sang câu tiếp (`Next`).
 
 ---
 
-## Phase 1 — Số hóa trọn bộ nội dung & Audio CD sách A1 (Ưu tiên cao)
+## Phase 1 — Pipeline Số Hóa Đa Cấp Độ (A1–B2) & Hoàn Thiện Trọn Bộ A1 (Ưu tiên cao)
 
-> **Phạm vi Phase 1**: Hoàn thiện pipeline số hóa tự động và bóc tách trọn bộ **`books/Grammaire active A1.pdf`** + **`data/audios/a1/`** (43 track CD gốc).
+### 1.1 Kiến trúc Pipeline A1–B2 (Đã nâng cấp hoàn chỉnh)
+- [x] **Render PDF → PNG 200 DPI + bóc text layer** bằng macOS `PDFKit` (`scripts/render_pdf_pages.swift`).
+- [x] **Trích xuất Answer Key (*Corrigés*) 0-token cho cả 4 cuốn A1–B2** (`scripts/extract_pdf_columns.swift` + `scripts/extract_answer_key.py` → `data/levels/{a1,a2,b1,b2}/answer_key.json`: **139 Unités / 834 bài tập + 121 bài Bilan**).
+- [x] **Cấu hình đa cấp độ A1–B2 & CLI thống nhất** (`scripts/pipeline/books_config.json`, `scripts/digitize_level.sh`, `scripts/digitize_a1.sh`):
+  - Hỗ trợ `--extract-toc` để bóc mục lục & dải trang phụ lục cho A2/B1/B2 chỉ trong 1 lệnh khi có token.
+  - Tự động nhúng *Corrigés* chính thức của từng Unit vào Pass-1 (`scripts/digitize_unit.py`) để đáp án chuẩn 100% theo NXB ELI ngay từ vòng 1 (kể cả bài nhìn tranh & ô chữ).
+- [x] **Hệ thống kiểm duyệt 3 tầng (0-token Offline + Pass-2 Vision QA + Swift Validator)**:
+  - Tầng 1 (0 token, `<0.1s`): `scripts/verify_unit.py --offline-only` — kiểm tra schema Python + đối chiếu trực tiếp đáp án với `answer_key.json` (`verify_unit_against_answer_key`) + kiểm tra tính toàn vẹn mốc audio (`verify_cd_transcripts_timings`).
+  - Tầng 2 (mặc định bật trong `digitize_unit.py`, tắt nhanh bằng `--skip-verify`): Pass-2 độc lập dùng `gemini-3.6-flash` (tách khỏi `gemini-3.8-flash` của Pass-1) kiểm tra cả **Unit JSON** lẫn **`cd_transcripts.json`**, hỗ trợ chạy song song `--workers 4` và `--auto-fix` (bảo toàn mốc audio + backup `.pre_fix.json` + rollback nếu Swift fail).
+  - Tầng 3: `cd ios && swift run GrammaireValidator` + `./scripts/sync_resources.sh`.
+- [x] **Nâng cấp Audio Chunking đa cấp độ (`scripts/align_audio.py`)**:
+  - Hỗ trợ nhiều định dạng tên file MP3 (`01 Traccia 1`, `Track 01`, `Piste 01`...), bỏ `temperature` đã deprecate cho Gemini 3.5+/4.x, thêm `--align-heuristic` (cắt chunk bằng khoảng lặng AVFoundation không tốn token khi mẫu ngắt câu sạch) và `--verify-timings` (kiểm tra mốc thời gian 0-token).
 
-- [x] **Xây Pipeline số hóa tự động cho `books/Grammaire active A1.pdf`**
-  - [x] Viết script render từng trang PDF → PNG + bóc text layer (nếu có) bằng macOS `PDFKit` (`scripts/render_pdf_pages.swift`).
-  - [x] Tạo cấu hình ánh xạ sách → trang bài học / *Transcription du CD* (`scripts/pipeline/books_config.json`), khởi tạo sẵn cho **A1** (tr. 3–81 bài học, tr. 92–95 CD transcripts).
-  - [x] Viết script bóc tách *Transcription du CD* (tr. 92–95 → `data/levels/a1/cd_transcripts.json`) và gọi Multimodal LLM (Gemini Vision Structured Output qua `google-genai`) xuất JSON từng Unité đúng chuẩn [`data/schema/unit.schema.json`](data/schema/unit.schema.json) (`scripts/digitize_unit.py` + `scripts/digitize_a1.sh`).
-  - [x] Nâng cấp & tích hợp kiểm duyệt tự động 2 tầng:
-    - Tầng cấu trúc: `cd ios && swift run GrammaireValidator` (kiểm tra schema, số chỗ trống, đáp án, ô chữ, timestamp audio, đồng bộ `level.json`/`catalog.json` & app bundle).
-    - Tầng phản biện độc lập Pass-2 (**bắt buộc cho Module 3–5**): `scripts/verify_unit.py` + cờ `--verify` trong `scripts/digitize_unit.py` & `scripts/digitize_a1.sh` (mở lại ảnh trang sách + CD transcript, tự giải lại từng câu ngữ pháp, phát hiện lỗi OCR/đáp án/biến thể `accepted` và tự sửa kèm báo cáo QA tại `build/qa/`).
-- [ ] **Hoàn thiện trọn bộ 34 Unités & Audio CD của sách A1 (`data/levels/a1/units/`)**
-  - [x] Bóc tách trọn bộ *Transcription du CD audio* (tr. 92–95 → `data/levels/a1/cd_transcripts.json`, 42 bài nghe) & ánh xạ 1:1 sang 43 file MP3 bản gốc (`data/audios/a1/`, gồm Track 43 *Les sons du français*).
-  - [x] Xây pipeline căn chỉnh mốc thời gian audio theo từng câu (`scripts/detect_audio_segments.swift` + `scripts/align_audio.py`) và align trọn bộ 7 track CD của Module 1 (62/62 câu trong `a1_u01`–`a1_u06`), tích hợp `AVAudioPlayer` phát audio CD thật (1.0x / 0.78x) kèm fallback TTS trong `SpeechService`.
-  - [x] Module 1 — Nền tảng câu: hoàn thiện trọn bộ 6/6 bài (`a1_u01`–`a1_u02` MVP + `a1_u03` *féminin*, `a1_u04` *pluriel*, `a1_u05` *Qui c'est / Qu'est-ce que c'est*, `a1_u06` *avoir*).
-  - [x] Module 2 — Giao tiếp & Nhóm 1: hoàn thiện trọn bộ 7/7 bài (`a1_u07` *Décrire une personne*, `a1_u08` *verbes en -er*, `a1_u09` *aller*, `a1_u10` *forme interrogative*, `a1_u11` *forme négative*, `a1_u12` *Oui/Non/Si*, `a1_u13` *Se présenter/saluer/congédier*) + align trọn bộ 12 track audio CD (`Track 8`–`Track 19`) + hoàn tất lượt kiểm định độc lập Pass-2 đối chiếu 1:1 với ảnh sách gốc.
-  - [ ] Module 3 — Đời sống hàng ngày: `a1_u14` → `a1_u21` (sở hữu/chỉ định, số đếm, giờ, không gian/thời gian, `faire/venir/dire`, vô nhân xưng, viết bưu thiếp) + align audio CD + **bắt buộc Pass-2 `--verify`**.
-  - [ ] Module 4 — Động từ mở rộng & Mệnh lệnh: `a1_u22` → `a1_u27` (nhóm 2 `-ir`, số thứ tự, `vouloir/pouvoir/devoir`, `impératif`, **đồng âm `a/à – et/est` U26**, nhóm 3) + align audio CD + **bắt buộc Pass-2 `--verify`**.
-  - [ ] Module 5 — Tinh chỉnh & Thực chiến A1: `a1_u28` → `a1_u34` (số lượng, đại từ nhấn mạnh, `C'est` vs `Il est`, *gallicismes*, `-cer/-ger/-eler`, mời & từ chối) + align audio CD + **bắt buộc Pass-2 `--verify`**.
-- [ ] **Thay thế visual tạm bằng hình ảnh cắt trực tiếp từ sách A1**
-  - [ ] Cắt ảnh minh họa trực tiếp từ bản scan PDF A1 cho các bài có hình (`image_prompt_fill`: U1 Ex 8, U2 Ex 1–2, U4 Ex 5, U5 Ex 1–2, U7, U13, U21) thay cho emoji tạm trong MVP.
+### 1.2 Hoàn thiện trọn bộ 34 Unités & 43 Track Audio CD của sách A1 *(chạy khi có Gemini token)*
+- [x] *Transcription du CD* A1 (`data/levels/a1/cd_transcripts.json`, 42 bài nghe + Track 43 IPA) & đồng bộ 43 MP3 vào bundle.
+- [x] Module 1 (`a1_u01`–`a1_u06`, 6/6 bài) + align 7 track CD (`Track 1–7`, 62 câu).
+- [x] Module 2 (`a1_u07`–`a1_u13`, 7/7 bài) + align 12 track CD (`Track 8–19`, 98 câu).
+- [ ] **Sửa 3 lỗi major vừa phát hiện trong `data/levels/a1/cd_transcripts.json`** (xem `build/qa/a1/cd_transcripts_qa.json`: U19 Ex 8 ghép câu tách cột, U15 Ex 3 số đếm, U17 Ex 4 `St-Louis`) và rà soát chênh lệch từ `--verify-offline` trên `a1_u01`–`a1_u13`.
+- [ ] **Module 3 (`a1_u14` → `a1_u21`, 8 bài):** chạy `./scripts/digitize_level.sh a1 --module a1_m03 --register` (đã có sẵn `answer_key.json` + mặc định Pass-2 QA).
+- [ ] **Module 4 (`a1_u22` → `a1_u27`, 6 bài):** chạy `./scripts/digitize_level.sh a1 --module a1_m04 --register`.
+- [ ] **Module 5 (`a1_u28` → `a1_u34`, 7 bài):** chạy `./scripts/digitize_level.sh a1 --module a1_m05 --register`.
+- [ ] **Hoàn tất chunk audio `Track 20–42` của A1:** chạy `./scripts/digitize_level.sh a1 --align-audio --align-heuristic --tracks 20-42` (0 token cho các track sạch), sau đó chạy `--align-items` cho các track còn lại + `--inject-units --verify-timings`.
+- [ ] **Cắt ảnh minh họa trực tiếp từ PDF A1** cho các bài `image_prompt_fill` (thay emoji tạm).
 
 ---
 
 ## Phase 2 — Hoàn thiện Exercise Engine cho A1 (Các dạng bài còn thiếu)
 
-- [ ] **`SentenceTransformView` (`sentence_transform`)**
-  - [ ] Hỗ trợ bài viết lại câu của A1 (U10 `est-ce que` / đảo ngữ thêm `-t-`, U11 phủ định `ne...pas`, Bilan Ex 9).
-  - [ ] Hiển thị **word-level diff highlight** chỉ rõ vị trí thiếu dấu gạch nối, sai trật tự hoặc sai chia động từ.
-- [ ] **Nâng cấp `CategorizeView` với thao tác vuốt/kéo-thả**
-  - [ ] Thêm gesture vuốt trái/phải (kiểu flashcard) hoặc kéo-thả cho bài phân loại giống đực/cái (Bilan Ex 1, U5 Ex 2).
-- [ ] **`ListeningLiaisonView` (`listening_liaison` — U8 Ex 9)**
-  - [ ] Cho phép chạm trực tiếp vào khoảng trống giữa các từ để đánh dấu vị trí nối âm (*liaison*) nghe được từ audio CD.
-- [ ] **`ListeningClozePassageView` (`listening_cloze_passage` — U8 Ex 10)**
-  - [ ] Render đoạn văn dài có nhiều ô điền inline kèm nút phát từng đoạn / toàn track CD.
-- [ ] **`LabelDiagramView` (U16 *Dire l'heure*, U21 *Carte postale*)**
-  - [ ] Widget mặt đồng hồ tương tác cho bài học giờ (U16) và kéo thả nhãn (*nom, adresse, code postal, timbre, signature*) lên bưu thiếp (U21).
-- [ ] **`FreeWritingView` (`free_writing` — U4 Ex 5, U13, U21, U26 Ex 4, U34)**
-  - [ ] Trình soạn thảo câu/đoạn ngắn có gợi ý khung câu + tích hợp AI Tutor chấm và giải thích lỗi (xem Phase 5).
+- [ ] **`SentenceTransformView` (`sentence_transform`)** với word-level diff highlight (chỉ rõ thiếu dấu gạch nối, sai trật tự hoặc sai chia động từ — U10, U11, Bilan Ex 9).
+- [ ] **Nâng cấp `CategorizeView`** với thao tác vuốt trái/phải kiểu flashcard hoặc kéo-thả.
+- [ ] **`ListeningLiaisonView` (`listening_liaison` — U8 Ex 9):** chạm trực tiếp khoảng trống giữa các từ để đánh dấu nối âm nghe được từ CD.
+- [ ] **`ListeningClozePassageView` (`listening_cloze_passage` — U8 Ex 10):** đoạn văn nhiều ô điền inline kèm phát từng đoạn / toàn track CD.
+- [ ] **`LabelDiagramView` (U16 *Dire l'heure*, U21 *Carte postale*):** mặt đồng hồ tương tác & kéo-thả nhãn bưu thiếp.
+- [ ] **`FreeWritingView` (`free_writing` — U4 Ex 5, U13, U21, U26, U34):** khung gợi ý viết + tích hợp AI Tutor chấm và giải thích tiếng Việt.
 
 ---
 
-## Phase 3 — Chế độ Thi thử Bilan A1 & Bản đồ năng lực A1
+## Phase 3 — Chế độ Thi thử Bilan & Bản đồ năng lực (A1–B2)
 
-- [ ] **Chế độ Thi thử `Bilan` A1 (tr. 82–87)**
-  - [ ] Thiết kế schema `bilan.json` và bóc tách trọn bộ đề Bilan A1 (giữ đúng thang điểm từng bài: `/20`, `/6`, `/8`, `/10`, `/5`).
-  - [ ] Xây `BilanExamView`: làm bài liên hoàn không hiện đáp án giữa chừng, có đồng hồ bấm giờ tùy chọn.
-  - [ ] Màn hình **Báo cáo kết quả Bilan**: tổng điểm, phân tích điểm yếu theo `grammarTag`, và nút **1-chạm dẫn thẳng về đúng Unité A1 cần ôn lại**.
-- [ ] **Nâng cấp `Auto-évaluation` A1 (tr. 88) thành Bản đồ năng lực thông minh**
-  - [ ] Tự động tính gợi ý mức độ (*Pas encore / Souvent / Toujours*) cho 21 tiêu chí A1 dựa trên % hoàn thành & độ chính xác của các `linkedUnitIds` tương ứng.
-  - [ ] Bổ sung biểu đồ **Skill Radar** (Ngữ pháp cơ bản, Chia động từ, Giao tiếp, Nghe hiểu, Đọc/Viết) trong tab `Profil`.
+- [ ] **Chế độ Thi thử `Bilan` A1 (tr. 82–87):** thiết kế `bilan.json`, bóc tách đề từ `bilanPages` kết hợp `answer_key.json["bilan"]` (25 bài), xây `BilanExamView` làm liên hoàn & báo cáo điểm yếu dẫn thẳng về đúng Unité cần ôn.
+- [ ] **Nâng cấp `Auto-évaluation` (tr. 88) thành Bản đồ năng lực:** tự gợi ý *Pas encore / Souvent / Toujours* theo % hoàn thành `linkedUnitIds` + biểu đồ **Skill Radar** trong tab `Profile`.
 
 ---
 
-## Phase 4 — Nâng cấp Bộ công cụ Tra cứu (Toolbox) & Audio CD A1
+## Phase 4 — Nâng cấp Tools (IPA, Conjugaison & Audio Drill)
 
-- [x] **Nút Từ điển nổi dịch nhanh Pháp ↔ Việt (`FloatingDictionaryOverlay` — Hybrid Offline + Gemini AI)**
-  - [x] Nút tròn nổi (`Fr·Vi`) kéo thả tự do mọi vị trí (hút dính mép trái/phải, tự làm mờ khi rảnh, nhớ vị trí, hoạt động xuyên suốt cả màn hình chính lẫn trong lúc làm bài tập) + nút bật/tắt & nhập `GEMINI_API_KEY` trong `SettingsSheetView`.
-  - [x] Tầng 1 Offline (SQLite + FTS5): đóng gói trọn bộ dữ liệu mở **Kaikki/Wiktionary (Fr–Vi) + Lexique 3.83 + 267 từ A1 chuẩn hóa** (`data/reference/dictionary_fr_vi.sqlite`, **50.207 mục từ + 76.835 dạng chia động từ/số nhiều**, ~17.5 MB, đọc bằng `SQLite3` native `<3ms` không cần thư viện ngoài).
-  - [x] Tầng 2 Gemini AI + Cache bền vững: dịch câu dài/từ mới qua Gemini Interactions API (`gemini-3.5-flash-lite` + fallback), tự lưu cache offline (`dictionary_cache.json`), kèm nút nghe phát âm (`SpeechService`) & nút 1-chạm lưu từ mới vào hàng đợi ôn tập **Révision (SRS)**.
-- [ ] **Luyện phân biệt cặp âm IPA cho người Việt (Minimal Pairs) + Audio Track 43**
-  - [ ] Tích hợp phát Audio CD Track 43 (*Les sons du français*, `a1_cd_43.mp3`) ngay trong tab IPA.
-  - [ ] Thêm chế độ nghe & phân biệt cặp âm dễ nhầm: `[y]` vs `[u]` (*tu/tout*, *rue/roue*), `[e]` vs `[ɛ]`, nguyên âm mũi `[ɑ̃]` / `[ɔ̃]` / `[ɛ̃]`, `[s]` vs `[z]` (*poisson/poison*).
-- [ ] **Hoàn thiện *Tableau des conjugaisons* A1 (tr. 90–91)**
-  - [ ] Nạp đủ 100% động từ trang 90–91 của sách A1 (*Présent* & *Impératif*).
-- [ ] **Mini-game "Tốc độ 60 giây chia động từ A1" (`ConjugationDrillView`)**
-  - [ ] Hỏi ngẫu nhiên `đại từ + động từ A1 + Présent/Impératif` trong 60 giây, có combo streak và lưu điểm cao nhất.
-- [x] **Tích hợp Audio CD gốc cho các bài nghe A1 (`data/audios/a1/`)**
-  - [x] Đồng bộ 43 track MP3 chuẩn A1 (`a1_cd_01.mp3`..`a1_cd_43.mp3`) qua `scripts/sync_resources.sh`, phát trực tiếp từng câu theo timestamp `[audioStartSec, audioEndSec]` + nút nghe toàn track `CD #N` với tốc độ thường/chậm (0.78x).
-  - [ ] Chạy `scripts/align_audio.py --tracks 20-42 --inject-units` để hoàn tất căn chỉnh timestamp cho toàn bộ Module 3–5 của A1 (Module 1–2 `Track 1–19` đã hoàn tất).
+- [ ] **Luyện phân biệt cặp âm IPA (Minimal Pairs) + Audio CD Track 43 (`a1_cd_43.mp3`):** tích hợp phát trực tiếp Track 43 trong tab IPA + bài tập phân biệt `[y]/[u]`, `[e]/[ɛ]`, nguyên âm mũi `[ɑ̃]/[ɔ̃]/[ɛ̃]`, `[s]/[z]`.
+- [ ] **Hoàn thiện *Tableau des conjugaisons* A1 (tr. 90–91):** nạp đủ 100% động từ gốc (*Présent* & *Impératif*).
+- [ ] **Mini-game "60 giây chia động từ" (`ConjugationDrillView`):** hỏi nhanh `đại từ + động từ + thì` có combo streak và điểm cao nhất.
 
 ---
 
-## Phase 5 — Tính năng "ăn điểm" cho người Việt & AI Tutor (A1)
+## Phase 5 — Tính năng thông minh cho người Việt & AI Tutor
 
-- [ ] **Cài đặt chế độ Trợ lý dấu tiếng Pháp (Accent Helper Mode)**
-  - [ ] Thêm tùy chọn trong `SettingsSheetView`: **Chế độ Dễ** (chấp nhận không dấu, chỉ hiện nhắc nhẹ) vs **Chế độ Nghiêm ngặt** (bắt buộc đúng dấu mới tính trọn điểm).
-- [ ] **AI Tutor chấm bài viết tự do A1 (`free_writing`)**
-  - [ ] Tích hợp Gemini API chấm bài viết câu/bưu thiếp/lời mời (U4 Ex 5, U13, U21, U26, U34), trả về bản sửa lỗi + giải thích ngắn gọn 1–2 dòng bằng tiếng Việt.
-- [ ] **Luyện nói / Nhại giọng (Shadowing)**
-  - [ ] Tận dụng *Transcription du CD* + Audio CD gốc kết hợp Apple `SFSpeechRecognizer` (`fr-FR`) để đọc theo từng câu, so sánh transcript và highlight các từ phát âm chưa rõ.
-- [ ] **Roleplay Mini sau các bài giao tiếp A1**
-  - [ ] Mở khóa đoạn hội thoại ngắn 3–5 lượt với AI ngay sau khi hoàn thành U13 (*Chào hỏi*), U16 (*Hỏi giờ*), U34 (*Mời & từ chối*) — ép vận dụng đúng cấu trúc vừa học.
+- [ ] **Cài đặt Chế độ Trợ lý dấu tiếng Pháp (Accent Helper Mode):** tùy chọn trong Settings giữa *Dễ* (nhắc nhẹ dấu) vs *Nghiêm ngặt* (bắt buộc đúng dấu).
+- [ ] **AI Tutor chấm bài viết tự do (`free_writing`):** sửa lỗi + giải thích 1–2 dòng tiếng Việt.
+- [ ] **Luyện nói / Nhại giọng (Shadowing):** dùng Audio CD gốc + `SFSpeechRecognizer` (`fr-FR`) chấm phát âm từng câu.
+- [ ] **Roleplay Mini:** hội thoại 3–5 lượt sau các bài giao tiếp (U13, U16, U34).
 
 ---
 
-## Phase 6 — Hoàn thiện Kỹ thuật & Cài đặt lên iPhone cá nhân
+## Phase 6 — Cài đặt & Kiểm thử trên iPhone cá nhân (Xcode 16+)
 
-> **Mục tiêu**: Build mượt và cài trực tiếp lên iPhone cá nhân để học hàng ngày (không phát hành App Store).
-
-- [ ] **Ẩn/thu gọn các cấp độ chưa có dữ liệu (A2–B2) trên UI khi chỉ học A1**
-  - [ ] Ưu tiên mặc định màn hình A1 gọn gàng (ẩn hoặc gộp các tab/chip A2–B2 đang trống cho đến khi kích hoạt Phase 7).
-- [ ] **Lưu bền vững cho `LocalProgressStore` trên bản macOS Preview (`MAC_PREVIEW`)**
-  - [ ] Tự động lưu/đọc tiến độ ra file JSON trong `~/Library/Application Support/GrammaireActive/` để không mất dữ liệu khi tắt cửa sổ preview.
-- [ ] **Kiểm thử & Cài trực tiếp lên iPhone cá nhân bằng Xcode 16+**
-  - [ ] Mở `ios/GrammaireActive/GrammaireActive.xcodeproj`, cấu hình Signing (Personal Team), chạy `⌘U` (`GrammaireCoreTests`).
-  - [ ] Chạy thử trên iPhone thật (iOS 17/18+): kiểm tra SwiftData lưu tiến độ/SRS, bàn phím dấu tiếng Pháp, phát audio CD thật qua loa ngoài/AirPods (kể cả khi bật nút gạt im lặng).
-  - [ ] Thiết kế App Icon, Launch Screen và kiểm tra hiển thị Dark Mode / Dynamic Type gọn đẹp trên màn hình iPhone của mình.
-- [ ] **Đồng bộ iCloud cá nhân (tùy chọn)**
-  - [ ] Bật iCloud CloudKit (tích hợp sẵn với SwiftData) nếu muốn đồng bộ tiến độ giữa máy Mac và iPhone cá nhân.
+- [x] Lưu bền vững `LocalProgressStore` + `VocabularyStore` + `tts_cache` trên macOS Preview (`~/Library/Application Support/GrammaireActive/`) và tách biệt hoàn toàn theo sandbox trên iPhone.
+- [x] Đăng ký đầy đủ các file Swift & tài nguyên mới (`a1_u07..13`, `cd_transcripts_a1.json`, `a1_cd_01..43.mp3`, `AppBackground.imageset`) vào `ios/GrammaireActive/GrammaireActive.xcodeproj/project.pbxproj`.
+- [ ] **Build & Cài trực tiếp lên iPhone thật bằng Xcode 16+:**
+  - Cấu hình Signing (Personal Team), chạy `⌘U` (`GrammaireCoreTests`).
+  - Kiểm tra thực tế trên iPhone (iOS 17/18+): SwiftData lưu tiến độ/SRS, bàn phím dấu Pháp, phát audio CD nền & Lock Screen / AirPods (kể cả khi gạt im lặng), double-tap/bôi đen → `Speak`.
+  - Thiết kế App Icon & Launch Screen, kiểm tra Dark Mode & Dynamic Type.
+- [ ] **Đồng bộ iCloud cá nhân (tùy chọn):** bật CloudKit cho SwiftData / backup JSON nếu muốn đồng bộ tự động giữa Mac và iPhone.
 
 ---
 
-## Phase 7 — Mở rộng A2 · B1 · B2 (Tùy chọn sau khi học xong A1)
+## Phase 7 — Mở rộng trọn bộ A2 · B1 · B2 *(sách PDF & Answer Key đã có sẵn trong `books/`)*
 
-> Tất cả nội dung, dạng bài tập và ngữ pháp từ trình độ A2 trở lên được để gọn tại đây để triển khai sau khi hoàn thành A1.
+> Toàn bộ 6 file PDF sách + *Corrigés* của A2, B1, B2 đã nằm trong `books/` và `answer_key.json` đã trích xong 0-token (`A2: 31 bài`, `B1: 38 bài`, `B2: 36 bài`). Khi có Gemini token chỉ cần chạy đúng 4 lệnh cho mỗi cấp độ:
 
-- [ ] **Nạp sách PDF & Audio CD của A2, B1, B2**
-  - [ ] Đưa 3 cuốn PDF vào `books/` và audio vào `data/audios/{a2,b1,b2}/`, khai báo trong `scripts/pipeline/books_config.json`.
-  - [ ] Chạy `scripts/render_pdf_pages.swift` bóc mục lục thực tế và cập nhật trọn bộ `unitsIndex`, `modules`, `autoEvaluation` cho `data/levels/{a2,b1,b2}/level.json`.
-  - [ ] Liên kết hoàn chỉnh toàn bộ `prerequisiteUnitIds` & `nextInSpiralUnitIds` xuyên suốt 4 cuốn trên 8 trục xoắn ốc.
-  - [ ] Chạy lại pipeline Phase 1 (`scripts/digitize_unit.py --level a2|b1|b2` + `scripts/align_audio.py --level a2|b1|b2`) để số hóa toàn bộ bài học & audio CD.
-- [ ] **Mở rộng Exercise Engine cho dạng bài đặc thù A2–B2**
-  - [ ] Mở rộng `SentenceTransformView` cho câu gián tiếp (*discours indirect*), câu bị động (*voix passive*) và thay thế đại từ COD/COI (A2–B2).
-  - [ ] Xây `ErrorCorrectionView` (`error_correction` — B1–B2): chạm chọn từ/cụm từ sai trong câu và nhập bản sửa đúng.
-  - [ ] Mở rộng `ListeningClozePassageView`, `connector_cloze` (liên từ lập luận) và `FreeWritingView` (chấm lập luận & sắc thái B1–B2).
-- [ ] **Mở rộng Bilan, Chia động từ & Kiểm tra đầu vào đa cấp độ**
-  - [ ] Bóc tách và tích hợp đề thi thử **Bilan A2, B1, B2**.
-  - [ ] Mở rộng `conjugations.json` thêm các thì: *Passé composé, Imparfait, Futur simple* (A2), *Conditionnel, Subjonctif présent* (B1–B2) + bộ lọc cấp độ A1/A2/B1/B2 trong `ConjugationDrillView`.
-  - [ ] **Placement Quick Check**: bài test nhanh 10–15 câu đánh giá trình độ A1–B2 (nếu cần xác định điểm bắt đầu khi chuyển lên sách mới).
+- [ ] **Nạp & số hóa A2 (`books/Grammaire active A2.pdf` — 95 tr., 31 Unités)**
+  - [ ] `./scripts/digitize_level.sh a2 --render-all` *(0 token)*
+  - [ ] `./scripts/digitize_level.sh a2 --extract-toc` *(bóc Sommaire → tự cập nhật `books_config.json` & `data/levels/a2/level.json`)*
+  - [ ] `./scripts/digitize_level.sh a2 --transcripts` *(bóc `cd_transcripts.json` + Pass-2 verify)*
+  - [ ] `./scripts/digitize_level.sh a2 --all-missing --register` *(số hóa 31 Unités kèm `answer_key.json` + Pass-2 QA + sync bundle)*
+  - [ ] *(Nếu có MP3 CD A2)* Thả vào `data/audios/a2/` rồi chạy `./scripts/digitize_level.sh a2 --align-audio --map-tracks --align-heuristic --align-items --inject-units --verify-timings`.
+- [ ] **Nạp & số hóa B1 (`books/Grammaire active B1.pdf` — 109 tr., 38 Unités)**
+  - [ ] Chạy cùng quy trình `--render-all` → `--extract-toc` → `--transcripts` → `--all-missing --register` (kết hợp `data/levels/b1/answer_key.json` đã có cả *Transcription et solution*).
+- [ ] **Nạp & số hóa B2 (`books/Grammaire active B2.pdf` — 125 tr., 36 Unités)**
+  - [ ] Chạy cùng quy trình `--render-all` → `--extract-toc` → `--transcripts` → `--all-missing --register` (kết hợp `data/levels/b2/answer_key.json`).
+- [ ] **Hoàn thiện đồ thị Xoắn ốc A1→B2 & dạng bài nâng cao A2–B2**
+  - [ ] Nối đầy đủ `prerequisiteUnitIds` & `nextInSpiralUnitIds` xuyên suốt 4 cuốn trên 8 trục chủ điểm.
+  - [ ] Xây `ErrorCorrectionView` (`error_correction` — B1–B2), mở rộng `SentenceTransformView` (câu gián tiếp, bị động, đại từ COD/COI), bổ sung `Bilan` A2–B2 & mở rộng `conjugations.json` (*Passé composé, Imparfait, Futur simple, Conditionnel, Subjonctif*).

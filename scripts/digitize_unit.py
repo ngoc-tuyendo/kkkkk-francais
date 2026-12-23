@@ -28,18 +28,23 @@ if str(PIPELINE_DIR) not in sys.path:
     sys.path.insert(0, str(PIPELINE_DIR))
 
 from book_utils import (  # noqa: E402
+    CONFIG_PATH,
     REPO_ROOT,
     UnitPlan,
+    answer_key_for_unit,
     compute_unit_plans,
     get_book_config,
+    load_answer_key,
     load_books_config,
     load_cd_transcripts,
     load_dotenv,
+    load_json,
     load_render_manifest,
     register_unit_in_manifests,
     save_json,
     transcripts_for_unit,
     validate_unit_dict,
+    verify_unit_against_answer_key,
 )
 
 INLINE_BYTES_LIMIT = 13 * 1024 * 1024  # Leave safe headroom below Gemini's 20MB inline base64 cap
@@ -62,11 +67,12 @@ You are a senior French-Vietnamese language curriculum author digitizing a unit 
 the ELI textbook "Grammaire active" into structured JSON for a native iOS learning app.
 
 Critical extraction rules:
-1. FIDELITY TO BOOK:
+1. FIDELITY TO BOOK & OFFICIAL ANSWER KEY:
    - Extract ALL grammar tables, ALL rules and "Attention :" callout boxes, and ALL numbered exercises on the unit's pages.
    - Ignore narrow gutter bleeds at the extreme left/right edge showing cropped text from adjacent pages.
    - Preserve exact French spelling, accents (é è ê ë à â ç î ï ô ù û œ), apostrophes, and punctuation.
    - Do NOT invent exercises that are not in the book, and do NOT skip exercises.
+   - When an Official ELI Answer Key (Corrigés) block is provided in the prompt, treat it as the AUTHORITATIVE ground-truth answer key for every exercise (especially image_prompt_fill, fill_in_blank, inline_choice, matching_pairs, word_order, crossword_grid), while still adding helpful equivalent learner variants (apostrophes, punctuation, valid pronouns) in `accepted`.
 
 2. BILINGUAL VIETNAMESE PEDAGOGY:
    - Provide natural, accurate Vietnamese translations (`titleVi`, `subtitleVi`, `summaryVi`, `instructionVi`, `bodyVi`, `explanationVi`).
@@ -222,6 +228,7 @@ def call_gemini_structured(
     temperature: float = 0.1,
     fallback_models: list[str] | None = None,
     timeout_seconds: float = 240.0,
+    thinking_level: str | None = None,
 ) -> tuple[str, dict[str, Any], str]:
     """Calls Gemini Interactions API with multimodal images, JSON Schema structured output, and automatic fallback on 503/timeout."""
     image_parts, uploaded_files = build_image_inputs(client, image_paths)
@@ -238,29 +245,37 @@ def call_gemini_structured(
     try:
         for idx, cand_model in enumerate(candidates):
             used_model = cand_model
+            create_kwargs: dict[str, Any] = {
+                "model": cand_model,
+                "system_instruction": system_instruction,
+                "input": input_content,
+                "response_format": {
+                    "type": "text",
+                    "mime_type": "application/json",
+                    "schema": schema_dict,
+                },
+                "store": False,
+                "timeout": timeout_seconds,
+            }
+            # Gemini 3.5+/3.6+/3.8+/4.* deprecated temperature and use thinking_level instead
+            gen_cfg: dict[str, Any] = {}
+            if cand_model.startswith(("gemini-2.", "gemini-3.0", "gemini-3.1")):
+                gen_cfg["temperature"] = temperature
+            elif thinking_level:
+                gen_cfg["thinking_level"] = thinking_level
+            if gen_cfg:
+                create_kwargs["generation_config"] = gen_cfg
             try:
-                interaction = client.interactions.create(
-                    model=cand_model,
-                    system_instruction=system_instruction,
-                    input=input_content,
-                    response_format={
-                        "type": "text",
-                        "mime_type": "application/json",
-                        "schema": schema_dict,
-                    },
-                    generation_config={"temperature": temperature},
-                    store=False,
-                    timeout=timeout_seconds,
-                )
+                interaction = client.interactions.create(**create_kwargs)
                 break
             except Exception as exc:
                 last_exc = exc
                 err_str = str(exc).lower()
-                is_transient = any(
+                is_recoverable = any(
                     k in err_str
-                    for k in ("503", "service_unavailable", "high demand", "timeout", "timed out", "429", "rate limit")
+                    for k in ("500", "503", "internal", "service_unavailable", "high demand", "timeout", "timed out", "429", "rate limit", "404", "not_found", "not found")
                 )
-                if is_transient and idx + 1 < len(candidates):
+                if is_recoverable and idx + 1 < len(candidates):
                     print(f"   WARN: Model '{cand_model}' unavailable ({type(exc).__name__}); falling back to '{candidates[idx + 1]}'...", flush=True)
                     continue
                 raise
@@ -294,6 +309,7 @@ def build_unit_prompt(
     render_manifest: dict[int, dict[str, Any]],
     unit_tracks: list[dict[str, Any]],
     transcript_image_book_pages: list[int],
+    unit_answer_key: dict[str, Any] | None = None,
 ) -> str:
     page_lines = []
     text_hints = []
@@ -321,6 +337,21 @@ def build_unit_prompt(
     else:
         transcript_section = "No CD audio tracks were pre-extracted for this unit. If an exercise has a CD icon, mark hasAudio=true."
 
+    ak_section = ""
+    if unit_answer_key:
+        ak_slim = [
+            {
+                "exerciseNumber": e.get("exerciseNumber"),
+                **({"cdTrackNumber": e["cdTrackNumber"]} if e.get("cdTrackNumber") else {}),
+                "rawText": e.get("rawText", ""),
+            }
+            for e in unit_answer_key.get("exercises", [])
+        ]
+        ak_section = (
+            "\n\nOfficial ELI Answer Key (Corrigés) for this unit — AUTHORITATIVE ground truth for all exercise answers:\n"
+            + json.dumps(ak_slim, ensure_ascii=False, indent=2)
+        )
+
     hints_block = ""
     if text_hints:
         hints_block = (
@@ -340,7 +371,7 @@ def build_unit_prompt(
 - Book Pages (attached in exact order):
 {chr(10).join(page_lines)}
 
-{transcript_section}{hints_block}
+{transcript_section}{ak_section}{hints_block}
 
 Return the complete ExtractedUnit JSON covering every grammar table, rule/Attention box, and exercise printed on pages {plan.book_pages}.
 """
@@ -351,24 +382,34 @@ Return the complete ExtractedUnit JSON covering every grammar table, rule/Attent
 def cmd_inspect_book(level_id: str) -> int:
     book = get_book_config(level_id)
     pdf_path = REPO_ROOT / book["pdfPath"]
+    ak_pdf_rel = book.get("answerKeyPdfPath", "")
+    ak_pdf_path = REPO_ROOT / ak_pdf_rel if ak_pdf_rel else None
+    ak_doc = load_answer_key(level_id)
     render_dir = REPO_ROOT / book["renderDir"]
     render_manifest = load_render_manifest(level_id)
     cd_doc = load_cd_transcripts(level_id)
+    audio_dir = REPO_ROOT / book.get("audioDir", f"data/audios/{level_id}")
+    mp3_count = len(list(audio_dir.glob("*.mp3"))) if audio_dir.is_dir() else 0
 
     print(f"=== Book Inspection: {level_id.upper()} ({book['bookTitle']}) ===")
     print(f"Status:          {book['status']}")
-    print(f"PDF Path:        {book['pdfPath']} ({'FOUND' if pdf_path.is_file() else 'MISSING'})")
+    print(f"PDF Path:        {book['pdfPath']} ({'FOUND' if pdf_path.is_file() else 'MISSING'}, {book.get('totalPdfPages', '?')}p)")
+    print(f"Answer Key PDF:  {ak_pdf_rel or '-'} ({'FOUND' if ak_pdf_path and ak_pdf_path.is_file() else 'MISSING'})")
+    print(f"Answer Key JSON: {book.get('answerKeyPath', '-')} ({'READY: ' + str(ak_doc['unitCount']) + ' units / ' + str(ak_doc['totalExercises']) + ' ex' if ak_doc else 'NOT EXTRACTED YET'})")
     print(f"Render Dir:      {book['renderDir']} ({len(render_manifest)} rendered page(s) in manifest)")
+    print(f"Audio MP3s:      {book.get('audioDir', '-')} ({mp3_count} file(s))")
     print(f"CD Transcripts:  {book['cdTranscriptsPath']} ({'READY: ' + str(len(cd_doc.get('tracks', []))) + ' tracks' if cd_doc else 'NOT EXTRACTED YET'})")
     print(f"CD Pages:        {book.get('cdTranscriptPages', [])}")
     print()
 
     if book["status"] != "ready":
-        print(f"Book '{level_id}' is marked '{book['status']}'. Add its PDF to books/ and update scripts/pipeline/books_config.json when ready.")
+        print(f"Book '{level_id}' is marked '{book['status']}'.")
+        if book["status"] == "needs_toc":
+            print(f"Next step when tokens are available: ./scripts/digitize_level.sh {level_id} --extract-toc")
         return 0
 
     plans = compute_unit_plans(level_id)
-    header = f"{'Unit':<8} {'Mod':<7} {'Pages':<10} {'PNG':<7} {'Text':<6} {'CD':<4} {'JSON':<9} {'Title (FR)'}"
+    header = f"{'Unit':<8} {'Mod':<7} {'Pages':<10} {'PNG':<7} {'Text':<6} {'CD':<4} {'AK':<4} {'JSON':<9} {'Title (FR)'}"
     print(header)
     print("-" * len(header))
 
@@ -384,15 +425,117 @@ def cmd_inspect_book(level_id: str) -> int:
         text_status = f"{text_cnt}/{len(p.pdf_pages)}" if rendered_cnt else "-"
         cd_cnt = len(transcripts_for_unit(cd_doc, p.unit_number))
         cd_status = str(cd_cnt) if cd_doc else "?"
+        ak_unit = answer_key_for_unit(ak_doc, p.unit_number)
+        ak_status = str(len(ak_unit.get("exercises", []))) if ak_unit else "-"
         if p.output_path.is_file():
             json_status = "LIVE" if p.is_available else "DRAFT"
             ready_json += 1
         else:
             json_status = "pending"
-        print(f"{p.unit_id:<8} {p.module_id:<7} {page_range:<10} {png_status:<7} {text_status:<6} {cd_status:<4} {json_status:<9} {p.title_fr}")
+        print(f"{p.unit_id:<8} {p.module_id:<7} {page_range:<10} {png_status:<7} {text_status:<6} {cd_status:<4} {ak_status:<4} {json_status:<9} {p.title_fr}")
 
     print()
     print(f"Summary: {ready_json}/{len(plans)} units have JSON files; {len(plans) - ready_json} remaining to digitize.")
+    return 0
+
+
+def cmd_extract_toc(
+    level_id: str,
+    model: str,
+    fallback_models: list[str],
+    dpi: int,
+    force_render: bool,
+    dry_run: bool,
+) -> int:
+    """
+    Bootstraps A2/B1/B2 books_config.json (page ranges) & level.json (unitsIndex)
+    by inspecting the Sommaire/TOC pages of the textbook PDF via Gemini Vision.
+    """
+    book = get_book_config(level_id)
+    toc_pages = [int(p) for p in book.get("tocPages", [2, 3])]
+    page_offset = int(book.get("pageOffset", 0))
+    pdf_pages = [p + page_offset for p in toc_pages]
+    manifest = ensure_pages_rendered(level_id, pdf_pages, dpi=dpi, force=force_render)
+    render_dir = REPO_ROOT / book["renderDir"]
+    image_paths = [render_dir / manifest[p]["imagePath"] for p in pdf_pages]
+    ak_doc = load_answer_key(level_id)
+    expected_units = ak_doc.get("unitCount") if ak_doc else book.get("answerKeyUnitCount")
+
+    prompt = (
+        f"Read the Sommaire / Table des matières pages {toc_pages} of '{book['bookTitle']}' ({level_id.upper()}).\n"
+        f"Expected total number of Unités (from official Corrigés): {expected_units}.\n"
+        f"Total pages in PDF: {book.get('totalPdfPages', 'unknown')}.\n"
+        "Extract every Unité (unitNumber, titleFr, concise titleVi, starting printed sourcePage, logical moduleOrder 1..5) "
+        "plus the page lists for Bilan, Auto-évaluation, Phonétique/IPA, Tableaux des conjugaisons, and Transcription du CD audio."
+    )
+
+    if dry_run:
+        total_kb = sum(p.stat().st_size for p in image_paths if p.is_file()) // 1024
+        print(f"[DRY-RUN] Extract TOC for {level_id.upper()} ({book['bookTitle']})")
+        print(f"  Model:           {model}")
+        print(f"  TOC pages:       {toc_pages} ({total_kb} KB)")
+        print(f"  Expected units:  {expected_units}")
+        print(f"  Config target:   {CONFIG_PATH.relative_to(REPO_ROOT)}")
+        print(f"  Manifest target: {book['levelManifestPath']}")
+        return 0
+
+    from schemas import ExtractedBookTOC
+
+    client = get_gemini_client()
+    raw_json, usage, used_model = call_gemini_structured(
+        client=client,
+        model=model,
+        system_instruction="You are an expert French textbook editor extracting the Table des matières (Sommaire) accurately.",
+        prompt_text=prompt,
+        image_paths=image_paths,
+        schema_dict=ExtractedBookTOC.model_json_schema(),
+        temperature=0.0,
+        fallback_models=fallback_models,
+        thinking_level="low",
+    )
+    toc = ExtractedBookTOC.model_validate_json(raw_json)
+
+    # Update books_config.json
+    cfg = load_books_config()
+    bcfg = cfg["books"][level_id.lower()]
+    bcfg["status"] = "ready"
+    bcfg["lastUnitEndPage"] = toc.lastUnitEndPage
+    bcfg["bilanPages"] = toc.bilanPages
+    bcfg["autoEvaluationPages"] = toc.autoEvaluationPages
+    bcfg["ipaPages"] = toc.ipaPages
+    bcfg["conjugationPages"] = toc.conjugationPages
+    bcfg["cdTranscriptPages"] = toc.cdTranscriptPages
+    save_json(CONFIG_PATH, cfg)
+
+    # Update data/levels/<lvl>/level.json unitsIndex while preserving existing spiral/module links where matching
+    lvl_path = REPO_ROOT / book["levelManifestPath"]
+    lvl_doc = load_json(lvl_path)
+    existing_by_num = {int(u["unitNumber"]): u for u in lvl_doc.get("unitsIndex", []) if "unitNumber" in u}
+    existing_mods = {int(m["order"]): m["id"] for m in lvl_doc.get("modules", []) if "order" in m}
+
+    new_units_index: list[dict[str, Any]] = []
+    for u in sorted(toc.units, key=lambda x: x.unitNumber):
+        uid = f"{level_id.lower()}_u{u.unitNumber:02d}"
+        mod_id = existing_mods.get(u.moduleOrder, f"{level_id.lower()}_m{u.moduleOrder:02d}")
+        prev = existing_by_num.get(u.unitNumber, {})
+        new_units_index.append(
+            {
+                "id": uid,
+                "unitNumber": u.unitNumber,
+                "levelId": level_id.lower(),
+                "moduleId": mod_id,
+                "titleFr": u.titleFr.strip(),
+                "titleVi": u.titleVi.strip(),
+                "sourcePage": u.sourcePage,
+                "conceptIds": prev.get("conceptIds", []),
+                "prerequisiteUnitIds": prev.get("prerequisiteUnitIds", []),
+                "nextInSpiralUnitIds": prev.get("nextInSpiralUnitIds", []),
+                "isAvailable": bool(prev.get("isAvailable", False)),
+            }
+        )
+    lvl_doc["unitsIndex"] = new_units_index
+    save_json(lvl_path, lvl_doc)
+    print(f"PASS [TOC {level_id.upper()}]: Extracted {len(new_units_index)} units via {used_model} (usage={usage}) and marked book 'ready'.")
     return 0
 
 
@@ -403,6 +546,9 @@ def cmd_extract_transcripts(
     dpi: int,
     force_render: bool,
     dry_run: bool,
+    verify: bool = True,
+    verify_model: str | None = None,
+    auto_fix_verify: bool = True,
 ) -> int:
     book = get_book_config(level_id)
     if book["status"] != "ready":
@@ -426,9 +572,11 @@ def cmd_extract_transcripts(
     )
 
     if dry_run:
-        total_kb = sum(p.stat().st_size for p in image_paths) // 1024
+        total_kb = sum(p.stat().st_size for p in image_paths if p.is_file()) // 1024
+        v_model = verify_model or load_books_config().get("verifyModel", "gemini-3.6-flash")
         print(f"[DRY-RUN] Extract CD Transcripts for {level_id.upper()}")
         print(f"  Model:        {model}")
+        print(f"  Pass-2 QA:    {'ON (' + v_model + ')' if verify else 'SKIPPED (--skip-verify)'}")
         print(f"  Book pages:   {cd_book_pages}")
         print(f"  Image files:  {[p.name for p in image_paths]} ({total_kb} KB total)")
         print(f"  Output path:  {out_path.relative_to(REPO_ROOT)}")
@@ -450,16 +598,42 @@ def cmd_extract_transcripts(
         fallback_models=fallback_models,
     )
     parsed = ExtractedCDTranscripts.model_validate_json(raw_json)
-    payload = {
-        "schemaVersion": "1.0.0",
-        "levelId": level_id.lower(),
-        "bookTitle": book["bookTitle"],
-        "sourcePages": cd_book_pages,
-        "tracks": [t.model_dump(exclude_none=True) for t in parsed.tracks],
-    }
+    new_tracks = [t.model_dump(exclude_none=True) for t in parsed.tracks]
+    if out_path.is_file():
+        from verify_unit import preserve_transcript_audio_metadata
+
+        existing = load_cd_transcripts(level_id) or {}
+        payload = preserve_transcript_audio_metadata(existing, new_tracks)
+        payload["sourcePages"] = cd_book_pages
+    else:
+        payload = {
+            "schemaVersion": "1.0.0",
+            "levelId": level_id.lower(),
+            "bookTitle": book["bookTitle"],
+            "sourcePages": cd_book_pages,
+            "tracks": new_tracks,
+        }
     save_json(out_path, payload)
     dt = time.time() - t0
     print(f"PASS: Extracted {len(parsed.tracks)} audio exercise tracks with {used_model} to {out_path.relative_to(REPO_ROOT)} in {dt:.1f}s (usage={usage})")
+
+    if verify:
+        from verify_unit import verify_cd_transcripts
+
+        v_model = verify_model or load_books_config().get("verifyModel", "gemini-3.6-flash")
+        v_ok, _ = verify_cd_transcripts(
+            level_id=level_id,
+            verify_model=v_model,
+            fallback_models=fallback_models,
+            dpi=dpi,
+            auto_fix=auto_fix_verify,
+            save_report=True,
+            dry_run=False,
+            client=client,
+        )
+        if not v_ok:
+            print(f"FAIL [Pass-2 Verify Transcripts] for {level_id.upper()}.")
+            return 1
     return 0
 
 
@@ -530,7 +704,7 @@ def cmd_digitize_units(
     max_retries: int,
     register: bool,
     dry_run: bool,
-    verify: bool = False,
+    verify: bool = True,
     verify_model: str | None = None,
     auto_fix_verify: bool = True,
 ) -> int:
@@ -541,6 +715,7 @@ def cmd_digitize_units(
     render_dir = REPO_ROOT / book["renderDir"]
     page_offset = int(book.get("pageOffset", 0))
     cd_doc = load_cd_transcripts(level_id)
+    ak_doc = load_answer_key(level_id)
     cd_book_pages = [int(p) for p in book.get("cdTranscriptPages", [])]
 
     attach_cd_imgs = include_transcript_images or (cd_doc is None and bool(cd_book_pages))
@@ -563,17 +738,20 @@ def cmd_digitize_units(
     if dry_run:
         for plan in selected:
             unit_tracks = transcripts_for_unit(cd_doc, plan.unit_number)
+            unit_ak = answer_key_for_unit(ak_doc, plan.unit_number)
             img_paths = [render_dir / render_manifest[p]["imagePath"] for p in plan.pdf_pages]
             t_pages_attached: list[int] = []
             if attach_cd_imgs and not unit_tracks:
                 t_pages_attached = cd_book_pages
                 img_paths += [render_dir / render_manifest[p + page_offset]["imagePath"] for p in cd_book_pages]
             total_kb = sum(p.stat().st_size for p in img_paths if p.is_file()) // 1024
-            prompt = build_unit_prompt(plan, render_dir, render_manifest, unit_tracks, t_pages_attached)
+            prompt = build_unit_prompt(plan, render_dir, render_manifest, unit_tracks, t_pages_attached, unit_ak)
             print(f"[DRY-RUN] {plan.unit_id} — {plan.title_fr}")
             print(f"  Book pages:       {plan.book_pages} (PDF {plan.pdf_pages})")
             print(f"  Images attached:  {[p.name for p in img_paths]} ({total_kb} KB total)")
             print(f"  CD context:       {len(unit_tracks)} pre-extracted track(s); attached transcript imgs={t_pages_attached}")
+            print(f"  Official Corrigé: {len(unit_ak.get('exercises', [])) if unit_ak else 0} exercise(s) from answer_key.json")
+            print(f"  Pass-2 QA:        {'ON (' + (verify_model or load_books_config().get('verifyModel', 'gemini-3.6-flash')) + ')' if verify else 'SKIPPED (--skip-verify)'}")
             print(f"  Prompt length:    {len(prompt)} chars")
             print(f"  Output target:    {plan.output_path.relative_to(REPO_ROOT)} (exists={plan.output_path.is_file()})")
         return 0
@@ -592,13 +770,14 @@ def cmd_digitize_units(
             continue
 
         unit_tracks = transcripts_for_unit(cd_doc, plan.unit_number)
+        unit_ak = answer_key_for_unit(ak_doc, plan.unit_number)
         img_paths = [render_dir / render_manifest[p]["imagePath"] for p in plan.pdf_pages]
         t_pages_attached: list[int] = []
         if attach_cd_imgs and not unit_tracks:
             t_pages_attached = cd_book_pages
             img_paths += [render_dir / render_manifest[p + page_offset]["imagePath"] for p in cd_book_pages]
 
-        base_prompt = build_unit_prompt(plan, render_dir, render_manifest, unit_tracks, t_pages_attached)
+        base_prompt = build_unit_prompt(plan, render_dir, render_manifest, unit_tracks, t_pages_attached, unit_ak)
         prompt = base_prompt
         transcript_pages_used = sorted({int(t["sourcePage"]) for t in unit_tracks if "sourcePage" in t})
 
@@ -649,21 +828,28 @@ def cmd_digitize_units(
                                     it["audioTranscriptFr"] = ti["textFr"]
                 last_candidate = candidate
                 py_issues = validate_unit_dict(candidate, expected_id=plan.unit_id)
+                ak_findings = verify_unit_against_answer_key(candidate, unit_ak)
+                ak_critical = [
+                    f"[Corrigés mismatch] {f['targetPath']}: expected {f['bookEvidence']!r}, got {f['currentValue']!r}"
+                    for f in ak_findings
+                    if f.get("severity") == "critical"
+                ]
+                all_issues = py_issues + ak_critical
                 dt = time.time() - t0
-                if not py_issues:
+                if not all_issues:
                     unit_doc = candidate
                     print(
-                        f"   Parsed & Python-validated {plan.unit_id} with {used_model} "
-                        f"({len(candidate['exercises'])} exercises) in {dt:.1f}s (usage={usage})",
+                        f"   Parsed & validated {plan.unit_id} with {used_model} "
+                        f"({len(candidate['exercises'])} exercises, ak_notes={len(ak_findings)}) in {dt:.1f}s (usage={usage})",
                         flush=True,
                     )
                     break
-                last_errors = py_issues
-                print(f"   WARN: {len(py_issues)} validation issue(s) on attempt {attempt}: {py_issues[:3]}", flush=True)
+                last_errors = all_issues
+                print(f"   WARN: {len(all_issues)} validation issue(s) on attempt {attempt}: {all_issues[:3]}", flush=True)
                 prompt = (
                     base_prompt
-                    + "\n\nYour previous JSON had the following validation errors that MUST be fixed:\n"
-                    + "\n".join(f"- {e}" for e in py_issues)
+                    + "\n\nYour previous JSON had the following validation / official Corrigés errors that MUST be fixed:\n"
+                    + "\n".join(f"- {e}" for e in all_issues)
                     + "\n\nPrevious JSON output:\n"
                     + raw_json
                 )
@@ -692,7 +878,7 @@ def cmd_digitize_units(
         if verify:
             from verify_unit import verify_single_unit
 
-            v_model = verify_model or load_books_config().get("verifyModel", "gemini-3.1-pro-preview")
+            v_model = verify_model or load_books_config().get("verifyModel", "gemini-3.6-flash")
             v_ok, _ = verify_single_unit(
                 plan=plan,
                 level_id=level_id,
@@ -734,6 +920,7 @@ def parse_args() -> argparse.Namespace:
     )
     p.add_argument("--level", default="a1", choices=["a1", "a2", "b1", "b2"], help="Target CEFR level (default: a1)")
     p.add_argument("--inspect-book", action="store_true", help="Inspect book config, page mapping, and digitization status")
+    p.add_argument("--extract-toc", action="store_true", help="Bootstrap A2/B1/B2 Sommaire (unitsIndex + appendix page ranges) into level.json & books_config.json")
     p.add_argument("--extract-transcripts", action="store_true", help="OCR Transcription du CD audio pages into cd_transcripts.json")
     p.add_argument("--units", help="Comma-separated unit IDs or numbers, e.g. 'a1_u03,a1_u04' or '3,4'")
     p.add_argument("--module", help="Digitize all units in a module, e.g. 'a1_m01'")
@@ -751,9 +938,10 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--overwrite", action="store_true", help="Overwrite existing unit JSON files")
     p.add_argument("--include-transcript-images", action="store_true", help="Always attach CD transcript PNGs directly")
     p.add_argument("--max-retries", type=int, default=2, help="Max self-repair retries when validation fails (default: 2)")
-    p.add_argument("--verify", action="store_true", help="Run Pass-2 independent Vision + Grammar QA verification (with auto-fix) before registration")
-    p.add_argument("--verify-model", default=cfg.get("verifyModel", "gemini-3.1-pro-preview"), help="Independent model used for --verify pass")
-    p.add_argument("--no-auto-fix", action="store_true", help="Report --verify findings without auto-fixing")
+    p.add_argument("--verify", action="store_true", help="Explicitly enable Pass-2 independent QA verification (enabled by default)")
+    p.add_argument("--skip-verify", action="store_true", help="Skip Pass-2 independent Vision + Grammar QA verification (fast draft mode only)")
+    p.add_argument("--verify-model", default=cfg.get("verifyModel", "gemini-3.6-flash"), help="Independent model used for Pass-2 verify")
+    p.add_argument("--no-auto-fix", action="store_true", help="Report Pass-2 verify findings without auto-fixing")
     p.add_argument("--register", action="store_true", help="Mark validated units available in level.json & catalog.json, sync bundle, and run full GrammaireValidator")
     return p.parse_args()
 
@@ -761,9 +949,19 @@ def parse_args() -> argparse.Namespace:
 def main() -> int:
     args = parse_args()
     fallback_models = [m.strip() for m in args.fallback_models.split(",") if m.strip()]
+    should_verify = not args.skip_verify
     try:
         if args.inspect_book:
             return cmd_inspect_book(args.level)
+        if args.extract_toc:
+            return cmd_extract_toc(
+                level_id=args.level,
+                model=args.model,
+                fallback_models=fallback_models,
+                dpi=args.dpi,
+                force_render=args.force_render,
+                dry_run=args.dry_run,
+            )
         if args.extract_transcripts:
             return cmd_extract_transcripts(
                 level_id=args.level,
@@ -772,6 +970,9 @@ def main() -> int:
                 dpi=args.dpi,
                 force_render=args.force_render,
                 dry_run=args.dry_run,
+                verify=should_verify,
+                verify_model=args.verify_model,
+                auto_fix_verify=not args.no_auto_fix,
             )
 
         plans = compute_unit_plans(args.level)
@@ -795,7 +996,7 @@ def main() -> int:
             max_retries=args.max_retries,
             register=args.register,
             dry_run=args.dry_run,
-            verify=args.verify,
+            verify=should_verify,
             verify_model=args.verify_model,
             auto_fix_verify=not args.no_auto_fix,
         )

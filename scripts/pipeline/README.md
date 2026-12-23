@@ -1,80 +1,73 @@
-# Pipeline Số Hóa Sách — Grammaire Active (A1 trước, sẵn sàng mở rộng A2–B2)
+# Pipeline Số Hóa Sách Đa Cấp Độ — Grammaire Active (A1 · A2 · B1 · B2)
 
-Pipeline chuyển đổi sách PDF ảnh scan trong `books/` thành các file JSON bài học đạt chuẩn [`data/schema/unit.schema.json`](../../data/schema/unit.schema.json) và tự động kiểm duyệt qua Swift `GrammaireValidator`.
+Pipeline chuyển đổi trọn bộ 4 cuốn sách PDF (`books/Grammaire active {A1..B2}.pdf`) + 4 file đáp án gốc (*Corrigés*, full text layer) + audio MP3 CD (`data/audios/<level>/`) thành dữ liệu bài học đạt chuẩn [`data/schema/unit.schema.json`](../../data/schema/unit.schema.json), kèm kiểm duyệt 3 tầng (0-token Answer Key + Pass-2 Vision QA + Swift `GrammaireValidator`).
 
-## Kiến trúc 5 bước (bắt buộc 2-pass Digitize → Verify cho Module 3–5)
+## Kiến trúc 6 bước (hỗ trợ cả A1, A2, B1, B2)
 
-1. **Render PDF → PNG + bóc text layer (macOS `PDFKit`)**: [`scripts/render_pdf_pages.swift`](../render_pdf_pages.swift)
-   - Không cần cài thêm thư viện ngoài; dùng native `PDFKit` + `CoreGraphics`.
-   - Xuất ảnh PNG 200 DPI vào `build/rendered/<level>/pages/page_XXX.png` (đã nằm trong `.gitignore`), bóc text layer (nếu trang có text như tr. 1–16 của A1) vào `text/page_XXX.txt` và ghi `manifest.json`.
-2. **Bóc tách *Transcription du CD audio* 1 lần duy nhất**:
-   - Đọc trọn 4 trang `92–95` của A1 qua Gemini Vision Structured Output → lưu `data/levels/a1/cd_transcripts.json`.
-   - Khi số hóa từng Unité, pipeline tự ghép đúng transcript của bài đó vào prompt.
-3. **Pass 1 — Bóc tách từng Unité qua Gemini Vision Structured Output**: [`scripts/digitize_unit.py`](../digitize_unit.py)
-   - Dùng `google-genai` SDK mới nhất (`client.interactions.create`, mặc định `gemini-3.8-flash`; có thể đổi `--model gemini-3.1-pro-preview` cho các bài có ô chữ hoặc bảng phức tạp).
-   - Metadata chuẩn (`id`, `unitNumber`, `moduleId`, `conceptIds`, `prerequisiteUnitIds`, `nextInSpiralUnitIds`, `autoEvaluationIds`, `sourcePages`) được điền tự động từ `data/levels/a1/level.json` để không bao giờ gãy đồ thị Xoắn ốc.
-   - Tự động tự sửa lỗi (`--max-retries 2`) nếu Python validator phát hiện sai số chỗ trống `___`, đáp án không nằm trong `options`, hoặc ô chữ xung đột tọa độ.
-4. **Pass 2 — Kiểm định độc lập Vision + Ngữ pháp (`--verify` / [`scripts/verify_unit.py`](../verify_unit.py))**:
-   - Độc lập mở lại ảnh trang sách gốc + CD transcript và **tự giải lại từng câu tiếng Pháp** đối chiếu với JSON trên 5 trục:
-     1. Chính tả / dấu tiếng Pháp & đầy đủ bài tập (OCR fidelity).
-     2. Tính đúng đắn của đáp án ngữ pháp (`correctOption`, `blanks`, `pairs`, `acceptedSentences`, `categoryId`, `crossword_grid`).
-     3. Độ công bằng của `accepted` variants (dấu nháy `'`/`’`, dấu chấm/hỏi, đại từ tương đương).
-     4. Khớp audio CD (`hasAudio`, `cdTrackNumber`, `audioFile`, transcript & mốc thời gian).
-     5. Độ chính xác của lời giải thích tiếng Việt (`explanationVi`).
-   - Lưu báo cáo QA vào `build/qa/<level>/<unit_id>_qa.json`; khi có lỗi `critical`/`major` và bật `--auto-fix` (mặc định khi dùng `--verify`), tự động sửa, giữ nguyên mốc audio đã căn chỉnh và chạy lại cả Python + Swift `GrammaireValidator`.
-5. **Kiểm duyệt Swift & Đồng bộ App Bundle**:
-   - Gọi `swift run GrammaireValidator --unit <file>` cho từng bài xuất ra.
-   - Khi bật `--register`, tự động bật `isAvailable: true` trong `level.json`, thêm vào `catalog.json`, chạy `./scripts/sync_resources.sh` và chạy toàn bộ `GrammaireValidator`.
+1. **Trích xuất Answer Key (*Corrigés*) — 0 token API** ([`scripts/extract_pdf_columns.swift`](../extract_pdf_columns.swift) + [`scripts/extract_answer_key.py`](../extract_answer_key.py)):
+   - Đọc trực tiếp text layer 2 cột theo đúng thứ tự trái→phải, trên→dưới bằng macOS `PDFKit`.
+   - Xuất `data/levels/<level>/answer_key.json` cho toàn bộ Unit + Bilan (A1: 34 bài, A2: 31 bài, B1: 38 bài, B2: 36 bài).
+2. **Render PDF → PNG 200 DPI — 0 token API** ([`scripts/render_pdf_pages.swift`](../render_pdf_pages.swift)):
+   - Xuất ảnh PNG 200 DPI vào `build/rendered/<level>/pages/page_XXX.png` và trích text layer (nếu có) vào `text/` + `manifest.json`.
+3. **Bootstrap Mục lục A2/B1/B2 (`--extract-toc`)** ([`scripts/digitize_unit.py`](../digitize_unit.py)):
+   - Đọc trang *Sommaire* của sách scan (A2/B1/B2) → tự động điền `unitsIndex` vào `data/levels/<level>/level.json` và dải trang phụ lục vào [`books_config.json`](books_config.json).
+4. **Bóc tách & Kiểm định *Transcription du CD audio* (`--transcripts`)**:
+   - OCR trang *Transcription du CD* → `data/levels/<level>/cd_transcripts.json`.
+   - Mặc định chạy tiếp Pass-2 verify riêng cho `cd_transcripts.json` (bảo toàn toàn bộ `audioFile`/`durationSec`/`itemTimings`/`ipaAudio` khi auto-fix).
+5. **Pass-1 Số hóa Unité + Kiểm duyệt 3 tầng**:
+   - **Pass-1 (`gemini-3.8-flash`):** nhận ảnh trang sách + CD transcript + **đáp án chính thức từ `answer_key.json`** → xuất JSON có cấu trúc. Tự động retry nếu Python validator hoặc đối chiếu *Corrigés* báo lỗi `critical`.
+   - **Pass-2 Independent QA (mặc định bật, dùng `gemini-3.6-flash`):** [`scripts/verify_unit.py`](../verify_unit.py) đọc lại ảnh trang sách + *Corrigés* + CD transcript, kiểm tra 5 trục (`ocr_fidelity`, `grammar_answer`, `accepted_variants`, `audio_alignment`, `vietnamese_pedagogy`), hỗ trợ `--workers 4` song song và `--auto-fix`.
+   - **Offline Deterministic QA (`--verify-offline`, 0 token API):** chạy Python schema validator + đối chiếu toàn bộ đáp án với `answer_key.json` + kiểm tra mốc audio + Swift `GrammaireValidator`.
+6. **Căn chỉnh & Cắt Chunk Audio CD (`scripts/align_audio.py`)**:
+   - `--map-tracks`: ánh xạ file MP3 trong `data/audios/<level>/` → `<level>_cd_NN.mp3` + đo `durationSec`.
+   - `--align-heuristic` (**0 token**): đo khoảng lặng bằng `AVFoundation` ([`scripts/detect_audio_segments.swift`](../detect_audio_segments.swift)), tự cắt chunk cho các track có số đoạn nói khớp sạch số câu.
+   - `--align-items` (Gemini audio): căn chỉnh các track phức tạp/hội thoại còn lại.
+   - `--inject-units` & `--verify-timings`: nhúng `[audioStartSec, audioEndSec]` vào từng bài và kiểm tra toàn vẹn mốc thời gian (0 token).
 
 ---
 
-## Cài đặt & Sử dụng cho sách A1 (`books/Grammaire active A1.pdf`)
+## Cài đặt & Lệnh thường dùng ([`scripts/digitize_level.sh`](../digitize_level.sh))
 
-### 1. Cấu hình API Key
-Đặt biến môi trường `GEMINI_API_KEY` (hoặc tạo file `.env` ở thư mục gốc repo — `.env` đã nằm trong `.gitignore`):
+```bash
+# Kiểm tra tổng quan tài nguyên từng cấp độ (0 token)
+./scripts/digitize_level.sh a1 --inspect
+./scripts/digitize_level.sh a2 --inspect
+./scripts/digitize_level.sh b1 --inspect
+./scripts/digitize_level.sh b2 --inspect
+
+# 1. Trích Answer Key (0 token) — đã chạy sẵn cho cả A1–B2
+python3 scripts/extract_answer_key.py --level all
+
+# 2. Kiểm tra Offline 0-token (Schema + đối chiếu Answer Key + mốc Audio)
+./scripts/digitize_level.sh a1 --verify-offline --all-existing --transcripts
+
+# 3. Render toàn bộ ảnh trang PDF (0 token)
+./scripts/digitize_level.sh a2 --render-all
+
+# 4. Cắt chunk audio không tốn token (heuristic) + kiểm tra mốc thời gian
+./scripts/digitize_level.sh a1 --align-audio --align-heuristic --tracks 20-42 --verify-timings
+```
+
+### Lệnh dùng Gemini API (chạy khi có token/quota)
 
 ```bash
 export GEMINI_API_KEY="your-gemini-api-key"
+
+# Bootstrap mục lục cho A2 / B1 / B2 (chỉ chạy 1 lần mỗi cuốn)
+./scripts/digitize_level.sh a2 --extract-toc
+./scripts/digitize_level.sh a2 --transcripts
+
+# Số hóa theo Module hoặc toàn bộ bài còn thiếu (mặc định tự chạy Pass-2 verify + sync bundle)
+./scripts/digitize_level.sh a1 --module a1_m03 --register
+./scripts/digitize_level.sh a1 --all-missing --register
+
+# Chạy nháp nhanh bỏ qua Pass-2 Vision QA (vẫn đối chiếu Answer Key 0-token)
+./scripts/digitize_level.sh a1 --units a1_u14 --skip-verify --register
+
+# Chạy riêng Pass-2 Vision QA + tự sửa cho bài đã có hoặc cd_transcripts.json
+./scripts/digitize_level.sh a1 --verify --transcripts --auto-fix
+./scripts/digitize_level.sh a1 --verify --all-existing --workers 4
+
+# Căn chỉnh audio bằng Gemini cho các track heuristic chưa chắc chắn + nhúng vào Unit JSON
+./scripts/digitize_level.sh a1 --align-audio --align-items --tracks 20-42 --inject-units --verify-timings
 ```
-
-Pipeline dùng `uv` với [`scripts/pipeline/pyproject.toml`](pyproject.toml) để tự quản lý môi trường Python (`google-genai>=2.25.0`, `pydantic>=2.10.0`).
-
-### 2. Các lệnh thường dùng
-
-```bash
-# Xem bản đồ toàn bộ 34 Unités A1 (số trang, ảnh đã render, trạng thái JSON)
-./scripts/digitize_a1.sh --inspect
-
-# Render toàn bộ 95 trang PDF A1 sang PNG 200 DPI (chạy ~15 giây, có cache)
-./scripts/digitize_a1.sh --render-all
-
-# Bước 1: Bóc tách Transcription du CD (tr. 92–95) 1 lần duy nhất
-./scripts/digitize_a1.sh --transcripts
-
-# Bước 2: Chạy thử dry-run (không gọi API) để kiểm tra ảnh & prompt cho Module 1
-./scripts/digitize_a1.sh --units a1_u03,a1_u04,a1_u05,a1_u06 --dry-run
-
-# Bước 3: Số hóa thực tế + Pass-2 kiểm định độc lập (--verify) + đồng bộ iOS App Bundle
-./scripts/digitize_a1.sh --module a1_m03 --verify --register
-./scripts/digitize_a1.sh --all-missing --verify --register
-
-# Hoặc chạy riêng Pass-2 kiểm định độc lập & tự sửa cho các bài đã có JSON
-./scripts/digitize_a1.sh --verify --module a1_m02 --dry-run
-./scripts/digitize_a1.sh --verify --module a1_m02 --auto-fix
-
-# Dùng model mạnh hơn cho các bài có ô chữ (VD: U6) hoặc layout dày
-./scripts/digitize_a1.sh --units a1_u06 --model gemini-3.1-pro-preview --verify --register
-```
-
----
-
-## Mở rộng cho sách A2 · B1 · B2 sau này (Phase 6)
-
-Khi có các file PDF mới, chỉ cần 3 bước (không phải sửa code pipeline):
-1. Chép file PDF vào `books/` (ví dụ `books/Grammaire active A2.pdf`).
-2. Cập nhật block `"a2"` trong [`scripts/pipeline/books_config.json`](books_config.json): đổi `"status": "ready"`, điền `pageOffset`, `lastUnitEndPage`, `cdTranscriptPages`, và cập nhật `sourcePage` thực tế trong `data/levels/a2/level.json`.
-3. Chạy lại cùng CLI với `--level a2`:
-   ```bash
-   uv run --project scripts/pipeline python scripts/digitize_unit.py --level a2 --extract-transcripts
-   uv run --project scripts/pipeline python scripts/digitize_unit.py --level a2 --all-missing --register
-   ```

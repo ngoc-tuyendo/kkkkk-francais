@@ -81,6 +81,9 @@ struct ExerciseSessionView: View {
             speech.stop()
             dismiss()
         }
+        .onAppear {
+            settings.activeStudyUnitCode = "\(unit.cefrLevel) · U\(unit.unitNumber)"
+        }
         .onDisappear {
             speech.stop()
         }

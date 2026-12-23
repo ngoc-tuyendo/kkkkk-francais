@@ -14,6 +14,26 @@ from book_utils import (
 )
 
 
+# MARK: - Book TOC & Appendix Discovery Schema (A2–B2 bootstrap)
+
+class ExtractedTOCUnit(BaseModel):
+    unitNumber: int = Field(description="Printed Unité number (1, 2, 3...).")
+    titleFr: str = Field(description="Exact French unit title printed in the Sommaire / Table des matières.")
+    titleVi: str = Field(description="Concise Vietnamese translation of the unit title.")
+    sourcePage: int = Field(description="Printed starting book page number for this unit.")
+    moduleOrder: int = Field(ge=1, le=8, description="Suggested logical module group number (1..5).")
+
+
+class ExtractedBookTOC(BaseModel):
+    units: list[ExtractedTOCUnit] = Field(description="Ordered list of every Unité from the Sommaire.")
+    lastUnitEndPage: int = Field(description="Last printed book page of the final Unité (just before Bilan).")
+    bilanPages: list[int] = Field(default_factory=list, description="Printed book page numbers for Bilan.")
+    autoEvaluationPages: list[int] = Field(default_factory=list, description="Printed page numbers for Auto-évaluation.")
+    ipaPages: list[int] = Field(default_factory=list, description="Printed page numbers for Phonétique / Sons du français.")
+    conjugationPages: list[int] = Field(default_factory=list, description="Printed page numbers for Tableaux des conjugaisons.")
+    cdTranscriptPages: list[int] = Field(default_factory=list, description="Printed page numbers for Transcription du CD audio.")
+
+
 # MARK: - CD Audio Transcripts Schema (Pages 92-95 of A1)
 
 class ExtractedCDTrack(BaseModel):
@@ -275,6 +295,38 @@ class VerificationReport(BaseModel):
     checkedExercises: int = Field(ge=0, description="Total number of exercises independently audited against the scans.")
     summary: str = Field(description="Concise 1-3 sentence audit summary.")
     findings: list[VerificationFinding] = Field(default_factory=list)
+
+
+class TranscriptVerificationFinding(BaseModel):
+    severity: Literal["critical", "major", "minor"] = Field(
+        description=(
+            "'critical' = missing/extra track or item, wrong unitNumber/exerciseNumber mapping, or broken OCR changing meaning; "
+            "'major' = diacritic/spelling/wording error in French transcript or split-column merge error; "
+            "'minor' = tiny punctuation/spacing polish."
+        )
+    )
+    axis: Literal[
+        "ocr_fidelity",
+        "missing_or_extra_item",
+        "track_mapping",
+        "column_page_merge",
+    ]
+    targetPath: str = Field(
+        description="Track and item reference, e.g. 'unit=2 ex=5 items[2]' or 'unit=7 ex=4'."
+    )
+    bookEvidence: str = Field(description="Exact French text observed directly on the scanned Transcription du CD page.")
+    currentValue: str = Field(description="What the current cd_transcripts.json contains.")
+    suggestedFix: str = Field(description="Exact concrete fix to match the textbook scan.")
+
+
+class TranscriptVerificationReport(BaseModel):
+    levelId: str
+    verdict: Literal["pass", "needs_fix"] = Field(
+        description="'pass' ONLY when there are 0 critical and 0 major findings; otherwise 'needs_fix'."
+    )
+    checkedTracks: int = Field(ge=0, description="Total number of audio exercise tracks independently audited.")
+    summary: str = Field(description="Concise 1-3 sentence audit summary.")
+    findings: list[TranscriptVerificationFinding] = Field(default_factory=list)
 
 
 # MARK: - Deterministic Normalizer -> unit.schema.json v2.0.0

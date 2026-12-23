@@ -579,6 +579,28 @@ struct AppBackupPayload: Codable {
         let speechSpeed: Double
         let preferredVoiceId: String
         let showFloatingDictionary: Bool
+        let speechEngineRaw: String?
+        let geminiVoiceName: String?
+
+        init(
+            userName: String,
+            avatarBase64: String?,
+            themeRaw: String,
+            speechSpeed: Double,
+            preferredVoiceId: String,
+            showFloatingDictionary: Bool,
+            speechEngineRaw: String? = nil,
+            geminiVoiceName: String? = nil
+        ) {
+            self.userName = userName
+            self.avatarBase64 = avatarBase64
+            self.themeRaw = themeRaw
+            self.speechSpeed = speechSpeed
+            self.preferredVoiceId = preferredVoiceId
+            self.showFloatingDictionary = showFloatingDictionary
+            self.speechEngineRaw = speechEngineRaw
+            self.geminiVoiceName = geminiVoiceName
+        }
     }
 
     struct UnitProgressSnapshot: Codable {
@@ -623,6 +645,27 @@ struct AppBackupPayload: Codable {
     let srsCards: [SRSCardSnapshot]
     let evalRecords: [AutoEvalSnapshot]
     let cachedDictionary: [DictionaryEntry]
+    let savedVocab: [SavedVocabWord]?
+
+    init(
+        schemaVersion: Int,
+        exportedAt: Date,
+        profile: ProfileSnapshot,
+        progressRecords: [UnitProgressSnapshot],
+        srsCards: [SRSCardSnapshot],
+        evalRecords: [AutoEvalSnapshot],
+        cachedDictionary: [DictionaryEntry],
+        savedVocab: [SavedVocabWord]? = nil
+    ) {
+        self.schemaVersion = schemaVersion
+        self.exportedAt = exportedAt
+        self.profile = profile
+        self.progressRecords = progressRecords
+        self.srsCards = srsCards
+        self.evalRecords = evalRecords
+        self.cachedDictionary = cachedDictionary
+        self.savedVocab = savedVocab
+    }
 
     static func encode(_ payload: AppBackupPayload) throws -> Data {
         let encoder = JSONEncoder()

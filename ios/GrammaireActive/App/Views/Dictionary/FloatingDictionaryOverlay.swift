@@ -154,6 +154,7 @@ struct FloatingDictionaryOverlay: View {
 struct QuickDictionarySheetView: View {
     @Environment(\.dismiss) private var dismiss
     @Environment(DictionaryService.self) private var dictionary
+    @Environment(VocabularyStore.self) private var vocab
     @Environment(SpeechService.self) private var speech
     @Environment(AppSettingsStore.self) private var settings
     @Environment(ToastCenter.self) private var toast
@@ -572,8 +573,7 @@ struct QuickDictionarySheetView: View {
     private func entryCard(_ entry: DictionaryEntry, isHighlightedAI: Bool) -> some View {
         let isAI = entry.source == "gemini"
         let badgePalette: DomainPalette = isAI ? .violet : .emerald
-        let srsId = "dict_srs_\(DictionaryMatcher.normalize(entry.headword).replacingOccurrences(of: " ", with: "_"))"
-        let alreadyInSRS = srsCards.contains(where: { $0.itemId == srsId })
+        let alreadyInVocab = vocab.contains(entry)
 
         return VStack(alignment: .leading, spacing: 8) {
             HStack(alignment: .top, spacing: 8) {
@@ -621,16 +621,17 @@ struct QuickDictionarySheetView: View {
 
                 HStack(spacing: 6) {
                     IconActionButton(systemName: "speaker.wave.2", label: "Listen", size: 32) {
+                        _ = vocab.recordLookup(entry, contextUnitCode: settings.activeStudyUnitCode)
                         speech.speakFrench(entry.displayFrench, slow: settings.slowSpeechDefault)
                     }
 
                     IconActionButton(
-                        systemName: alreadyInSRS ? "checkmark.circle.fill" : "plus.circle",
-                        label: alreadyInSRS ? "Saved to Review" : "Save to Review (SRS)",
-                        isActive: alreadyInSRS,
+                        systemName: alreadyInVocab ? "bookmark.fill" : "bookmark",
+                        label: alreadyInVocab ? "Saved in Vocab" : "Save to Vocab",
+                        isActive: alreadyInVocab,
                         size: 32
                     ) {
-                        saveEntryToSRS(entry, srsId: srsId)
+                        saveEntryToVocab(entry)
                     }
                 }
             }
@@ -694,6 +695,11 @@ struct QuickDictionarySheetView: View {
             RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
                 .stroke(isHighlightedAI ? DomainPalette.violet.border : AppTheme.border, lineWidth: isHighlightedAI ? 1.4 : 1)
         )
+        .onTapGesture {
+            if !alreadyInVocab {
+                _ = vocab.recordLookup(entry, contextUnitCode: settings.activeStudyUnitCode)
+            }
+        }
     }
 
     // MARK: - Actions
@@ -701,6 +707,9 @@ struct QuickDictionarySheetView: View {
     private func handleSubmit() {
         guard !trimmedQuery.isEmpty else { return }
         dictionary.recordRecentQuery(trimmedQuery)
+        if let exactHit = localMatches.first, hasExactLocalMatch {
+            _ = vocab.recordLookup(exactHit, contextUnitCode: settings.activeStudyUnitCode)
+        }
         // If user typed a multi-word sentence or no exact offline match, auto-call Gemini if key is available
         if (!hasExactLocalMatch || trimmedQuery.contains(" ")) && resolvedKey != nil {
             triggerGeminiLookup()
@@ -716,6 +725,7 @@ struct QuickDictionarySheetView: View {
         }
         Task {
             if let entry = await dictionary.translateWithGemini(query: trimmedQuery, direction: direction, apiKey: key) {
+                _ = vocab.recordLookup(entry, contextUnitCode: settings.activeStudyUnitCode)
                 withAnimation(AppTheme.Motion.spring) {
                     aiResult = entry
                 }
@@ -723,25 +733,18 @@ struct QuickDictionarySheetView: View {
         }
     }
 
-    private func saveEntryToSRS(_ entry: DictionaryEntry, srsId: String) {
-        if srsCards.contains(where: { $0.itemId == srsId }) {
-            toast.show("« \(entry.displayFrench) » already in Review")
-            return
-        }
-        let explanation = [entry.meaningVi, entry.formsNote].compactMap { $0 }.joined(separator: " · ")
-        let card = SRSCardRecord(
-            itemId: srsId,
-            levelId: "a1",
-            unitId: "a1_u01",
-            exerciseId: "dictionary_quick",
-            grammarTag: "vocabulary_\(entry.partOfSpeech)",
-            promptFr: "\(entry.meaningVi) (\(entry.partOfSpeech))",
-            expectedAnswer: entry.displayFrench,
-            explanationVi: explanation,
-            nextReviewDate: Date()
+    private func saveEntryToVocab(_ entry: DictionaryEntry) {
+        let alreadySaved = vocab.contains(entry)
+        let saved = vocab.recordLookup(
+            entry,
+            contextUnitCode: settings.activeStudyUnitCode,
+            pinIfNew: true
         )
-        modelContext.insert(card)
-        try? modelContext.save()
-        toast.show("Added « \(entry.displayFrench) » to Review")
+        if alreadySaved {
+            vocab.togglePin(wordId: saved.id)
+            toast.show("Updated « \(entry.displayFrench) » in Vocab")
+        } else {
+            toast.show("Saved « \(entry.displayFrench) » to Vocab")
+        }
     }
 }

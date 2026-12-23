@@ -340,7 +340,13 @@ struct BookAudioDeckView: View {
                                     selectedUnit = .allInModule
                                 } else {
                                     selectedUnit = .unit(uNum)
-                                    proxy.scrollTo(uNum, anchor: .center)
+                                }
+                            }
+                            if !isSelected {
+                                Task { @MainActor in
+                                    withAnimation(AppTheme.Motion.spring) {
+                                        proxy.scrollTo(uNum, anchor: .center)
+                                    }
                                 }
                             }
                         } label: {

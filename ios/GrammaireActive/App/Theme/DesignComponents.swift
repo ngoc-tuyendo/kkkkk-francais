@@ -499,8 +499,8 @@ struct FilterPillStrip<Value: Hashable>: View {
                         Button {
                             withAnimation(AppTheme.Motion.spring) {
                                 selection = item.value
-                                proxy.scrollTo(item.value, anchor: .center)
                             }
+                            scrollToCenter(proxy: proxy, target: item.value)
                         } label: {
                             HStack(spacing: 5) {
                                 Text(item.label)
@@ -528,14 +528,25 @@ struct FilterPillStrip<Value: Hashable>: View {
                         .id(item.value)
                     }
                 }
+                .padding(.horizontal, 2)
             }
             .onChange(of: selection) { _, newValue in
-                withAnimation(AppTheme.Motion.spring) {
-                    proxy.scrollTo(newValue, anchor: .center)
-                }
+                scrollToCenter(proxy: proxy, target: newValue)
             }
             .onAppear {
-                proxy.scrollTo(selection, anchor: .center)
+                scrollToCenter(proxy: proxy, target: selection, animated: false)
+            }
+        }
+    }
+
+    private func scrollToCenter(proxy: ScrollViewProxy, target: Value, animated: Bool = true) {
+        Task { @MainActor in
+            if animated {
+                withAnimation(AppTheme.Motion.spring) {
+                    proxy.scrollTo(target, anchor: .center)
+                }
+            } else {
+                proxy.scrollTo(target, anchor: .center)
             }
         }
     }
@@ -730,8 +741,9 @@ struct SubPageHeaderBar<Trailing: View>: View {
 // MARK: - Unified Responsive Bottom Bar (Section 3.2)
 
 struct UnifiedBottomBar: View {
-    @Binding var selectedTab: AppTab
+    let selectedTab: AppTab
     let dueCount: Int
+    let onSelectTab: (AppTab) -> Void
     let onOpenSettings: () -> Void
 
     var body: some View {
@@ -762,9 +774,7 @@ struct UnifiedBottomBar: View {
             ForEach(AppTab.allCases) { tab in
                 let isActive = selectedTab == tab
                 Button {
-                    withAnimation(AppTheme.Motion.quick) {
-                        selectedTab = tab
-                    }
+                    onSelectTab(tab)
                 } label: {
                     ZStack(alignment: .topTrailing) {
                         Image(systemName: isActive ? tab.activeIcon : tab.icon)
@@ -809,9 +819,7 @@ struct UnifiedBottomBar: View {
             ForEach(AppTab.allCases) { tab in
                 let isActive = selectedTab == tab
                 Button {
-                    withAnimation(AppTheme.Motion.quick) {
-                        selectedTab = tab
-                    }
+                    onSelectTab(tab)
                 } label: {
                     HStack(spacing: 6) {
                         Image(systemName: isActive ? tab.activeIcon : tab.icon)
@@ -1124,6 +1132,7 @@ struct SettingsSheetView: View {
     @Environment(ToastCenter.self) private var toast
     @Environment(SpeechService.self) private var speech
     @Environment(DictionaryService.self) private var dictionary
+    @Environment(VocabularyStore.self) private var vocab
 
     #if MAC_PREVIEW
     @Environment(LocalProgressStore.self) private var modelContext
@@ -1753,8 +1762,9 @@ struct SettingsSheetView: View {
 
     private var dataManagementSubView: some View {
         VStack(alignment: .leading, spacing: 14) {
-            HStack(spacing: 10) {
+            HStack(spacing: 8) {
                 miniStatTile(label: "UNITS", value: "\(progressCount)")
+                miniStatTile(label: "VOCAB", value: "\(vocab.words.count)")
                 miniStatTile(label: "SRS", value: "\(srsCount)")
                 miniStatTile(label: "CEFR", value: "\(evalCount)")
             }
@@ -1773,7 +1783,7 @@ struct SettingsSheetView: View {
                     }
                 }
 
-                Text("Includes progress, SRS, CEFR, profile name, photo & AI dictionary cache.")
+                Text("Includes progress, Vocab notebook, Grammar SRS, CEFR, profile & AI dictionary cache.")
                     .font(AppTheme.FontStyle.micro)
                     .foregroundStyle(AppTheme.textSubtle)
             }
@@ -1889,7 +1899,9 @@ struct SettingsSheetView: View {
             themeRaw: settings.theme.rawValue,
             speechSpeed: settings.speechSpeed.rawValue,
             preferredVoiceId: settings.preferredVoiceId,
-            showFloatingDictionary: settings.showFloatingDictionary
+            showFloatingDictionary: settings.showFloatingDictionary,
+            speechEngineRaw: settings.speechEngine.rawValue,
+            geminiVoiceName: settings.geminiVoiceName
         )
 
         let progressSnaps = progressRecords.map {
@@ -1934,13 +1946,14 @@ struct SettingsSheetView: View {
         }
 
         let payload = AppBackupPayload(
-            schemaVersion: 1,
+            schemaVersion: 2,
             exportedAt: Date(),
             profile: profile,
             progressRecords: progressSnaps,
             srsCards: srsSnaps,
             evalRecords: evalSnaps,
-            cachedDictionary: dictionary.cachedAIEntries
+            cachedDictionary: dictionary.cachedAIEntries,
+            savedVocab: vocab.words
         )
         return try AppBackupPayload.encode(payload)
     }
@@ -1963,6 +1976,13 @@ struct SettingsSheetView: View {
         }
         settings.preferredVoiceId = payload.profile.preferredVoiceId
         settings.showFloatingDictionary = payload.profile.showFloatingDictionary
+        if let rawEngine = payload.profile.speechEngineRaw,
+           let mode = SpeechEngineMode(rawValue: rawEngine) {
+            settings.speechEngine = mode
+        }
+        if let gVoice = payload.profile.geminiVoiceName, !gVoice.isEmpty {
+            settings.geminiVoiceName = gVoice
+        }
 
         // 2. Learning Records
         #if MAC_PREVIEW
@@ -2018,8 +2038,16 @@ struct SettingsSheetView: View {
         }
         try? modelContext.save()
 
-        // 3. Cached Gemini AI Dictionary
+        // 3. Cached Gemini AI Dictionary & Personal Vocabulary Notebook
         dictionary.replaceCachedAIEntries(payload.cachedDictionary)
+        if let savedVocab = payload.savedVocab {
+            vocab.replaceAll(savedVocab)
+        } else {
+            vocab.seedFromExistingHistoryIfNeeded(
+                cachedAIEntries: payload.cachedDictionary,
+                legacyDictionarySRSCards: srsCards
+            )
+        }
     }
 
     private func triggerExportBackup() {
@@ -2063,6 +2091,9 @@ struct SettingsSheetView: View {
     }
 
     private func performReset() {
+        let vocabSnapshot = vocab.words
+        vocab.resetAll()
+
         #if MAC_PREVIEW
         let backup = modelContext.captureBackup()
         modelContext.resetAll()
@@ -2070,6 +2101,7 @@ struct SettingsSheetView: View {
         dismiss()
         toast.show("Data reset", undoLabel: "Undo") {
             modelContext.restoreBackup(backup)
+            vocab.replaceAll(vocabSnapshot)
         }
         #else
         for r in progressRecords { modelContext.delete(r) }

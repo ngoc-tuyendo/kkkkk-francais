@@ -1,0 +1,4264 @@
+{
+  "schemaVersion": "1.0.0",
+  "levelId": "a1",
+  "bookTitle": "Grammaire active A1",
+  "sourcePdf": "books/Grammaire active A1 answer key.pdf",
+  "totalPages": 20,
+  "unitCount": 34,
+  "totalExercises": 215,
+  "units": [
+    {
+      "unitNumber": 1,
+      "unitId": "a1_u01",
+      "sourcePages": [
+        1
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 1,
+          "rawText": "Je suis\nTu es\nElle est\nNous sommes\nVous êtes\nIls sont",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 1,
+          "rawText": "1 est, 2 suis, 3 sommes, 4 est, 5 sont, 6 est, 7 êtes, 8 es.",
+          "items": {
+            "1": "est",
+            "2": "suis",
+            "3": "sommes",
+            "4": "est",
+            "5": "sont",
+            "6": "est",
+            "7": "êtes",
+            "8": "es."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 1,
+          "rawText": "1 suis, 2 êtes, 3 est, 4 sommes, 5 sont, 6 es.",
+          "items": {
+            "1": "suis",
+            "2": "êtes",
+            "3": "est",
+            "4": "sommes",
+            "5": "sont",
+            "6": "es."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 1,
+          "rawText": "1 nous, 2 tu, 3 je, 4 ils/elles, 5 Il/Elle/On, 6 Vous, 7\nIl/Elle/On, 8 Ils.",
+          "items": {
+            "1": "nous",
+            "2": "tu",
+            "3": "je",
+            "4": "ils/elles",
+            "5": "Il/Elle/On",
+            "6": "Vous",
+            "7": "Il/Elle/On",
+            "8": "Ils."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 1,
+          "rawText": "1 Est / elle est\n2 Sont / ils sont\n3 Est / elle est\n4 Sommes / nous sommes\n5 Etes / nous sommes\n6 Sont / Ils sont",
+          "items": {
+            "1": "Est / elle est",
+            "2": "Sont / ils sont",
+            "3": "Est / elle est",
+            "4": "Sommes / nous sommes",
+            "5": "Etes / nous sommes",
+            "6": "Sont / Ils sont"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 1,
+          "cdTrackNumber": 1,
+          "rawText": "1 Ils sont grands et forts.\n2 Je suis secrétaire dans une entreprise importante.\n3 Mon prénom est Suzanne.\n4 Marie et Chloé sont françaises.",
+          "items": {
+            "1": "Ils sont grands et forts.",
+            "2": "Je suis secrétaire dans une entreprise importante.",
+            "3": "Mon prénom est Suzanne.",
+            "4": "Marie et Chloé sont françaises."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 7,
+          "sourcePage": 1,
+          "rawText": "Horizontal : sommes, êtes.\nVertical : sont, suis, est.",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 8,
+          "sourcePage": 1,
+          "rawText": "1 Il est\n2 Elles sont\n3 Ils sont\n4 Elle est\n5 Elle est\n6 Elle est\n7 Elles sont\n8 Ils sont",
+          "items": {
+            "1": "Il est",
+            "2": "Elles sont",
+            "3": "Ils sont",
+            "4": "Elle est",
+            "5": "Elle est",
+            "6": "Elle est",
+            "7": "Elles sont",
+            "8": "Ils sont"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 2,
+      "unitId": "a1_u02",
+      "sourcePages": [
+        1
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 1,
+          "rawText": "1 l’, 2 le, 3 la, 4 la, 5 la, 6 la, 7 la, 8 la, 9 le, 10 l’, 11\nles, 12 les.",
+          "items": {
+            "1": "l’",
+            "2": "le",
+            "3": "la",
+            "4": "la",
+            "5": "la",
+            "6": "la",
+            "7": "la",
+            "8": "la",
+            "9": "le",
+            "10": "l’",
+            "11": "les",
+            "12": "les."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 1,
+          "rawText": "1 une, 2 un, 3 une, 4 une, 5 un, 6 des, 7 une, 8 des.",
+          "items": {
+            "1": "une",
+            "2": "un",
+            "3": "une",
+            "4": "une",
+            "5": "un",
+            "6": "des",
+            "7": "une",
+            "8": "des."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 1,
+          "rawText": "1 un, 2 une, 3 des, 4 un, 5 une, 6 des.",
+          "items": {
+            "1": "un",
+            "2": "une",
+            "3": "des",
+            "4": "un",
+            "5": "une",
+            "6": "des."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 1,
+          "rawText": "1 les, 2 la, 3 le, 4 les, 5 le, 6 la, 7 le.",
+          "items": {
+            "1": "les",
+            "2": "la",
+            "3": "le",
+            "4": "les",
+            "5": "le",
+            "6": "la",
+            "7": "le."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 1,
+          "cdTrackNumber": 2,
+          "rawText": "1 C’est la copine de Marie.\n2 C’est un chien abandonné.\n3 Ce sont les camarades de Jean\n4 Voici les clés de l’appartement.\n5 Ce sont des chanteurs.\n6 Voilà l’amie de maman.\n7 Ce sont les médecins du nouvel hôpital.\n8 C’est une trousse rouge.\n9 C’est la maison de ma grand-mère.\n10 Voici les raquettes de ping-pong.",
+          "items": {
+            "1": "C’est la copine de Marie.",
+            "2": "C’est un chien abandonné.",
+            "3": "Ce sont les camarades de Jean",
+            "4": "Voici les clés de l’appartement.",
+            "5": "Ce sont des chanteurs.",
+            "6": "Voilà l’amie de maman.",
+            "7": "Ce sont les médecins du nouvel hôpital.",
+            "8": "C’est une trousse rouge.",
+            "9": "C’est la maison de ma grand-mère.",
+            "10": "Voici les raquettes de ping-pong."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 1,
+          "rawText": "A\nC’est la copine de Marie.\nCe sont les camarades de Jean.\nVoici les clés de l’appartement.\nVoilà l’amie de maman.\nCe sont les médecins du nouvel hôpital.\nC’est la maison de ma grand-mère.\nVoici les raquettes de ping-pong.\nB\nC’est un chien abandonné.\nCe sont des chanteurs.\nC’est une trousse rouge.",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 7,
+          "sourcePage": 1,
+          "cdTrackNumber": 3,
+          "rawText": "1 Oui, c’est la voiture de Madame Leblanc.\n2 Oui, c’est la fille des voisins.\n3 Oui, ce sont les revues de Julien.\n4 Oui, c’est le prof de musique.\n5 Oui, c’est le Pont du midi.\n6 Oui, c’est le Château de Chambord.\n7 Oui, c’est le journal de mon père.\n8 Oui, c’est le journaliste de France matin.",
+          "items": {
+            "1": "Oui, c’est la voiture de Madame Leblanc.",
+            "2": "Oui, c’est la fille des voisins.",
+            "3": "Oui, ce sont les revues de Julien.",
+            "4": "Oui, c’est le prof de musique.",
+            "5": "Oui, c’est le Pont du midi.",
+            "6": "Oui, c’est le Château de Chambord.",
+            "7": "Oui, c’est le journal de mon père.",
+            "8": "Oui, c’est le journaliste de France matin."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 3,
+      "unitId": "a1_u03",
+      "sourcePages": [
+        1,
+        2
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 1,
+          "rawText": "1 Le tableau est noir.\n2 la chemise est bleue.\n3 La plante est verte.\n4 La femme est rousse.\n5 La jupe est grise.\n6 L’écharpe est noire.\n7 Le pantalon est bleu.\n8 Le garçon est gentil.",
+          "items": {
+            "1": "Le tableau est noir.",
+            "2": "la chemise est bleue.",
+            "3": "La plante est verte.",
+            "4": "La femme est rousse.",
+            "5": "La jupe est grise.",
+            "6": "L’écharpe est noire.",
+            "7": "Le pantalon est bleu.",
+            "8": "Le garçon est gentil."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 2,
+          "rawText": "1 une amie, 2 une voisine, 3 une boulangère, 4 une\ncopine, 5 une marchande, 6 une tante, 7 une chanteuse,\n8 une acrobate, 9 un fille, 10 une étudiante, 11 une\nétrangère, 12 une mère, 13 une veuve, 14 une cousine.",
+          "items": {
+            "1": "une amie",
+            "2": "une voisine",
+            "3": "une boulangère",
+            "4": "une copine",
+            "5": "une marchande",
+            "6": "une tante",
+            "7": "une chanteuse",
+            "8": "une acrobate",
+            "9": "un fille",
+            "10": "une étudiante",
+            "11": "une étrangère",
+            "12": "une mère",
+            "13": "une veuve",
+            "14": "une cousine."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 2,
+          "rawText": "1 un écolier, 2 un sorcier, 3 un couturier, 4 un laitier, 5\nun boulanger, 6 un berger.",
+          "items": {
+            "1": "un écolier",
+            "2": "un sorcier",
+            "3": "un couturier",
+            "4": "un laitier",
+            "5": "un boulanger",
+            "6": "un berger."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 2,
+          "rawText": "1 Une pomme mure.\n2 Une rivière gelée.\n3 Une jolie fille.\n4 Une petite fille.\n5 Une grosse lettre.\n6 Une histoire intéressante.\n7 Une grande maison.\n8 Une grotte profonde.\n9 Une femme veuve.\n10 Une feuille légère.\n11 Une femme triste.",
+          "items": {
+            "1": "Une pomme mure.",
+            "2": "Une rivière gelée.",
+            "3": "Une jolie fille.",
+            "4": "Une petite fille.",
+            "5": "Une grosse lettre.",
+            "6": "Une histoire intéressante.",
+            "7": "Une grande maison.",
+            "8": "Une grotte profonde.",
+            "9": "Une femme veuve.",
+            "10": "Une feuille légère.",
+            "11": "Une femme triste."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 2,
+          "rawText": "1 La jupe est longue.\n2 la page est blanche.\n3 Martine est fatiguée.\n4 La glace est délicieuse.\n5 Julie est grande.\n6 La viande est bonne.\n7 Manon est la dernière.\n8 Camille est gentille.\n9 La valise est lourde.\n10 La chatte est douce.",
+          "items": {
+            "1": "La jupe est longue.",
+            "2": "la page est blanche.",
+            "3": "Martine est fatiguée.",
+            "4": "La glace est délicieuse.",
+            "5": "Julie est grande.",
+            "6": "La viande est bonne.",
+            "7": "Manon est la dernière.",
+            "8": "Camille est gentille.",
+            "9": "La valise est lourde.",
+            "10": "La chatte est douce."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 2,
+          "cdTrackNumber": 4,
+          "rawText": "1 heureuse, 2 bon, 3 grand , 4 longue, 5 attentive, 6\nroux, 7 petite, 8 âgée, 9 français, 10 sérieux, 11\ngentille, 12 étrangère.",
+          "items": {
+            "1": "heureuse",
+            "2": "bon",
+            "3": "grand",
+            "4": "longue",
+            "5": "attentive",
+            "6": "roux",
+            "7": "petite",
+            "8": "âgée",
+            "9": "français",
+            "10": "sérieux",
+            "11": "gentille",
+            "12": "étrangère."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 7,
+          "sourcePage": 2,
+          "rawText": "1 Une Française\n2 Une Italienne\n3 Une Anglaise\n4 Une Chinoise\n5 Une Japonaise\n6 Une Belge\n7 Une Suisse\n8 Une Espagnole\n9 Une Allemande\n10 Une norvégienne",
+          "items": {
+            "1": "Une Française",
+            "2": "Une Italienne",
+            "3": "Une Anglaise",
+            "4": "Une Chinoise",
+            "5": "Une Japonaise",
+            "6": "Une Belge",
+            "7": "Une Suisse",
+            "8": "Une Espagnole",
+            "9": "Une Allemande",
+            "10": "Une norvégienne"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 4,
+      "unitId": "a1_u04",
+      "sourcePages": [
+        2
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 2,
+          "rawText": "1 Des filles\n2 Les jardins\n3 Les enfants\n4 Des oncles.\n5 Les pantalons.\n6 Des livres.\n7 Des trousses.\n8 Les gommes.\n9 Des professeurs.\n10 Des tartes.\n11 Les bus.\n12 Des voitures.",
+          "items": {
+            "1": "Des filles",
+            "2": "Les jardins",
+            "3": "Les enfants",
+            "4": "Des oncles.",
+            "5": "Les pantalons.",
+            "6": "Des livres.",
+            "7": "Des trousses.",
+            "8": "Les gommes.",
+            "9": "Des professeurs.",
+            "10": "Des tartes.",
+            "11": "Les bus.",
+            "12": "Des voitures."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 2,
+          "rawText": "1 Des gâteaux.\n2 Les tableaux.\n3 Les esquimaux.\n4 Des jeux.\n5 Les chevaux.\n6 Des bateaux.\n7 Les bureaux.\n8 Les châteaux.\n9 Les journaux.\n10 Des animaux.\n11 Les cadeaux.\n12 Les couteaux.\n13 Les feux.\n14 Les généraux.\n15 Des locaux.\n16 Les hôpitaux.\n17 Des maréchaux.\n18 Des bocaux.",
+          "items": {
+            "1": "Des gâteaux.",
+            "2": "Les tableaux.",
+            "3": "Les esquimaux.",
+            "4": "Des jeux.",
+            "5": "Les chevaux.",
+            "6": "Des bateaux.",
+            "7": "Les bureaux.",
+            "8": "Les châteaux.",
+            "9": "Les journaux.",
+            "10": "Des animaux.",
+            "11": "Les cadeaux.",
+            "12": "Les couteaux.",
+            "13": "Les feux.",
+            "14": "Les généraux.",
+            "15": "Des locaux.",
+            "16": "Les hôpitaux.",
+            "17": "Des maréchaux.",
+            "18": "Des bocaux."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 2,
+          "rawText": "1 Des auberges modernes.\n2 Des tapis anciens.\n3 Des garçons capricieux.\n4 Des journaux intéressants.\n5 Des longues marches.\n6 Des animaux dangereux.\n7 Des ananas mûrs.\n8 Des trousses vertes.\n9 Des joujoux dangereux.\n10 Des bijoux précieux.",
+          "items": {
+            "1": "Des auberges modernes.",
+            "2": "Des tapis anciens.",
+            "3": "Des garçons capricieux.",
+            "4": "Des journaux intéressants.",
+            "5": "Des longues marches.",
+            "6": "Des animaux dangereux.",
+            "7": "Des ananas mûrs.",
+            "8": "Des trousses vertes.",
+            "9": "Des joujoux dangereux.",
+            "10": "Des bijoux précieux."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 2,
+          "cdTrackNumber": 5,
+          "rawText": "1 Les magasins fermés.\n2 Le beau pantalon.\n3 Les animaux sauvages.\n4 Les pulls bleus.\n5 L’enfant turbulent.\n6 Les nouveaux bureaux.\n7 Les brouillards matinaux.\n8 Le caillou pointu.",
+          "items": {
+            "1": "Les magasins fermés.",
+            "2": "Le beau pantalon.",
+            "3": "Les animaux sauvages.",
+            "4": "Les pulls bleus.",
+            "5": "L’enfant turbulent.",
+            "6": "Les nouveaux bureaux.",
+            "7": "Les brouillards matinaux.",
+            "8": "Le caillou pointu."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 2,
+          "rawText": "1 le pantalon, 2 les journaux, 3 les chaussures, 4 les\nlivres, 5 les bijoux, 6 les coussins.",
+          "items": {
+            "1": "le pantalon",
+            "2": "les journaux",
+            "3": "les chaussures",
+            "4": "les livres",
+            "5": "les bijoux",
+            "6": "les coussins."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 5,
+      "unitId": "a1_u05",
+      "sourcePages": [
+        3
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 3,
+          "rawText": "1 Qu’est-ce que c’est ?\n2 Qui c’est ?\n3 Qu’est-ce que c’est ?\n4 Qui c’est ?\n5 Qu’est-ce que c’est ?\n6 Qu’est-ce que c’est ?\n7 Qui c’est ?\n78 Qui c’est ?",
+          "items": {
+            "1": "Qu’est-ce que c’est ?",
+            "2": "Qui c’est ?",
+            "3": "Qu’est-ce que c’est ?",
+            "4": "Qui c’est ?",
+            "5": "Qu’est-ce que c’est ?",
+            "6": "Qu’est-ce que c’est ?",
+            "7": "Qui c’est ? 78 Qui c’est ?"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 3,
+          "rawText": "Qui c’est ?\nQu’est-ce que c’est ?\nB Ce sont Claire et Jeanne.\nA C’est un gâteau.\nC C’est ma cousine.\nD C’est une gomme.\nH Ce sont les amis de Lucie.\nE Ce sont mes clés\nK C’est Martin.\nF C’est ma maison.\nL Ce sont mes\nG C’est ma nouvelle\ngrands-parents. école.\nI C’est un chien.\nJ Ce sont des bonbons.\nPhotos : l, k, b, h.",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 3,
+          "rawText": "1 Qui c’est? Ce sont des amis.\n2 Qu’est-ce que c’est ? C’est une église.\n3 Qui c’est ? C’est le Directeur.\n4 Qu’est-ce que c’est ? C’est une moto.\n5 Qu’est-ce que c’est ? C’est un ballon de foot.\n6 Qui c’est ? C’est un camarade de classe.\n7 Qui c’est ? C’est une copine.\n8 Qui c’est ? C’est la concierge.\n9 Qu’est-ce que c’est ? C’est un jeu.\n10 Qui c’est ? Ce sont les parents de Chloé.",
+          "items": {
+            "1": "Qui c’est? Ce sont des amis.",
+            "2": "Qu’est-ce que c’est ? C’est une église.",
+            "3": "Qui c’est ? C’est le Directeur.",
+            "4": "Qu’est-ce que c’est ? C’est une moto.",
+            "5": "Qu’est-ce que c’est ? C’est un ballon de foot.",
+            "6": "Qui c’est ? C’est un camarade de classe.",
+            "7": "Qui c’est ? C’est une copine.",
+            "8": "Qui c’est ? C’est la concierge.",
+            "9": "Qu’est-ce que c’est ? C’est un jeu.",
+            "10": "Qui c’est ? Ce sont les parents de Chloé."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 6,
+      "unitId": "a1_u06",
+      "sourcePages": [
+        3
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 3,
+          "rawText": "1 Les Dupont ont\n2 Marie a\n3 J’ai\n4 Tu as\n5 Luc a\n6 Nous avons\n7 Tu as\n8 Vous avez\n9 Les filles ont\n10 Le bébé a\n11 Mes amis ont",
+          "items": {
+            "1": "Les Dupont ont",
+            "2": "Marie a",
+            "3": "J’ai",
+            "4": "Tu as",
+            "5": "Luc a",
+            "6": "Nous avons",
+            "7": "Tu as",
+            "8": "Vous avez",
+            "9": "Les filles ont",
+            "10": "Le bébé a",
+            "11": "Mes amis ont"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 3,
+          "rawText": "1 Ai, 2 As, 3 Avons, 4 Ont, 5 Avons, 6 Avez, 7 Ont, 8 A\n9 A, 10 A.",
+          "items": {
+            "1": "Ai",
+            "2": "As",
+            "3": "Avons",
+            "4": "Ont",
+            "5": "Avons",
+            "6": "Avez",
+            "7": "Ont",
+            "8": "A 9 A",
+            "10": "A."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 3,
+          "rawText": "1 Oui, elle a un frère.\n2 Oui, nous avons des devoirs.\n3 Oui, j’ai un chien.\n4 Oui, il a un pull bleu.\n5 Oui, nous avons des amis français.\n6 J’ai un chien / chat.\n7 Oui, nous avons un ballon pour jouer.\n8 Oui, j’ai un frère.\n9 Oui, ils ont des Cd français.\n10 Oui, elles ont un ordinateur.\n11 Oui, j’ai une grande chambre.\n12 Oui, nous avons le temps.\n13 Oui, nous avons des stylos pour écrire.\n14 Oui, il a une veste pour sortir.",
+          "items": {
+            "1": "Oui, elle a un frère.",
+            "2": "Oui, nous avons des devoirs.",
+            "3": "Oui, j’ai un chien.",
+            "4": "Oui, il a un pull bleu.",
+            "5": "Oui, nous avons des amis français.",
+            "6": "J’ai un chien / chat.",
+            "7": "Oui, nous avons un ballon pour jouer.",
+            "8": "Oui, j’ai un frère.",
+            "9": "Oui, ils ont des Cd français.",
+            "10": "Oui, elles ont un ordinateur.",
+            "11": "Oui, j’ai une grande chambre.",
+            "12": "Oui, nous avons le temps.",
+            "13": "Oui, nous avons des stylos pour écrire.",
+            "14": "Oui, il a une veste pour sortir."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 3,
+          "cdTrackNumber": 6,
+          "rawText": "1 Nous avons trop chaud.\n2 Ce clown a le nez rouge.\n3 Les Davel ont une nouvelle voiture.\n4 J’ai douze ans.\n5 Luc et Marie ont de la chance.\n6 Vous avez une semaine de vacances.\n7 Ils ont une leçon de natation.\n8 Les enfants ont un nouveau professeur.",
+          "items": {
+            "1": "Nous avons trop chaud.",
+            "2": "Ce clown a le nez rouge.",
+            "3": "Les Davel ont une nouvelle voiture.",
+            "4": "J’ai douze ans.",
+            "5": "Luc et Marie ont de la chance.",
+            "6": "Vous avez une semaine de vacances.",
+            "7": "Ils ont une leçon de natation.",
+            "8": "Les enfants ont un nouveau professeur."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 3,
+          "cdTrackNumber": 7,
+          "rawText": "1 Tu es\n2 Notre voisin est / il a\n3 Nous avons\n4 Ces filles ont / elles sont\n5 Vous êtes\n6 Vous avez\n7 Les enfants ont\n8 Mes cousins sont\n9 Les professeurs de Marc sont\n10 Je suis\n11 Tu as\n12 Nous sommes\n13 Tu es\n14 J’ai",
+          "items": {
+            "1": "Tu es",
+            "2": "Notre voisin est / il a",
+            "3": "Nous avons",
+            "4": "Ces filles ont / elles sont",
+            "5": "Vous êtes",
+            "6": "Vous avez",
+            "7": "Les enfants ont",
+            "8": "Mes cousins sont",
+            "9": "Les professeurs de Marc sont",
+            "10": "Je suis",
+            "11": "Tu as",
+            "12": "Nous sommes",
+            "13": "Tu es",
+            "14": "J’ai"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 3,
+          "rawText": "Horizontal :\n1 es\n2 etes\n3 ai\n4 sont\n5 as\n6 sommes\nVertical :\n1 est\n2 suis\n3 avons\n4 ont\n5 avez",
+          "items": {
+            "1": "es",
+            "2": "etes",
+            "3": "ai",
+            "4": "sont",
+            "5": "as",
+            "6": "sommes Vertical : 1 est 2 suis 3 avons 4 ont 5 avez"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 7,
+      "unitId": "a1_u07",
+      "sourcePages": [
+        4
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 4,
+          "rawText": "Physique Caractère\nroux câlin\npetit joueur\nbruns l’air méchant\nagile gentil\nlongues moustaches noires\ndeux petites yeux verts",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 4,
+          "rawText": "Marthe est grande et maigre. Elle est blonde et elle a\nles yeux verts. Elle a un petit nez. Elle est sympathique\net gentille. Elle est sportive et active.",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 4,
+          "cdTrackNumber": 8,
+          "rawText": "1 M, 2 M = F, 3 F, 4 M, 5 F, 6 M, 7 M = F, 8 M, 9 F, 10\nF",
+          "items": {
+            "1": "M",
+            "2": "M = F",
+            "3": "F",
+            "4": "M",
+            "5": "F",
+            "6": "M",
+            "7": "M = F",
+            "8": "M",
+            "9": "F",
+            "10": "F"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 4,
+          "cdTrackNumber": 9,
+          "rawText": "1 F, 2 F, 3 V, 4 F, 5 V, 6 F, 7 V, 8 F, 9 V, 10 F, 11 F, 12 V",
+          "items": {
+            "1": "F",
+            "2": "F",
+            "3": "V",
+            "4": "F",
+            "5": "V",
+            "6": "F",
+            "7": "V",
+            "8": "F",
+            "9": "V",
+            "10": "F",
+            "11": "F",
+            "12": "V"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 4,
+          "cdTrackNumber": 10,
+          "rawText": "1-3-5-2-4",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 4,
+          "rawText": "Production libre.\n1 maigre, 2 blond, 3 gentil, 4 timide, 5 grand, 6 calme.",
+          "items": {
+            "1": "maigre",
+            "2": "blond",
+            "3": "gentil",
+            "4": "timide",
+            "5": "grand",
+            "6": "calme."
+          },
+          "isOpenEnded": true,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 7,
+          "sourcePage": 4,
+          "rawText": "A4 – B2 – C5 – D1",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 8,
+          "sourcePage": 4,
+          "rawText": "Production libre\nE2\nF6",
+          "items": {},
+          "isOpenEnded": true,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 9,
+          "sourcePage": 4,
+          "rawText": "Production libre",
+          "items": {},
+          "isOpenEnded": true,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 8,
+      "unitId": "a1_u08",
+      "sourcePages": [
+        4,
+        5
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 4,
+          "rawText": "Habiter Regarder Chanter\nJ’habite Je regarde Je chante\nTu habites Tu regardes Tu chantes\nIl /Elle/On habite Il/Elle/On habite Il/Elle/On chante\nNous habitons Nous regardons Nous regardons\nVous habitez Vous regardez Vous regardez\nIls/Elles habitent Ils/Elles regardent Ils/Elles chantent",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 4,
+          "rawText": "1 B, 2 A, 3 B, 4 C, 5 B, 6 A, 7 C, 8 A, 9 A, 10 B",
+          "items": {
+            "1": "B",
+            "2": "A",
+            "3": "B",
+            "4": "C",
+            "5": "B",
+            "6": "A",
+            "7": "C",
+            "8": "A",
+            "9": "A",
+            "10": "B"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 4,
+          "rawText": "1 d/g, 2 a/c, 3 e, 4 b, 5 d/g, 6 h, 7 a/c, 8 f",
+          "items": {
+            "1": "d/g",
+            "2": "a/c",
+            "3": "e",
+            "4": "b",
+            "5": "d/g",
+            "6": "h",
+            "7": "a/c",
+            "8": "f"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 4,
+          "rawText": "1 aime, 2 regardons, 3 étudie, 4 mangent, 5 travaille, 6\ncherchez, 7 joues, 8 dansent.",
+          "items": {
+            "1": "aime",
+            "2": "regardons",
+            "3": "étudie",
+            "4": "mangent",
+            "5": "travaille",
+            "6": "cherchez",
+            "7": "joues",
+            "8": "dansent."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 4,
+          "rawText": "1 regarde, 2 habitez, 3 écoute, 4 mangent, 5 passons, 6\njoue, 7 dansent, 8 arrivons, 9 racontes, 10 voyagent.",
+          "items": {
+            "1": "regarde",
+            "2": "habitez",
+            "3": "écoute",
+            "4": "mangent",
+            "5": "passons",
+            "6": "joue",
+            "7": "dansent",
+            "8": "arrivons",
+            "9": "racontes",
+            "10": "voyagent."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 4,
+          "rawText": "1 Nous oublions toujours de répondre à son message.\n2 Ils arrivent en retard au retard au rendez-vous.\n3 Vous voyagez en première classe.\n4 Mes copines achètent un pantalon au marché.\n5 Les voisins racontent une histoire à son petit garçon.\n6 Les boulangers travaillent la nuit.\n7 Nous habitons dans un grand appartement.\n8 Vous mangez avec nous dimanche midi ?",
+          "items": {
+            "1": "Nous oublions toujours de répondre à son message.",
+            "2": "Ils arrivent en retard au retard au rendez-vous.",
+            "3": "Vous voyagez en première classe.",
+            "4": "Mes copines achètent un pantalon au marché.",
+            "5": "Les voisins racontent une histoire à son petit garçon.",
+            "6": "Les boulangers travaillent la nuit.",
+            "7": "Nous habitons dans un grand appartement.",
+            "8": "Vous mangez avec nous dimanche midi ?"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 7,
+          "sourcePage": 4,
+          "rawText": "1 Le cheval passe devant la maison.\n2 Tu n’étudies pas pour demain.\n3 le professeur donne des devoirs.\n4 Je fabrique un avion en papier.\n5 Le présentateur anime la soirée.\n6 Tu parles mais tu n’écoutes pas.\n7 J’observe le tableau avec attention.\n8 Tu aides les gens en difficultés.",
+          "items": {
+            "1": "Le cheval passe devant la maison.",
+            "2": "Tu n’étudies pas pour demain.",
+            "3": "le professeur donne des devoirs.",
+            "4": "Je fabrique un avion en papier.",
+            "5": "Le présentateur anime la soirée.",
+            "6": "Tu parles mais tu n’écoutes pas.",
+            "7": "J’observe le tableau avec attention.",
+            "8": "Tu aides les gens en difficultés."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 8,
+          "sourcePage": 4,
+          "rawText": "1 Nous, 2 Ils/Elles, 3 Je/Il/Elle/On, 4 Tu, 5 Nous, 6\nNous, 7 Ils/Elles, 8 Vous, 9 Je/Il/Elle/On, 10 Nous.",
+          "items": {
+            "1": "Nous",
+            "2": "Ils/Elles",
+            "3": "Je/Il/Elle/On",
+            "4": "Tu",
+            "5": "Nous",
+            "6": "Nous",
+            "7": "Ils/Elles",
+            "8": "Vous",
+            "9": "Je/Il/Elle/On",
+            "10": "Nous."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 9,
+          "sourcePage": 4,
+          "cdTrackNumber": 11,
+          "rawText": "1 Ils_aiment le chocolat.\n2 Elles demandent un jus de fruit.\n3 Nous_entendons du bruit.\n4 Elles_habitent en face de l’école.\n5 Vous_arrivez à quelle heure ?\n6 Il observe le tableau.\n7 Nous_étudions_ensemble.\n8 Ils racontent un blague.",
+          "items": {
+            "1": "Ils_aiment le chocolat.",
+            "2": "Elles demandent un jus de fruit.",
+            "3": "Nous_entendons du bruit.",
+            "4": "Elles_habitent en face de l’école.",
+            "5": "Vous_arrivez à quelle heure ?",
+            "6": "Il observe le tableau.",
+            "7": "Nous_étudions_ensemble.",
+            "8": "Ils racontent un blague."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 10,
+          "sourcePage": 4,
+          "cdTrackNumber": 10,
+          "rawText": "1 Marie habite à Nice. Elle aime beaucoup la mer et\nregarde souvent le port. Elle pense faire une longue\ncroisière, un jour ! Elle adore écouter le bruit des\nvagues sur la plage. Elle est un peu romantique !\n2 Frédéric voyage beaucoup. Il aime découvrir les\nvilles et les gens. Il parle anglais et français. Il raconte\nses aventures dans le journal de son école.\n3 Nous aimons la campagne. Nous habitons un petit\nvillage dans le sud de la France. Nous passons\nbeaucoup de temps dehors. Nous marchons trois heures\npar jour. Nous invitons tous les samedis des amis.",
+          "items": {
+            "1": "Marie habite à Nice. Elle aime beaucoup la mer et regarde souvent le port. Elle pense faire une longue croisière, un jour ! Elle adore écouter le bruit des vagues sur la plage. Elle est un peu romantique !",
+            "2": "Frédéric voyage beaucoup. Il aime découvrir les villes et les gens. Il parle anglais et français. Il raconte ses aventures dans le journal de son école.",
+            "3": "Nous aimons la campagne. Nous habitons un petit village dans le sud de la France. Nous passons beaucoup de temps dehors. Nous marchons trois heures par jour. Nous invitons tous les samedis des amis."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 11,
+          "sourcePage": 5,
+          "rawText": "1 représente, 2 déroule, 3 dure, 4 propose, 5 assistent, 6\ndonne, 7 existe, 8 préparent.",
+          "items": {
+            "1": "représente",
+            "2": "déroule",
+            "3": "dure",
+            "4": "propose",
+            "5": "assistent",
+            "6": "donne",
+            "7": "existe",
+            "8": "préparent."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 12,
+          "sourcePage": 5,
+          "rawText": "1 travailler, 2 habiter, 3 donner, 4 demander, 5 aimer, 6\nregarder, 7 louer, 8 aider, 9 détester, 10 chanter, 11\ndanser, 12 inviter, 13 préparer, 14 exister, 15 manger,\n16 représenter, 17 gagner, 18 ranger, 19 accepter, 20\nparler, 21 arriver.",
+          "items": {
+            "1": "travailler",
+            "2": "habiter",
+            "3": "donner",
+            "4": "demander",
+            "5": "aimer",
+            "6": "regarder",
+            "7": "louer",
+            "8": "aider",
+            "9": "détester",
+            "10": "chanter",
+            "11": "danser",
+            "12": "inviter",
+            "13": "préparer",
+            "14": "exister",
+            "15": "manger",
+            "16": "représenter",
+            "17": "gagner",
+            "18": "ranger",
+            "19": "accepter",
+            "20": "parler",
+            "21": "arriver."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 9,
+      "unitId": "a1_u09",
+      "sourcePages": [
+        5
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 5,
+          "rawText": "1 tu vas, 2 vous allez, 3 nous allons, 4 je vais, 5 il va, 6\nAnne va, 7 Marc, 8 Pierre vont.",
+          "items": {
+            "1": "tu vas",
+            "2": "vous allez",
+            "3": "nous allons",
+            "4": "je vais",
+            "5": "il va",
+            "6": "Anne va",
+            "7": "Marc",
+            "8": "Pierre vont."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 5,
+          "rawText": "1 allons, 2 vas, 3 va, 4 vont, 5 vont, 6 vais.",
+          "items": {
+            "1": "allons",
+            "2": "vas",
+            "3": "va",
+            "4": "vont",
+            "5": "vont",
+            "6": "vais."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 5,
+          "rawText": "1 vais au\n2 allons à la\n3 vont à l’\n4 va au\n5 allez au\n6 vas à la\n7 vont à la\n8 va au",
+          "items": {
+            "1": "vais au",
+            "2": "allons à la",
+            "3": "vont à l’",
+            "4": "va au",
+            "5": "allez au",
+            "6": "vas à la",
+            "7": "vont à la",
+            "8": "va au"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 5,
+          "rawText": "1 vas chez\n2 vont chez le\n3 vont au\n4 va au\n5 allons chez\n6 vais chez\n7 allez chez\n8 vont chez",
+          "items": {
+            "1": "vas chez",
+            "2": "vont chez le",
+            "3": "vont au",
+            "4": "va au",
+            "5": "allons chez",
+            "6": "vais chez",
+            "7": "allez chez",
+            "8": "vont chez"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 5,
+          "rawText": "1 en, 2 en, 3 au, 4 en, 5 au, 6 en, 7 au, 8 en, 9 au, 10 en,\n11 en, 12 en, 13 en, 14 aux.",
+          "items": {
+            "1": "en",
+            "2": "en",
+            "3": "au",
+            "4": "en",
+            "5": "au",
+            "6": "en",
+            "7": "au",
+            "8": "en",
+            "9": "au",
+            "10": "en",
+            "11": "en",
+            "12": "en",
+            "13": "en",
+            "14": "aux."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 5,
+          "rawText": "1a, 2a, 3c, 4c, 5a, 6c, 7c, 8b",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 7,
+          "sourcePage": 5,
+          "rawText": "Production libre",
+          "items": {},
+          "isOpenEnded": true,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 8,
+          "sourcePage": 5,
+          "cdTrackNumber": 13,
+          "rawText": "1 Pierre et Justine vont à la piscine le mercredi.\n2 Nous allons manger une glace avec les filles.\n3 Tu vas chez le boucher ?\n4 Nous allons visiter le château de Versailles.\n5 Dimanche ils vont faire un pique-nique à la\ncampagne.\n6 Où vont-elles aujourd’hui ?\n7 Ma maman va faire les courses au supermarché.\n8 Les Delacroix vont au cinéma.\n9 Les enfants vont bien.\n10 Jean va au travail en voiture.",
+          "items": {
+            "1": "Pierre et Justine vont à la piscine le mercredi.",
+            "2": "Nous allons manger une glace avec les filles.",
+            "3": "Tu vas chez le boucher ?",
+            "4": "Nous allons visiter le château de Versailles.",
+            "5": "Dimanche ils vont faire un pique-nique à la campagne.",
+            "6": "Où vont-elles aujourd’hui ?",
+            "7": "Ma maman va faire les courses au supermarché.",
+            "8": "Les Delacroix vont au cinéma.",
+            "9": "Les enfants vont bien.",
+            "10": "Jean va au travail en voiture."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 9,
+          "sourcePage": 5,
+          "rawText": "Horizontal : vais, allez, vont.\nVertical : va, vas, allons.",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 10,
+          "sourcePage": 5,
+          "rawText": "Production libre",
+          "items": {},
+          "isOpenEnded": true,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 10,
+      "unitId": "a1_u10",
+      "sourcePages": [
+        5,
+        6
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 5,
+          "rawText": "1 Est-ce que tu aimes le sport ?\n2 Est-ce que nous allons à la patinoire ?\n3 Est-ce que tu as faim ?\n4 Est-ce que vous marchez beaucoup ?\n5 Est-ce que papa travaille samedi ?\n6 Est-ce qu’elle habite en Bretagne ?\n7 Est-ce qu’ils ont un petit frère ?\n8 Est-ce que vous regardez un film ?\n9 Est-ce que vous savez cuisiner ?\n10 Est-ce que nous partons en juillet ?\n11 Est-ce que Julie est enseignante ?\n12 Est-ce que vous aimez la montagne ?",
+          "items": {
+            "1": "Est-ce que tu aimes le sport ?",
+            "2": "Est-ce que nous allons à la patinoire ?",
+            "3": "Est-ce que tu as faim ?",
+            "4": "Est-ce que vous marchez beaucoup ?",
+            "5": "Est-ce que papa travaille samedi ?",
+            "6": "Est-ce qu’elle habite en Bretagne ?",
+            "7": "Est-ce qu’ils ont un petit frère ?",
+            "8": "Est-ce que vous regardez un film ?",
+            "9": "Est-ce que vous savez cuisiner ?",
+            "10": "Est-ce que nous partons en juillet ?",
+            "11": "Est-ce que Julie est enseignante ?",
+            "12": "Est-ce que vous aimez la montagne ?"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 5,
+          "rawText": "1 Voyagez-vous en train ?\n2 Écoutent-ils le concert à la radio ?\n3 Invitons-nous les Dupré ?\n4 Achètes-tu le pull bleu ?\n5 Chante-t-elle danse groupe ?\n6 Aime-t-elle ce livre ?\n7 Va-t-elle en ville ?\n8 Étudie-t-il dans sa chambre ?\n9 Suis-je dans ta classe ?\n10 Vient-il avec des amis ?\n11 Partons-nous avec vous ?\n12 As-tu peur des chiens ?",
+          "items": {
+            "1": "Voyagez-vous en train ?",
+            "2": "Écoutent-ils le concert à la radio ?",
+            "3": "Invitons-nous les Dupré ?",
+            "4": "Achètes-tu le pull bleu ?",
+            "5": "Chante-t-elle danse groupe ?",
+            "6": "Aime-t-elle ce livre ?",
+            "7": "Va-t-elle en ville ?",
+            "8": "Étudie-t-il dans sa chambre ?",
+            "9": "Suis-je dans ta classe ?",
+            "10": "Vient-il avec des amis ?",
+            "11": "Partons-nous avec vous ?",
+            "12": "As-tu peur des chiens ?"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 5,
+          "rawText": "1 Monsieur Dubois rentre-t-il demain ?\n2 André est-il au Brésil ?\n3 Marthe a-t-elle envie de sortir ?\n4 Claire et Marine regardent-elle un dessin animé ?\n5 Alain joue-t-il avec ses amis ?\n6 les enfant sont-ils au lit ?\n7 Pauline déménage-t-elle ?\n8 Luc écoute-t-il un nouveau CD ?",
+          "items": {
+            "1": "Monsieur Dubois rentre-t-il demain ?",
+            "2": "André est-il au Brésil ?",
+            "3": "Marthe a-t-elle envie de sortir ?",
+            "4": "Claire et Marine regardent-elle un dessin animé ?",
+            "5": "Alain joue-t-il avec ses amis ?",
+            "6": "les enfant sont-ils au lit ?",
+            "7": "Pauline déménage-t-elle ?",
+            "8": "Luc écoute-t-il un nouveau CD ?"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 5,
+          "rawText": "1 Où, 2 Comment, 3 Quand, 4 Où, 5 Pourquoi, 6\nComment, 7 Quand, 8 Pourquoi, 9 Comment, 10\nPourquoi.",
+          "items": {
+            "1": "Où",
+            "2": "Comment",
+            "3": "Quand",
+            "4": "Où",
+            "5": "Pourquoi",
+            "6": "Comment",
+            "7": "Quand",
+            "8": "Pourquoi",
+            "9": "Comment",
+            "10": "Pourquoi."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 6,
+          "cdTrackNumber": 14,
+          "rawText": "1 Est-ce que tu aimes la cuisine italienne ?\n2 Pourquoi rentrez-vous à la maison ?\n3 Où est la gare ?\n4 Manon a-t-elle des amis au Croisic ?\n5 Où est-ce que nous avons rendez-vous ?\n6 Comment est-ce que tu prépares cette recette?\n7 Les enfants comment parlent-ils anglais ?\n8 Pourquoi est-ce que vous aidez Marie ?\n9 Quand passez-vous chez nous ?\n10 Comment rentre-t-il chez lui ?",
+          "items": {
+            "1": "Est-ce que tu aimes la cuisine italienne ?",
+            "2": "Pourquoi rentrez-vous à la maison ?",
+            "3": "Où est la gare ?",
+            "4": "Manon a-t-elle des amis au Croisic ?",
+            "5": "Où est-ce que nous avons rendez-vous ?",
+            "6": "Comment est-ce que tu prépares cette recette?",
+            "7": "Les enfants comment parlent-ils anglais ?",
+            "8": "Pourquoi est-ce que vous aidez Marie ?",
+            "9": "Quand passez-vous chez nous ?",
+            "10": "Comment rentre-t-il chez lui ?"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 6,
+          "cdTrackNumber": 15,
+          "rawText": "1 Luc et Chloé.\n2 À la piscine.\n3 En bus.\n4 Pour prendre ses affaires et demander la permission à\nsa mère.\n5 Parce qu’il fait beau.",
+          "items": {
+            "1": "Luc et Chloé.",
+            "2": "À la piscine.",
+            "3": "En bus.",
+            "4": "Pour prendre ses affaires et demander la permission à sa mère.",
+            "5": "Parce qu’il fait beau."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 11,
+      "unitId": "a1_u11",
+      "sourcePages": [
+        6
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 6,
+          "rawText": "1 Il ne joue pas au tennis.\n2 Il n’est pas maigre.\n3 Il n’a pas beaucoup d’amis.\n4 Il ne va pas au cinéma.\n5 Il n’aime pas la cuisine exotique.\n6 Il ne voyage pas.\n7 Il ne parle pas anglais.\n8 Il n’habite pas à Bordeaux.\n9 Il n’aide pas souvent ses amis.\n10 Il ne travaille pas bien.",
+          "items": {
+            "1": "Il ne joue pas au tennis.",
+            "2": "Il n’est pas maigre.",
+            "3": "Il n’a pas beaucoup d’amis.",
+            "4": "Il ne va pas au cinéma.",
+            "5": "Il n’aime pas la cuisine exotique.",
+            "6": "Il ne voyage pas.",
+            "7": "Il ne parle pas anglais.",
+            "8": "Il n’habite pas à Bordeaux.",
+            "9": "Il n’aide pas souvent ses amis.",
+            "10": "Il ne travaille pas bien."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 6,
+          "rawText": "1 Hélène n’étudie pas à Paris, elle étudie à Rennes.\n2 Nous n’allons pas faire du ski, nous allons faire de la\nmoto.\n3 Maurice n’est pas journaliste, il est photographe.\n4 Je n’ai pas l’adresse de Martine, j’ai celle d’Hélène.\n5 Ce n’est pas un roman, c’est une bande dessinée.\n6 Je n’aime pas le football, j’aime le basket.\n7 Tu n’organises pas un bal, tu organises une boom.\n8 Nous ne voyageons pas en train, nous voyageons en\navion.\n9 Elle ne regarde pas Marc, elle regarde Éric.\n10 Ils n’écoute pas le Cd, ils écoutent la radio.",
+          "items": {
+            "1": "Hélène n’étudie pas à Paris, elle étudie à Rennes.",
+            "2": "Nous n’allons pas faire du ski, nous allons faire de la moto.",
+            "3": "Maurice n’est pas journaliste, il est photographe.",
+            "4": "Je n’ai pas l’adresse de Martine, j’ai celle d’Hélène.",
+            "5": "Ce n’est pas un roman, c’est une bande dessinée.",
+            "6": "Je n’aime pas le football, j’aime le basket.",
+            "7": "Tu n’organises pas un bal, tu organises une boom.",
+            "8": "Nous ne voyageons pas en train, nous voyageons en avion.",
+            "9": "Elle ne regarde pas Marc, elle regarde Éric.",
+            "10": "Ils n’écoute pas le Cd, ils écoutent la radio."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 6,
+          "rawText": "1 je ne suis pas.\n2 je n’ai pas.\n3 Je n’habite pas.\n4 je n’aime pas.\n5 je ne jette pas.\n6 je n’invite pas.\n7 je ne vais pas.\n8 je ne laisse pas.\n9 je n’ai pas.\n10 n’étudiez pas.",
+          "items": {
+            "1": "je ne suis pas.",
+            "2": "je n’ai pas.",
+            "3": "Je n’habite pas.",
+            "4": "je n’aime pas.",
+            "5": "je ne jette pas.",
+            "6": "je n’invite pas.",
+            "7": "je ne vais pas.",
+            "8": "je ne laisse pas.",
+            "9": "je n’ai pas.",
+            "10": "n’étudiez pas."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 6,
+          "cdTrackNumber": 16,
+          "rawText": "1 Je ne suis pas libre le vendredi matin.\n2 Elles ne parlent pas anglais.\n3 Marie ne fait pas ses devoirs.\n4 Les enfants ne jouent pas dans le jardin.\n5 Tu ne restes pas avec nous.\n6 Les enfants ne vont pas à l’école aujourd’hui.\n7 Le médecin n’habite pas ici.\n8 Ils ne regardent pas la télévisions le soir.\n9 Je n’aime pas la fondue.\n10 Il ne rentre pas en voiture.",
+          "items": {
+            "1": "Je ne suis pas libre le vendredi matin.",
+            "2": "Elles ne parlent pas anglais.",
+            "3": "Marie ne fait pas ses devoirs.",
+            "4": "Les enfants ne jouent pas dans le jardin.",
+            "5": "Tu ne restes pas avec nous.",
+            "6": "Les enfants ne vont pas à l’école aujourd’hui.",
+            "7": "Le médecin n’habite pas ici.",
+            "8": "Ils ne regardent pas la télévisions le soir.",
+            "9": "Je n’aime pas la fondue.",
+            "10": "Il ne rentre pas en voiture."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 12,
+      "unitId": "a1_u12",
+      "sourcePages": [
+        6
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 6,
+          "rawText": "1 Tu ne prends pas le bus ?\n2 Tu ne vas pas au cinéma ?\n3 On ne fait pas les devoirs ensemble ?\n4 Il n’aime pas ces pantalons ?\n5 Il ne suit pas ce programmes ?\n6 Marie ne met pas la table ?\n7 Vous ne faites pas la vaisselles ?\n8 Nous ne faisons pas nos bagages seuls ?\n9 Vous ne prenez pas cet ordinateur ?\n10 Tu ne lis pas ces journaux ?",
+          "items": {
+            "1": "Tu ne prends pas le bus ?",
+            "2": "Tu ne vas pas au cinéma ?",
+            "3": "On ne fait pas les devoirs ensemble ?",
+            "4": "Il n’aime pas ces pantalons ?",
+            "5": "Il ne suit pas ce programmes ?",
+            "6": "Marie ne met pas la table ?",
+            "7": "Vous ne faites pas la vaisselles ?",
+            "8": "Nous ne faisons pas nos bagages seuls ?",
+            "9": "Vous ne prenez pas cet ordinateur ?",
+            "10": "Tu ne lis pas ces journaux ?"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 6,
+          "rawText": "1 Tu ne prends pas un thé froid ?\n2 Tu ne mages pas de Céréales ?\n3 Tu ne bois pas de lait ?\n4 Vous n’avez pas de devoirs ?\n5 Elle ne veut pas de pain ?\n6 Il ne prend pas de viande ?",
+          "items": {
+            "1": "Tu ne prends pas un thé froid ?",
+            "2": "Tu ne mages pas de Céréales ?",
+            "3": "Tu ne bois pas de lait ?",
+            "4": "Vous n’avez pas de devoirs ?",
+            "5": "Elle ne veut pas de pain ?",
+            "6": "Il ne prend pas de viande ?"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 6,
+          "rawText": "1 Si, je bois du lait.\n2 Si, je regarde de film.\n3 Si, elle veut du coca.\n4 Si, ils vont en Angleterre.\n5 Si, elle mange des légumes.\n6 Si, elle a de l’argent.\n7 Si, ils prend ses vitamines.\n8 Si, il fait du ski.\n9 Si, il a des amis.\n10 Si, il fait de la gymnastique.\n11 Si, il met du sel.\n12 Si, Nous allons à la piscine.",
+          "items": {
+            "1": "Si, je bois du lait.",
+            "2": "Si, je regarde de film.",
+            "3": "Si, elle veut du coca.",
+            "4": "Si, ils vont en Angleterre.",
+            "5": "Si, elle mange des légumes.",
+            "6": "Si, elle a de l’argent.",
+            "7": "Si, ils prend ses vitamines.",
+            "8": "Si, il fait du ski.",
+            "9": "Si, il a des amis.",
+            "10": "Si, il fait de la gymnastique.",
+            "11": "Si, il met du sel.",
+            "12": "Si, Nous allons à la piscine."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 6,
+          "rawText": "1 Tu ne lui a pas téléphoné hier soir ?\n2 Il l’a acheté ?\n3 Vous ne l’avez pas étudiez ?\n4 Nous pouvons venir à 5heures.\n5 Elles ne sont pas allées en discothèque.\n6 Tu ne le trouve pas beau ?\n7 Tu n’as pas faim ?\n8 Tu ne trouves pas ce match formidable ?\n9 Il est ton meilleur ami ?\n10 Tu le trouves pas génial ?",
+          "items": {
+            "1": "Tu ne lui a pas téléphoné hier soir ?",
+            "2": "Il l’a acheté ?",
+            "3": "Vous ne l’avez pas étudiez ?",
+            "4": "Nous pouvons venir à 5heures.",
+            "5": "Elles ne sont pas allées en discothèque.",
+            "6": "Tu ne le trouve pas beau ?",
+            "7": "Tu n’as pas faim ?",
+            "8": "Tu ne trouves pas ce match formidable ?",
+            "9": "Il est ton meilleur ami ?",
+            "10": "Tu le trouves pas génial ?"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 13,
+      "unitId": "a1_u13",
+      "sourcePages": [
+        7
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 7,
+          "rawText": "1 Yoko est Japonaise, elle a 16 ans et elle est étudiante.\n2 Frédérique est Canadienne, elle a 30 ans. Elle est\ninfirmière.\n3 Roland est français, il a 50 ans et il est boulanger.\n4 Marcel est suisse, il a 30 ans et il est ingénieur.",
+          "items": {
+            "1": "Yoko est Japonaise, elle a 16 ans et elle est étudiante.",
+            "2": "Frédérique est Canadienne, elle a 30 ans. Elle est infirmière.",
+            "3": "Roland est français, il a 50 ans et il est boulanger.",
+            "4": "Marcel est suisse, il a 30 ans et il est ingénieur."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 7,
+          "cdTrackNumber": 17,
+          "rawText": "A 3-B1-C2-D4",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 7,
+          "cdTrackNumber": 18,
+          "rawText": "CHARLES : Salut, Yvan !\nYVAN : Salut, Charles ! Ça va ?\nCHARLES : On se voit au lycée ?\nYVAN : Oui, à tout à l’heure.\nM. DUVAL : M. Grassin, bonjour!\nM. GRASSIN : Bonjour, M. Duval!\nM. DUVAL : Comment allez-vous ?\nM. Duval : Bien merci et vous ?\nM.Duval : Très bien.\nM.ME DUFOUR :\nBonjour !\nLE BOULANGER :\nBonjour, Madame\nDufour. Que\nvoulez-\nvous ce matin ?\nM.ME DUFOUR :\nUne baguette et\ndeux croissants s’il\nvous plaît.\nLE BOULANGER :\nVoilà, merci, Bonne\njournée !\nM.ME DUFOUR :\nMerci, au revoir.",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 7,
+          "cdTrackNumber": 19,
+          "rawText": "B : Salut !\nM: Salut.\nB : Tu t’appelles comment ?\nM : Marc et toi ?\nB : Moi, Bernard.\nM : Tu es français ?\nB : Non, je suis belge mais j’habite à Paris.\nM : Moi aussi, j’habite à Paris !\nB : Tu habites où ?\nM : 17, rue de Rennes. Et toi ?\nB : 15, rue du Bac.\nM : Quel âge as-tu ?\nB : Quatorze ans, et toi ?\nM : Moi, j’ai quinze ans.",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 7,
+          "rawText": "Production libre",
+          "items": {},
+          "isOpenEnded": true,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 7,
+          "rawText": "Exemple de production\n1 Une baguette de 250 kg, s’il vous plait.\n2 Oui, merci.\n3 Oui, les-voilà.\n4 Oui monsieur .\n5 Je suis italienne.\n6 Je vis dans une petite ville qui s’appelle Chiaravalle.\n7 Au revoir !",
+          "items": {
+            "1": "Une baguette de 250 kg, s’il vous plait.",
+            "2": "Oui, merci.",
+            "3": "Oui, les-voilà.",
+            "4": "Oui monsieur .",
+            "5": "Je suis italienne.",
+            "6": "Je vis dans une petite ville qui s’appelle Chiaravalle.",
+            "7": "Au revoir !"
+          },
+          "isOpenEnded": true,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 7,
+          "sourcePage": 7,
+          "rawText": "Production libre",
+          "items": {},
+          "isOpenEnded": true,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 14,
+      "unitId": "a1_u14",
+      "sourcePages": [
+        7,
+        8
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 7,
+          "rawText": "1 ce, 2 cet, 3 cette, 4 cette, 5 cet, 6 ces, 7 ces, 8 cette,\n9 cette, 10 ces, 11 cette, 12 cet, 13 cette, 14 cette, 15\nces.\nExecice 2\n1 son, 2 son, 3 sa, 4 sa, 5 son, 6 ses, 7 ses, 8 sa, 9 sa, 10\nses, 11 son, 12 son, 13 sa, 14 sa, 15 ses.",
+          "items": {
+            "1": "ce",
+            "2": "cet",
+            "3": "cette",
+            "4": "cette",
+            "5": "cet",
+            "6": "ces",
+            "7": "ces",
+            "8": "cette",
+            "9": "cette",
+            "10": "ces",
+            "11": "cette",
+            "12": "cet",
+            "13": "cette",
+            "14": "cette",
+            "15": "ces. Execice 2 1 son, 2 son, 3 sa, 4 sa, 5 son, 6 ses, 7 ses, 8 sa, 9 sa, 10 ses, 11 son, 12 son, 13 sa, 14 sa, 15 ses."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 7,
+          "rawText": "1 leurs, 2 ta, 3 vos, 4 son, 5 leur, 6 son, 7 tes, 8 notre.",
+          "items": {
+            "1": "leurs",
+            "2": "ta",
+            "3": "vos",
+            "4": "son",
+            "5": "leur",
+            "6": "son",
+            "7": "tes",
+            "8": "notre."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 7,
+          "rawText": "1 C’est mon stylo.\n2 C’est sa voiture.\n3 Ce sont leurs clés.\n4 C’est leur jardin.\n5 C’est son livre.\n6 Ce sont mes lunettes.\n7 C’est leur disque.\n8 C’est son auto.\n9 Ce sont leurs ballons.\n10 C’est notre classe.",
+          "items": {
+            "1": "C’est mon stylo.",
+            "2": "C’est sa voiture.",
+            "3": "Ce sont leurs clés.",
+            "4": "C’est leur jardin.",
+            "5": "C’est son livre.",
+            "6": "Ce sont mes lunettes.",
+            "7": "C’est leur disque.",
+            "8": "C’est son auto.",
+            "9": "Ce sont leurs ballons.",
+            "10": "C’est notre classe."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 8,
+          "rawText": "Dessin 1\n1 ses livres.\n2 son chien.\n3 son t-shirt.\nDessin 2\n1 son chat.\n2 ses chaussures.\n3 son Cd.\nDessin 3\n1 son portable.\n2 sa montre.\n3 son pull.\nDessin 4\n1 sa voiture.\n2 son sac-à-dos.\n3 son vélo.",
+          "items": {
+            "1": "ses livres.",
+            "2": "son chien.",
+            "3": "son t-shirt. Dessin 2 1 son chat. 2 ses chaussures. 3 son Cd. Dessin 3 1 son portable. 2 sa montre. 3 son pull. Dessin 4 1 sa voiture. 2 son sac-à-dos. 3 son vélo."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 8,
+          "cdTrackNumber": 20,
+          "rawText": "1 Ces maisons sont neuves.\n2 Cet homme marche lentement.\n3 Ces garages sont trop petits.\n4 Cet enfant est bruyant.\n5 Cette amie est serviable.\n6 Ces montres sont larges.\n7 Cet ordinateur est trop cher.\n8 Ce pantalon est trop long.\n9 Cette émission est bien.\n10 Cet animal est effrayant.",
+          "items": {
+            "1": "Ces maisons sont neuves.",
+            "2": "Cet homme marche lentement.",
+            "3": "Ces garages sont trop petits.",
+            "4": "Cet enfant est bruyant.",
+            "5": "Cette amie est serviable.",
+            "6": "Ces montres sont larges.",
+            "7": "Cet ordinateur est trop cher.",
+            "8": "Ce pantalon est trop long.",
+            "9": "Cette émission est bien.",
+            "10": "Cet animal est effrayant."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 7,
+          "sourcePage": 8,
+          "rawText": "1 ta, 2 ma, 3 ce, 4 ton, 5 mon, 6 ma/ta, 7 mes/tes, 8 ma,\n9 tes, 10 ton, 11 mes, 12 tes, 13 mon, 14 vos, 15\ncette/mon, 16 ma, 17 votre, 18 mes, 19 ta, 20 ces, 21\nmes, 22 cette, 23 ta, 24 leurs, 25 leurs, 26 mon, 27\nmon, 28 ta, 29 mes.",
+          "items": {
+            "1": "ta",
+            "2": "ma",
+            "3": "ce",
+            "4": "ton",
+            "5": "mon",
+            "6": "ma/ta",
+            "7": "mes/tes",
+            "8": "ma",
+            "9": "tes",
+            "10": "ton",
+            "11": "mes",
+            "12": "tes",
+            "13": "mon",
+            "14": "vos",
+            "15": "cette/mon",
+            "16": "ma",
+            "17": "votre",
+            "18": "mes",
+            "19": "ta",
+            "20": "ces",
+            "21": "mes",
+            "22": "cette",
+            "23": "ta",
+            "24": "leurs",
+            "25": "leurs",
+            "26": "mon",
+            "27": "mon",
+            "28": "ta",
+            "29": "mes."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 15,
+      "unitId": "a1_u15",
+      "sourcePages": [
+        8
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 8,
+          "rawText": "1 un, 2 deux, 3 treize, 4 sept, 5 huit, 6 dix, 7 trente, 8\ncinq, 9 quarante, 10 vingt et un, (11 cent).",
+          "items": {
+            "1": "un",
+            "2": "deux",
+            "3": "treize",
+            "4": "sept",
+            "5": "huit",
+            "6": "dix",
+            "7": "trente",
+            "8": "cinq",
+            "9": "quarante",
+            "10": "vingt et un, (11 cent)."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 8,
+          "rawText": "1 onze • 2 douze • 3 un • 4 deux • 5 dix-huit • 6 seize •\n7 vingt • 8 vingt-trois • 9 soixante • 10 cinquante • 11\nSoixante –dix • 12 quinze • 13 cinq • 14 quarante-\ncinq • 15 quarante-sept • 16 quatre-vingts • 17 dix-\nneuf • 18 quatre • 19 dix • 20 six.",
+          "items": {
+            "1": "onze",
+            "2": "douze",
+            "3": "un",
+            "4": "deux",
+            "5": "dix-huit",
+            "6": "seize",
+            "7": "vingt",
+            "8": "vingt-trois",
+            "9": "soixante",
+            "10": "cinquante",
+            "11": "Soixante –dix",
+            "12": "quinze",
+            "13": "cinq",
+            "14": "quarante- cinq",
+            "15": "quarante-sept",
+            "16": "quatre-vingts",
+            "17": "dix- neuf",
+            "18": "quatre",
+            "19": "dix",
+            "20": "six."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 8,
+          "cdTrackNumber": 22,
+          "rawText": "1 Un, 2 Onze, 3 Vingt et un, 4 Trente et un, 5 Quarante\net un, 6 Cinquante et un, 7 Soixante et un\n8 Soixante et onze, 9 Quatre-vingt onze, 10 Cent un",
+          "items": {
+            "1": "Un",
+            "2": "Onze",
+            "3": "Vingt et un",
+            "4": "Trente et un",
+            "5": "Quarante et un",
+            "6": "Cinquante et un",
+            "7": "Soixante et un 8 Soixante et onze",
+            "9": "Quatre-vingt onze",
+            "10": "Cent un"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 8,
+          "cdTrackNumber": 23,
+          "rawText": "1 six, 2 onze, 3 douze, 4 sept, 5 soixante-douze, 6 cent\ncinq, 7 quatre-vingt treize,\n8 soixante-seize",
+          "items": {
+            "1": "six",
+            "2": "onze",
+            "3": "douze",
+            "4": "sept",
+            "5": "soixante-douze",
+            "6": "cent cinq",
+            "7": "quatre-vingt treize",
+            "8": "soixante-seize"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 8,
+          "rawText": "1 (81) quatre-vingt un, 2 (28) vingt-huit, 3 (36) trente-\nsix, 4 (79) soixante-dix neuf, 5 (38) trente-huit, 6 (19)\ndix neuf, 7 (62) soixante deux, 8 (99) quatre-vingt dix\nneuf, 9 (107) cent sept, 10 (42) quarante-deux, 11 (11)\nonze, 12 (1000) mille, 13 (21) vingt et un, 14 (30)\ntrente, 15 (3) trois, 16 (7) sept.",
+          "items": {
+            "1": "(81) quatre-vingt un",
+            "2": "(28) vingt-huit",
+            "3": "(36) trente- six",
+            "4": "(79) soixante-dix neuf",
+            "5": "(38) trente-huit",
+            "6": "(19) dix neuf",
+            "7": "(62) soixante deux",
+            "8": "(99) quatre-vingt dix neuf",
+            "9": "(107) cent sept",
+            "10": "(42) quarante-deux",
+            "11": "(11) onze",
+            "12": "(1000) mille",
+            "13": "(21) vingt et un",
+            "14": "(30) trente",
+            "15": "(3) trois",
+            "16": "(7) sept."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 8,
+          "rawText": "1 quinze, 2 vingt, 3 cinq, 4 sept, 5 treize, 6 quatre, 7\ntrois, 8 huit.",
+          "items": {
+            "1": "quinze",
+            "2": "vingt",
+            "3": "cinq",
+            "4": "sept",
+            "5": "treize",
+            "6": "quatre",
+            "7": "trois",
+            "8": "huit."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 16,
+      "unitId": "a1_u16",
+      "sourcePages": [
+        8,
+        9
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 8,
+          "rawText": "1 Il est six heures et demie.\n2 Il est deux heures moins dix.\n3 Il est sept heures et quart.\n4 Il est cinq heures moins vingt.\n5 Il est dix heures moins cinq.\n6 Il est deux heures dix.\n7 Il est sept heure moins le quart.\n8 Il est onze heures vingt-cinq.",
+          "items": {
+            "1": "Il est six heures et demie.",
+            "2": "Il est deux heures moins dix.",
+            "3": "Il est sept heures et quart.",
+            "4": "Il est cinq heures moins vingt.",
+            "5": "Il est dix heures moins cinq.",
+            "6": "Il est deux heures dix.",
+            "7": "Il est sept heure moins le quart.",
+            "8": "Il est onze heures vingt-cinq."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 8,
+          "rawText": "1 2\n3 4\n5 6\n7 8\n9 10",
+          "items": {
+            "1": "2",
+            "3": "4",
+            "5": "6",
+            "7": "8",
+            "9": "10"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 9,
+          "cdTrackNumber": 24,
+          "rawText": "",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 9,
+          "cdTrackNumber": 25,
+          "rawText": "1 07 :25.\n2 07 :16\n3 11 :45\n4 10 :30.\n5 15 :55\n6 07 :32",
+          "items": {
+            "1": "07 :25.",
+            "2": "07 :16",
+            "3": "11 :45",
+            "4": "10 :30.",
+            "5": "15 :55",
+            "6": "07 :32"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 17,
+      "unitId": "a1_u17",
+      "sourcePages": [
+        9
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 9,
+          "rawText": "1 dans, 2 sur, 3 sous, 4 entre, 5 à côté, 6 devant.",
+          "items": {
+            "1": "dans",
+            "2": "sur",
+            "3": "sous",
+            "4": "entre",
+            "5": "à côté",
+            "6": "devant."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 9,
+          "rawText": "Production possible\n1 Il y a trois enfants dans la voiture.\n2 Il y a un homme devant la voiture.\n3 Il y a une femme derrière la voiture.\n4 Il y a un chat sous la voiture.\n5 Il y a des valises sur la voiture.\n6 Le garçon est assis entre deux filles.\n7 Il y a un ballon à côté de la voiture.\n8 Il y a une valise à coté de l’homme.\n9 Il y a une fontaine derrière la femme.",
+          "items": {
+            "1": "Il y a trois enfants dans la voiture.",
+            "2": "Il y a un homme devant la voiture.",
+            "3": "Il y a une femme derrière la voiture.",
+            "4": "Il y a un chat sous la voiture.",
+            "5": "Il y a des valises sur la voiture.",
+            "6": "Le garçon est assis entre deux filles.",
+            "7": "Il y a un ballon à côté de la voiture.",
+            "8": "Il y a une valise à coté de l’homme.",
+            "9": "Il y a une fontaine derrière la femme."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 9,
+          "cdTrackNumber": 26,
+          "rawText": "1 Les exercices sont dans le cahier.\n2 La voiture est dans le garage.\n3 la boulangerie est à côté du cinéma.\n4 Les enfants sont devant la télévision.\n5 Ton sac à dos est derrière le divan..\n6 Les verres sont sur la table.\n7 Les jouets son sous ta chaise.\n8 Marc a un beau poster sur le mur.",
+          "items": {
+            "1": "Les exercices sont dans le cahier.",
+            "2": "La voiture est dans le garage.",
+            "3": "la boulangerie est à côté du cinéma.",
+            "4": "Les enfants sont devant la télévision.",
+            "5": "Ton sac à dos est derrière le divan..",
+            "6": "Les verres sont sur la table.",
+            "7": "Les jouets son sous ta chaise.",
+            "8": "Marc a un beau poster sur le mur."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 9,
+          "cdTrackNumber": 27,
+          "rawText": "1 sur, 2 à côté, 3 devant, 4 sur, 5 derrière, 6 entre, 7 il y\na, 8 devant.",
+          "items": {
+            "1": "sur",
+            "2": "à côté",
+            "3": "devant",
+            "4": "sur",
+            "5": "derrière",
+            "6": "entre",
+            "7": "il y a",
+            "8": "devant."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 18,
+      "unitId": "a1_u18",
+      "sourcePages": [
+        9
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 9,
+          "rawText": "1 printemps, 2 été, 3 automne, 4 hiver.",
+          "items": {
+            "1": "printemps",
+            "2": "été",
+            "3": "automne",
+            "4": "hiver."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 9,
+          "rawText": "1 en, 2 le, 3 le, 4 le, 5 en, 6 en, 7 en, 8 au.",
+          "items": {
+            "1": "en",
+            "2": "le",
+            "3": "le",
+            "4": "le",
+            "5": "en",
+            "6": "en",
+            "7": "en",
+            "8": "au."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 9,
+          "cdTrackNumber": 28,
+          "rawText": "1. Marine est née en janvier.\n2. Mon mois préféré est le mois de juin.\n3. En automne on change d’heure.\n4. En hiver , les journées sont courtes.\n5. Le printemps commence le 21 mars.\n6. Décembre est le dernier mois de l’année.\n7. En Février il y a 28 jours.\n8. Il y a un proverbe qui dit : « En mai, fais ce qu’il te\nplaît ! »",
+          "items": {
+            "1": "Marine est née en janvier.",
+            "2": "Mon mois préféré est le mois de juin.",
+            "3": "En automne on change d’heure.",
+            "4": "En hiver , les journées sont courtes.",
+            "5": "Le printemps commence le 21 mars.",
+            "6": "Décembre est le dernier mois de l’année.",
+            "7": "En Février il y a 28 jours.",
+            "8": "Il y a un proverbe qui dit : « En mai, fais ce qu’il te plaît ! »"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 9,
+          "rawText": "1 le 15 Février, 2 le 2 Mars, 3 le 21 Juin, 4 le 9 Mai.",
+          "items": {
+            "1": "le 15 Février",
+            "2": "le 2 Mars",
+            "3": "le 21 Juin",
+            "4": "le 9 Mai."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 9,
+          "rawText": "1 après, 2 avant, 3 pendant, 4 pendant, 5 avant,\n6 après.",
+          "items": {
+            "1": "après",
+            "2": "avant",
+            "3": "pendant",
+            "4": "pendant",
+            "5": "avant",
+            "6": "après."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 19,
+      "unitId": "a1_u19",
+      "sourcePages": [
+        9,
+        10
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 9,
+          "rawText": "FAIRE : des courses pour le diner – ses devoirs pour le\nlendemain – du shopping le samedi\naprès-midi.\nVENIR : au cinéma avec nous – au rendez-vous – en\ntrain.\nDIRE :\nla vérité - quelque chose à quelqu’un –\nl’heure.",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 9,
+          "rawText": "1 fait\n2 faisons\n3 font\n4 font\n5 fais\n6 fais\n7 fait\n8 font\n9 faites\n10 faisons",
+          "items": {
+            "1": "fait",
+            "2": "faisons",
+            "3": "font",
+            "4": "font",
+            "5": "fais",
+            "6": "fais",
+            "7": "fait",
+            "8": "font",
+            "9": "faites",
+            "10": "faisons"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 10,
+          "rawText": "1 viennent\n2 viens\n3 venons\n4 vient\n5 viens\n6 venez\n7 vient\n8 venez\n9 venons\n10 viens",
+          "items": {
+            "1": "viennent",
+            "2": "viens",
+            "3": "venons",
+            "4": "vient",
+            "5": "viens",
+            "6": "venez",
+            "7": "vient",
+            "8": "venez",
+            "9": "venons",
+            "10": "viens"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 10,
+          "rawText": "1 disons\n2 dit\n3 dis\n4 disent\n5 dites\n6 dit\n7 disent\n8 dis\n9 disent\n10 dites",
+          "items": {
+            "1": "disons",
+            "2": "dit",
+            "3": "dis",
+            "4": "disent",
+            "5": "dites",
+            "6": "dit",
+            "7": "disent",
+            "8": "dis",
+            "9": "disent",
+            "10": "dites"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 10,
+          "rawText": "1 vient\n2 fait\n3 viens\n4 faites\n5 faisons\n6 fais\n7 viens\n8 venez",
+          "items": {
+            "1": "vient",
+            "2": "fait",
+            "3": "viens",
+            "4": "faites",
+            "5": "faisons",
+            "6": "fais",
+            "7": "viens",
+            "8": "venez"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 10,
+          "rawText": "1 ce film, 2 ma sœur et moi, 3 tu, 4 Luc, 5 tes parents et\ntoi, 6 les garçons de ma classe, 7 Aude, 8 Je.",
+          "items": {
+            "1": "ce film",
+            "2": "ma sœur et moi",
+            "3": "tu",
+            "4": "Luc",
+            "5": "tes parents et toi",
+            "6": "les garçons de ma classe",
+            "7": "Aude",
+            "8": "Je."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 7,
+          "sourcePage": 10,
+          "rawText": "Production possible\n1 nous – (chez toi ce soir)\n2 il – (ses devoirs)\n3 nous – (du shopping pour la fête)\n4 vous – (au cinéma ce soir)\n5 ils – (de manger au restaurant)\n6 vous – (des gâteaux pour mon anniversaire)\n7 ils – ( des tableaux)\n8 tu – (de faire du sport)",
+          "items": {
+            "1": "nous – (chez toi ce soir)",
+            "2": "il – (ses devoirs)",
+            "3": "nous – (du shopping pour la fête)",
+            "4": "vous – (au cinéma ce soir)",
+            "5": "ils – (de manger au restaurant)",
+            "6": "vous – (des gâteaux pour mon anniversaire)",
+            "7": "ils – ( des tableaux)",
+            "8": "tu – (de faire du sport)"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 8,
+          "sourcePage": 10,
+          "cdTrackNumber": 29,
+          "rawText": "1 viennent, 2 invite, 3 prépare, 4 aide, 5 faisons, 6\nadore, 7 fait, 8 va, 9 jouons, 10 vient, 11 font, 12 faites.",
+          "items": {
+            "1": "viennent",
+            "2": "invite",
+            "3": "prépare",
+            "4": "aide",
+            "5": "faisons",
+            "6": "adore",
+            "7": "fait",
+            "8": "va",
+            "9": "jouons",
+            "10": "vient",
+            "11": "font",
+            "12": "faites."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 20,
+      "unitId": "a1_u20",
+      "sourcePages": [
+        10
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 10,
+          "rawText": "Martin a rendez-vous a 18.00. Il regarde dehors avant\nde sortir. Il neige ! Il est content. Il prend un parapluie\net des gants et il va a son rendez-vous chez Sophie. Sur\nle chemin, il fait des boules de neige, il regarde le beau\npaysage. Il y a beaucoup d’enfants dans les rues qui\njouent avec la neige. Mais il est prudent car s’il fait\nfroid et il y a du vent, peut être qu’il gèle aussi. Martin\narrive chez Sophie, il est en retard mais Sophie est à la\nporte, elle dit : « Viens vite, il fait plus chaud à la\nmaison. »",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 10,
+          "rawText": "1 il neige 2 il grêle 3 il pleut 4 il fait froid 5 il tonné 6 il\ny a du brouillard 7 il gèle 8 il fait chaud.",
+          "items": {
+            "1": "il neige 2 il grêle 3 il pleut 4 il fait froid 5 il tonné 6 il y a du brouillard 7 il gèle 8 il fait chaud."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 10,
+          "rawText": "1 Il y a\n2 Il faut\n3 l faut\n4 Il faut\n5 Il y a\n6 Il y a",
+          "items": {
+            "1": "Il y a",
+            "2": "Il faut",
+            "3": "l faut",
+            "4": "Il faut",
+            "5": "Il y a",
+            "6": "Il y a"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 10,
+          "cdTrackNumber": 30,
+          "rawText": "1Aujourd’hui, il y a du brouillard sur le nord\nde la France et il pleut sur presque tout le pays.\n2 Souvent, en mars, il grêle .\n3 L’été il fait chaud, heureusement à la mer il y\na du vent.\n4 Il gèle parce qu’il fait froid et il neige.\n5 Il fait beau, tu viens marcher avec moi ?\n6 Quelle tempête ! Écoute… Il tonne !",
+          "items": {
+            "2": "Souvent, en mars, il grêle .",
+            "3": "L’été il fait chaud, heureusement à la mer il y a du vent.",
+            "4": "Il gèle parce qu’il fait froid et il neige.",
+            "5": "Il fait beau, tu viens marcher avec moi ?",
+            "6": "Quelle tempête ! Écoute… Il tonne !"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 10,
+          "rawText": "Production libre",
+          "items": {},
+          "isOpenEnded": true,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 21,
+      "unitId": "a1_u21",
+      "sourcePages": [
+        10,
+        11
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 10,
+          "rawText": "timbre\nmessage\nNom\nAdresse\nCode postal\nsignature",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 11,
+          "rawText": "Marseille, 15juillet\nVenez me cherchez\nFamille Lucas\nà la gare lundi\n9, Rue Flaubert\nprochain à 18h15.\n91 000 Evry\nBisous à tous,\nSimon",
+          "items": {
+            "91": "000 Evry Bisous à tous, Simon"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 11,
+          "rawText": "Production libre.",
+          "items": {},
+          "isOpenEnded": true,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 11,
+          "rawText": "1 F, 2 F, 3 V, 4 F, 5 F, 6 V, 7 V, 8 V",
+          "items": {
+            "1": "F",
+            "2": "F",
+            "3": "V",
+            "4": "F",
+            "5": "F",
+            "6": "V",
+            "7": "V",
+            "8": "V"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 11,
+          "rawText": "1 cher, 2 chère, 3 chers, 4 chères, 5 chers, 6 chère, 7\nchère, 8 cher, 9 chers, 10 chère.",
+          "items": {
+            "1": "cher",
+            "2": "chère",
+            "3": "chers",
+            "4": "chères",
+            "5": "chers",
+            "6": "chère",
+            "7": "chère",
+            "8": "cher",
+            "9": "chers",
+            "10": "chère."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 11,
+          "rawText": "Production libre.",
+          "items": {},
+          "isOpenEnded": true,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 7,
+          "sourcePage": 11,
+          "rawText": "1 venir, 2 voyage, 3 arrive, 4 viens, 5 marcher,\n6 prépare.",
+          "items": {
+            "1": "venir",
+            "2": "voyage",
+            "3": "arrive",
+            "4": "viens",
+            "5": "marcher",
+            "6": "prépare."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 8,
+          "sourcePage": 11,
+          "rawText": "1 C’est Jade qui écrit.\n2 Elle écrit a Marc.\n3 Elle écrit de Lyon.\n4 Elle écrit le 18 avril.",
+          "items": {
+            "1": "C’est Jade qui écrit.",
+            "2": "Elle écrit a Marc.",
+            "3": "Elle écrit de Lyon.",
+            "4": "Elle écrit le 18 avril."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 9,
+          "sourcePage": 11,
+          "rawText": "1 F, 2 V, 3 F, 4 F, 5 V, 6 F",
+          "items": {
+            "1": "F",
+            "2": "V",
+            "3": "F",
+            "4": "F",
+            "5": "V",
+            "6": "F"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 22,
+      "unitId": "a1_u22",
+      "sourcePages": [
+        11
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 11,
+          "rawText": "1 Je finis\n2 Tu finis\n3 Il finit\n4 Nous finissons\n5 Vous finissez\n6 Ils finissent\n7 Elles finissent",
+          "items": {
+            "1": "Je finis",
+            "2": "Tu finis",
+            "3": "Il finit",
+            "4": "Nous finissons",
+            "5": "Vous finissez",
+            "6": "Ils finissent",
+            "7": "Elles finissent"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 11,
+          "rawText": "1 Finir ses devoirs.\n2 Choisir un métier.\n3 Grossir parce qu’on mange trop.\n4 Réfléchir à un problème important.\n5 Définir une date pour un rendez-vous.\n6 Agir sans réfléchir.",
+          "items": {
+            "1": "Finir ses devoirs.",
+            "2": "Choisir un métier.",
+            "3": "Grossir parce qu’on mange trop.",
+            "4": "Réfléchir à un problème important.",
+            "5": "Définir une date pour un rendez-vous.",
+            "6": "Agir sans réfléchir."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 11,
+          "rawText": "1 choisissent\n2 choisissons\n3 choisis\n4 choisit\n5 choisissez\n6 choisis\n7 choisit\n8 choisissez\n9 choisissons\n10 choisit",
+          "items": {
+            "1": "choisissent",
+            "2": "choisissons",
+            "3": "choisis",
+            "4": "choisit",
+            "5": "choisissez",
+            "6": "choisis",
+            "7": "choisit",
+            "8": "choisissez",
+            "9": "choisissons",
+            "10": "choisit"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 11,
+          "rawText": "1 Ils faiblissent s’ils ne mangent pas.\n2 Vous garantissez la qualité du produit.\n3 Nous obéissons au professeur.\n4 Les arbres jaunissent en automne.\n5 Les voisines rougissent quand elles parlent.\n6 Vous unissez vos forces pour réussir.",
+          "items": {
+            "1": "Ils faiblissent s’ils ne mangent pas.",
+            "2": "Vous garantissez la qualité du produit.",
+            "3": "Nous obéissons au professeur.",
+            "4": "Les arbres jaunissent en automne.",
+            "5": "Les voisines rougissent quand elles parlent.",
+            "6": "Vous unissez vos forces pour réussir."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 11,
+          "rawText": "1 Tu ne vieillis pas !\n2 Le chocolat ramollis avec la chaleur.\n3 Je définis ce projet.\n4 La Bande Dessiné me divertit beaucoup.\n5 Tu bâtis seuls ta maison.\n6 Je remplis les verres des invités.",
+          "items": {
+            "1": "Tu ne vieillis pas !",
+            "2": "Le chocolat ramollis avec la chaleur.",
+            "3": "Je définis ce projet.",
+            "4": "La Bande Dessiné me divertit beaucoup.",
+            "5": "Tu bâtis seuls ta maison.",
+            "6": "Je remplis les verres des invités."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 11,
+          "rawText": "1 choisit\n2 bâtissent\n3 maigris\n4 finissons\n5 réfléchissent\n6 grandis\n7 réagit\n8 obéissent\n9 rougit\n10 agrandissons\n11 remplissent\n12 réussis\n13 définit\n14 démolissent\n15 agissons",
+          "items": {
+            "1": "choisit",
+            "2": "bâtissent",
+            "3": "maigris",
+            "4": "finissons",
+            "5": "réfléchissent",
+            "6": "grandis",
+            "7": "réagit",
+            "8": "obéissent",
+            "9": "rougit",
+            "10": "agrandissons",
+            "11": "remplissent",
+            "12": "réussis",
+            "13": "définit",
+            "14": "démolissent",
+            "15": "agissons"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 7,
+          "sourcePage": 11,
+          "rawText": "1 grandis, 2 brunit, 3 avertissons, 4 mincissez, 5\ngravissent, 6 bondis, 7 réussissent, 8 atterrissons, 9\nchoisis, 10 remplissez.",
+          "items": {
+            "1": "grandis",
+            "2": "brunit",
+            "3": "avertissons",
+            "4": "mincissez",
+            "5": "gravissent",
+            "6": "bondis",
+            "7": "réussissent",
+            "8": "atterrissons",
+            "9": "choisis",
+            "10": "remplissez."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 8,
+          "sourcePage": 11,
+          "rawText": "1 envahir, 2 ralentir, 3 applaudir, 4 affranchir, 5\nfranchir, 6 réagir, 7 aboutir, 8 jaillir, 9 nourrir, 10\ndéfinir.",
+          "items": {
+            "1": "envahir",
+            "2": "ralentir",
+            "3": "applaudir",
+            "4": "affranchir",
+            "5": "franchir",
+            "6": "réagir",
+            "7": "aboutir",
+            "8": "jaillir",
+            "9": "nourrir",
+            "10": "définir."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 9,
+          "sourcePage": 11,
+          "cdTrackNumber": 31,
+          "rawText": "1 Nous avertissons nos amis du danger.\n2 Le blanc agrandit l’appartement.\n3 Il faut affranchir cette lettre.\n4 Tes parents réagissent toujours comme ça ?\n5 Elle agit rapidement.\n6 Elle brunit au soleil..\n7 Ces enfants grandissent bien.\n8 Je choisis un film.\n9 Il rougit aussi. animaux.\n10 Ils finissent leurs devoirs.\n11 Il réussit tout.\n12 Vous remplissez une fiche.",
+          "items": {
+            "1": "Nous avertissons nos amis du danger.",
+            "2": "Le blanc agrandit l’appartement.",
+            "3": "Il faut affranchir cette lettre.",
+            "4": "Tes parents réagissent toujours comme ça ?",
+            "5": "Elle agit rapidement.",
+            "6": "Elle brunit au soleil..",
+            "7": "Ces enfants grandissent bien.",
+            "8": "Je choisis un film.",
+            "9": "Il rougit aussi. animaux.",
+            "10": "Ils finissent leurs devoirs.",
+            "11": "Il réussit tout.",
+            "12": "Vous remplissez une fiche."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 23,
+      "unitId": "a1_u23",
+      "sourcePages": [
+        12
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 12,
+          "rawText": "1 première, 2 deuxième, 3 troisième, 4 quatrième, 5\ncinquième, 6 sixième /dernier.",
+          "items": {
+            "1": "première",
+            "2": "deuxième",
+            "3": "troisième",
+            "4": "quatrième",
+            "5": "cinquième",
+            "6": "sixième /dernier."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 12,
+          "rawText": "1 onzième, 2 treizième, 3 quinzième, 4 dix-huitième, 5\nvingt-deuxième, 6 trente-cinquième, 7 trente-neuvième,\n8 quarante et unième, 9 cinquante-quatrième, 10\nsoixantième",
+          "items": {
+            "1": "onzième",
+            "2": "treizième",
+            "3": "quinzième",
+            "4": "dix-huitième",
+            "5": "vingt-deuxième",
+            "6": "trente-cinquième",
+            "7": "trente-neuvième",
+            "8": "quarante et unième",
+            "9": "cinquante-quatrième",
+            "10": "soixantième"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 12,
+          "rawText": "1 premières, 2 cinquième, 3 douzièmes, 4 dix-\nneuvième, 5 quatrième, 6 deuxièmes, 7 huitième, 8\ntroisième.",
+          "items": {
+            "1": "premières",
+            "2": "cinquième",
+            "3": "douzièmes",
+            "4": "dix- neuvième",
+            "5": "quatrième",
+            "6": "deuxièmes",
+            "7": "huitième",
+            "8": "troisième."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 12,
+          "rawText": "1 deux, 2 seize, 3 premier, 4 vingt-quatre, 5 dixième, 6\nneuvième, 7 trois, 8 six-cent.",
+          "items": {
+            "1": "deux",
+            "2": "seize",
+            "3": "premier",
+            "4": "vingt-quatre",
+            "5": "dixième",
+            "6": "neuvième",
+            "7": "trois",
+            "8": "six-cent."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 12,
+          "rawText": "1 Prenez votre livre à la page quinze.\n2 Les Dubois ont deux enfantes, Clarisse est la\nseconde.\n3 J’habite au quatrième étage de cet immeuble.\n4 Mathieu est le troisième à réussir cet examen.\n5 Ils ont quatre enfants.\n6 Il y a vingt et un élèves dans cette classe.\n7 Une année a cinquante-deux semaines.\n8 C’est la première fois que je vais chez elle.",
+          "items": {
+            "1": "Prenez votre livre à la page quinze.",
+            "2": "Les Dubois ont deux enfantes, Clarisse est la seconde.",
+            "3": "J’habite au quatrième étage de cet immeuble.",
+            "4": "Mathieu est le troisième à réussir cet examen.",
+            "5": "Ils ont quatre enfants.",
+            "6": "Il y a vingt et un élèves dans cette classe.",
+            "7": "Une année a cinquante-deux semaines.",
+            "8": "C’est la première fois que je vais chez elle."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 24,
+      "unitId": "a1_u24",
+      "sourcePages": [
+        12
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 12,
+          "rawText": "1 Je veux\n2 Tu peux\n3 Oliver doit\n4 Sa sœur veut\n5 Nous voulons\n6 Vous voulez\n7 Vous devez\n8 Luc et Pierre peuvent\n9 Les amies de Nicole doivent",
+          "items": {
+            "1": "Je veux",
+            "2": "Tu peux",
+            "3": "Oliver doit",
+            "4": "Sa sœur veut",
+            "5": "Nous voulons",
+            "6": "Vous voulez",
+            "7": "Vous devez",
+            "8": "Luc et Pierre peuvent",
+            "9": "Les amies de Nicole doivent"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 12,
+          "rawText": "Production possible\nJe – (étudier)\n2 Ils – (manger)\n3 Nous – (chanter)\n4 Tu – (jouer)\n5 Il – (dormir)\n6 Elles – (faire les devoirs)",
+          "items": {
+            "2": "Ils – (manger)",
+            "3": "Nous – (chanter)",
+            "4": "Tu – (jouer)",
+            "5": "Il – (dormir)",
+            "6": "Elles – (faire les devoirs)"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 12,
+          "rawText": "1 devons\n2 veut\n3 veulent\n4 pouvons\n5 peux\n6 voulez\n7 doivent\n8 peuvent\n9 dois\n10 veut",
+          "items": {
+            "1": "devons",
+            "2": "veut",
+            "3": "veulent",
+            "4": "pouvons",
+            "5": "peux",
+            "6": "voulez",
+            "7": "doivent",
+            "8": "peuvent",
+            "9": "dois",
+            "10": "veut"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 12,
+          "cdTrackNumber": 33,
+          "rawText": "1 veux, 2 dois, 3 veux, 4 veut, 5 peut, 6 voulez, 7\ndevons, 8 peuvent, 9 veux.",
+          "items": {
+            "1": "veux",
+            "2": "dois",
+            "3": "veux",
+            "4": "veut",
+            "5": "peut",
+            "6": "voulez",
+            "7": "devons",
+            "8": "peuvent",
+            "9": "veux."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 12,
+          "rawText": "Horizontal\n1 faisons\n2 doivent\n3 viens\n4 veulent\nVertical\n1 faites\n2 dois\n3 peuvent\n4 doit\n5 peut",
+          "items": {
+            "1": "faisons",
+            "2": "doivent",
+            "3": "viens",
+            "4": "veulent Vertical 1 faites 2 dois 3 peuvent 4 doit",
+            "5": "peut"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 12,
+          "rawText": "Production libre",
+          "items": {},
+          "isOpenEnded": true,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 25,
+      "unitId": "a1_u25",
+      "sourcePages": [
+        12,
+        13
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 12,
+          "rawText": "1 Remercie ! Remercions ! Remerciez !\n2 Étudie ! Étudions ! Étudiez !\n3 Finis ! – Finissons ! – Finissez !\n4 Réagis ! – Réagissons ! – Réagissez !",
+          "items": {
+            "1": "Remercie ! Remercions ! Remerciez !",
+            "2": "Étudie ! Étudions ! Étudiez !",
+            "3": "Finis ! – Finissons ! – Finissez !",
+            "4": "Réagis ! – Réagissons ! – Réagissez !"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 12,
+          "rawText": "1 Entrez doucement !\n2 Ne copiez pas !\n3 Ne parlez pas !\n4 Regardez le tableau !\n5 Finissez l’exercice 2 !\n6 Faites attention !",
+          "items": {
+            "1": "Entrez doucement !",
+            "2": "Ne copiez pas !",
+            "3": "Ne parlez pas !",
+            "4": "Regardez le tableau !",
+            "5": "Finissez l’exercice 2 !",
+            "6": "Faites attention !"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 13,
+          "rawText": "1 Mange ta soupe !\n2 Fais tes devoirs !\n3 Viens ici !\n4 Va à la boulangerie !\n5 Achète une baguette !\n6 Poste cette lettre !",
+          "items": {
+            "1": "Mange ta soupe !",
+            "2": "Fais tes devoirs !",
+            "3": "Viens ici !",
+            "4": "Va à la boulangerie !",
+            "5": "Achète une baguette !",
+            "6": "Poste cette lettre !"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 13,
+          "rawText": "1 Ne viens pas à la maison !\n2 Ne réagissez pas !\n3 N’achète pas ce journal !\n4 Ne raconte pas cette histoire !\n5 Ne grossis pas !\n6 N’invite pas tes copains !",
+          "items": {
+            "1": "Ne viens pas à la maison !",
+            "2": "Ne réagissez pas !",
+            "3": "N’achète pas ce journal !",
+            "4": "Ne raconte pas cette histoire !",
+            "5": "Ne grossis pas !",
+            "6": "N’invite pas tes copains !"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 13,
+          "rawText": "1 regardez, 2 venez, 3 téléphone, 4 cherche, 5\nchoisissez, 6 maigris, 7 fait, 8 ralentis, 9 réfléchissez,\n10 va",
+          "items": {
+            "1": "regardez",
+            "2": "venez",
+            "3": "téléphone",
+            "4": "cherche",
+            "5": "choisissez",
+            "6": "maigris",
+            "7": "fait",
+            "8": "ralentis",
+            "9": "réfléchissez",
+            "10": "va"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 13,
+          "rawText": "Horizontal\n2 parle\n4 venez\n5 tenez\n6 regardons\n7 suivez\n8 ouvrez\n9 préparez\nVertical\n1 mage\n3 mangeons\n4 viens\n5 entrons\n6 écoutez",
+          "items": {
+            "2": "parle",
+            "4": "venez",
+            "5": "tenez",
+            "6": "regardons",
+            "7": "suivez",
+            "8": "ouvrez",
+            "9": "préparez Vertical 1 mage 3 mangeons 4 viens 5 entrons 6 écoutez"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 26,
+      "unitId": "a1_u26",
+      "sourcePages": [
+        13
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 13,
+          "rawText": "1 a, 2 a, 3 à / à, 4 a / à, 5 a / à, 6 à, 7 à, 8 a / à, 9 à / à,\n10 a / à.",
+          "items": {
+            "1": "a",
+            "2": "a",
+            "3": "à / à",
+            "4": "a / à",
+            "5": "a / à",
+            "6": "à",
+            "7": "à",
+            "8": "a / à",
+            "9": "à / à",
+            "10": "a / à."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 13,
+          "rawText": "1 est, 2 est / et, 3 et, 4 n’est, 5 est / et, 6 est / est, 7 est /\net, 8 n’est, 9 n’est, 10 est.",
+          "items": {
+            "1": "est",
+            "2": "est / et",
+            "3": "et",
+            "4": "n’est",
+            "5": "est / et",
+            "6": "est / est",
+            "7": "est / et",
+            "8": "n’est",
+            "9": "n’est",
+            "10": "est."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 13,
+          "rawText": "1 on, 2 ont, 3 on / ont, 4 ont, 5 ont / ont, 6 on / ont, 7\non, 8 on / ont, 9 ont, 10 on.",
+          "items": {
+            "1": "on",
+            "2": "ont",
+            "3": "on / ont",
+            "4": "ont",
+            "5": "ont / ont",
+            "6": "on / ont",
+            "7": "on",
+            "8": "on / ont",
+            "9": "ont",
+            "10": "on."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 13,
+          "rawText": "Exemple de production\n1 Elle a un chat.\n2 Elle va à la maison.\n3 Il est très beau.\n4 Jean et Luc sont sympa.\n5 On mange bien dans ce restaurant-ci.\n6 Ils ont parlé avec Marc.",
+          "items": {
+            "1": "Elle a un chat.",
+            "2": "Elle va à la maison.",
+            "3": "Il est très beau.",
+            "4": "Jean et Luc sont sympa.",
+            "5": "On mange bien dans ce restaurant-ci.",
+            "6": "Ils ont parlé avec Marc."
+          },
+          "isOpenEnded": true,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 13,
+          "rawText": "1 son, 2 son / son / sont, 3 son / son, 4 sont, 5 sont, 6\nson / sont, 7 son, 8 son, 9 sont, 10 son / son / sont.",
+          "items": {
+            "1": "son",
+            "2": "son / son / sont",
+            "3": "son / son",
+            "4": "sont",
+            "5": "sont",
+            "6": "son / sont",
+            "7": "son",
+            "8": "son",
+            "9": "sont",
+            "10": "son / son / sont."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 13,
+          "rawText": "1 ces, 2 ces, 3 ses, 4 ses, 5 ses / ses, 6 ces, 7 ses, 8 ces,\n9 ses, 10 ces.",
+          "items": {
+            "1": "ces",
+            "2": "ces",
+            "3": "ses",
+            "4": "ses",
+            "5": "ses / ses",
+            "6": "ces",
+            "7": "ses",
+            "8": "ces",
+            "9": "ses",
+            "10": "ces."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 7,
+          "sourcePage": 13,
+          "rawText": "1 où, 2 ou, 3 où, 4 ou, 5 ou, 6 où / ou, 7 où / ou, 8 ou, 9\noù, 10 où.",
+          "items": {
+            "1": "où",
+            "2": "ou",
+            "3": "où",
+            "4": "ou",
+            "5": "ou",
+            "6": "où / ou",
+            "7": "où / ou",
+            "8": "ou",
+            "9": "où",
+            "10": "où."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 8,
+          "sourcePage": 13,
+          "rawText": "Exemple de production\n1 Son chien est malade\n2 Il sont très contents\n3 Ses amis sont sympa\n4 Cet hôtel est très cher !\n5 Où es-tu ?\n6 Tu veux du chocolat ou du gâteau ?",
+          "items": {
+            "1": "Son chien est malade",
+            "2": "Il sont très contents",
+            "3": "Ses amis sont sympa",
+            "4": "Cet hôtel est très cher !",
+            "5": "Où es-tu ?",
+            "6": "Tu veux du chocolat ou du gâteau ?"
+          },
+          "isOpenEnded": true,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 9,
+          "sourcePage": 13,
+          "cdTrackNumber": 34,
+          "rawText": "1 Tu as un peu d’argent pour les glaces ?\n2 Il a une belle maison à la mer.\n3 Il est en Italie.\n4 Elle est petite et très jolie.\n5 Les enfants ont besoin de toi.\n6 Le frère est beau !\n7 Tu veux du miel et de la confiture ?\n8 Où est la gare ?\n9 J’aime bien ces livres.\n10 On aime bien venir ici en hiver !\n11 On a de la chance.\n12 Ses sœurs ont onze ans.\n13 Ma maman et mon papa sont en ville.\n14 Ces deux robes sont à Martine.\n15 Où sont ses amies ?",
+          "items": {
+            "1": "Tu as un peu d’argent pour les glaces ?",
+            "2": "Il a une belle maison à la mer.",
+            "3": "Il est en Italie.",
+            "4": "Elle est petite et très jolie.",
+            "5": "Les enfants ont besoin de toi.",
+            "6": "Le frère est beau !",
+            "7": "Tu veux du miel et de la confiture ?",
+            "8": "Où est la gare ?",
+            "9": "J’aime bien ces livres.",
+            "10": "On aime bien venir ici en hiver !",
+            "11": "On a de la chance.",
+            "12": "Ses sœurs ont onze ans.",
+            "13": "Ma maman et mon papa sont en ville.",
+            "14": "Ces deux robes sont à Martine.",
+            "15": "Où sont ses amies ?"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 27,
+      "unitId": "a1_u27",
+      "sourcePages": [
+        13,
+        14
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 13,
+          "rawText": "1 Dormir, 2 Lire, 3 Permettre, 4 Traduire, 5 Écrire, 6\nSortir, 7 Mettre, 8 Inscrire, 9 Conduire, 10 Partir.",
+          "items": {
+            "1": "Dormir",
+            "2": "Lire",
+            "3": "Permettre",
+            "4": "Traduire",
+            "5": "Écrire",
+            "6": "Sortir",
+            "7": "Mettre",
+            "8": "Inscrire",
+            "9": "Conduire",
+            "10": "Partir."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 13,
+          "rawText": "1 écrit\n2 décrit\n3 inscrivez\n4 prescrit\n5 réécrivons",
+          "items": {
+            "1": "écrit",
+            "2": "décrit",
+            "3": "inscrivez",
+            "4": "prescrit",
+            "5": "réécrivons"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 13,
+          "rawText": "1 lisent\n2 interdit\n3 construit\n4 traduis\n5 plait\n6 élisent\n7 relisez\n8 interdis",
+          "items": {
+            "1": "lisent",
+            "2": "interdit",
+            "3": "construit",
+            "4": "traduis",
+            "5": "plait",
+            "6": "élisent",
+            "7": "relisez",
+            "8": "interdis"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 14,
+          "rawText": "1 dormez\n2 partent\n3 sortons\n4 sors\n5 endort\n6 partez\n7 sortez\n8 repars",
+          "items": {
+            "1": "dormez",
+            "2": "partent",
+            "3": "sortons",
+            "4": "sors",
+            "5": "endort",
+            "6": "partez",
+            "7": "sortez",
+            "8": "repars"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 14,
+          "rawText": "1 mets\n2 permets\n3 permettons\n4 promettez\n5 remettent\n6 mettent\n7 permet\n8 mets",
+          "items": {
+            "1": "mets",
+            "2": "permets",
+            "3": "permettons",
+            "4": "promettez",
+            "5": "remettent",
+            "6": "mettent",
+            "7": "permet",
+            "8": "mets"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 14,
+          "rawText": "1 Vous écrivez une lettre ?\n2 Vous décrivez votre maison ?\n3 Vous inscrivez Pierre au Tennis ?\n4 Vous prescrivez ce médicament ?\n5 Vous interdisez d’entrer dans votre chambre ?\n6 Vous transcrivez cet enregistrement ?\n7 Vous conduisez une voiture ?\n8 Vous plaisez à vos copains ?",
+          "items": {
+            "1": "Vous écrivez une lettre ?",
+            "2": "Vous décrivez votre maison ?",
+            "3": "Vous inscrivez Pierre au Tennis ?",
+            "4": "Vous prescrivez ce médicament ?",
+            "5": "Vous interdisez d’entrer dans votre chambre ?",
+            "6": "Vous transcrivez cet enregistrement ?",
+            "7": "Vous conduisez une voiture ?",
+            "8": "Vous plaisez à vos copains ?"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 7,
+          "sourcePage": 14,
+          "rawText": "1 interdisons\n2 plaisons\n3 conduisons\n4 construisons\n5 traduisons\n6 cuisons\n7 écrivons\n8 décrivons",
+          "items": {
+            "1": "interdisons",
+            "2": "plaisons",
+            "3": "conduisons",
+            "4": "construisons",
+            "5": "traduisons",
+            "6": "cuisons",
+            "7": "écrivons",
+            "8": "décrivons"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 8,
+          "sourcePage": 14,
+          "rawText": "1 Vous battez le tapis.\n2 Je permets de sortir.\n3 Nous promettons de venir\n4. Tu commets une erreur.\n5. Ils admettent l’erreur.\n6. Nous remettons de l’ordre.\n7. Vous retransmettez ce film.\n8. Tu transmets l’ordre.",
+          "items": {
+            "1": "Vous battez le tapis.",
+            "2": "Je permets de sortir.",
+            "3": "Nous promettons de venir",
+            "4": "Tu commets une erreur.",
+            "5": "Ils admettent l’erreur.",
+            "6": "Nous remettons de l’ordre.",
+            "7": "Vous retransmettez ce film.",
+            "8": "Tu transmets l’ordre."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 9,
+          "sourcePage": 14,
+          "rawText": "1 permettent\n2 mets\n3 dormons\n4 lisez\n5 mettez\n6 permettent\n7 pars",
+          "items": {
+            "1": "permettent",
+            "2": "mets",
+            "3": "dormons",
+            "4": "lisez",
+            "5": "mettez",
+            "6": "permettent",
+            "7": "pars"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 28,
+      "unitId": "a1_u28",
+      "sourcePages": [
+        14,
+        15
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 14,
+          "rawText": "1 Ils aiment la sauce à la menthe. Ils mangent la sauce\nà la menthe.\n2 Ils aiment le riz. Ils mangent le riz.\n3 Ils aiment la feta. Ils mangent de la feta.\n4 Ils aiment le chocolat. Ils mangent du chocolat .\n5 Ils aiment le couscous. Ils mangent du couscous.\n6 Ils aiment les hamburger. Ils mangent des hamburger.\n7 Ils aiment le curry. Il mangent du curry.\n8 Ils aiment les bonbons. Il mangent des bonbons.",
+          "items": {
+            "1": "Ils aiment la sauce à la menthe. Ils mangent la sauce à la menthe.",
+            "2": "Ils aiment le riz. Ils mangent le riz.",
+            "3": "Ils aiment la feta. Ils mangent de la feta.",
+            "4": "Ils aiment le chocolat. Ils mangent du chocolat .",
+            "5": "Ils aiment le couscous. Ils mangent du couscous.",
+            "6": "Ils aiment les hamburger. Ils mangent des hamburger.",
+            "7": "Ils aiment le curry. Il mangent du curry.",
+            "8": "Ils aiment les bonbons. Il mangent des bonbons."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 14,
+          "rawText": "1 de l’eau, 2 un peu d’eau, 3 du sucre, 4 1kg de sucre, 5\ndu café, 6 un peu de café, 7 du poisson, 8 beaucoup de\npoisson, 9 un peu de lait, 10 1 litre de lait, 11 du riz, 12\n100g de riz, 13 du gâteau, 14 pas de gâteau.",
+          "items": {
+            "1": "de l’eau",
+            "2": "un peu d’eau",
+            "3": "du sucre, 4 1kg de sucre",
+            "5": "du café",
+            "6": "un peu de café",
+            "7": "du poisson",
+            "8": "beaucoup de poisson",
+            "9": "un peu de lait, 10 1 litre de lait",
+            "11": "du riz, 12 100g de riz",
+            "13": "du gâteau",
+            "14": "pas de gâteau."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 14,
+          "rawText": "Production possible\n1 Au petit déjeuner, il boit du lait avec des céréales\navec un peu de jus d’orange.\n2 Au déjeuner, il boit de l’eau et il mange des\npates, après de la salade et des fruits.\n3 Au gouter, il boit du lait et il mange une tartine.\n4 Au diner, il mange de la viande avec des légumes et\nun yaourt.",
+          "items": {
+            "1": "Au petit déjeuner, il boit du lait avec des céréales avec un peu de jus d’orange.",
+            "2": "Au déjeuner, il boit de l’eau et il mange des pates, après de la salade et des fruits.",
+            "3": "Au gouter, il boit du lait et il mange une tartine.",
+            "4": "Au diner, il mange de la viande avec des légumes et un yaourt."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 14,
+          "rawText": "1 Tu bois du vin ? – non, je ne bois pas de vin.\n2 Tu manges du fromage ? – non, je ne mange pas de\nfromage.\n3 Tu manges des légumes ? – non, je ne mange pas de\nlégumes.\n4 Tu manges du poisson ? – non, je ne mange pas de\npoisson.\n5 Tu manges des œufs ? – non, je ne mange pas d’œufs.\n6 Tu bois de l’eau ? – non, je ne bois pas d’eau.\n7 Tu manges du ananas ? – non, je ne mange pas\nd’ananas.\n8 Tu manges de la moutarde ? – non, je ne mange pas\nde moutarde.",
+          "items": {
+            "1": "Tu bois du vin ? – non, je ne bois pas de vin.",
+            "2": "Tu manges du fromage ? – non, je ne mange pas de fromage.",
+            "3": "Tu manges des légumes ? – non, je ne mange pas de légumes.",
+            "4": "Tu manges du poisson ? – non, je ne mange pas de poisson.",
+            "5": "Tu manges des œufs ? – non, je ne mange pas d’œufs.",
+            "6": "Tu bois de l’eau ? – non, je ne bois pas d’eau.",
+            "7": "Tu manges du ananas ? – non, je ne mange pas d’ananas.",
+            "8": "Tu manges de la moutarde ? – non, je ne mange pas de moutarde."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 14,
+          "cdTrackNumber": 35,
+          "rawText": "Le matin, je mange un bol de céréales avec un peu de\nlait et je bois beaucoup de jus d’orange. À midi, je\nmange un peu de viande ou de poisson et beaucoup de\nsalade. Je bois beaucoup d’eau pendant la journée, au\nmoins deux litres. Vers quatre heures, je mange un fruit\net le soir je mange une grande assiette de pâtes avec un\npeu de jambon.",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 15,
+          "cdTrackNumber": 36,
+          "rawText": "Pour faire de bonnes crêpes, il faut 150 grammes de\nfarine, un peu de sel, 25 grammes de sucre et un grand\nverre de lait. Tu mélanges le tout et tu ajoutes 1 œuf et\n2 jaunes d’œuf. Tu mélanges bien et tu ajoutes un peu\nde beurre et un peu de crème.",
+          "items": {
+            "2": "jaunes d’œuf. Tu mélanges bien et tu ajoutes un peu de beurre et un peu de crème."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 8,
+          "sourcePage": 15,
+          "rawText": "1 d’, 2 du / de l’, 3 des, 4 de, 5 de, 6 de la / du, 7 des, 8\ndes, 9 du / des, 10 de, 11 de,12 des, 13 de / d’, 14 des",
+          "items": {
+            "1": "d’",
+            "2": "du / de l’",
+            "3": "des",
+            "4": "de",
+            "5": "de",
+            "6": "de la / du",
+            "7": "des",
+            "8": "des",
+            "9": "du / des",
+            "10": "de",
+            "11": "de,12 des",
+            "13": "de / d’",
+            "14": "des"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 9,
+          "sourcePage": 15,
+          "rawText": "1 c, 2 f, 3 d, 4 e, 5 b, 6 a",
+          "items": {
+            "1": "c",
+            "2": "f",
+            "3": "d",
+            "4": "e",
+            "5": "b",
+            "6": "a"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 29,
+      "unitId": "a1_u29",
+      "sourcePages": [
+        15
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 15,
+          "rawText": "1 C’est elle\n2 Ce sont eux\n3 C’est lui\n4 C’est toi\n5 Ce sont elles\n6 Ce sont eux\n7 C’est vous\n8 C’est lui\n9 C’est elle\n10 C’est elle",
+          "items": {
+            "1": "C’est elle",
+            "2": "Ce sont eux",
+            "3": "C’est lui",
+            "4": "C’est toi",
+            "5": "Ce sont elles",
+            "6": "Ce sont eux",
+            "7": "C’est vous",
+            "8": "C’est lui",
+            "9": "C’est elle",
+            "10": "C’est elle"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 15,
+          "rawText": "1 elle aussi.\n2 lui aussi.\n3 lui non plus.\n4 moi aussi.\n5 moi non plus.\n6 nous non plus.\n7 moi aussi.\n8 eux aussi.\n9 lui non plus.\n10 elle non plus.",
+          "items": {
+            "1": "elle aussi.",
+            "2": "lui aussi.",
+            "3": "lui non plus.",
+            "4": "moi aussi.",
+            "5": "moi non plus.",
+            "6": "nous non plus.",
+            "7": "moi aussi.",
+            "8": "eux aussi.",
+            "9": "lui non plus.",
+            "10": "elle non plus."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 15,
+          "rawText": "1 vous, 2 lui, 3 eux / elles, 4 toi, 5 vous, 6 moi.",
+          "items": {
+            "1": "vous",
+            "2": "lui",
+            "3": "eux / elles",
+            "4": "toi",
+            "5": "vous",
+            "6": "moi."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 15,
+          "cdTrackNumber": 37,
+          "rawText": "1.\nA : Tu vas où cet après-midi ?\nB : Je vais à la piscine, et toi ?\nA : Moi, je dois faire mes devoirs.\nB : Tu ne veux pas venir avec nous ?\nA : Si, mais je ne peux pas.\nB : Moi aussi j’ai des devoirs mais je les fais après\navec Luc.\nA : C’est une bonne idée ! Je viens moi aussi, et je fais\nmes devoirs après, avec vous !\n2.\nA : Il est nouveau lui, c’est qui ?\nB : C’est mon cousin Alain.\nA : Il est breton, lui aussi ?\nB : Oui, mais, lui, il habite à Nantes.\nA : Moi aussi, j’ai des cousins à Nantes, mais eux, ils\nsont plus grands. Ils travaillent.\nA : Regarde ! C’est elle\nma copine !\nB : Et lui, c’est qui ?\nA : C’est son frère, il s’appelle Maurice.\nB : Moi, je ne le connais pas !\nA : C’est normal il est nouveau ! Sa sœur et sympa\nmais lui, il est très timide.",
+          "items": {
+            "1": "A : Tu vas où cet après-midi ? B : Je vais à la piscine, et toi ? A : Moi, je dois faire mes devoirs. B : Tu ne veux pas venir avec nous ? A : Si, mais je ne peux pas. B : Moi aussi j’ai des devoirs mais je les fais après avec Luc. A : C’est une bonne idée ! Je viens moi aussi, et je fais mes devoirs après, avec vous !",
+            "2": "A : Il est nouveau lui, c’est qui ? B : C’est mon cousin Alain. A : Il est breton, lui aussi ? B : Oui, mais, lui, il habite à Nantes. A : Moi aussi, j’ai des cousins à Nantes, mais eux, ils sont plus grands. Ils travaillent. A : Regarde ! C’est elle ma copine ! B : Et lui, c’est qui ? A : C’est son frère, il s’appelle Maurice. B : Moi, je ne le connais pas ! A : C’est normal il est nouveau ! Sa sœur et sympa mais lui, il est très timide."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 30,
+      "unitId": "a1_u30",
+      "sourcePages": [
+        15
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 15,
+          "rawText": "1 C’est un professeur très gentil.\n2 C’est une chanteuse canadienne.\n3 C’est un avocat actif.\n4 C’est un commerçant sympathique.\n5 Ce sont stagiaires jeunes.\n6 C’est une patineuse russe.\n7 Ce sont artistes célèbres.\n8 C’est un journaliste très intelligent.\n9 Ce sont infirmières disponibles.\n10 C’est un médecin très beau.",
+          "items": {
+            "1": "C’est un professeur très gentil.",
+            "2": "C’est une chanteuse canadienne.",
+            "3": "C’est un avocat actif.",
+            "4": "C’est un commerçant sympathique.",
+            "5": "Ce sont stagiaires jeunes.",
+            "6": "C’est une patineuse russe.",
+            "7": "Ce sont artistes célèbres.",
+            "8": "C’est un journaliste très intelligent.",
+            "9": "Ce sont infirmières disponibles.",
+            "10": "C’est un médecin très beau."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 15,
+          "rawText": "1 elle est / elle est, 2 elle est, 3 c’est / il est / c’est, 4\nc’est / c’est, 5 elle est, 6 elle est, 7 c’est / c’est, 8 c’est,\n9 il est / il est.",
+          "items": {
+            "1": "elle est / elle est",
+            "2": "elle est",
+            "3": "c’est / il est / c’est",
+            "4": "c’est / c’est",
+            "5": "elle est",
+            "6": "elle est",
+            "7": "c’est / c’est",
+            "8": "c’est",
+            "9": "il est / il est."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 15,
+          "rawText": "Exemple de production\n1 C’est intéressante\n2 C’est amusant\n3 C’est important\n4 C’est important\n5 C’est utile\n6 C’est important\n7 C’est utile\n8 C’est important\n9 C’est important\n10 C’est amusant\n11 C’est utile\n12 C’est inutile",
+          "items": {
+            "1": "C’est intéressante",
+            "2": "C’est amusant",
+            "3": "C’est important",
+            "4": "C’est important",
+            "5": "C’est utile",
+            "6": "C’est important",
+            "7": "C’est utile",
+            "8": "C’est important",
+            "9": "C’est important",
+            "10": "C’est amusant",
+            "11": "C’est utile",
+            "12": "C’est inutile"
+          },
+          "isOpenEnded": true,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 15,
+          "rawText": "1 c’est\n2 il est\n3 elle est / il est / c’est\n4 ce sont\n5 il est\n6 c’est\n7 il est\n8 c’est\n9 ils sont\n10 c’est\n11 c’est\n12 il est\n13 c’est\n14 elles sont\n15 elles sont\n16 c’est\n17 il est\n18 il est\n19 c’est\n20 c’est",
+          "items": {
+            "1": "c’est",
+            "2": "il est",
+            "3": "elle est / il est / c’est",
+            "4": "ce sont",
+            "5": "il est",
+            "6": "c’est",
+            "7": "il est",
+            "8": "c’est",
+            "9": "ils sont",
+            "10": "c’est",
+            "11": "c’est",
+            "12": "il est",
+            "13": "c’est",
+            "14": "elles sont",
+            "15": "elles sont",
+            "16": "c’est",
+            "17": "il est",
+            "18": "il est",
+            "19": "c’est",
+            "20": "c’est"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 31,
+      "unitId": "a1_u31",
+      "sourcePages": [
+        16
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 16,
+          "rawText": "1 Je suis en train d’écrire à nos amis de Provence.\n2 Les enfants sont en train de dormir.\n3 Elle sont en train de faire du café.\n4 Ils sont en train de prendre l’apéritif.\n5 Elles sont en train de parler de vacances.\n6 Ta maman est en train de préparer une tarte aux\npommes.\n7 Luc est en train de lire un bon livre.\n8 Nous sommes en train de prendre des photos.\n9 Vous êtes en train d’écouter les explications.\n10 Tu es en train de faire tes valises.",
+          "items": {
+            "1": "Je suis en train d’écrire à nos amis de Provence.",
+            "2": "Les enfants sont en train de dormir.",
+            "3": "Elle sont en train de faire du café.",
+            "4": "Ils sont en train de prendre l’apéritif.",
+            "5": "Elles sont en train de parler de vacances.",
+            "6": "Ta maman est en train de préparer une tarte aux pommes.",
+            "7": "Luc est en train de lire un bon livre.",
+            "8": "Nous sommes en train de prendre des photos.",
+            "9": "Vous êtes en train d’écouter les explications.",
+            "10": "Tu es en train de faire tes valises."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 16,
+          "rawText": "1 vient\n2 viennent\n3 viens\n4 viennent\n5 vient\n6 venons\n7 viens\n8 vient",
+          "items": {
+            "1": "vient",
+            "2": "viennent",
+            "3": "viens",
+            "4": "viennent",
+            "5": "vient",
+            "6": "venons",
+            "7": "viens",
+            "8": "vient"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 16,
+          "rawText": "1 Nous allons téléphoner à grand-mère quand nous\narrivons.\n2 Je vais inviter mes amis à la fête.\n3 Il ne va pas convoquer ses parents.\n4 Je vais accompagner mon copain au bus.\n5 Je vais faire mes devoirs.\n6 Nous n’allons pas écouter cette cassette aujourd’hui.\n7 Ils ne vont pas louer une maison en été.\n8 Elle va lire ce roman après le déjeuner.\n9 Ils ne vont pas prendre le métro pour venir.\n10 Elles ne vont pas ranger avant de partir.",
+          "items": {
+            "1": "Nous allons téléphoner à grand-mère quand nous arrivons.",
+            "2": "Je vais inviter mes amis à la fête.",
+            "3": "Il ne va pas convoquer ses parents.",
+            "4": "Je vais accompagner mon copain au bus.",
+            "5": "Je vais faire mes devoirs.",
+            "6": "Nous n’allons pas écouter cette cassette aujourd’hui.",
+            "7": "Ils ne vont pas louer une maison en été.",
+            "8": "Elle va lire ce roman après le déjeuner.",
+            "9": "Ils ne vont pas prendre le métro pour venir.",
+            "10": "Elles ne vont pas ranger avant de partir."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 16,
+          "cdTrackNumber": 38,
+          "rawText": "CHRISTINE : Demain, je vais aller chez le coiffeur\nparce que je dois voir Marc. Nous pensons aller au\ncinéma pour voir le dernier James Bond.\nMARION : Demain, je vais téléphoner à Julie pour\naller faire les magasins. Nous allons faire un tour à la\nFNAC. Après, nous allons retrouver Luc pour aller\nmanger une pizza.\nVINCENT : Moi, demain je vais faire du tennis avec\nun copain. Après je vais voir Julie et Luc et nous allons\nmanger une pizza ensemble.\nPASCAL : Moi, je dois aller acheter un billet de train.\nJe vais faire un tour à la FNAC. Je vais écrire à Coralie\net téléphoner à Vincent.",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 16,
+          "rawText": "1 Marc va rentrer – Marc est en train de rentrer – Marc\nvient de rentrer.\n2 Laura va jouer – Laura est en train de jouer – Laura\nvient de jouer.\n3 Tu vas goûter – tu es en train de goûter – tu viens de\ngoûter.\n4 Les enfants vont ranger la chambre – les enfants\nsont en train de ranger la chambre – les enfants\nviennent de ranger la chambre.\n5 Nous allons faire de la gym – nous sommes en train\nde faire de la gym – nous venons de faire de la gym.\n6 Vous allez faire un dessin – vous êtes en train de\nfaire un dessin – vous venez de faire un dessin.",
+          "items": {
+            "1": "Marc va rentrer – Marc est en train de rentrer – Marc vient de rentrer.",
+            "2": "Laura va jouer – Laura est en train de jouer – Laura vient de jouer.",
+            "3": "Tu vas goûter – tu es en train de goûter – tu viens de goûter.",
+            "4": "Les enfants vont ranger la chambre – les enfants sont en train de ranger la chambre – les enfants viennent de ranger la chambre.",
+            "5": "Nous allons faire de la gym – nous sommes en train de faire de la gym – nous venons de faire de la gym.",
+            "6": "Vous allez faire un dessin – vous êtes en train de faire un dessin – vous venez de faire un dessin."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 32,
+      "unitId": "a1_u32",
+      "sourcePages": [
+        16,
+        17
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 16,
+          "rawText": "1 Nous nageons\n2 Nous bougeons\n3 Nous mangeons\n4 Nous perçons\n5 Nous berçons\n6 Nous épongeons\n7 Nous plaçons\n8 Nous partageons\n9 Nous jugeons",
+          "items": {
+            "1": "Nous nageons",
+            "2": "Nous bougeons",
+            "3": "Nous mangeons",
+            "4": "Nous perçons",
+            "5": "Nous berçons",
+            "6": "Nous épongeons",
+            "7": "Nous plaçons",
+            "8": "Nous partageons",
+            "9": "Nous jugeons"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 16,
+          "cdTrackNumber": 39,
+          "rawText": "1 Mon père ne jette jamais rien.\n2 Tu nous appelles si tu as besoin d’aide !\n3 Nous commençons les cours à 8h15.\n4 Nous avons un moniteur pour nous quatre parce que\nnous ne nageons pas assez bien.\n5 Elles achètent toujours les mêmes choses.\n6 Nous effaçons le tableau ?\n7 Nous ne voyageons jamais en première classe.\n8 Nous n’achetons pas de riz.\n9 Il regrette de ne pas pouvoir venir.\n10 Nous lançons un appel par radio.",
+          "items": {
+            "1": "Mon père ne jette jamais rien.",
+            "2": "Tu nous appelles si tu as besoin d’aide !",
+            "3": "Nous commençons les cours à 8h15.",
+            "4": "Nous avons un moniteur pour nous quatre parce que nous ne nageons pas assez bien.",
+            "5": "Elles achètent toujours les mêmes choses.",
+            "6": "Nous effaçons le tableau ?",
+            "7": "Nous ne voyageons jamais en première classe.",
+            "8": "Nous n’achetons pas de riz.",
+            "9": "Il regrette de ne pas pouvoir venir.",
+            "10": "Nous lançons un appel par radio."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 17,
+          "rawText": "1 vacances, 2 cerceau, 3 commerçants, 4 gerçures, 5\nbalançoire, 6 berceuse, 7 place, 8 plaçons, 9\nprononciation, 10 Français",
+          "items": {
+            "1": "vacances",
+            "2": "cerceau",
+            "3": "commerçants",
+            "4": "gerçures",
+            "5": "balançoire",
+            "6": "berceuse",
+            "7": "place",
+            "8": "plaçons",
+            "9": "prononciation",
+            "10": "Français"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 17,
+          "rawText": "1 régime, 2 pigeons, 3 girafes, 4 mangeons, 5\nobligeance, 6 négligence, 7 nageons, 8 gibier, 9\ngerçures, 10 partageons.",
+          "items": {
+            "1": "régime",
+            "2": "pigeons",
+            "3": "girafes",
+            "4": "mangeons",
+            "5": "obligeance",
+            "6": "négligence",
+            "7": "nageons",
+            "8": "gibier",
+            "9": "gerçures",
+            "10": "partageons."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 17,
+          "cdTrackNumber": 40,
+          "rawText": "1 Les gondoliers sont vraiment habiles.\n2 Nous avons mis des guirlandes sur le sapin.\n3 J’aime cette garniture.\n4 Elle a acheté un cake au gingembre.\n5 Ces enfants dansent la gigue.\n6 Ce genre de place est pleine de pigeons.\n7 Ces garçons jouent bien au foot.\n8 Cette tour est gigantesque.\n9 Ces navigateurs ont navigué sur un trimaran.\n10 Ce groupe est en vogue.",
+          "items": {
+            "1": "Les gondoliers sont vraiment habiles.",
+            "2": "Nous avons mis des guirlandes sur le sapin.",
+            "3": "J’aime cette garniture.",
+            "4": "Elle a acheté un cake au gingembre.",
+            "5": "Ces enfants dansent la gigue.",
+            "6": "Ce genre de place est pleine de pigeons.",
+            "7": "Ces garçons jouent bien au foot.",
+            "8": "Cette tour est gigantesque.",
+            "9": "Ces navigateurs ont navigué sur un trimaran.",
+            "10": "Ce groupe est en vogue."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 17,
+          "cdTrackNumber": 41,
+          "rawText": "1 C’est un rongeur.\n2 Ça me gêne beaucoup.\n3 Il fait tous les matins sa gymnastique.\n4 Ça va ?\n5 Nous berçons notre petite sœur.\n6 La cigale chante et la fourmi travaille.\n7 Il fume le cigare mais pas la cigarette.\n8 Il se déplaçait en se balançant d’une liane à l’autre.\n9 Elle met du citron sur ses carottes.\n10 Ce maçon a refait notre façade.\n11 Nous effaçons le tableau.\n12 Nous commençons à travailler avec la perceuse de\nJulien.\n13 Nous plaçons le poulet farci dans le four.\n14 Ce tronçon d’autoroute est dangereux.",
+          "items": {
+            "1": "C’est un rongeur.",
+            "2": "Ça me gêne beaucoup.",
+            "3": "Il fait tous les matins sa gymnastique.",
+            "4": "Ça va ?",
+            "5": "Nous berçons notre petite sœur.",
+            "6": "La cigale chante et la fourmi travaille.",
+            "7": "Il fume le cigare mais pas la cigarette.",
+            "8": "Il se déplaçait en se balançant d’une liane à l’autre.",
+            "9": "Elle met du citron sur ses carottes.",
+            "10": "Ce maçon a refait notre façade.",
+            "11": "Nous effaçons le tableau.",
+            "12": "Nous commençons à travailler avec la perceuse de Julien.",
+            "13": "Nous plaçons le poulet farci dans le four.",
+            "14": "Ce tronçon d’autoroute est dangereux."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 33,
+      "unitId": "a1_u33",
+      "sourcePages": [
+        17,
+        18
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 17,
+          "cdTrackNumber": 42,
+          "rawText": "1 je jette • 2 nous jetons • 3 ils achètent • 4 elle gèle • 5\nvous levez • 6 nous appelons • 7 tu préfères • 8 nous\nréglons • 9 vous amenez • 10. elle transfère • 11 je\nsuccède • 12 ils répètent • 13 je projette • 14 nous\ntrompetons • 15 vous projetez • 16 elle projette • 17\nNous appelons • 18 tu appelles • 19 nous épelons • 20\nelle ficelle",
+          "items": {
+            "1": "je jette",
+            "2": "nous jetons",
+            "3": "ils achètent",
+            "4": "elle gèle",
+            "5": "vous levez",
+            "6": "nous appelons",
+            "7": "tu préfères",
+            "8": "nous réglons",
+            "9": "vous amenez • 10. elle transfère",
+            "11": "je succède",
+            "12": "ils répètent",
+            "13": "je projette",
+            "14": "nous trompetons",
+            "15": "vous projetez",
+            "16": "elle projette",
+            "17": "Nous appelons",
+            "18": "tu appelles",
+            "19": "nous épelons",
+            "20": "elle ficelle"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 17,
+          "rawText": "1. J’achète\nTu achètes\nIl achète\nNous achetons\nVous achetez\nIls achètent\n2. Je jette\nTu jettes\nIl jette\nNous jetons\nVous jetez\nIls jettent\n3. Je règle\nTu règles\nIl règle\nNous réglons\nVous réglez\nIls règlent\n4. Je projette\nTu projettes\nIl projette\nNous projetons\nVous projetez\nIls projettent\n5. Je modèle\nTu modèles\nIl modèle\nNous modelons\nVous modelez\nIls modèlent\n6. Je gèle\nTu gèles\nIl gèle\nNous gelons\nVous gelez\nIls gèlent\n7.Je pèle\nTu pèles\nIl pèle\nNous pelons\nVous pelez\nIls pèlent\n8. J’appelle\nTu appelles\nIl appelle\nNous appelons\nVous appelez\nIls appellent",
+          "items": {
+            "1": "J’achète Tu achètes Il achète Nous achetons Vous achetez Ils achètent",
+            "2": "Je jette Tu jettes Il jette Nous jetons Vous jetez Ils jettent",
+            "3": "Je règle Tu règles Il règle Nous réglons Vous réglez Ils règlent",
+            "4": "Je projette Tu projettes Il projette Nous projetons Vous projetez Ils projettent",
+            "5": "Je modèle Tu modèles Il modèle Nous modelons Vous modelez Ils modèlent",
+            "6": "Je gèle Tu gèles Il gèle Nous gelons Vous gelez Ils gèlent",
+            "7": "Je pèle Tu pèles Il pèle Nous pelons Vous pelez Ils pèlent",
+            "8": "J’appelle Tu appelles Il appelle Nous appelons Vous appelez Ils appellent"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 18,
+          "rawText": "1 pèse\n2 crèvent\n3 semez\n4 mène\n5 pèse\n6 crevez\n7 sème\n8 lèvent\n9 levez\n10 amenons",
+          "items": {
+            "1": "pèse",
+            "2": "crèvent",
+            "3": "semez",
+            "4": "mène",
+            "5": "pèse",
+            "6": "crevez",
+            "7": "sème",
+            "8": "lèvent",
+            "9": "levez",
+            "10": "amenons"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 34,
+      "unitId": "a1_u34",
+      "sourcePages": [
+        18
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 18,
+          "rawText": "1 Patrick\n2 Sophie\n3 Luc",
+          "items": {
+            "1": "Patrick",
+            "2": "Sophie",
+            "3": "Luc"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 18,
+          "rawText": "1 Réponds-moi vite !\n2 J’attends une réponse !",
+          "items": {
+            "1": "Réponds-moi vite !",
+            "2": "J’attends une réponse !"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 18,
+          "rawText": "1 Chère Chloé\n2 texte\n3 salutations\n4 signature",
+          "items": {
+            "1": "Chère Chloé",
+            "2": "texte",
+            "3": "salutations",
+            "4": "signature"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 18,
+          "rawText": "2 elle refuse l’invitation de Luc parce qu’elle\ndoit étudier",
+          "items": {
+            "2": "elle refuse l’invitation de Luc parce qu’elle doit étudier"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 18,
+          "rawText": "Salut Pierre,\nComment vas-tu ? Moi, très bien. J’ai une belle\nnouvelle : Je t’invite chez nous pour les vacances\nd’été. Tu pourras revoir les amis de l’été passé : tu te\nsouviens de Claire, Martine et les autres ? Est-ce que\ntes parents peuvent t’accompagner ? Ils peuvent\ndormir chez nous et repartir le lendemain. Tu peux\nrester toutes les vacances ! Réponds-moi vite, j’attends\nde tes nouvelles !\nÀ bientôt.\nMarc",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 18,
+          "rawText": "Cher Marc,\nMerci pour ton invitation. C’est super ! Mes parents\nsont d’accord et acceptent de dormir chez toi. Nous\nvenons en voiture et ils repartent le lendemain. Je ne\nsais pas encore combien de temps je peux rester mais\nje suis très content de te voir et de revoir tout nos\namis.\nÀ bientôt,\nPierre.",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    }
+  ],
+  "bilan": {
+    "sourcePages": [
+      18,
+      19,
+      20
+    ],
+    "exercises": [
+      {
+        "exerciseNumber": 1,
+        "sourcePage": 18,
+        "rawText": "Masculin : Féminin :\nun ouvrier une ceinture\nle vase la montre\nun chat la maison\nle toit une boutique\nle facteur la dictée\nun oiseau une promenade\nun magasin une armoire\nle professeur la carte\nun pied la jambe\nle bras une oreille",
+        "items": {},
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 2,
+        "sourcePage": 18,
+        "rawText": "1 est\n2 sont\n3 sommes\n4 suis\n5 es\n6 êtes",
+        "items": {
+          "1": "est",
+          "2": "sont",
+          "3": "sommes",
+          "4": "suis",
+          "5": "es",
+          "6": "êtes"
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 3,
+        "sourcePage": 18,
+        "rawText": "1 dans, 2 sur, 3 à cote, 4 devant, 5 sur, 6 sous, 7\nderrière, 8 entre.",
+        "items": {
+          "1": "dans",
+          "2": "sur",
+          "3": "à cote",
+          "4": "devant",
+          "5": "sur",
+          "6": "sous",
+          "7": "derrière",
+          "8": "entre."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 4,
+        "sourcePage": 18,
+        "rawText": "1 noir, 2 bleue, 3 verte, 4 longue, 5 sportive, 6\npremière, 7 canadien, 8 rousse.",
+        "items": {
+          "1": "noir",
+          "2": "bleue",
+          "3": "verte",
+          "4": "longue",
+          "5": "sportive",
+          "6": "première",
+          "7": "canadien",
+          "8": "rousse."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 5,
+        "sourcePage": 18,
+        "rawText": "1 les chevaux, 2 les tableaux, 3 les gâteaux, 4 les\npneus, 5 les oiseaux, 6 des cailloux, 7 les bijoux, 8 les\njournaux.",
+        "items": {
+          "1": "les chevaux",
+          "2": "les tableaux",
+          "3": "les gâteaux",
+          "4": "les pneus",
+          "5": "les oiseaux",
+          "6": "des cailloux",
+          "7": "les bijoux",
+          "8": "les journaux."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 6,
+        "sourcePage": 18,
+        "rawText": "1 a\n2 est\n3 es\n4 sont\n5 avez\n6 as\n7 sommes\n8 ont\n9 avons\n10 ai",
+        "items": {
+          "1": "a",
+          "2": "est",
+          "3": "es",
+          "4": "sont",
+          "5": "avez",
+          "6": "as",
+          "7": "sommes",
+          "8": "ont",
+          "9": "avons",
+          "10": "ai"
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 7,
+        "sourcePage": 18,
+        "rawText": "1 regarde\n2 chantes\n3 marchent\n4 téléphone\n5 jouons\n6 travaille\n7 parlez\n8 habitent",
+        "items": {
+          "1": "regarde",
+          "2": "chantes",
+          "3": "marchent",
+          "4": "téléphone",
+          "5": "jouons",
+          "6": "travaille",
+          "7": "parlez",
+          "8": "habitent"
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 8,
+        "sourcePage": 19,
+        "rawText": "1 Tu vas à Paris.\n2 Nous allons aux Pays-Bas.\n3 Ils vont en Espagne.\n4 Je vais à la mer.\n5 Vous allez au stade.\n6 Elle va au Portugal.\n7 Il va enAlsace.\n8 Elles vont chez leurs amies.\n9 Je vais chez le boulanger.\n10 Tu vas chez le docteur.",
+        "items": {
+          "1": "Tu vas à Paris.",
+          "2": "Nous allons aux Pays-Bas.",
+          "3": "Ils vont en Espagne.",
+          "4": "Je vais à la mer.",
+          "5": "Vous allez au stade.",
+          "6": "Elle va au Portugal.",
+          "7": "Il va enAlsace.",
+          "8": "Elles vont chez leurs amies.",
+          "9": "Je vais chez le boulanger.",
+          "10": "Tu vas chez le docteur."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 9,
+        "sourcePage": 19,
+        "rawText": "1 Vous ne venez pas avec moi à la boulangerie.\n2 Tu ne cherches pas ton livre de français.\n3 Léon n’invite pas ses cousins.\n4 Mes parents ne téléphonent pas a leurs amis.\n5 Gérard ne prête pas son vélo à son frère.",
+        "items": {
+          "1": "Vous ne venez pas avec moi à la boulangerie.",
+          "2": "Tu ne cherches pas ton livre de français.",
+          "3": "Léon n’invite pas ses cousins.",
+          "4": "Mes parents ne téléphonent pas a leurs amis.",
+          "5": "Gérard ne prête pas son vélo à son frère."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 10,
+        "sourcePage": 19,
+        "rawText": "1 Habites-tu à Rouen ?\nEst-ce que tu habites en Rouen ?\n2 Monique aime aller à la montagne ?\nEst-ce que Monique aime aller à la montagne ?\n3 Ils fréquentent le lycée ?\nFréquentent-ils le lycée ?\n4 Parlent-elle très bien les langues étrangères ?\nEst-ce qu’elles parlent très bien les langues\nétrangères ?\n5 Tu es né en septembre ?\nEst-ce que tu es né en septembre ?",
+        "items": {
+          "1": "Habites-tu à Rouen ? Est-ce que tu habites en Rouen ?",
+          "2": "Monique aime aller à la montagne ? Est-ce que Monique aime aller à la montagne ?",
+          "3": "Ils fréquentent le lycée ? Fréquentent-ils le lycée ?",
+          "4": "Parlent-elle très bien les langues étrangères ? Est-ce qu’elles parlent très bien les langues étrangères ?",
+          "5": "Tu es né en septembre ? Est-ce que tu es né en septembre ?"
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 11,
+        "sourcePage": 19,
+        "rawText": "1 Elle – Oui, elle est tranquille.\n2 Elles – Oui, elles parlent français.\n3 Vous – Oui, nous allons au stade.\n4 Ils – Oui, il partent demain.\n5 Il – Oui, il joue au foot.\n6 Elle – Oui, elle travaille à Nantes.",
+        "items": {
+          "1": "Elle – Oui, elle est tranquille.",
+          "2": "Elles – Oui, elles parlent français.",
+          "3": "Vous – Oui, nous allons au stade.",
+          "4": "Ils – Oui, il partent demain.",
+          "5": "Il – Oui, il joue au foot.",
+          "6": "Elle – Oui, elle travaille à Nantes."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 12,
+        "sourcePage": 19,
+        "rawText": "1 ma /mes / mon / ma\n2 tes / ta / ton\n3 leurs / leur / leurs\n4 vos / votre",
+        "items": {
+          "1": "ma /mes / mon / ma",
+          "2": "tes / ta / ton",
+          "3": "leurs / leur / leurs",
+          "4": "vos / votre"
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 13,
+        "sourcePage": 19,
+        "rawText": "1 cet, 2 ces, 3 ce, 4 cet, 5 cette, 6 ces.",
+        "items": {
+          "1": "cet",
+          "2": "ces",
+          "3": "ce",
+          "4": "cet",
+          "5": "cette",
+          "6": "ces."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 14,
+        "sourcePage": 19,
+        "rawText": "1 Vous choisissez une belle veste.\n2 Nous finissons nos devoirs.\n3 Papa punit ses enfants.\n4 Les fils obéissent à leur parents.\n5 Le médecin guérit les malades.",
+        "items": {
+          "1": "Vous choisissez une belle veste.",
+          "2": "Nous finissons nos devoirs.",
+          "3": "Papa punit ses enfants.",
+          "4": "Les fils obéissent à leur parents.",
+          "5": "Le médecin guérit les malades."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 15,
+        "sourcePage": 19,
+        "rawText": "1 peux / veux\n2 pouvez\n3 pouvons / voulez\n4 Veux\n5 veux\n6 doit",
+        "items": {
+          "1": "peux / veux",
+          "2": "pouvez",
+          "3": "pouvons / voulez",
+          "4": "Veux",
+          "5": "veux",
+          "6": "doit"
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 16,
+        "sourcePage": 19,
+        "rawText": "1 Ouvre cette armoire !\n2 Finis tes exercices !\n3 Choisissons un film !\n4 Ne regarde pas la télé !\n5 Viens au cinéma avec moi !\n6 Réfléchissez bien !\n7 Ne pense pas à tes problèmes !\n8 Ne choisis pas cette solution !\n9 Finissez d’étudier vos leçons !\n10 Partons en voiture !",
+        "items": {
+          "1": "Ouvre cette armoire !",
+          "2": "Finis tes exercices !",
+          "3": "Choisissons un film !",
+          "4": "Ne regarde pas la télé !",
+          "5": "Viens au cinéma avec moi !",
+          "6": "Réfléchissez bien !",
+          "7": "Ne pense pas à tes problèmes !",
+          "8": "Ne choisis pas cette solution !",
+          "9": "Finissez d’étudier vos leçons !",
+          "10": "Partons en voiture !"
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 17,
+        "sourcePage": 19,
+        "rawText": "1 faisons\n2 font\n3 fais\n4 faites\n5 fait",
+        "items": {
+          "1": "faisons",
+          "2": "font",
+          "3": "fais",
+          "4": "faites",
+          "5": "fait"
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 18,
+        "sourcePage": 19,
+        "rawText": "1 viens\n2 venons\n3 venez\n4 viennent\n5 vient",
+        "items": {
+          "1": "viens",
+          "2": "venons",
+          "3": "venez",
+          "4": "viennent",
+          "5": "vient"
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 19,
+        "sourcePage": 19,
+        "rawText": "1 disent\n2 disons\n3 dis\n4 dites\n5 dit",
+        "items": {
+          "1": "disent",
+          "2": "disons",
+          "3": "dis",
+          "4": "dites",
+          "5": "dit"
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 20,
+        "sourcePage": 19,
+        "rawText": "1 écrivons\n2 lisent\n3 pars\n4 dormez\n5 sortons\n6 mets\n7 écris\n8 partent\n9 mettons\n10 lis",
+        "items": {
+          "1": "écrivons",
+          "2": "lisent",
+          "3": "pars",
+          "4": "dormez",
+          "5": "sortons",
+          "6": "mets",
+          "7": "écris",
+          "8": "partent",
+          "9": "mettons",
+          "10": "lis"
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 21,
+        "sourcePage": 19,
+        "rawText": "1 balançoire, 2 glaçon, 3 cerceaux, 4 maçon, 5 acide, 6\ngarçon, 7 façons, 8 plaçons, 9 berçons, 10 berceuses.",
+        "items": {
+          "1": "balançoire",
+          "2": "glaçon",
+          "3": "cerceaux",
+          "4": "maçon",
+          "5": "acide",
+          "6": "garçon",
+          "7": "façons",
+          "8": "plaçons",
+          "9": "berçons",
+          "10": "berceuses."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 22,
+        "sourcePage": 19,
+        "rawText": "1 pigeon, 2 plongeon, 3 gite, 4 mangeons, 5 gerçures, 6\nplage, 7 âge, 8 épongeons, 9 partageons, 10 éponge.",
+        "items": {
+          "1": "pigeon",
+          "2": "plongeon",
+          "3": "gite",
+          "4": "mangeons",
+          "5": "gerçures",
+          "6": "plage",
+          "7": "âge",
+          "8": "épongeons",
+          "9": "partageons",
+          "10": "éponge."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 23,
+        "sourcePage": 20,
+        "rawText": "1 Je suis en train de prendre une douche.\n2 Tu es en train de ranger ta chambre.\n3 Vous êtes en train d’expliquer la leçon.\n4 Nous sommes en train de prendre rendez-vous.\n5 Il est en train de jouer avec ses copains.",
+        "items": {
+          "1": "Je suis en train de prendre une douche.",
+          "2": "Tu es en train de ranger ta chambre.",
+          "3": "Vous êtes en train d’expliquer la leçon.",
+          "4": "Nous sommes en train de prendre rendez-vous.",
+          "5": "Il est en train de jouer avec ses copains."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 25,
+        "sourcePage": 20,
+        "rawText": "1 Je viens de descendre du bus.\n2 Tu viens de manger des biscuits.\n3 On vient de rendre les livres à la bibliothèque.\n4 Vous venez de dire que vous ne venez pas.\n5 Nous venons de rentrer du travaille.",
+        "items": {
+          "1": "Je viens de descendre du bus.",
+          "2": "Tu viens de manger des biscuits.",
+          "3": "On vient de rendre les livres à la bibliothèque.",
+          "4": "Vous venez de dire que vous ne venez pas.",
+          "5": "Nous venons de rentrer du travaille."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 26,
+        "sourcePage": 20,
+        "rawText": "1 Elle va faire du bateau.\n2 Nous allons demander des explications.\n3 Tu vas avoir faim si tu ne manges pas à midi.\n4 Je vais aider Marion à faire ses devoirs.\n5 Vous allez aller à Paris pendant les vacances.",
+        "items": {
+          "1": "Elle va faire du bateau.",
+          "2": "Nous allons demander des explications.",
+          "3": "Tu vas avoir faim si tu ne manges pas à midi.",
+          "4": "Je vais aider Marion à faire ses devoirs.",
+          "5": "Vous allez aller à Paris pendant les vacances."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      }
+    ]
+  }
+}

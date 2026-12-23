@@ -21,9 +21,18 @@ struct UnitDetailView: View {
     @Query private var progressRecords: [UnitProgressRecord]
     #endif
 
-    private enum DetailSegment: Hashable { case theory, exercises }
-    @State private var segment: DetailSegment = .theory
     @State private var activeExercise: Exercise?
+
+    private var segment: UnitDetailSegment {
+        settings.roadmapUnitSegments[unit.id] ?? .theory
+    }
+
+    private var segmentBinding: Binding<UnitDetailSegment> {
+        Binding(
+            get: { settings.roadmapUnitSegments[unit.id] ?? .theory },
+            set: { settings.roadmapUnitSegments[unit.id] = $0 }
+        )
+    }
 
     private var record: UnitProgressRecord? {
         progressRecords.first(where: { $0.unitId == unit.id })
@@ -65,7 +74,7 @@ struct UnitDetailView: View {
                     }
 
                     SegmentedPillControl(
-                        selection: $segment,
+                        selection: segmentBinding,
                         options: [
                             SegmentedPillOption(value: .theory, title: "Theory"),
                             SegmentedPillOption(value: .exercises, title: "Exercise", badge: "\(unit.exercises.count)")
@@ -87,6 +96,9 @@ struct UnitDetailView: View {
         .background(AppBackgroundView())
         .presentExercise(item: $activeExercise) { exercise in
             ExerciseSessionView(unit: unit, exercise: exercise)
+        }
+        .onAppear {
+            settings.activeStudyUnitCode = "\(unit.cefrLevel) · U\(unit.unitNumber)"
         }
     }
 
@@ -217,7 +229,7 @@ struct UnitDetailView: View {
             PrimaryCTAButton(title: "Got it — Start Exercises", icon: "arrow.right") {
                 markTheoryCompleted()
                 withAnimation(AppTheme.Motion.spring) {
-                    segment = .exercises
+                    settings.roadmapUnitSegments[unit.id] = .exercises
                 }
             }
         }
@@ -234,6 +246,61 @@ struct UnitDetailView: View {
             let clamped = min(42, max(8, maxCellLen))
             return sqrt(CGFloat(clamped))
         }
+    }
+
+    private func normalizedHeader(_ header: String) -> String {
+        header
+            .folding(options: [.diacriticInsensitive, .caseInsensitive], locale: .current)
+            .trimmingCharacters(in: .whitespacesAndNewlines)
+    }
+
+    private func isVietnameseColumn(header: String) -> Bool {
+        let h = normalizedHeader(header)
+        return h.contains("nghia")
+            || h.contains("tieng viet")
+            || h.contains("vietnamese")
+            || h.contains("ghi chu")
+            || h == "dich"
+            || h == "registre"
+    }
+
+    private func isRowLabelColumn(header: String, colIdx: Int) -> Bool {
+        guard colIdx == 0 else { return false }
+        let h = normalizedHeader(header)
+        return h == "personne"
+            || h == "so"
+            || h == "categorie"
+            || h == "cas"
+            || h == "methode"
+            || h == "information"
+            || h == "situation"
+    }
+
+    private func spokenTextForTableCell(_ cell: String, header: String) -> String? {
+        guard !isVietnameseColumn(header: header) else { return nil }
+        var cleaned = cell.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !cleaned.isEmpty else { return nil }
+
+        // Strip Vietnamese parenthetical glosses in mixed label columns (e.g. "Nom (Tên)")
+        let h = normalizedHeader(header)
+        if h == "information" || h == "situation" {
+            cleaned = cleaned.replacingOccurrences(
+                of: #"\s*\([^)]*\)"#,
+                with: "",
+                options: .regularExpression
+            )
+        }
+
+        cleaned = cleaned
+            .replacingOccurrences(of: "pers.", with: "personne")
+            .replacingOccurrences(of: "/", with: ", ")
+            .trimmingCharacters(in: .whitespacesAndNewlines)
+
+        // Skip pure punctuation/dash placeholders
+        let hasLettersOrDigits = cleaned.unicodeScalars.contains {
+            CharacterSet.alphanumerics.contains($0)
+        }
+        return hasLettersOrDigits ? cleaned : nil
     }
 
     private func grammarTableCard(_ table: GrammarTable) -> some View {
@@ -289,22 +356,48 @@ struct UnitDetailView: View {
 
                         ProportionalTableRowLayout(weights: weights) {
                             ForEach(Array(paddedRow.enumerated()), id: \.offset) { colIdx, cell in
-                                SelectableFrenchText(
-                                    text: cell,
-                                    fontSize: colIdx == 0 ? 11 : 13.5,
-                                    weight: colIdx == 0 ? .bold : .medium,
-                                    color: AppTheme.textPrimary,
-                                    onSingleTap: colIdx > 0 && !cell.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
-                                        ? {
-                                            speech.speakFrench(
-                                                cell.replacingOccurrences(of: "/", with: ", "),
-                                                slow: settings.slowSpeechDefault
-                                            )
-                                        }
-                                        : nil
-                                )
-                                .padding(.vertical, 8)
-                                .padding(.horizontal, 8)
+                                let header = paddedHeaders[colIdx]
+                                let isViCol = isVietnameseColumn(header: header)
+                                let isRowLabel = isRowLabelColumn(header: header, colIdx: colIdx)
+                                let spokenText = spokenTextForTableCell(cell, header: header)
+                                let speakAction: (() -> Void)? = spokenText.map { textToSpeak in
+                                    {
+                                        speech.speakFrench(
+                                            textToSpeak,
+                                            slow: settings.slowSpeechDefault
+                                        )
+                                    }
+                                }
+
+                                ZStack(alignment: .topLeading) {
+                                    if let speakAction {
+                                        Color.clear
+                                            .contentShape(Rectangle())
+                                            .onTapGesture {
+                                                speakAction()
+                                            }
+                                    }
+
+                                    if isViCol {
+                                        Text(cell)
+                                            .font(.system(size: 12.5, weight: .regular))
+                                            .foregroundStyle(AppTheme.textMuted)
+                                            .multilineTextAlignment(.leading)
+                                            .fixedSize(horizontal: false, vertical: true)
+                                            .padding(.vertical, 8)
+                                            .padding(.horizontal, 8)
+                                    } else {
+                                        SelectableFrenchText(
+                                            text: cell,
+                                            fontSize: isRowLabel ? 11.5 : 13.5,
+                                            weight: isRowLabel ? .bold : .medium,
+                                            color: AppTheme.textPrimary,
+                                            onSingleTap: speakAction
+                                        )
+                                        .padding(.vertical, 8)
+                                        .padding(.horizontal, 8)
+                                    }
+                                }
                                 .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
                                 .overlay(alignment: .trailing) {
                                     if colIdx < colCount - 1 {

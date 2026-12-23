@@ -300,6 +300,7 @@ private struct MacSelectableFrenchTextView: NSViewRepresentable {
         context.coordinator.parent = self
         nsView.coordinatorRef = context.coordinator
         if nsView.string != text {
+            context.coordinator.cancelPendingSingleTap()
             context.coordinator.dismissPopover()
             nsView.string = text
             nsView.setSelectedRange(NSRange(location: 0, length: 0))
@@ -401,7 +402,9 @@ private struct MacSelectableFrenchTextView: NSViewRepresentable {
         var parent: MacSelectableFrenchTextView
         private var popover: NSPopover?
         private var pendingShowTask: Task<Void, Never>?
+        private var pendingSingleTapTask: Task<Void, Never>?
         private var lastMouseDownPoint: NSPoint = .zero
+        private var lastMouseDownClickCount: Int = 0
         private var hadSelectionOnMouseDown: Bool = false
 
         init(parent: MacSelectableFrenchTextView) {
@@ -409,7 +412,10 @@ private struct MacSelectableFrenchTextView: NSViewRepresentable {
         }
 
         func handleMouseDown(event: NSEvent, in textView: NSTextView) {
+            pendingSingleTapTask?.cancel()
+            pendingSingleTapTask = nil
             lastMouseDownPoint = event.locationInWindow
+            lastMouseDownClickCount = event.clickCount
             hadSelectionOnMouseDown = textView.selectedRange().length > 0
             if event.clickCount == 1 {
                 dismissPopover()
@@ -422,11 +428,20 @@ private struct MacSelectableFrenchTextView: NSViewRepresentable {
             let dy = abs(event.locationInWindow.y - lastMouseDownPoint.y)
 
             if range.length > 0 {
+                pendingSingleTapTask?.cancel()
+                pendingSingleTapTask = nil
                 scheduleSpeakPopover(for: range, in: textView, delayMs: 40)
             } else {
                 dismissPopover()
-                if event.clickCount == 1 && !hadSelectionOnMouseDown && dx < 4 && dy < 4 {
-                    parent.onSingleTap?()
+                if lastMouseDownClickCount == 1 && !hadSelectionOnMouseDown && dx < 5 && dy < 5,
+                   parent.onSingleTap != nil {
+                    pendingSingleTapTask?.cancel()
+                    pendingSingleTapTask = Task { @MainActor [weak self, weak textView] in
+                        try? await Task.sleep(for: .milliseconds(220))
+                        guard let self, let tv = textView, !Task.isCancelled else { return }
+                        guard tv.selectedRange().length == 0 else { return }
+                        self.parent.onSingleTap?()
+                    }
                 }
             }
         }
@@ -541,6 +556,11 @@ private struct MacSelectableFrenchTextView: NSViewRepresentable {
             pop.contentViewController = hosting
             pop.show(relativeTo: rect, of: tv, preferredEdge: .minY)
             self.popover = pop
+        }
+
+        func cancelPendingSingleTap() {
+            pendingSingleTapTask?.cancel()
+            pendingSingleTapTask = nil
         }
 
         func dismissPopover() {

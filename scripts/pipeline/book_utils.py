@@ -165,6 +165,24 @@ def load_cd_transcripts(level_id: str) -> dict[str, Any] | None:
     return load_json(path)
 
 
+def load_answer_key(level_id: str) -> dict[str, Any] | None:
+    book = get_book_config(level_id)
+    rel = book.get("answerKeyPath") or f"data/levels/{level_id.lower()}/answer_key.json"
+    path = REPO_ROOT / rel
+    if not path.is_file():
+        return None
+    return load_json(path)
+
+
+def answer_key_for_unit(answer_key_doc: dict[str, Any] | None, unit_number: int) -> dict[str, Any] | None:
+    if not answer_key_doc:
+        return None
+    for u in answer_key_doc.get("units", []):
+        if int(u.get("unitNumber", -1)) == unit_number:
+            return u
+    return None
+
+
 def transcripts_for_unit(transcripts_doc: dict[str, Any] | None, unit_number: int) -> list[dict[str, Any]]:
     if not transcripts_doc:
         return []
@@ -369,6 +387,228 @@ def validate_unit_dict(unit: dict[str, Any], expected_id: str | None = None) -> 
                 if item.get("categoryId") not in cat_ids:
                     issues.append(f"{ex_id}/{iid}: categoryId {item.get('categoryId')!r} not in {sorted(cat_ids)}")
 
+    return issues
+
+
+def _norm_compare(text: str) -> str:
+    """Normalizes French answer strings for zero-token Answer Key cross-checking."""
+    s = text.strip().lower()
+    s = s.replace("’", "'").replace("‘", "'").replace("«", "").replace("»", "").replace('"', "")
+    s = re.sub(r"\s*'\s*", "'", s)
+    s = re.sub(r"[\.\!\?,;:…\(\)\[\]]+", " ", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    return s
+
+
+def _split_key_alternatives(ak_val: str) -> list[str]:
+    """Splits ELI answer key alternatives like 'Il/Elle/On' or 'Est / elle est'."""
+    parts = [p.strip() for p in re.split(r"\s*/\s*|\s*–\s*|\s+ou\s+", ak_val) if p.strip()]
+    return parts if parts else [ak_val.strip()]
+
+
+def verify_unit_against_answer_key(
+    unit: dict[str, Any],
+    unit_ak: dict[str, Any] | None,
+) -> list[dict[str, Any]]:
+    """
+    Zero-token deterministic verifier comparing a digitized unit JSON against the official
+    ELI Corrigés (`answer_key.json`). Returns structured findings compatible with VerificationReport.
+    """
+    if not unit_ak:
+        return []
+
+    findings: list[dict[str, Any]] = []
+    uid = unit.get("id", "<unit>")
+    ak_by_ex = {int(e["exerciseNumber"]): e for e in unit_ak.get("exercises", []) if "exerciseNumber" in e}
+    unit_by_ex = {int(e["exerciseNumber"]): e for e in unit.get("exercises", []) if "exerciseNumber" in e}
+
+    # 1. Exercise coverage check
+    for ex_num, ak_ex in sorted(ak_by_ex.items()):
+        if ex_num not in unit_by_ex:
+            findings.append(
+                {
+                    "severity": "critical",
+                    "axis": "answer_key_mismatch",
+                    "targetPath": f"{uid}_ex{ex_num:02d}",
+                    "bookEvidence": f"Official Corrigés includes Exercice {ex_num}",
+                    "currentValue": "<missing exercise>",
+                    "suggestedFix": f"Add missing Exercice {ex_num} from textbook pages.",
+                }
+            )
+
+    # 2. Item-level deterministic comparison
+    for ex_num, ex in sorted(unit_by_ex.items()):
+        ak_ex = ak_by_ex.get(ex_num)
+        if not ak_ex:
+            continue
+        if ak_ex.get("isOpenEnded"):
+            continue
+
+        ex_id = ex.get("id", f"{uid}_ex{ex_num:02d}")
+        ex_type = ex.get("type", "")
+        payload = ex.get("payload", {}) or {}
+        ak_items: dict[str, str] = ak_ex.get("items", {}) or {}
+        ak_raw = str(ak_ex.get("rawText", ""))
+
+        # Check CD track consistency when Answer Key prints "Cd piste N"
+        if ak_ex.get("cdTrackNumber") and ex.get("cdTrackNumber"):
+            if int(ak_ex["cdTrackNumber"]) != int(ex["cdTrackNumber"]):
+                findings.append(
+                    {
+                        "severity": "major",
+                        "axis": "audio_alignment",
+                        "targetPath": f"{ex_id}.cdTrackNumber",
+                        "bookEvidence": f"Cd piste {ak_ex['cdTrackNumber']}",
+                        "currentValue": str(ex["cdTrackNumber"]),
+                        "suggestedFix": f"Set cdTrackNumber to {ak_ex['cdTrackNumber']}.",
+                    }
+                )
+
+        if ex_type in INLINE_CHOICE_TYPES and ak_items:
+            items = payload.get("items", [])
+            for idx, item in enumerate(items, start=1):
+                ak_val = ak_items.get(str(idx))
+                if not ak_val:
+                    continue
+                opts = [str(o) for o in item.get("options", [])]
+                correct = str(item.get("correctOption", ""))
+                norm_correct = _norm_compare(correct)
+                norm_ak = _norm_compare(ak_val)
+                alts = [_norm_compare(a) for a in _split_key_alternatives(ak_val)]
+                # Handle V/F <-> Vrai/Faux and A/B/C/D <-> option index in ELI Corrigés
+                vf_match = (norm_ak == "v" and norm_correct == "vrai") or (norm_ak == "f" and norm_correct == "faux")
+                letter_match = False
+                if len(norm_ak) == 1 and "a" <= norm_ak <= "f":
+                    opt_idx = ord(norm_ak) - ord("a")
+                    if 0 <= opt_idx < len(opts) and _norm_compare(opts[opt_idx]) == norm_correct:
+                        letter_match = True
+                # Also allow matching the full reconstructed sentence against full-sentence Corrigés
+                full_sent = _norm_compare(
+                    f"{item.get('beforeBlank', '')} {correct} {item.get('afterBlank', '')}"
+                )
+                if not vf_match and not letter_match and norm_correct != norm_ak and norm_correct not in alts and norm_correct not in norm_ak and full_sent != norm_ak:
+                    findings.append(
+                        {
+                            "severity": "critical",
+                            "axis": "answer_key_mismatch",
+                            "targetPath": f"{item.get('id', f'{ex_id}_i{idx:02d}')}.correctOption",
+                            "bookEvidence": ak_val,
+                            "currentValue": correct,
+                            "suggestedFix": f"Verify correctOption against official Corrigés: {ak_val!r}",
+                        }
+                    )
+
+        elif ex_type in FILL_LIKE_TYPES and ak_items:
+            items = payload.get("items", [])
+            for idx, item in enumerate(items, start=1):
+                ak_val = ak_items.get(str(idx))
+                if not ak_val:
+                    continue
+                blanks = item.get("blanks", [])
+                if not blanks:
+                    continue
+                norm_ak = _norm_compare(ak_val)
+                ak_parts = [_norm_compare(a) for a in _split_key_alternatives(ak_val)]
+
+                # Reconstruct full canonical sentence from template + first accepted answer of each blank
+                filled = str(item.get("template", ""))
+                for b in blanks:
+                    first_acc = str((b.get("accepted") or [""])[0])
+                    filled = filled.replace("___", first_acc, 1)
+                norm_filled = _norm_compare(filled)
+
+                if len(blanks) == 1:
+                    acc_norms = [_norm_compare(str(a)) for a in blanks[0].get("accepted", [])]
+                    matched = (
+                        any(a == norm_ak or a in ak_parts for a in acc_norms)
+                        or norm_filled == norm_ak
+                        or (len(norm_ak) >= 4 and norm_ak in norm_filled)
+                    )
+                else:
+                    # Multi-blank: check either full sentence match OR every blank appears in normalized Corrigés
+                    all_blanks_in_ak = all(
+                        any(
+                            _norm_compare(str(a)) in norm_ak or _norm_compare(str(a)) in ak_parts
+                            for a in b.get("accepted", [])
+                            if _norm_compare(str(a))
+                        )
+                        for b in blanks
+                    )
+                    matched = norm_filled == norm_ak or all_blanks_in_ak
+
+                if not matched:
+                    cur_summary = " / ".join(str((b.get("accepted") or [""])[0]) for b in blanks)
+                    findings.append(
+                        {
+                            "severity": "major",
+                            "axis": "answer_key_mismatch",
+                            "targetPath": f"{item.get('id', f'{ex_id}_i{idx:02d}')}.blanks",
+                            "bookEvidence": ak_val,
+                            "currentValue": cur_summary,
+                            "suggestedFix": f"Check blanks against official Corrigés: {ak_val!r}",
+                        }
+                    )
+
+        elif ex_type == "word_order" and ak_items:
+            items = payload.get("items", [])
+            for idx, item in enumerate(items, start=1):
+                ak_val = ak_items.get(str(idx))
+                if not ak_val:
+                    continue
+                norm_ak = _norm_compare(ak_val)
+                acc_norms = [_norm_compare(str(s)) for s in item.get("acceptedSentences", [])]
+                if norm_ak not in acc_norms:
+                    findings.append(
+                        {
+                            "severity": "major",
+                            "axis": "answer_key_mismatch",
+                            "targetPath": f"{item.get('id', f'{ex_id}_i{idx:02d}')}.acceptedSentences",
+                            "bookEvidence": ak_val,
+                            "currentValue": "; ".join(item.get("acceptedSentences", [])[:2]),
+                            "suggestedFix": f"Include official Corrigés sentence: {ak_val!r}",
+                        }
+                    )
+
+        elif ex_type == "crossword_grid" and ak_raw:
+            norm_raw = _norm_compare(ak_raw)
+            for w in payload.get("words", []):
+                ans = str(w.get("answer", ""))
+                if ans and _norm_compare(ans) not in norm_raw:
+                    findings.append(
+                        {
+                            "severity": "critical",
+                            "axis": "answer_key_mismatch",
+                            "targetPath": f"{ex_id}.{w.get('id', 'word')}.answer",
+                            "bookEvidence": ak_raw.replace("\n", " | "),
+                            "currentValue": ans,
+                            "suggestedFix": f"Verify crossword word {ans!r} against official Corrigés.",
+                        }
+                    )
+
+    return findings
+
+
+def verify_cd_transcripts_timings(cd_doc: dict[str, Any]) -> list[str]:
+    """Zero-token deterministic validator for audio chunk [startSec, endSec] integrity."""
+    issues: list[str] = []
+    for track in cd_doc.get("tracks", []):
+        tnum = track.get("trackNumber", "?")
+        dur = float(track.get("durationSec") or 0.0)
+        timings = track.get("itemTimings") or []
+        if not timings:
+            continue
+        prev_start = -1.0
+        for ti in timings:
+            idx = ti.get("itemIndex", "?")
+            s = float(ti.get("startSec", -1.0))
+            e = float(ti.get("endSec", -1.0))
+            if s < 0 or e <= s:
+                issues.append(f"Track {tnum} item {idx}: invalid interval [{s}, {e}]")
+            if dur > 0 and e > dur + 0.5:
+                issues.append(f"Track {tnum} item {idx}: endSec {e} exceeds durationSec {dur}")
+            if s < prev_start:
+                issues.append(f"Track {tnum} item {idx}: non-monotonic startSec {s} < {prev_start}")
+            prev_start = s
     return issues
 
 

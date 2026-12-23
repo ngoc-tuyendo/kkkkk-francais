@@ -1,0 +1,3868 @@
+{
+  "schemaVersion": "1.0.0",
+  "levelId": "b1",
+  "bookTitle": "Grammaire active B1",
+  "sourcePdf": "books/Grammaire active B1 answer key.pdf",
+  "totalPages": 21,
+  "unitCount": 38,
+  "totalExercises": 199,
+  "units": [
+    {
+      "unitNumber": 1,
+      "unitId": "b1_u01",
+      "sourcePages": [
+        1
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 1,
+          "rawText": "2 celles, 3 celle-ci, 4 ceux, 5 celles, 6 celle-ci /\ncelle, 7 ceux, 8 celui-ci, 9 celui, 10 celui, 11\ncelles, 12 celui.",
+          "items": {
+            "2": "celles",
+            "3": "celle-ci",
+            "4": "ceux",
+            "5": "celles",
+            "6": "celle-ci / celle",
+            "7": "ceux",
+            "8": "celui-ci",
+            "9": "celui",
+            "10": "celui",
+            "11": "celles",
+            "12": "celui."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 1,
+          "rawText": "2 celui-là, 3 celle-là, 4 celui-là, 5 celui, 6 celle, 7\ncelles, 8 ceux, 9 ceux-là, 10 ceux-là, 11 celle-là,\n12 ceux-là, 13 celles, 14 celui, 15 ceux, 16 celle.",
+          "items": {
+            "2": "celui-là",
+            "3": "celle-là",
+            "4": "celui-là",
+            "5": "celui",
+            "6": "celle",
+            "7": "celles",
+            "8": "ceux",
+            "9": "ceux-là",
+            "10": "ceux-là",
+            "11": "celle-là",
+            "12": "ceux-là",
+            "13": "celles",
+            "14": "celui",
+            "15": "ceux",
+            "16": "celle."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 1,
+          "rawText": "2 cette / celle-là, 3 ces / ceux, 4 ces / celles-là, 5\ncet / celui, 6 ces / celles-là, 7 celle / cette-ci, 8 ce /\ncelui-là.",
+          "items": {
+            "2": "cette / celle-là",
+            "3": "ces / ceux",
+            "4": "ces / celles-là",
+            "5": "cet / celui",
+            "6": "ces / celles-là",
+            "7": "celle / cette-ci",
+            "8": "ce / celui-là."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 1,
+          "rawText": "Transcription et solution :\n1 L’orage de ce soir est beaucoup plus fort que\ncelui d’hier.\n2 Quelle destination préférez-vous choisir ?\nCelle-ci ou celle-là ?\n3 Tu as de bons résultats, mais ceux de ton frère\nsont bien meilleurs !\n4 Ma sœur jumelle a choisi ce livre-ci comme\ncadeau. Moi, j’ai préféré prendre celui-là.\n5 Vous voulez mon numéro de téléphone ?\nLequel ? Celui de mon domicile ?\n6 Si vous ne vous dépêchez pas de choisir, vous\ndevrez prendre ceux qui restent.\n7 Je suis vraiment désolé Monsieur, mais ceux-ci\nne sont pas à vendre.\n8 Vous cherchez des bottes chaudes ? Prenez\ncelles-ci, vous ne serez pas déçus !\n9 Ce manteau-là est vraiment très beau, mais je\nprends celui-ci.\n10 Nous avons des idées pour votre projet ! Voilà\ncelles que nous proposons.",
+          "items": {
+            "1": "L’orage de ce soir est beaucoup plus fort que celui d’hier.",
+            "2": "Quelle destination préférez-vous choisir ? Celle-ci ou celle-là ?",
+            "3": "Tu as de bons résultats, mais ceux de ton frère sont bien meilleurs !",
+            "4": "Ma sœur jumelle a choisi ce livre-ci comme cadeau. Moi, j’ai préféré prendre celui-là.",
+            "5": "Vous voulez mon numéro de téléphone ? Lequel ? Celui de mon domicile ?",
+            "6": "Si vous ne vous dépêchez pas de choisir, vous devrez prendre ceux qui restent.",
+            "7": "Je suis vraiment désolé Monsieur, mais ceux-ci ne sont pas à vendre.",
+            "8": "Vous cherchez des bottes chaudes ? Prenez celles-ci, vous ne serez pas déçus !",
+            "9": "Ce manteau-là est vraiment très beau, mais je prends celui-ci.",
+            "10": "Nous avons des idées pour votre projet ! Voilà celles que nous proposons."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        }
+      ]
+    },
+    {
+      "unitNumber": 2,
+      "unitId": "b1_u02",
+      "sourcePages": [
+        1
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 1,
+          "rawText": "2 le sien, 3 la sienne, 4 les tiennes, 5 les leurs, 6\nles vôtres, 7 le mien, 8 la nôtre.",
+          "items": {
+            "2": "le sien",
+            "3": "la sienne",
+            "4": "les tiennes",
+            "5": "les leurs",
+            "6": "les vôtres",
+            "7": "le mien",
+            "8": "la nôtre."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 1,
+          "rawText": "2 Oui, ce sont les miennes. 3 Non, ce n’est pas la\nmienne. 4 Non, ce n’est pas le sien. 5 Oui, ce sont\nles siennes. 6 Non, ce ne sont pas les nôtres. 7\nNon, ce n’est pas le mien. 8 Oui, ce sont les siens.",
+          "items": {
+            "2": "Oui, ce sont les miennes",
+            "3": "Non, ce n’est pas la mienne",
+            "4": "Non, ce n’est pas le sien",
+            "5": "Oui, ce sont les siennes",
+            "6": "Non, ce ne sont pas les nôtres",
+            "7": "Non, ce n’est pas le mien",
+            "8": "Oui, ce sont les siens."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 1,
+          "rawText": "2 le sien est gris chiné, 3 les siennes sont neuves,\n4 les leurs sont en daim, 5 le sien est un labrador,\n6 les siens sont sur la table.",
+          "items": {
+            "2": "le sien est gris chiné",
+            "3": "les siennes sont neuves",
+            "4": "les leurs sont en daim",
+            "5": "le sien est un labrador",
+            "6": "les siens sont sur la table."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 1,
+          "rawText": "2 les tiennes, 3 la nôtre, 4 aux miennes, 5 le mien,\n6 du mien, 7 aux tiens, 8 la leur.",
+          "items": {
+            "2": "les tiennes",
+            "3": "la nôtre",
+            "4": "aux miennes",
+            "5": "le mien",
+            "6": "du mien",
+            "7": "aux tiens",
+            "8": "la leur."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 1,
+          "rawText": "Transcription et solution :\nA Julien : À cause des grèves, mon train a eu\ndeux heures de retard hier. Et le vôtre ?\nRomain : Le nôtre est arrivé à l’heure, mais celui\nde Julie a été supprimé.\nJulien : Ah, oui ? Le sien a été supprimé ?\nQu’est-ce qu’elle a fait ?\nRomain : Son père a dû aller la chercher le soir,\ncar il n’y avait plus aucun transport !\nB Stéphanie : J’ai oublié mes baskets chez moi.\nTu peux me prêter les tiennes ?\nMarie : Si je te les prête, comment est-ce que je\nfais, moi, pour faire du sport ?\nStéphanie : Tu peux prendre celles de ta sœur ?\nMarie : Non, les siennes sont trop petites, et pas\ndu tout confortables !",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        }
+      ]
+    },
+    {
+      "unitNumber": 3,
+      "unitId": "b1_u03",
+      "sourcePages": [
+        1,
+        2
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 1,
+          "rawText": "2 les lui, 3 nous la, 4 me le, 5 les leur, 6 le leur,\n7 te l’, 8 le lui, 9 nous la, 10 me l’.",
+          "items": {
+            "2": "les lui",
+            "3": "nous la",
+            "4": "me le",
+            "5": "les leur",
+            "6": "le leur",
+            "7": "te l’",
+            "8": "le lui",
+            "9": "nous la",
+            "10": "me l’."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 1,
+          "rawText": "2 Vous les lui donnez tous les soirs. 3 Nous\nvoulons les lui envoyer chez lui. 4 Elle peut nous\nles prêter pour ce week-end. 5 Il vous la donnera\nquand vous serez plus grands. 6 Tu dois nous le\nproposer avant de décider.",
+          "items": {
+            "2": "Vous les lui donnez tous les soirs",
+            "3": "Nous voulons les lui envoyer chez lui",
+            "4": "Elle peut nous les prêter pour ce week-end",
+            "5": "Il vous la donnera quand vous serez plus grands",
+            "6": "Tu dois nous le proposer avant de décider."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 1,
+          "rawText": "2 Confirmez-le-moi ! / Ne me le confirmez pas !\n3 Dites-les-lui ! / Ne les lui dites pas !\n4 Achète-les-toi ! Ne te les achète pas !\n5 Fais-le-nous ! Ne nous le fais pas !\n6 Conseillez-le-nous ! / Ne nous le conseillez\npas !",
+          "items": {
+            "2": "Confirmez-le-moi ! / Ne me le confirmez pas !",
+            "3": "Dites-les-lui ! / Ne les lui dites pas !",
+            "4": "Achète-les-toi ! Ne te les achète pas !",
+            "5": "Fais-le-nous ! Ne nous le fais pas !",
+            "6": "Conseillez-le-nous ! / Ne nous le conseillez pas !"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 1,
+          "rawText": "Transcription et solution :\n1 Salut Romain !\nHier, je me suis acheté un nouveau CD. Il est\ngénial !\nJe te le prêterai la semaine prochaine.\nÀ plus !\nGuillaume\n2 Salut les filles !\nVos parents sont d’accord pour demain ?\nVous le leur avez demandé ?\nJ’attends votre réponse !\nMorgane\n3 Salut Camille !\nJ’ai envoyé mes photos à Sarah.\nEt toi, tu les lui as envoyées ?\nJe t’appelle ce soir.\nCécile\n4 Salut Bastien !\nTu as récupéré ta voiture ?\nTu nous la prêtes demain soir pour aller au\ncinéma ?\nÀ plus !\nAlexandre",
+          "items": {
+            "1": "Salut Romain ! Hier, je me suis acheté un nouveau CD. Il est génial ! Je te le prêterai la semaine prochaine. À plus ! Guillaume",
+            "2": "Salut les filles ! Vos parents sont d’accord pour demain ? Vous le leur avez demandé ? J’attends votre réponse ! Morgane",
+            "3": "Salut Camille ! J’ai envoyé mes photos à Sarah. Et toi, tu les lui as envoyées ? Je t’appelle ce soir. Cécile",
+            "4": "Salut Bastien ! Tu as récupéré ta voiture ? Tu nous la prêtes demain soir pour aller au cinéma ? À plus ! Alexandre"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 2,
+          "rawText": "2 le leur, 3 les-vous, 4 la lui, 5 les y, 6 les leur, 7 le\nlui, 8 les-nous.",
+          "items": {
+            "2": "le leur",
+            "3": "les-vous",
+            "4": "la lui",
+            "5": "les y",
+            "6": "les leur",
+            "7": "le lui",
+            "8": "les-nous."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 2,
+          "rawText": "2 Non, nous ne vous l’enverrons pas. 3 Oui, elle te\nle montrera. 4 Oui, je te le rends. 5 Non, ils ne te\nles vendront pas. 6 Oui, nous te le rapporterons. 7\nNon, je ne le leur achète pas. 8 Oui, nous les lui\nlaissons. 9 Non, elle ne me les offre pas. 10 Oui,\nils vous le payeront.",
+          "items": {
+            "2": "Non, nous ne vous l’enverrons pas",
+            "3": "Oui, elle te le montrera",
+            "4": "Oui, je te le rends",
+            "5": "Non, ils ne te les vendront pas",
+            "6": "Oui, nous te le rapporterons",
+            "7": "Non, je ne le leur achète pas",
+            "8": "Oui, nous les lui laissons",
+            "9": "Non, elle ne me les offre pas",
+            "10": "Oui, ils vous le payeront."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 7,
+          "sourcePage": 2,
+          "rawText": "3 Oui, les y accompagne. 4 Oui, je l’ y ai emmené.\n5 Non, elle ne lui en a pas fait. 6 Oui, nous lui en\navons données. 7 Oui, nous leur en avons\nmontrées. 8 Non, elle ne les y conduit pas. 9 Oui,\nils vous en ont achetés. 10 Non, nous n’y en avons\npas jeté.",
+          "items": {
+            "3": "Oui, les y accompagne",
+            "4": "Oui, je l’ y ai emmené",
+            "5": "Non, elle ne lui en a pas fait",
+            "6": "Oui, nous lui en avons données",
+            "7": "Oui, nous leur en avons montrées",
+            "8": "Non, elle ne les y conduit pas",
+            "9": "Oui, ils vous en ont achetés",
+            "10": "Non, nous n’y en avons pas jeté."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 8,
+          "sourcePage": 2,
+          "rawText": "te l’ont – me l’ – le leur – me l’a – lui en – lui en.",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 4,
+      "unitId": "b1_u04",
+      "sourcePages": [
+        2
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 2,
+          "rawText": "2 adjectif, 3 adverbe, 4 adjectif, 5 pronom, 6\nadverbe, 7 nom, 8 adjectif.",
+          "items": {
+            "2": "adjectif",
+            "3": "adverbe",
+            "4": "adjectif",
+            "5": "pronom",
+            "6": "adverbe",
+            "7": "nom",
+            "8": "adjectif."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 2,
+          "rawText": "2 toutes, 3 toute, 4 tous, 5 tout, 6 toutes, 7 toute,\n8 tous, 9 toute, 10 tout, 11 tous, 12 tout.",
+          "items": {
+            "2": "toutes",
+            "3": "toute",
+            "4": "tous",
+            "5": "tout",
+            "6": "toutes",
+            "7": "toute",
+            "8": "tous",
+            "9": "toute",
+            "10": "tout",
+            "11": "tous",
+            "12": "tout."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 2,
+          "rawText": "2 tout, 3 tout, 4 tout, 5 tout, 6 tout.",
+          "items": {
+            "2": "tout",
+            "3": "tout",
+            "4": "tout",
+            "5": "tout",
+            "6": "tout."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 2,
+          "rawText": "Transcription et solution :\n1 Cette année, les skieurs étaient très contents : il\na neigé pendant tout l’hiver.\n2 Nous allons à la mer tous les étés avec mes\nparents et mes cousins.\n3 Ne vous inquiétez pas : je vous préviendrai\ntoutes les fois qu’il sera absent.\n4 Il a fait très beau hier : les enfants avaient tout\nenvie de jouer dans le jardin.\n5 Elle était toute malheureuse de devoir partir\nloin de sa famille.\n6 Dans ces circonstances, il faut vraiment\ns’attendre à tout.\n7 Je lui ai dit ce que je pensais en toute sincérité.\n8 Il a acheté un tableau de toute beauté dans un\nmarché aux puces.\n9 Ma sœur était tout émue quand elle a reçu son\ndiplôme.\n10 Les immeubles situés dans la rue Lepic sont\ntout neufs.",
+          "items": {
+            "1": "Cette année, les skieurs étaient très contents : il a neigé pendant tout l’hiver.",
+            "2": "Nous allons à la mer tous les étés avec mes parents et mes cousins.",
+            "3": "Ne vous inquiétez pas : je vous préviendrai toutes les fois qu’il sera absent.",
+            "4": "Il a fait très beau hier : les enfants avaient tout envie de jouer dans le jardin.",
+            "5": "Elle était toute malheureuse de devoir partir loin de sa famille.",
+            "6": "Dans ces circonstances, il faut vraiment s’attendre à tout.",
+            "7": "Je lui ai dit ce que je pensais en toute sincérité.",
+            "8": "Il a acheté un tableau de toute beauté dans un marché aux puces.",
+            "9": "Ma sœur était tout émue quand elle a reçu son diplôme.",
+            "10": "Les immeubles situés dans la rue Lepic sont tout neufs."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        }
+      ]
+    },
+    {
+      "unitNumber": 5,
+      "unitId": "b1_u05",
+      "sourcePages": [
+        2,
+        3
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 2,
+          "rawText": "2 P, 3 A, 4 A, 5 A, 6 P.",
+          "items": {
+            "2": "P",
+            "3": "A",
+            "4": "A",
+            "5": "A",
+            "6": "P."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 2,
+          "rawText": "2 Camille va nager à la piscine chaque semaine.\n3 Mes copains et moi, nous allons à la crêperie\nchaque samedi. 4 Alexandre prenait le train\nchaque jour à la même heure. 5 Ma tante vient\npasser quelques jours chez nous chaque été. 6 Mes\nparents doivent payer le loyer chaque mois. 7\nPendant les vacances, je me lève tard chaque\nmatin. 8 Vous allez skier à la montagne chaque\nhiver ?",
+          "items": {
+            "2": "Camille va nager à la piscine chaque semaine",
+            "3": "Mes copains et moi, nous allons à la crêperie chaque samedi",
+            "4": "Alexandre prenait le train chaque jour à la même heure",
+            "5": "Ma tante vient passer quelques jours chez nous chaque été",
+            "6": "Mes parents doivent payer le loyer chaque mois",
+            "7": "Pendant les vacances, je me lève tard chaque matin",
+            "8": "Vous allez skier à la montagne chaque hiver ?"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 2,
+          "rawText": "2 chaque, 3 chacun, 4 chaque, 5 chacun, 6\nchacune, 7 chaque, 8 chacune.",
+          "items": {
+            "2": "chaque",
+            "3": "chacun",
+            "4": "chaque",
+            "5": "chacun",
+            "6": "chacune",
+            "7": "chaque",
+            "8": "chacune."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 2,
+          "rawText": "2 Elles ne vous ont posé aucune question sur vos\nvacances en Espagne. 3 Nous n’avons\ncommuniqué aucune information aux participants\ndu concours. 4 Aucun de ses amis n’est allé faire\nune croisière en voilier autour de la Corse.\n5 Pendant les grandes vacances, Julien et\nGuillaume n’ont lu aucun livre. 6 Aucune œuvre\nde cet artiste n’a été récompensée par le jury.",
+          "items": {
+            "2": "Elles ne vous ont posé aucune question sur vos vacances en Espagne",
+            "3": "Nous n’avons communiqué aucune information aux participants du concours",
+            "4": "Aucun de ses amis n’est allé faire une croisière en voilier autour de la Corse",
+            "5": "Pendant les grandes vacances, Julien et Guillaume n’ont lu aucun livre",
+            "6": "Aucune œuvre de cet artiste n’a été récompensée par le jury."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 3,
+          "rawText": "Transcription et solution :\n1 Certains de mes amis aiment le jazz, d’autres\npréfèrent le jazz.\n2 Chacun sait ce qu’il doit faire pour se sentir\nmieux et être en forme.\n3 Certaines filles de ma classe peuvent sortir le\nsamedi soir, mais moi je n’en ai pas le droit.\n4 Mon frère adore le sport. Il ne regarde aucune\némission culturelle à la télé.\n5 Sylvain m’énerve de plus en plus : il arrive en\nretard à chaque rendez-vous !\n6 J’espère qu’il sera là, car cette fois-ci, je\nn’accepterai aucune excuse !\n7 Certains jours, j’aimerais bien vivre dans une\ngrande maison près de la mer.\n8 Samedi dernier, chacune de mes cousines m’a\ntéléphoné pour me remercier.",
+          "items": {
+            "1": "Certains de mes amis aiment le jazz, d’autres préfèrent le jazz.",
+            "2": "Chacun sait ce qu’il doit faire pour se sentir mieux et être en forme.",
+            "3": "Certaines filles de ma classe peuvent sortir le samedi soir, mais moi je n’en ai pas le droit.",
+            "4": "Mon frère adore le sport. Il ne regarde aucune émission culturelle à la télé.",
+            "5": "Sylvain m’énerve de plus en plus : il arrive en retard à chaque rendez-vous !",
+            "6": "J’espère qu’il sera là, car cette fois-ci, je n’accepterai aucune excuse !",
+            "7": "Certains jours, j’aimerais bien vivre dans une grande maison près de la mer.",
+            "8": "Samedi dernier, chacune de mes cousines m’a téléphoné pour me remercier."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        }
+      ]
+    },
+    {
+      "unitNumber": 6,
+      "unitId": "b1_u06",
+      "sourcePages": [
+        3
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 3,
+          "rawText": "2 quelques, 3 Quelqu’un, 4 quelque, 5 quelque\nchose, 6 Quelques-unes, 7 quelque temps, 8\nquelques minutes.",
+          "items": {
+            "2": "quelques",
+            "3": "Quelqu’un",
+            "4": "quelque",
+            "5": "quelque chose",
+            "6": "Quelques-unes",
+            "7": "quelque temps",
+            "8": "quelques minutes."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 3,
+          "rawText": "2 Oui, nous avons pensé à en prendre quelques-\nunes. 3 Oui, nous avons pu en voir quelques-unes.\n4 Oui, il en a apporté quelques-uns. 5 Oui, nous\nen avons regardé quelques-uns. 6 Oui, j’en ai vu\nquelques-unes.",
+          "items": {
+            "2": "Oui, nous avons pensé à en prendre quelques- unes",
+            "3": "Oui, nous avons pu en voir quelques-unes",
+            "4": "Oui, il en a apporté quelques-uns",
+            "5": "Oui, nous en avons regardé quelques-uns",
+            "6": "Oui, j’en ai vu quelques-unes."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 3,
+          "rawText": "2 quelle que, 3 quelque, 4 quelques, 5 quelques, 6\nquelles que, 7 quelque, 8 quelque.",
+          "items": {
+            "2": "quelle que",
+            "3": "quelque",
+            "4": "quelques",
+            "5": "quelques",
+            "6": "quelles que",
+            "7": "quelque",
+            "8": "quelque."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 3,
+          "rawText": "2 Vous êtes partis quelque temps ? 3 Certains de\ntes amis doivent partir quelque part ? 4 Vous vous\ny consacrez depuis quelque temps ? 5 Tu as\nregardé quelque chose à la télévision ? 6 Vos\nvoisins ne devaient-ils déménager quelque part ?",
+          "items": {
+            "2": "Vous êtes partis quelque temps",
+            "3": "Certains de tes amis doivent partir quelque part",
+            "4": "Vous vous y consacrez depuis quelque temps",
+            "5": "Tu as regardé quelque chose à la télévision",
+            "6": "Vos voisins ne devaient-ils déménager quelque part ?"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 3,
+          "rawText": "2 quelqu’un, 3 quel que, 4 quelque temps, 5\nquelqu’un, 6 quelque, 7 quelques-unes, 8\nquelques.",
+          "items": {
+            "2": "quelqu’un",
+            "3": "quel que",
+            "4": "quelque temps",
+            "5": "quelqu’un",
+            "6": "quelque",
+            "7": "quelques-unes",
+            "8": "quelques."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 3,
+          "rawText": "Transcription et solution :\nCher Nicolas,\nCela fait déjà quelque temps que je te n’écris pas.\nJ’ai eu beaucoup de travail au lycée et je n’avais\naucun moyen de t’écrire pour te raconter\nquelques-unes de mes expériences en Espagne.\nEn général, j’étudie le matin et le soir, tandis que\nl’après-midi je fais quelques activités avec mes\ncopains. Hier, je suis allé voir le dernier film\nd’Almodóvar avec ma classe et mon prof\nd’espagnol. Quelques-uns de mes copains n’ont\npas aimé le film, mais moi j’ai adoré !\nQuand je suis rentré à l’internat, j’ai vu quelque\nchose de très étrange : quelqu’un était dans ma\nchambre… Je suis entré et j’ai vu mes parents !\nIls avaient très envie de me voir et ils sont venus\nsans me le dire !\nÀ bientôt ! Thomas",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        }
+      ]
+    },
+    {
+      "unitNumber": 7,
+      "unitId": "b1_u07",
+      "sourcePages": [
+        3
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 3,
+          "rawText": "2 n’importe quoi, 3 n’importe qui, 4 n’importe\nqui, 5 n’importe quoi, 6 n’importe quoi.",
+          "items": {
+            "2": "n’importe quoi",
+            "3": "n’importe qui",
+            "4": "n’importe qui",
+            "5": "n’importe quoi",
+            "6": "n’importe quoi."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 3,
+          "rawText": "2 n’importe quel, 3 n’importe quelles, 4 n’importe\nquelle, 5 n’importe quels, 6 n’importe quel.",
+          "items": {
+            "2": "n’importe quel",
+            "3": "n’importe quelles",
+            "4": "n’importe quelle",
+            "5": "n’importe quels",
+            "6": "n’importe quel."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 3,
+          "rawText": "2 n’importe lequel, 3 n’importe lequel, 4\nn’importe lesquelles, 5 n’importe lesquels, 6\nn’importe laquelle.",
+          "items": {
+            "2": "n’importe lequel",
+            "3": "n’importe lequel",
+            "4": "n’importe lesquelles",
+            "5": "n’importe lesquels",
+            "6": "n’importe laquelle."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 3,
+          "rawText": "2 n’importe comment, 3 n’importe où, 4\nn’importe quand, 5 n’importe comment, 6\nn’importe où.",
+          "items": {
+            "2": "n’importe comment",
+            "3": "n’importe où",
+            "4": "n’importe quand",
+            "5": "n’importe comment",
+            "6": "n’importe où."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 3,
+          "rawText": "Transcription et solution :\n1 Mes grands-parents partent en vacances à\nn’importe quelle saison!\n2 Le nouveau copain de Lucie ? C’est vraiment\nune personne quelconque !\n3 Avec ton bateau, tu peux partir n’importe\noù dans la Méditerranée.\n4 Choisis toutes les fleurs que tu veux : je te laisse\ncueillir n’importe lesquelles.\n5 Quand ma sœur va faire les magasins, elle\nachète n’importe quoi, sans réfléchir.\n6 Depuis son enfance, mon père collectionne les\nvélos, mais pas n’importe lesquels !",
+          "items": {
+            "1": "Mes grands-parents partent en vacances à n’importe quelle saison!",
+            "2": "Le nouveau copain de Lucie ? C’est vraiment une personne quelconque !",
+            "3": "Avec ton bateau, tu peux partir n’importe où dans la Méditerranée.",
+            "4": "Choisis toutes les fleurs que tu veux : je te laisse cueillir n’importe lesquelles.",
+            "5": "Quand ma sœur va faire les magasins, elle achète n’importe quoi, sans réfléchir.",
+            "6": "Depuis son enfance, mon père collectionne les vélos, mais pas n’importe lesquels !"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        }
+      ]
+    },
+    {
+      "unitNumber": 8,
+      "unitId": "b1_u08",
+      "sourcePages": [
+        4
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 4,
+          "rawText": "2 O, 3 O, 4 O, 5 S, 6 S, 7 O, 8 S.",
+          "items": {
+            "2": "O",
+            "3": "O",
+            "4": "O",
+            "5": "S",
+            "6": "S",
+            "7": "O",
+            "8": "S."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 4,
+          "rawText": "2 dont, 3 où, 4 où, 5 dont, 6 dont.",
+          "items": {
+            "2": "dont",
+            "3": "où",
+            "4": "où",
+            "5": "dont",
+            "6": "dont."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 4,
+          "rawText": "2 que, 3 qui, 4 qu’, 5 où, 6 dont, 7 où, 8 que.",
+          "items": {
+            "2": "que",
+            "3": "qui",
+            "4": "qu’",
+            "5": "où",
+            "6": "dont",
+            "7": "où",
+            "8": "que."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 4,
+          "rawText": "Omar Sy est un acteur… qui est né en 1978,\nqui mesure 1,90 m., que j’admire, dont\nj’apprécie le talent.\nNew York est une ville… que nous avons visitée,\noù je suis allé l’année dernière, dont on tombe\namoureux, qui se trouve aux États-Unis.\nRafael Nadal est un joueur de tennis… qui est né\nen Espagne, dont on parle beaucoup, que nous\naimons beaucoup, qui est très apprécié du public.\nZaz est une chanteuse française… qu’elles\nadorent, dont la voix est magnifique, qui est née\nen 1980, dont le talent est indéniable.",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 4,
+          "rawText": "Transcription et solution :\nAudrey Tautou est une actrice et mannequin\nfrançaise qui est née en Auvergne, une région où\nil fait bon vivre, le 9 août 1976. Après des études\nde lettres modernes, elle joue dans quelques\ntéléfilms avant de faire ses débuts au cinéma en\n1998 dans le film Vénus Beauté (Institut), un long\nmétrage qui sera acclamé par la critique et qui\nlui vaudra le César du meilleur espoir féminin en\n2000. Mais c’est surtout grâce à son rôle dans Le\nFabuleux Destin d’Amélie Poulain qu’Audrey\nTautou accède à la notoriété et qu’elle conquiert le\ncœur de tous les Français. Ce film, qui a été vu\npar des millions de spectateurs à travers le\nmonde, la propulse au rang des stars mondiales.\nDès lors, Audrey Tautou enchaîne les tournages,\ncollaborant avec des réalisateurs très célèbres.",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        }
+      ]
+    },
+    {
+      "unitNumber": 9,
+      "unitId": "b1_u09",
+      "sourcePages": [
+        4
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 4,
+          "rawText": "2 lequel, 3 qui, 4 qui, 5 lequel, 6 lesquels, 7 qui, 8\nlequel, 9 laquelle, 10 qui.",
+          "items": {
+            "2": "lequel",
+            "3": "qui",
+            "4": "qui",
+            "5": "lequel",
+            "6": "lesquels",
+            "7": "qui",
+            "8": "lequel",
+            "9": "laquelle",
+            "10": "qui."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 4,
+          "rawText": "2 dans laquelle, 3 avec lesquelles, 4 par lequel, 5\nsur qui, 6 pour qui, 7 pendant lesquelles, 8 sans\nlaquelle, 9 dans lesquels, 10 pour qui.",
+          "items": {
+            "2": "dans laquelle",
+            "3": "avec lesquelles",
+            "4": "par lequel",
+            "5": "sur qui",
+            "6": "pour qui",
+            "7": "pendant lesquelles",
+            "8": "sans laquelle",
+            "9": "dans lesquels",
+            "10": "pour qui."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 4,
+          "rawText": "2 Je te présente ma copine Juliette avec qui j’allais\nau lycée l’année dernière. 3 Nous avons reçu\nMarie et Ludovic chez qui nous avons dîné il y a\nquelques jours. 4 J’ai de très bons amis sur qui je\npeux compter à n’importe quel moment. 5 C’est\nune amie de longue date à qui j’ai proposé de\npartir en vacances avec nous. 6 Damien est un\ngarçon recommandable en qui tu peux avoir\nconfiance.",
+          "items": {
+            "2": "Je te présente ma copine Juliette avec qui j’allais au lycée l’année dernière",
+            "3": "Nous avons reçu Marie et Ludovic chez qui nous avons dîné il y a quelques jours",
+            "4": "J’ai de très bons amis sur qui je peux compter à n’importe quel moment",
+            "5": "C’est une amie de longue date à qui j’ai proposé de partir en vacances avec nous",
+            "6": "Damien est un garçon recommandable en qui tu peux avoir confiance."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 4,
+          "rawText": "2 à propos de la quelle, 3 grâce auxquels, 4 fae\nauquel, 5 au cours de laquelle, 6 à la suite de\nlaquelle, 7 à la fin duquel, 8 à l’occasion\ndesquelles.",
+          "items": {
+            "2": "à propos de la quelle",
+            "3": "grâce auxquels",
+            "4": "fae auquel",
+            "5": "au cours de laquelle",
+            "6": "à la suite de laquelle",
+            "7": "à la fin duquel",
+            "8": "à l’occasion desquelles."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 4,
+          "rawText": "Transcription et solution :\nIntouchables\nIssu d’une très riche famille, Philippe a eu un\naccident à la suite duquel il est devenu\ntétraplégique. Mais son véritable handicap, ce qui\nle rend particulièrement triste, c’est d’avoir perdu\nsa femme, décédée des suites d’un cancer.\nEnsemble, ils ont eu Élisa, une adolescente de 15\nans sur qui Philippe n’a plus vraiment de contrôle.\nPhilippe est une personne érudite qui aime la\npeinture, la poésie et la musique classique, une\npassion à laquelle il peut s’adonner malgré son\nhandicap. À la recherche d’une aide à domicile, il\nfait la rencontre de Driss, un jeune de banlieue.\nOriginaire du Sénégal, Driss est adopté par son\noncle et sa tante à l’âge de 8 ans. Il a fait 6 mois\nde prison pour le vol d’une bijouterie. La raison\npour laquelle il se présente à l’entretien chez\nPhilippe est économique : il veut continuer à\npercevoir les aides de l’État.\nAlors que tout les oppose, Philippe embauche\nDriss pour le poste et commence à reprendre peu à\npeu goût à la vie.",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        }
+      ]
+    },
+    {
+      "unitNumber": 10,
+      "unitId": "b1_u10",
+      "sourcePages": [
+        4,
+        5
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 4,
+          "rawText": "2 S, 3 O, 4 S, 5 O, 6 O, 7 S, 8 O.",
+          "items": {
+            "2": "S",
+            "3": "O",
+            "4": "S",
+            "5": "O",
+            "6": "O",
+            "7": "S",
+            "8": "O."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 4,
+          "rawText": "2 Laquelle, 3 Duquel, 4 Auxquelles, 5 lesquels, 6\nlequel, 7 desquelles, 8 lesquels.",
+          "items": {
+            "2": "Laquelle",
+            "3": "Duquel",
+            "4": "Auxquelles",
+            "5": "lesquels",
+            "6": "lequel",
+            "7": "desquelles",
+            "8": "lesquels."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 5,
+          "rawText": "2 Lesquelles, 3 Lequel, 4 Lequel, 5 Lesquels, 6\nLaquelle, 7 Lesquelles, 8 Lequel.",
+          "items": {
+            "2": "Lesquelles",
+            "3": "Lequel",
+            "4": "Lequel",
+            "5": "Lesquels",
+            "6": "Laquelle",
+            "7": "Lesquelles",
+            "8": "Lequel."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 5,
+          "rawText": "2 De laquelle, 3 Auxquelles, 4 Duquel, 5 lesquels,\n6 de laquelle, 7 lesquelles, 8 Desquels.",
+          "items": {
+            "2": "De laquelle",
+            "3": "Auxquelles",
+            "4": "Duquel",
+            "5": "lesquels",
+            "6": "de laquelle",
+            "7": "lesquelles",
+            "8": "Desquels."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 5,
+          "rawText": "2 à laquelle, 3 lequel, 4 laquelle, 5 laquelle, 6\nLesquelles, 7 laquelle, 8 Lesquels.",
+          "items": {
+            "2": "à laquelle",
+            "3": "lequel",
+            "4": "laquelle",
+            "5": "laquelle",
+            "6": "Lesquelles",
+            "7": "laquelle",
+            "8": "Lesquels."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 5,
+          "rawText": "Transcription et solution :\nChère Stéphanie,\nComment ça va ? J’ai très envie de te revoir, mais\nje sais que tu viendras chez moi pendant les\ngrandes vacances… Je t’écris pour avoir quelques\nnouvelles sur ta vie à Marseille.\nTon adresse postale : Laquelle est la plus\nactuelle ?\nTes copains : Lesquels sont les plus sympas ?\nTes études : Parmi toutes tes matières, lesquelles\naimes-tu et laquelle préfères-tu ?\nAuxquels de tes professeurs peux-tu demander de\nl’aide pour tes études ?\nTon temps libre : Parmi toutes les activités\nproposées, lesquelles pratiques-tu ?\nCinéma : Parmi les nouveaux films français,\nlequel as-tu déjà vu ?\nRéponds-moi vite ! Je t’embrasse !\nMarion",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        }
+      ]
+    },
+    {
+      "unitNumber": 11,
+      "unitId": "b1_u11",
+      "sourcePages": [
+        5
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 5,
+          "rawText": "2 b, 3 e, 4 a, 5 c, 6 d.",
+          "items": {
+            "2": "b",
+            "3": "e",
+            "4": "a",
+            "5": "c",
+            "6": "d."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 5,
+          "rawText": "2 longuement, 3 sérieusement, 4 vivement, 5\nattentivement, 6 particulièrement, 7\nsoudainement, 8 lentement.",
+          "items": {
+            "2": "longuement",
+            "3": "sérieusement",
+            "4": "vivement",
+            "5": "attentivement",
+            "6": "particulièrement",
+            "7": "soudainement",
+            "8": "lentement."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 5,
+          "rawText": "2 gentiment, 3 élégamment, 4 proprément, 5\nabsolument, 6 assidûment, 7 profondément, 8\nbrièvement.",
+          "items": {
+            "2": "gentiment",
+            "3": "élégamment",
+            "4": "proprément",
+            "5": "absolument",
+            "6": "assidûment",
+            "7": "profondément",
+            "8": "brièvement."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 5,
+          "rawText": "2 parfaitement / clairement, 3 rapidement, 4\nvraiment / aveuglement, 5 absolument /\nfréquemment, 6 résolument / négligemment, 7\nprécieusement, 8 brillamment.",
+          "items": {
+            "2": "parfaitement / clairement",
+            "3": "rapidement",
+            "4": "vraiment / aveuglement",
+            "5": "absolument / fréquemment",
+            "6": "résolument / négligemment",
+            "7": "précieusement",
+            "8": "brillamment."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 5,
+          "rawText": "2 vaillamment, 3 chaleureusement, 4\npassionnément, 5 élégamment, 6 prudemment, 7\npatiemment, 8 affecteusement.",
+          "items": {
+            "2": "vaillamment",
+            "3": "chaleureusement",
+            "4": "passionnément",
+            "5": "élégamment",
+            "6": "prudemment",
+            "7": "patiemment",
+            "8": "affecteusement."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 5,
+          "rawText": "Transcription et solution :\nMarie : Salut, Camille ! Alors, tu as réussi à\nvoir Alexandre ?\nCamille : Oui, je l’ai vu hier et je lui ai\nlonguement parlé de cette histoire.\nMarie : Qu’est-ce qu’il a dit ?\nCamille : Il a patiemment écouté ce que je lui\ndisais, en disant fréquemment qu’il était d’accord\navec moi.\nMarie : Il était déçu ?\nCamille : Oui, profondément. J’ai essayé de lui\ndonner quelques conseils.\nMarie : Tu crois qu’il les écoutera sagement ?\nCamille : Apparemment, oui, mais je n’en suis\npas pleinement persuadée…\nMarie : Je crois qu’il faut lui faire confiance. Il\nest suffisamment intelligent pour comprendre que\nc’est important pour lui.",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        }
+      ]
+    },
+    {
+      "unitNumber": 12,
+      "unitId": "b1_u12",
+      "sourcePages": [
+        5,
+        6
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 5,
+          "rawText": "2 e, 3 a, 4 f, 5 b, 6 c.",
+          "items": {
+            "2": "e",
+            "3": "a",
+            "4": "f",
+            "5": "b",
+            "6": "c."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 5,
+          "rawText": "2 Ni toi ni moi n’avons compris les explications\ndu prof de maths. 3 Pour le moment, ni mon\ncousin ni ma cousine n’ont accepté ma\nproposition. 4 Tu ne dois ni jouer aux jeux vidéo\nni regarder la télé. 5 Ils sont végétariens : ils ne\nmangent ni viande ni poisson. 6 Ni Julien ni ses\ncopains ne sont allés à la fête de Sarah le week-\nend dernier.",
+          "items": {
+            "2": "Ni toi ni moi n’avons compris les explications du prof de maths",
+            "3": "Pour le moment, ni mon cousin ni ma cousine n’ont accepté ma proposition",
+            "4": "Tu ne dois ni jouer aux jeux vidéo ni regarder la télé",
+            "5": "Ils sont végétariens : ils ne mangent ni viande ni poisson",
+            "6": "Ni Julien ni ses copains ne sont allés à la fête de Sarah le week- end dernier."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 5,
+          "rawText": "2 Elles ne veulent ni acheter ni louer une maison.\n3 Ni lui ni moi ne pouvons venir avec vous. 4 Ni\nHugo ni lui n’a terminé premier. 5 Ils ne savent ni\nlire ni écrire en français. 6 Ni moi ni les autres\nn’allons à la montagne. 7 Ni toi ni moi n’a\nremporté le titre. 8 Vous n’arrivez ni à courir ni à\nmarcher vite ce soir.",
+          "items": {
+            "2": "Elles ne veulent ni acheter ni louer une maison",
+            "3": "Ni lui ni moi ne pouvons venir avec vous",
+            "4": "Ni Hugo ni lui n’a terminé premier",
+            "5": "Ils ne savent ni lire ni écrire en français",
+            "6": "Ni moi ni les autres n’allons à la montagne",
+            "7": "Ni toi ni moi n’a remporté le titre",
+            "8": "Vous n’arrivez ni à courir ni à marcher vite ce soir."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 5,
+          "rawText": "Réponse libre.",
+          "items": {},
+          "isOpenEnded": true,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 6,
+          "rawText": "Transcription et solution :\n2 Ni Morgane ni Chloé n’a terminé à la première\nplace cette année. / Morgane n’a pas terminé à la\npremière place cette année, Chloé non plus.\n3 Ni Béatrice ni Alice ne partiront en vacances\navant le début du mois de juillet. / Béatrice ne\npartira pas en vacances avant le début du mois de\njuillet, Alice non plus.\n4 Ni Gabriel ni Clément ne pourra remporter le\nchampionnat individuel cette année. / Gabriel ne\npourra pas remporter le championnat individuel\ncette année, Clément non plus.\n5 Ni Guillaume ni Juliette n’ont voulu\nl’accompagner à l’aéroport la semaine dernière. /\nGuillaume n’a pas voulu l’accompagner à\nl’aéroport la semaine dernière, Juliette non plus.\n6 Ni Sébastien ni Manon n’ont obtenu le poste de\nsecrétaire de leur association. / Sébastien n’a pas\nobtenu le poste de secrétaire de son association,\nManon non plus.",
+          "items": {
+            "2": "Ni Morgane ni Chloé n’a terminé à la première place cette année. / Morgane n’a pas terminé à la première place cette année, Chloé non plus.",
+            "3": "Ni Béatrice ni Alice ne partiront en vacances avant le début du mois de juillet. / Béatrice ne partira pas en vacances avant le début du mois de juillet, Alice non plus.",
+            "4": "Ni Gabriel ni Clément ne pourra remporter le championnat individuel cette année. / Gabriel ne pourra pas remporter le championnat individuel cette année, Clément non plus.",
+            "5": "Ni Guillaume ni Juliette n’ont voulu l’accompagner à l’aéroport la semaine dernière. / Guillaume n’a pas voulu l’accompagner à l’aéroport la semaine dernière, Juliette non plus.",
+            "6": "Ni Sébastien ni Manon n’ont obtenu le poste de secrétaire de leur association. / Sébastien n’a pas obtenu le poste de secrétaire de son association, Manon non plus."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        }
+      ]
+    },
+    {
+      "unitNumber": 13,
+      "unitId": "b1_u13",
+      "sourcePages": [
+        6
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 6,
+          "rawText": "2 Tu as regardé l’émission hier soir ? Elle était\ngéniale, j’espère que tu l’as enregistrée !\n3 Elles ont rencontré leur copine Charlotte à la\nsortie du cinéma et elles sont allées prendre un\nthé.\n4 Mes parents ont acheté une nouvelle voiture et\nils l’ont payée à crédit.\n5 Mes copains sont arrivés à l’heure au rendez-\nvous que je leur avais donné.\n6 Ma grand-mère est née en Normandie, mais elle\na toujours vécu en Provence.\n7 Ces lunettes, il les a vues dans la vitrine et il les\na achetées le lendemain.\n8 Des livres ? Elle en a acheté plusieurs\nlorsqu’elle est allée au salon du livre.",
+          "items": {
+            "2": "Tu as regardé l’émission hier soir ? Elle était géniale, j’espère que tu l’as enregistrée !",
+            "3": "Elles ont rencontré leur copine Charlotte à la sortie du cinéma et elles sont allées prendre un thé.",
+            "4": "Mes parents ont acheté une nouvelle voiture et ils l’ont payée à crédit.",
+            "5": "Mes copains sont arrivés à l’heure au rendez- vous que je leur avais donné.",
+            "6": "Ma grand-mère est née en Normandie, mais elle a toujours vécu en Provence.",
+            "7": "Ces lunettes, il les a vues dans la vitrine et il les a achetées le lendemain.",
+            "8": "Des livres ? Elle en a acheté plusieurs lorsqu’elle est allée au salon du livre."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 6,
+          "rawText": "1 sont rentrées, 2 ont écrit, 3 a fait, 4 est restés, 5\nas… allumé, 6 suis né/née, 7 ont… commencé, 8 a\norganisé.",
+          "items": {
+            "1": "sont rentrées",
+            "2": "ont écrit",
+            "3": "a fait",
+            "4": "est restés",
+            "5": "as… allumé",
+            "6": "suis né/née",
+            "7": "ont… commencé",
+            "8": "a organisé."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 6,
+          "rawText": "2 a fait faire – a achetée, 3 ont faite, 4 ont été\nfaites, 5 a fait goûter, 6 a été faite.",
+          "items": {
+            "2": "a fait faire – a achetée",
+            "3": "ont faite",
+            "4": "ont été faites",
+            "5": "a fait goûter",
+            "6": "a été faite."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 6,
+          "rawText": "2 a laissé acheter, 3 ai vus partir, 4 ai vu\nconstruire, 5 ai vus jouer, 6 avons vus\ntravailler.",
+          "items": {
+            "2": "a laissé acheter",
+            "3": "ai vus partir",
+            "4": "ai vu construire",
+            "5": "ai vus jouer",
+            "6": "avons vus travailler."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 6,
+          "rawText": "Ce matin, Caroline et Marie ont pris leur petit-\ndéjeuner, puis elles sont allées sur la plage où elles\nont joué pendant très longtemps. En jouant dans\nl’eau, elles ont trouvé une grande caisse en bois.\nElles l’ont mise sur la plage et tous les habitants\nsont venus pour la voir. Ils ont attendu l’arrivée du\nmaire. Quand ce dernier est arrivé, ils l’ont cassée\npour voir ce qu’elle contenait. Les documents\nqu’ils ont trouvés à l’intérieur étaient très anciens\net le musée les a gardés. Grâce à cette découverte,\nla région est devenue importante.",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 6,
+          "rawText": "Transcription et solution :\n1 En Allemagne on a découvert une œuvre\nimportante.\n2 As-tu reçu le paquet que je t’ai envoyé il y a\ndeux semaines ?\n3 Je leur ai expliqué les règles, mais ils ne les ont\npas comprises.\n4 Elle est montée dans le train et elle a dormi\npendant le voyage.\n5 Hier soir, ils m’ont annoncé une nouvelle\nsurprenante.\n6 J’adore les gâteaux, j’en ai acheté plusieurs hier\nà la boulangerie.\n7 Mon ami Thomas a quitté son pays pour vivre\nau Canada.\n8 Nos voisins ont déménagé hier. Ils ont eu\nbeaucoup de travail !",
+          "items": {
+            "1": "En Allemagne on a découvert une œuvre importante.",
+            "2": "As-tu reçu le paquet que je t’ai envoyé il y a deux semaines ?",
+            "3": "Je leur ai expliqué les règles, mais ils ne les ont pas comprises.",
+            "4": "Elle est montée dans le train et elle a dormi pendant le voyage.",
+            "5": "Hier soir, ils m’ont annoncé une nouvelle surprenante.",
+            "6": "J’adore les gâteaux, j’en ai acheté plusieurs hier à la boulangerie.",
+            "7": "Mon ami Thomas a quitté son pays pour vivre au Canada.",
+            "8": "Nos voisins ont déménagé hier. Ils ont eu beaucoup de travail !"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        }
+      ]
+    },
+    {
+      "unitNumber": 14,
+      "unitId": "b1_u14",
+      "sourcePages": [
+        6,
+        7
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 6,
+          "rawText": "2 AP, 3 EP, 4 EP, 5 EP, 6 AP, 7 AP, 8 EP, 9 AP, 10\nAP, 11 AP, 12 AP, 13 EP, 14 EP, 15 EP, 16 EP, 17\nAP, 18 EP, 19 EP , 20 EP.",
+          "items": {
+            "2": "AP",
+            "3": "EP",
+            "4": "EP",
+            "5": "EP",
+            "6": "AP",
+            "7": "AP",
+            "8": "EP",
+            "9": "AP",
+            "10": "AP",
+            "11": "AP",
+            "12": "AP",
+            "13": "EP",
+            "14": "EP",
+            "15": "EP",
+            "16": "EP",
+            "17": "AP",
+            "18": "EP",
+            "19": "EP",
+            "20": "EP."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 6,
+          "rawText": "1 se sont rencontrées, se sont écrit, se sont\ntéléphoné, se sont baignées, se sont raconté leur\nvie.\n2 se sont vus souvent, se sont retrouvés, se sont\nexpliqué leur point de vue, se sont réconciliés, se\nsont levés très tôt.\n3 se sont parlé, se sont souri, se sont amusées, se\nsont posé des questions, se sont disputées.\n4 se sont dit bonjour, se sont revus, se sont\ncouchés tard, s’en sont voulu, se sont disputés.",
+          "items": {
+            "1": "se sont rencontrées, se sont écrit, se sont téléphoné, se sont baignées, se sont raconté leur vie.",
+            "2": "se sont vus souvent, se sont retrouvés, se sont expliqué leur point de vue, se sont réconciliés, se sont levés très tôt.",
+            "3": "se sont parlé, se sont souri, se sont amusées, se sont posé des questions, se sont disputées.",
+            "4": "se sont dit bonjour, se sont revus, se sont couchés tard, s’en sont voulu, se sont disputés."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 7,
+          "rawText": "2 coupé, 3 absentés, 4 rappelé, 5 méfiés/méfiées, 6\ntéléphoné, 7 avoué, 8 trouvé.",
+          "items": {
+            "2": "coupé",
+            "3": "absentés",
+            "4": "rappelé",
+            "5": "méfiés/méfiées",
+            "6": "téléphoné",
+            "7": "avoué",
+            "8": "trouvé."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 7,
+          "rawText": "2 se sont dépêchées, 3 s’est approché, 4 s’est\nbrossé / s’est levée, 5 se sont retrouvées, 6 se sont\nsouhaité, 7 se sont acheté, 8 se sont plu / se sont\nvus.",
+          "items": {
+            "2": "se sont dépêchées",
+            "3": "s’est approché",
+            "4": "s’est brossé / s’est levée",
+            "5": "se sont retrouvées",
+            "6": "se sont souhaité",
+            "7": "se sont acheté",
+            "8": "se sont plu / se sont vus."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 7,
+          "rawText": "Transcription et solution :\n1 Mes parents se sont offert une tablette pour\nNoël.\n2 Nous nous sommes promenés dans les bois ce\nweek-end.\n3 Elles se sont brossé les cheveux très calmement.\n4 Ils se sont souri dès le premier instant.\n5 Les événements se sont succédé très rapidement.\n6 Ils se sont arrêtés dans un petit hôtel pour se\nreposer.\n7 Est-ce que vous vous êtes lavé les mains avant\nde venir à table ?\n8 Elles se sont acheté des vêtements pour partir en\nvacances.",
+          "items": {
+            "1": "Mes parents se sont offert une tablette pour Noël.",
+            "2": "Nous nous sommes promenés dans les bois ce week-end.",
+            "3": "Elles se sont brossé les cheveux très calmement.",
+            "4": "Ils se sont souri dès le premier instant.",
+            "5": "Les événements se sont succédé très rapidement.",
+            "6": "Ils se sont arrêtés dans un petit hôtel pour se reposer.",
+            "7": "Est-ce que vous vous êtes lavé les mains avant de venir à table ?",
+            "8": "Elles se sont acheté des vêtements pour partir en vacances."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 7,
+          "rawText": "1 Tes amis canadiens se sont parlé en anglais ou\nen français ?\n2 Ces élèves se sont disputés pendant la\nrécréation.\n3 Margaux et Sarah se sont parlé toute la journée.\n4 Mes copines se sont brossé les cheveux très\nsouvent.\n5 Mes tantes se sont menti sur leur année de\nnaissance !\n6 Les événements de cette année se sont succédé\ntrès rapidement.\n7 Ta mère et ton père se sont plu et se sont aimés\nénormément.\n8 Notre nièce est très triste : elle s’en est voulu de\nne pas nous appeler.",
+          "items": {
+            "1": "Tes amis canadiens se sont parlé en anglais ou en français ?",
+            "2": "Ces élèves se sont disputés pendant la récréation.",
+            "3": "Margaux et Sarah se sont parlé toute la journée.",
+            "4": "Mes copines se sont brossé les cheveux très souvent.",
+            "5": "Mes tantes se sont menti sur leur année de naissance !",
+            "6": "Les événements de cette année se sont succédé très rapidement.",
+            "7": "Ta mère et ton père se sont plu et se sont aimés énormément.",
+            "8": "Notre nièce est très triste : elle s’en est voulu de ne pas nous appeler."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 15,
+      "unitId": "b1_u15",
+      "sourcePages": [
+        7,
+        8
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 7,
+          "rawText": "C’était la première fois que j’allais escalader une\nmontagne de presque 4000 mètres. J’ai regardé\npar la fenêtre : le temps était magnifique et il n’y\navait pas un seul nuage dans le ciel. J’étais très\nexcité ! Nous sommes partis très tôt le matin car la\njournée allait être longue. Nous étions un groupe\nde 7 personnes et un guide de haute montagne\nnous accompagnait. Quand nous sommes arrivés à\n3500 mètres, l’un d’entre nous s’est senti mal. Il\navait des difficultés à respirer et ne pouvait donc\npas continuer l’ascension. Il a bu un peu d’eau et\nil s’est assis pour reprendre son souffle. Le guide\nnous a dit que cela arrivait fréquemment lorsque\nles gens manquaient de préparation. Bien que près\ndu but, nous avons dû redescendre dans la vallée.\nJ’étais très triste, mais nous retournerons sur cette\nmontagne pour atteindre le sommet !\nAction : ai regardé, sommes partis, sommes\narrivés, s’est senti, a bu, s’est assis, a dit, avons\ndû.\nCadre : allais, était, y avait, étais, allait être,\nétions, accompagnait, avait, pouvait, arrivait,\nmanquaient, étais.",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 7,
+          "rawText": "2 s’étaient acheté – fonctionnait, 3 était – est\nrestée, 4 avions – avons dû, 5 s’étaient habillés –\nallaient, 6 a décidé – voulait, 7 ont choisi –\nvoulaient – allait, 8 avons fait – étions.",
+          "items": {
+            "2": "s’étaient acheté – fonctionnait",
+            "3": "était – est restée",
+            "4": "avions – avons dû",
+            "5": "s’étaient habillés – allaient",
+            "6": "a décidé – voulait",
+            "7": "ont choisi – voulaient – allait",
+            "8": "avons fait – étions."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 7,
+          "rawText": "Hier, j’ai pris le train pour aller à Paris. J’étais très\ncontent car j’allais voir le concert de mon groupe\npréféré ! Quand je suis arrivé à la gare, j’ai appris\nque mon train avait une demi-heure de retard.\nJ’étais sur le quai quand, tout à coup, j’ai aperçu\nma copine Sophie. Elle m’a dit qu’elle allait elle\naussi au concert et qu’elle était très contente de\nfaire le voyage en ma compagnie. Vingt minutes\nplus tard, le train est arrivé enfin. Nous sommes\nmontés et nous nous sommes installés face à face.\nNous nous sommes raconté un tas de choses et\nnous avons beaucoup ri. Avec elle, le voyage était\nvraiment très agréable ! Quand nous sommes\narrivés à Paris, nous sommes allés directement à\nla salle de concert. Sophie connaissait très bien le\nmétro parisien : heureusement qu’elle était là !",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 7,
+          "rawText": "Transcription et solution :\nBonjour à tous ! Je m’appelle Matthieu et j’ai 22\nans. L’été dernier, mon copain Thomas et moi\nsommes partis à la découverte de l’Espagne. Nous\navions dix jours de vacances et un budget de 500\neuros chacun. La première ville que nous avons\ndécouverte a été Barcelone, la capitale de la\nCatalogne. Il faisait très beau et les gens étaient\nvraiment très accueillants ! Nous avons pu\nadmirer les bâtiments magnifiques créés par le\ncélèbre architecte Antoni Gaudí, c’était magique !\nEnsuite, nous avons pris le train jusqu’à Madrid,\noù nous sommes restés deux jours. Nous voulions\nvisiter le musée du Prado, mais cela n’a\nmalheureusement pas été possible car il était\nfermé pour travaux. Après Madrid, c’est la ville de\nSéville que nous avons visitée ! Nous y sommes\nallés en bus. Le voyage a été très agréable pour\nThomas qui a fait la connaissance d’une jeune\nfille suédoise. Moi, j’ai pu admirer les paysages\nqui étaient magnifiques ! Séville est une ville\nsplendide et très vivante, et nous étions très\ncontents de la découvrir, même si la chaleur était\nétouffante. Après Séville, nous sommes repartis à\nParis en avion, en espérant revenir en\nEspagne très prochainement !\n2 b 3 c 4 a 5 b 6 c",
+          "items": {
+            "2": "b 3 c 4 a 5 b 6 c"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 8,
+          "rawText": "Julie : Alors, Sarah ! Comment se sont passées\ntes vacances ?\nSarah : Très bien ! Nous avons fait une\nrandonnée dans les Alpes.\nJulie : Tu as eu beau temps ?\nSarah : Oui, il a fait très beau, sauf le dernier\njour, quand nous étions à Chamonix.\nJulie : Combien de temps marchiez-vous par\njour ?\nSarah : Nous marchions environ 5 ou 6 heures\npar jour.\nJulie : Ça devait être fatigant !\nSarah : Oui, c’était très fatigant, mais magique !\nNous avons vu des paysages magnifiques !\nJulie : Vous avez aperçu des animaux aussi ?\nSarah : Oui. Il y avait des marmottes, des\nchamois et des bouquetins. Certains jours, nous\navons vu des aigles !\nJulie : Quelle chance ! Vous êtes partis combien\nde jours au total ?\nSarah : 14 jours. Et pour l’année prochaine, c’est\ndéjà décidé : nous repartirons dans les Alpes pour\nde nouvelles aventures !",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 16,
+      "unitId": "b1_u16",
+      "sourcePages": [
+        8
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 8,
+          "rawText": "Transcription et solution :\n1 Quand vous êtes arrivés, mes parents étaient\ndéjà partis.\n2 Tu avais fini tes devoirs quand je suis arrivé\nchez toi.\n3 Elles avaient voulu te parler, mais tu n’étais pas\nlà.\n4 Je m’étais lavé les mains avant de m’asseoir à\ntable pour déjeuner.\n5 Quand je t’ai rencontré, ton petit frère n’était\npas encore né.\n6 Je ne savais pas que vous aviez téléphoné pour\nréserver une chambre.",
+          "items": {
+            "1": "Quand vous êtes arrivés, mes parents étaient déjà partis.",
+            "2": "Tu avais fini tes devoirs quand je suis arrivé chez toi.",
+            "3": "Elles avaient voulu te parler, mais tu n’étais pas là.",
+            "4": "Je m’étais lavé les mains avant de m’asseoir à table pour déjeuner.",
+            "5": "Quand je t’ai rencontré, ton petit frère n’était pas encore né.",
+            "6": "Je ne savais pas que vous aviez téléphoné pour réserver une chambre."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 8,
+          "rawText": "2 tu avais pris, 3 il s’était levé, 4 ils avaient eu, 5\nelles étaient venues, 6 vous aviez habité, 7 j’avais\nchoisi, 8 tu avais été, 9 nous avions pu, 10 ils\navaient attendu.",
+          "items": {
+            "2": "tu avais pris",
+            "3": "il s’était levé",
+            "4": "ils avaient eu",
+            "5": "elles étaient venues",
+            "6": "vous aviez habité",
+            "7": "j’avais choisi",
+            "8": "tu avais été",
+            "9": "nous avions pu",
+            "10": "ils avaient attendu."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 8,
+          "rawText": "2 avais parlé, 3 s’était endormie, 4 était parti, 5\navais préparé, 6 était venue.",
+          "items": {
+            "2": "avais parlé",
+            "3": "s’était endormie",
+            "4": "était parti",
+            "5": "avais préparé",
+            "6": "était venue."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 8,
+          "rawText": "2 Vos amis étaient venus vous souhaiter bonne\nchance. 3 Ils s’étaient bien amusés à ma fête\nd’anniversaire. 4 J’avais été très touché de\nrecevoir ce cadeau. 5 Tu étais allée te promener\ntout l’après-midi. 6 J’avais eu d’excellents\nrésultats à mes examens. 7 Claude Monet était né\nau XIX siècle et il était mort au XX siècle. 8 Elle\nétait partie très tôt pour ne pas rater son train.",
+          "items": {
+            "2": "Vos amis étaient venus vous souhaiter bonne chance",
+            "3": "Ils s’étaient bien amusés à ma fête d’anniversaire",
+            "4": "J’avais été très touché de recevoir ce cadeau",
+            "5": "Tu étais allée te promener tout l’après-midi",
+            "6": "J’avais eu d’excellents résultats à mes examens",
+            "7": "Claude Monet était né au XIX siècle et il était mort au XX siècle",
+            "8": "Elle était partie très tôt pour ne pas rater son train."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 8,
+          "rawText": "2 s’était acheté, 3 étaient allées, 4 avais prise, 5\navions achetée, 6 avais bu.",
+          "items": {
+            "2": "s’était acheté",
+            "3": "étaient allées",
+            "4": "avais prise",
+            "5": "avions achetée",
+            "6": "avais bu."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 17,
+      "unitId": "b1_u17",
+      "sourcePages": [
+        8,
+        9
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 8,
+          "rawText": "2 faisant, 3 sortant, 4 finissant, 5 sachant, 6\nbuvant, 7 mangeant, 8 connaissant, 9 étant, 10\nchoisissant, 11 écoutant, 12 voulant.",
+          "items": {
+            "2": "faisant",
+            "3": "sortant",
+            "4": "finissant",
+            "5": "sachant",
+            "6": "buvant",
+            "7": "mangeant",
+            "8": "connaissant",
+            "9": "étant",
+            "10": "choisissant",
+            "11": "écoutant",
+            "12": "voulant."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 8,
+          "rawText": "2 fatigant, 3 voyantes, 4 provoquant, 5\nintéressante, 6 choquante, 7 excellant, 8 irritants.",
+          "items": {
+            "2": "fatigant",
+            "3": "voyantes",
+            "4": "provoquant",
+            "5": "intéressante",
+            "6": "choquante",
+            "7": "excellant",
+            "8": "irritants."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 8,
+          "rawText": "2 Les personnes souhaitant avoir des\nrenseignements doivent téléphoner le matin. 3 Les\njeunes voulant pratiquer un sport de glisse doivent\nvenir nous voir. 4 Les personnes ne sachant pas\nparler anglais ne peuvent pas regarder ce film. 5\nElles ont acheté un ordinateur coûtant plus de 700\neuros. 6 Pour les vacances, nous voulons louer\nune maison ayant une grande piscine.",
+          "items": {
+            "2": "Les personnes souhaitant avoir des renseignements doivent téléphoner le matin",
+            "3": "Les jeunes voulant pratiquer un sport de glisse doivent venir nous voir",
+            "4": "Les personnes ne sachant pas parler anglais ne peuvent pas regarder ce film",
+            "5": "Elles ont acheté un ordinateur coûtant plus de 700 euros",
+            "6": "Pour les vacances, nous voulons louer une maison ayant une grande piscine."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 8,
+          "rawText": "2 En lisant ce livre, vous découvrirez toute la vie\nde Michel-Ange. 3 Nous nous amusons tout le\ntemps en jouant aux jeux vidéo. 4 En prenant le\ntrain, vous arriverez à l’heure à votre rendez-vous.\n5 Charlotte chante toujours en prenant sa douche\nle matin. 6 Il s’est fait une entorse à la cheville en\nfaisant du ski.",
+          "items": {
+            "2": "En lisant ce livre, vous découvrirez toute la vie de Michel-Ange",
+            "3": "Nous nous amusons tout le temps en jouant aux jeux vidéo",
+            "4": "En prenant le train, vous arriverez à l’heure à votre rendez-vous",
+            "5": "Charlotte chante toujours en prenant sa douche le matin",
+            "6": "Il s’est fait une entorse à la cheville en faisant du ski."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 9,
+          "rawText": "Transcription et solution :\nAdorant la mer, nous partions tous les étés en\nCorse avec nos cousins quand nous étions plus\npetits. Nous avions beaucoup de chance, car mes\ngrands-parents possédaient une grande maison\ndonnant sur la plage. La première chose que l’on\nfaisait en arrivant, c’était de nous baigner.\nSachant très bien nager, j’adorais partir très loin,\nau large, en prenant mon canoë-kayak. Étant\nplutôt anxieuse, ma mère avait toujours peur de\nme voir si loin, mais connaissant mes capacités,\nelle me laissait faire. Souvent, en début d’après-\nmidi, quand la chaleur était étouffante, nous nous\nreposions en écoutant de la musique, en\nregardant la télé ou en lisant des bandes\ndessinées. Nous adorions ces vacances, c’était\nréellement magique !",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 9,
+          "rawText": "2 en, 3 –\n, 4 en, 5 –\n, 6 –\n.",
+          "items": {
+            "2": "en, 3 –",
+            "4": "en, 5 – , 6 – ."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 18,
+      "unitId": "b1_u18",
+      "sourcePages": [
+        9
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 9,
+          "rawText": "2 P, 3 P, 4 A, 5 A, 6 A, 7 P, 8 P, 9 A, 10 P.",
+          "items": {
+            "2": "P",
+            "3": "P",
+            "4": "A",
+            "5": "A",
+            "6": "A",
+            "7": "P",
+            "8": "P",
+            "9": "A",
+            "10": "P."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 9,
+          "rawText": "2 Tous les petits villages de la région sont\ndesservis par ce train. 3 Le petit-déjeuner est servi\ndans les chambres tous les matins. 4 Un nouvel\nhôpital sera construit dans le quartier le plus\ndéfavorisé de la ville. 5 Les qualités de ce jeune\nacteur ont été admirées de tout le monde. 6 Tous\nles profs ont été convoqués par le proviseur du\nlycée pour une réunion. 7 La coupe sera remise au\nvainqueur du tournoi par Marion Cotillard. 8 Un\nfilm de science-fiction sera présenté au festival de\nCannes par Luc Besson.",
+          "items": {
+            "2": "Tous les petits villages de la région sont desservis par ce train",
+            "3": "Le petit-déjeuner est servi dans les chambres tous les matins",
+            "4": "Un nouvel hôpital sera construit dans le quartier le plus défavorisé de la ville",
+            "5": "Les qualités de ce jeune acteur ont été admirées de tout le monde",
+            "6": "Tous les profs ont été convoqués par le proviseur du lycée pour une réunion",
+            "7": "La coupe sera remise au vainqueur du tournoi par Marion Cotillard",
+            "8": "Un film de science-fiction sera présenté au festival de Cannes par Luc Besson."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 9,
+          "rawText": "2 Le nouveau musée Picasso a été inauguré à\nParis. 3 Un parc d’attractions a été ouvert à\nToulouse. 4 Le premier ministre a été convoqué à\nl’Élysée. 5 Le célèbre tableau de Van Gogh « Les\ntournesols » a été volé. 6 La propriété du Comte\nde Lisle a été mise aux enchères.",
+          "items": {
+            "2": "Le nouveau musée Picasso a été inauguré à Paris",
+            "3": "Un parc d’attractions a été ouvert à Toulouse",
+            "4": "Le premier ministre a été convoqué à l’Élysée",
+            "5": "Le célèbre tableau de Van Gogh « Les tournesols » a été volé",
+            "6": "La propriété du Comte de Lisle a été mise aux enchères."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 9,
+          "rawText": "2 de, 3 par, 4 d’, 5 d’, 6 de / d’, 7 par, 8 de.",
+          "items": {
+            "2": "de",
+            "3": "par",
+            "4": "d’",
+            "5": "d’",
+            "6": "de / d’",
+            "7": "par",
+            "8": "de."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 9,
+          "rawText": "Transcription et solution :\nUne solution au problème des étudiants a\nfinalement été trouvée par le gouvernement. Une\ndélégation de jeunes étudiants sera reçue par le\nministre de l’Éducation pour discuter de leurs\npréoccupations. Certaines mesures seront\nappliquées par le gouvernement pour améliorer les\nconditions des lycéens et des étudiants. Plus de\njeunes diplômés seront engagés par les entreprises\npour les aider à entrer dans le monde du travail.\nL’emploi des jeunes et la baisse du chômage\nseront favorisés par toutes ces mesures.",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        }
+      ]
+    },
+    {
+      "unitNumber": 19,
+      "unitId": "b1_u19",
+      "sourcePages": [
+        9
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 9,
+          "rawText": "2 Mon frère déclare qu’il n’aime pas aller au\nlycée. 3 Manon a dit qu’elle voulait aller vivre\nau Canada. 4 Hélène raconte qu’elle veut\ntrouver un nouvel emploi. 5 Mes parents ont\ndit qu’ils achèteront une maison. 6 Florent\nnous a dit d’arrêter.",
+          "items": {
+            "2": "Mon frère déclare qu’il n’aime pas aller au lycée",
+            "3": "Manon a dit qu’elle voulait aller vivre au Canada",
+            "4": "Hélène raconte qu’elle veut trouver un nouvel emploi",
+            "5": "Mes parents ont dit qu’ils achèteront une maison",
+            "6": "Florent nous a dit d’arrêter."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 9,
+          "rawText": "2 Elle m’avait dit de ne pas oublier mon parapluie.\n3 La dame lui a répondu de continuer tout droit.\n4 Le professeur leur a dit de saluer le directeur. 5\nLe médecin nous a dit de faire du sport. 6 Il lui a\ndit de revenir le lendemain à la même heure.",
+          "items": {
+            "2": "Elle m’avait dit de ne pas oublier mon parapluie",
+            "3": "La dame lui a répondu de continuer tout droit",
+            "4": "Le professeur leur a dit de saluer le directeur",
+            "5": "Le médecin nous a dit de faire du sport",
+            "6": "Il lui a dit de revenir le lendemain à la même heure."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 9,
+          "rawText": "2 Romain nous avait répondu que l’hôtel était\ncomplet pendant les vacances d’été. 3 Matthieu\nm’a annoncé qu’il allait déménager une semaine\nplus tard. 4 Elle lui a répondu qu’elle n’allait pas\npouvoir terminer son travail avant le lendemain. 5\nIl m’a raconté qu’il était parti deux semaines en\nvacances aux États-Unis. 6 Claire avait dit qu’elle\nétait allée au restaurant avec des amis la veille.",
+          "items": {
+            "2": "Romain nous avait répondu que l’hôtel était complet pendant les vacances d’été",
+            "3": "Matthieu m’a annoncé qu’il allait déménager une semaine plus tard",
+            "4": "Elle lui a répondu qu’elle n’allait pas pouvoir terminer son travail avant le lendemain",
+            "5": "Il m’a raconté qu’il était parti deux semaines en vacances aux États-Unis",
+            "6": "Claire avait dit qu’elle était allée au restaurant avec des amis la veille."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 9,
+          "rawText": "Transcription et solution :\nAlice : Je vais bientôt partir en Angleterre pendant\nun an pour étudier l’anglais.\nAnaïs : Tu as beaucoup de chance ! Je ne suis\njamais allée en Angleterre.\nAlice : Je t’attends pendant les vacances de Noël.\nJe pourrai t’accueillir chez moi parce que mon\nappartement est très grand.\nAnaïs : J’accepte ton invitation.\nAlice : Écris-moi souvent !\nAnaïs : Je t’écrirai chaque semaine.",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        }
+      ]
+    },
+    {
+      "unitNumber": 20,
+      "unitId": "b1_u20",
+      "sourcePages": [
+        10
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 10,
+          "rawText": "2 … si elle a déjà visité le Musée du Louvre. 3 …\ns’ils participeront au concours. 4 … s’il y a encore\nune place dans la voiture. 5 … s’il habite encore\nrue des Rosiers. 10… si elle est arrivée à\nl’aéroport.",
+          "items": {
+            "2": "… si elle a déjà visité le Musée du Louvre. 3 … s’ils participeront au concours. 4 … s’il y a encore une place dans la voiture. 5 … s’il habite encore rue des Rosiers. 10… si elle est arrivée à l’aéroport."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 10,
+          "rawText": "2 … comment il a fait pour trouver ce stage. 3 …\nlesquelles tu voulais acheter. 4 … comment tu as\nfait pour avoir son adresse. 5 … quand il\nrecommence la fac. 6 … où ils partent pendant\nles vacances.",
+          "items": {
+            "2": "… comment il a fait pour trouver ce stage. 3 … lesquelles tu voulais acheter. 4 … comment tu as fait pour avoir son adresse. 5 … quand il recommence la fac. 6 … où ils partent pendant les vacances."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 10,
+          "rawText": "2 Connaissez-vous des groupes de rock célèbres ?\n3 Comment Guillaume a-t-il réussi son concours ?\n4 Qu’est-ce que tu feras sans tes amis ce week-\nend ? 5 À quoi pense-t-elle quand elle fait ses\ndevoirs ? 6 Accepteras-tu sa proposition de partir\nen vacances avec lui ?",
+          "items": {
+            "2": "Connaissez-vous des groupes de rock célèbres",
+            "3": "Comment Guillaume a-t-il réussi son concours",
+            "4": "Qu’est-ce que tu feras sans tes amis ce week- end",
+            "5": "À quoi pense-t-elle quand elle fait ses devoirs",
+            "6": "Accepteras-tu sa proposition de partir en vacances avec lui ?"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 10,
+          "rawText": "Transcription et solution :\n1 Je t’ai demandé si tu étais rentré avant\nminuit hier soir.\n2 Le prof a voulu savoir quand nous étions allés\nen Bretagne.\n3 Julie a demandé ce que Karine avait reçu pour\nson anniversaire.\n4 Elles ont voulu savoir comment tu avais\ncommencé ta carrière.\n5 Ma mère s’est demandé pourquoi j’avais\ncontinué mes études.\n6 Le médecin lui a demandé ce qui lui était arrivé\nà la jambe.",
+          "items": {
+            "1": "Je t’ai demandé si tu étais rentré avant minuit hier soir.",
+            "2": "Le prof a voulu savoir quand nous étions allés en Bretagne.",
+            "3": "Julie a demandé ce que Karine avait reçu pour son anniversaire.",
+            "4": "Elles ont voulu savoir comment tu avais commencé ta carrière.",
+            "5": "Ma mère s’est demandé pourquoi j’avais continué mes études.",
+            "6": "Le médecin lui a demandé ce qui lui était arrivé à la jambe."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 10,
+          "rawText": "2 Je me demande ce que ma mère a préparé pour\nmon anniversaire. 3 Je me demande à qui Julien\ntéléphone-t-il tous les soirs. 4 Je me demande ce\nqui t’intéresse particulièrement. 5 Je me demande\nà quoi il pense tout le temps. 6 Je me demande ce\nque tu as prêté à ta meilleure copine.",
+          "items": {
+            "2": "Je me demande ce que ma mère a préparé pour mon anniversaire",
+            "3": "Je me demande à qui Julien téléphone-t-il tous les soirs",
+            "4": "Je me demande ce qui t’intéresse particulièrement",
+            "5": "Je me demande à quoi il pense tout le temps",
+            "6": "Je me demande ce que tu as prêté à ta meilleure copine."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 21,
+      "unitId": "b1_u21",
+      "sourcePages": [
+        10
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 10,
+          "rawText": "2 comparaison, 3 comparaison, 4 comparatif, 5\ncomparatif, 6 comparaison.",
+          "items": {
+            "2": "comparaison",
+            "3": "comparaison",
+            "4": "comparatif",
+            "5": "comparatif",
+            "6": "comparaison."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 10,
+          "rawText": "2 plus de – que, 3 moins de – que, 4 autant – que,\n5 moins de – qu’, 6 aussi – que, 7 aussi – que, 8\nplus de / qu’.",
+          "items": {
+            "2": "plus de – que",
+            "3": "moins de – que",
+            "4": "autant – que",
+            "5": "moins de – qu’",
+            "6": "aussi – que",
+            "7": "aussi – que",
+            "8": "plus de / qu’."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 10,
+          "rawText": "2 bien – mieux, 3 bon, 4 pire, 5 meilleur, 6 le\nmoindre, 7 bien – mieux, 8 le plus mauvais/le\npire.",
+          "items": {
+            "2": "bien – mieux",
+            "3": "bon",
+            "4": "pire",
+            "5": "meilleur",
+            "6": "le moindre",
+            "7": "bien – mieux",
+            "8": "le plus mauvais/le pire."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 10,
+          "rawText": "2 comme quand, 3 comme après, 4 comme\npendant, 5 comme avant, 6 comme pour.",
+          "items": {
+            "2": "comme quand",
+            "3": "comme après",
+            "4": "comme pendant",
+            "5": "comme avant",
+            "6": "comme pour."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 10,
+          "rawText": "2 Elle nous a dit toute la vérité comme pour se\nfaire pardonner. 3 Il parlait très lentement comme\npour mieux se faire comprendre. 4 Elle fait des\ngestes comme pour nous dire de nous arrêter. 5 Il\nest parti sans dire un mot comme pour ne pas se\nfaire voir. 6 Explique clairement tes idées comme\npour convaincre tes copains !",
+          "items": {
+            "2": "Elle nous a dit toute la vérité comme pour se faire pardonner",
+            "3": "Il parlait très lentement comme pour mieux se faire comprendre",
+            "4": "Elle fait des gestes comme pour nous dire de nous arrêter",
+            "5": "Il est parti sans dire un mot comme pour ne pas se faire voir",
+            "6": "Explique clairement tes idées comme pour convaincre tes copains !"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 10,
+          "rawText": "Transcription et solution :\n1 Moi, je m’appelle Juliette, et je ne vais jamais à\nl’école en bus. J’y vais à pied, c’est plus\nécologique !\n2 Moi, c’est Gabriel, et pour aller au travail, je ne\nprends jamais ma voiture, il y a trop\nd’embouteillages. J’y vais à vélo, c’est plus\npratique !\n3 Moi, je m’appelle Irène. J’adore le cinéma, mais\nje n’y vais jamais. Je loue des DVD et je les\nregarde chez moi. C’est moins cher !\n4 Moi, c’est Guillaume. Pour aller en ville, je ne\nme déplace jamais à pied. J’y vais en bus, c’est\nmoins fatigant !\n5 Moi, je m’appelle Lucie. Chez moi, je ne\nregarde jamais la télé. Je préfère lire des livres,\nc’est plus intéressant !\n6 Moi, je m’appelle Stéphanie. J’adore la bonne\ncuisine. Je n’achète que des produits frais, c’est\nmeilleur !",
+          "items": {
+            "1": "Moi, je m’appelle Juliette, et je ne vais jamais à l’école en bus. J’y vais à pied, c’est plus écologique !",
+            "2": "Moi, c’est Gabriel, et pour aller au travail, je ne prends jamais ma voiture, il y a trop d’embouteillages. J’y vais à vélo, c’est plus pratique !",
+            "3": "Moi, je m’appelle Irène. J’adore le cinéma, mais je n’y vais jamais. Je loue des DVD et je les regarde chez moi. C’est moins cher !",
+            "4": "Moi, c’est Guillaume. Pour aller en ville, je ne me déplace jamais à pied. J’y vais en bus, c’est moins fatigant !",
+            "5": "Moi, je m’appelle Lucie. Chez moi, je ne regarde jamais la télé. Je préfère lire des livres, c’est plus intéressant !",
+            "6": "Moi, je m’appelle Stéphanie. J’adore la bonne cuisine. Je n’achète que des produits frais, c’est meilleur !"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        }
+      ]
+    },
+    {
+      "unitNumber": 22,
+      "unitId": "b1_u22",
+      "sourcePages": [
+        10,
+        11
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 10,
+          "rawText": "2 superlatif relatif, 3 superlatif relatif, 4 superlatif\nabsolu, 5 superlatif relatif, 6 superlatif relatif.",
+          "items": {
+            "2": "superlatif relatif",
+            "3": "superlatif relatif",
+            "4": "superlatif absolu",
+            "5": "superlatif relatif",
+            "6": "superlatif relatif."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 10,
+          "rawText": "2 les moins, 3 le plus, 4 les plus, 5 la moins, 6 la\nplus.",
+          "items": {
+            "2": "les moins",
+            "3": "le plus",
+            "4": "les plus",
+            "5": "la moins",
+            "6": "la plus."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 11,
+          "rawText": "2 le plus de, 3 le moins, 4 le plus, 5 le plus de,\n6 le moins de, 7 le plus, 8 le moins.",
+          "items": {
+            "2": "le plus de",
+            "3": "le moins",
+            "4": "le plus",
+            "5": "le plus de",
+            "6": "le moins de",
+            "7": "le plus",
+            "8": "le moins."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 11,
+          "rawText": "Transcription et solution :\n1 La fille que j’ai connue hier n’était pas la plus\nbelle, mais elle était très sympa.\n2 Le train que nous avons pris hier était tout neuf,\nmais il était archiplein.\n3 L’autre jour, ma mère a été infiniment contente\nde me revoir.\n4 Nous sommes très déçus car il a obtenu les\npires résultats.\n5 Cet artiste peint des œuvres très colorées et\nextrêmement grandes.\n6 Le portable qu’il vient de s’acheter est le moins\nperformant, mais il est ultraplat.",
+          "items": {
+            "1": "La fille que j’ai connue hier n’était pas la plus belle, mais elle était très sympa.",
+            "2": "Le train que nous avons pris hier était tout neuf, mais il était archiplein.",
+            "3": "L’autre jour, ma mère a été infiniment contente de me revoir.",
+            "4": "Nous sommes très déçus car il a obtenu les pires résultats.",
+            "5": "Cet artiste peint des œuvres très colorées et extrêmement grandes.",
+            "6": "Le portable qu’il vient de s’acheter est le moins performant, mais il est ultraplat."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 11,
+          "rawText": "Réponse possible :\n2 J’ai lu dans le journal l’article le plus sérieux\npublié cette semaine.\n3 Pendant notre voyage, nous avons vu des\npaysages infiniment laids.\n4 Selon une enquête écologique, la Mer\nMéditerranée est bien propre.\n5 C’est le meilleur résultat que nous pouvions\nobtenir !\n6 Le film que vous voulez présenter au festival est\ntrès court !\n7 C’est dans cette classe qu’il y a le plus d’élèves.\n8 Les jeunes qui vont à Eurodisney racontent que\nc’est super ennuyant.",
+          "items": {
+            "2": "J’ai lu dans le journal l’article le plus sérieux publié cette semaine.",
+            "3": "Pendant notre voyage, nous avons vu des paysages infiniment laids.",
+            "4": "Selon une enquête écologique, la Mer Méditerranée est bien propre.",
+            "5": "C’est le meilleur résultat que nous pouvions obtenir !",
+            "6": "Le film que vous voulez présenter au festival est très court !",
+            "7": "C’est dans cette classe qu’il y a le plus d’élèves.",
+            "8": "Les jeunes qui vont à Eurodisney racontent que c’est super ennuyant."
+          },
+          "isOpenEnded": true,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 23,
+      "unitId": "b1_u23",
+      "sourcePages": [
+        11
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 11,
+          "rawText": "2 f, 3 e, 4 b, 5 d, 6 a.",
+          "items": {
+            "2": "f",
+            "3": "e",
+            "4": "b",
+            "5": "d",
+            "6": "a."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 11,
+          "rawText": "2 irons, 3 aura, 4 verras, 5 pourrai, 6 pleuvra.",
+          "items": {
+            "2": "irons",
+            "3": "aura",
+            "4": "verras",
+            "5": "pourrai",
+            "6": "pleuvra."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 11,
+          "rawText": "2 Elles iront à la mer et elles se baigneront.\n3 Elle ira dans les bois et elle se promènera.\n4 Ils iront à Paris et ils monteront sur la Tour\nEiffel.\n5 Ils iront sur la plage et ils joueront au volley-\nball.\n6 Elles iront à Amsterdam et elles feront du vélo.",
+          "items": {
+            "2": "Elles iront à la mer et elles se baigneront.",
+            "3": "Elle ira dans les bois et elle se promènera.",
+            "4": "Ils iront à Paris et ils monteront sur la Tour Eiffel.",
+            "5": "Ils iront sur la plage et ils joueront au volley- ball.",
+            "6": "Elles iront à Amsterdam et elles feront du vélo."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 11,
+          "rawText": "2 Elle va préparer une fête pour fêter l’obtention\nde son diplôme. 3 Elles vont écouter de la\nmusique pour se détendre un peu. 4 Vous allez\nprendre votre petit-déjeuner avec votre cousine. 5\nJe vais m’acheter un nouvel ordinateur pour mon\nanniversaire. 6 Avec qui vas-tu partir en vacances\nen Espagne ? 7 On va participer à la manifestation\ndes étudiants. Et toi, tu vas venir avec nous ? 8 Je\nvais écrire des courriels à des associations\nhumanitaires.",
+          "items": {
+            "2": "Elle va préparer une fête pour fêter l’obtention de son diplôme",
+            "3": "Elles vont écouter de la musique pour se détendre un peu",
+            "4": "Vous allez prendre votre petit-déjeuner avec votre cousine",
+            "5": "Je vais m’acheter un nouvel ordinateur pour mon anniversaire",
+            "6": "Avec qui vas-tu partir en vacances en Espagne",
+            "7": "On va participer à la manifestation des étudiants. Et toi, tu vas venir avec nous",
+            "8": "Je vais écrire des courriels à des associations humanitaires."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 11,
+          "rawText": "2 allons partir, 3 va rentrer, 4 vais boire, 5 vas\nprendre, 6 allez acheter, 7 Allez-vous manger, 8 va\ndéménager.",
+          "items": {
+            "2": "allons partir",
+            "3": "va rentrer",
+            "4": "vais boire",
+            "5": "vas prendre",
+            "6": "allez acheter",
+            "7": "Allez-vous manger",
+            "8": "va déménager."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 11,
+          "rawText": "Transcription et solution :\nBonjour à tous ! Je m’appelle Sébastien, j’ai 20\nans et je suis étudiant à l’université de Lyon. Cette\nannée, c’est décidé, je vais partir à Londres, en\nAngleterre, au mois de juillet. Je vais y aller avec\nune copine et nous allons faire un séjour\nlinguistique de 3 semaines. Nous allons pouvoir\nperfectionner notre anglais tout en rencontrant des\ngens et en visitant la ville ! Ça va être génial !\nBonjour ! Moi, je m’appelle Lucie, j’ai 22 ans et\nje suis vendeuse dans un magasin de sport. L’été,\nj’adore faire du camping ! Je vais partir avec deux\ncopines en août dans les Pyrénées. On va faire de\nla randonnée, et on va même peut-être faire des\npromenades à cheval ! J’ai hâte d’y aller ! Je\npense qu’on va bien s’amuser !\nBonjour à tous ! Moi, je m’appelle Charlotte, j’ai\n17 ans et je suis lycéenne. Cet été, comme chaque\nannée, je vais partir chez mes grands-parents, en\nBretagne, avec ma sœur et mon frère. Nous allons\nfaire des balades à vélo ou à pied et, s’il fait beau,\non ira très souvent à la piscine. Ma grand-mère est\nune excellente cuisinière, et je suis sûre qu’elle va\nnous préparer de bons petits plats !\nSalut ! Moi, je m’appelle Thomas, j’ai 24 ans et\nje suis ingénieur en informatique dans une grande\nmultinationale. Cet été, je vais partir à la mer avec\ndes copains. Nous allons louer un petit\nappartement sur la Côte d’Azur, comme ça on va\npouvoir sortir le soir et se reposer le matin ! On\nfera quelques activités sportives, mais on va\nsurtout prendre du soleil et se baigner !",
+          "items": {
+            "17": "ans et je suis lycéenne. Cet été, comme chaque année, je vais partir chez mes grands-parents, en Bretagne, avec ma sœur et mon frère. Nous allons faire des balades à vélo ou à pied et, s’il fait beau, on ira très souvent à la piscine. Ma grand-mère est une excellente cuisinière, et je suis sûre qu’elle va nous préparer de bons petits plats ! Salut ! Moi, je m’appelle Thomas, j’ai 24 ans et je suis ingénieur en informatique dans une grande multinationale. Cet été, je vais partir à la mer avec des copains. Nous allons louer un petit appartement sur la Côte d’Azur, comme ça on va pouvoir sortir le soir et se reposer le matin ! On fera quelques activités sportives, mais on va surtout prendre du soleil et se baigner !"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        }
+      ]
+    },
+    {
+      "unitNumber": 24,
+      "unitId": "b1_u24",
+      "sourcePages": [
+        12
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 12,
+          "rawText": "2 devrait, 3 aimerait, 4 viendrions, 5 pourriez, 6\nseraient, 7 souhaiterais, 8 iraient.",
+          "items": {
+            "2": "devrait",
+            "3": "aimerait",
+            "4": "viendrions",
+            "5": "pourriez",
+            "6": "seraient",
+            "7": "souhaiterais",
+            "8": "iraient."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 12,
+          "rawText": "2 irais, 3 montrerais, 4 ferait, 5 serais, 6\nachèterait, 7 ferais, 8 serait.",
+          "items": {
+            "2": "irais",
+            "3": "montrerais",
+            "4": "ferait",
+            "5": "serais",
+            "6": "achèterait",
+            "7": "ferais",
+            "8": "serait."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 12,
+          "rawText": "2 Il fait beau, vous pourriez venir à la plage avec\nnous. 3 Tu devrais manger un peu moins si tu ne\nveux pas grossir. 4 Vous pourriez faire un beau\nvoyage avec l’argent que vous avez gagné.\n5 Tu devrais te reposer davantage si tu es fatigué.\n6 Vous pourriez inviter vos amis au restaurant ce\nsoir.",
+          "items": {
+            "2": "Il fait beau, vous pourriez venir à la plage avec nous",
+            "3": "Tu devrais manger un peu moins si tu ne veux pas grossir",
+            "4": "Vous pourriez faire un beau voyage avec l’argent que vous avez gagné",
+            "5": "Tu devrais te reposer davantage si tu es fatigué",
+            "6": "Vous pourriez inviter vos amis au restaurant ce soir."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 12,
+          "rawText": "2 répondait – rendrait, 3 aiderait – pouvait, 4\navions – irions, 5 habillais – tomberais, 6 ferais –\npouvais, 7 viendraient – étaient, 8 aviez –\npartiriez.",
+          "items": {
+            "2": "répondait – rendrait",
+            "3": "aiderait – pouvait",
+            "4": "avions – irions",
+            "5": "habillais – tomberais",
+            "6": "ferais – pouvais",
+            "7": "viendraient – étaient",
+            "8": "aviez – partiriez."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 12,
+          "rawText": "Transcription et solution :\nIl y aurait une très grande et très belle cuisine. Il\nserait agréable d’y prendre son petit-déjeuner,\nchaque matin. Il y aurait sur la table du miel, du\npain, du jus d’orange et des croissants. Il serait\ntrès tôt. Ce serait le début d’une longue journée\nde juin. Nous ouvririons notre courrier et nous\nlirions les journaux. Notre travail ne nous\nretiendrait que quelques heures, le matin. À midi,\nnous déjeunerions quelque chose de très léger,\nsur le pouce, et nous prendrions ensuite un café\nsur une terrasse avant de rentrer chez nous. Notre\nappartement serait toujours en désordre. Nous\npasserions notre temps à lire, à écrire et à écouter\nde la musique. Ce n’est qu’un rêve, mais tout cela\nse réalisera peut-être un jour.",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        }
+      ]
+    },
+    {
+      "unitNumber": 25,
+      "unitId": "b1_u25",
+      "sourcePages": [
+        12
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 12,
+          "rawText": "2 auraient dû, 3 seriez venus, 4 aurions pu, 5\naurais été, 6 aurait fallu.",
+          "items": {
+            "2": "auraient dû",
+            "3": "seriez venus",
+            "4": "aurions pu",
+            "5": "aurais été",
+            "6": "aurait fallu."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 12,
+          "rawText": "2 Nous aurions eu peur de lui demander son avis.\n3 Elle serait partie et aurait voyagé dans le monde\nentier. 4 Mon père aurait été prêt à m’offrir le\nbillet d’avion pour Lisbonne. 5 Elles n’auraient\npas su résoudre ces exercices sans ton aide. 6 Je\nn’aurais jamais accepté de partir sans vous. 7 Tu\nserais allé/ée en Bretagne pour voir Juliette et\nAntoine au mois de septembre. 8 Vous auriez dû\nfaire très attention en prenant le train le soir.",
+          "items": {
+            "2": "Nous aurions eu peur de lui demander son avis",
+            "3": "Elle serait partie et aurait voyagé dans le monde entier",
+            "4": "Mon père aurait été prêt à m’offrir le billet d’avion pour Lisbonne",
+            "5": "Elles n’auraient pas su résoudre ces exercices sans ton aide",
+            "6": "Je n’aurais jamais accepté de partir sans vous",
+            "7": "Tu serais allé/ée en Bretagne pour voir Juliette et Antoine au mois de septembre",
+            "8": "Vous auriez dû faire très attention en prenant le train le soir."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 12,
+          "rawText": "2 était venue – aurait été, 3 serait restée – avait eu,\n4 aurions agi – avions su, 5 n’étiez pas partis –\nauriez entendu, 6 avais pu – aurais vu, 7 aurions\ncompris – avait expliqué, 8 n’étiez pas arrivés –\nn’aurions pas raté.",
+          "items": {
+            "2": "était venue – aurait été",
+            "3": "serait restée – avait eu",
+            "4": "aurions agi – avions su",
+            "5": "n’étiez pas partis – auriez entendu",
+            "6": "avais pu – aurais vu",
+            "7": "aurions compris – avait expliqué",
+            "8": "n’étiez pas arrivés – n’aurions pas raté."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 12,
+          "rawText": "2 Elle a affirmé qu’elle aurait acheté une\nnouvelle voiture pour son anniversaire.\n3 J’ai pensé qu’à cette heure j’aurais pris l’avion\npour partir en vacances.\n4 Tu m’as dit qu’à 9 heures tu serais arrivée au\ncinéma.\n5 Ils ont dit qu’ils auraient terminé le projet\navant ce week-end.\n6 Il a affirmé qu’il serait arrivé à la gare de Lille\navant 8 heures.",
+          "items": {
+            "2": "Elle a affirmé qu’elle aurait acheté une nouvelle voiture pour son anniversaire.",
+            "3": "J’ai pensé qu’à cette heure j’aurais pris l’avion pour partir en vacances.",
+            "4": "Tu m’as dit qu’à 9 heures tu serais arrivée au cinéma.",
+            "5": "Ils ont dit qu’ils auraient terminé le projet avant ce week-end.",
+            "6": "Il a affirmé qu’il serait arrivé à la gare de Lille avant 8 heures."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 12,
+          "rawText": "Transcription et solution :\nHier, au téléphone, tu m’as promis que tu\nviendrais chez moi pour le dîner.\nJ’ai attendu toute la soirée, mais tu n’est pas\nvenu(e). Je me demande pourquoi...\nTu sais que j’aurais été très contente de te voir\naprès ton séjour au Mexique.\nJ’aurais aimé que tu me parles des gens que tu as\nrencontrés et que tu me racontes tout ce que tu as\nfait là-bas.\nJe crois que nous aurions parlé énormément et\nque nous nous serions beaucoup amusé(e)s !\nJe vais donner cette lettre à ta mère, tu sais... je\npréfère encore t’écrire... je n’aurais pas pu\nexprimer ma déception en parlant au téléphone.\nJ’espère que tu me répondras très vite et que tu\nviendras bientôt me voir !\nJe t’embrasse ! Ta mamie",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        }
+      ]
+    },
+    {
+      "unitNumber": 26,
+      "unitId": "b1_u26",
+      "sourcePages": [
+        12,
+        13
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 12,
+          "rawText": "Phrases impersonnelles : 1, 2, 4, 6, 7, 8, 10, 11.",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 12,
+          "rawText": "2 e, 3 a, 4 h, 5 f, 6 g, 7 b, 8 d.",
+          "items": {
+            "2": "e",
+            "3": "a",
+            "4": "h",
+            "5": "f",
+            "6": "g",
+            "7": "b",
+            "8": "d."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 13,
+          "rawText": "2 Il te faut boire un jus de fruits le matin. 3 Il lui a\nfallu une semaines de vacances. 4 Il vous faut\nquelque chose ? 6 Il vaudra mieux rencontrer le\nprof avant la réunion. 7 Il valait mieux\naccompagner ma mère à la gare. 8 Il vaut mieux\nécouter l’enregistrement jusqu’au bout. 10 Il n’est\npas facile d’arriver à l’heure. 11 Il est passionnant\nde lire ton blog. 12 Il est vraiment difficile de se\nlever tôt.",
+          "items": {
+            "2": "Il te faut boire un jus de fruits le matin",
+            "3": "Il lui a fallu une semaines de vacances",
+            "4": "Il vous faut quelque chose",
+            "6": "Il vaudra mieux rencontrer le prof avant la réunion",
+            "7": "Il valait mieux accompagner ma mère à la gare",
+            "8": "Il vaut mieux écouter l’enregistrement jusqu’au bout",
+            "10": "Il n’est pas facile d’arriver à l’heure",
+            "11": "Il est passionnant de lire ton blog",
+            "12": "Il est vraiment difficile de se lever tôt."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 13,
+          "rawText": "2 Il a plu sans interruption pendant une semaine.\n3 Il a fallu y aller pour ne pas arriver en retard. 4\nIl a fait très chaud dans cette ville. 5 Que s’est-il\npassé avec tes copains ? 6 Il y a eu beaucoup de\nmonde à la soirée.",
+          "items": {
+            "2": "Il a plu sans interruption pendant une semaine",
+            "3": "Il a fallu y aller pour ne pas arriver en retard",
+            "4": "Il a fait très chaud dans cette ville",
+            "5": "Que s’est-il passé avec tes copains",
+            "6": "Il y a eu beaucoup de monde à la soirée."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 13,
+          "rawText": "2 Il vaudrait mieux que tu viennes avec moi. 3 Il\nserait possible d’avoir un verre d’eau minérale ? 4\nIl faudrait prendre ce chemin pour aller à la gare.\n5 Il suffirait que vous soyez à l’heure au rendez-\nvous. 6 Il s’agirait d’un problème très grave ? 7\nMême au printemps, il ferait froid dans le Nord du\nCanada. 8 Viens chez nous, pour toi il y aurait\ntoujours quelqu’un !",
+          "items": {
+            "2": "Il vaudrait mieux que tu viennes avec moi",
+            "3": "Il serait possible d’avoir un verre d’eau minérale",
+            "4": "Il faudrait prendre ce chemin pour aller à la gare",
+            "5": "Il suffirait que vous soyez à l’heure au rendez- vous",
+            "6": "Il s’agirait d’un problème très grave",
+            "7": "Même au printemps, il ferait froid dans le Nord du Canada",
+            "8": "Viens chez nous, pour toi il y aurait toujours quelqu’un !"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 13,
+          "rawText": "Transcription et solution :\nSalut, Olivier !\nLucas m’a raconté qu’il t’est arrivé une drôle\nd’histoire l’autre jour, mais il n’a pas voulu me\nraconter les détails. Que s’est-il passé\nexactement ? Il faudra que tu me racontes tout ça\nquand on se verra ! À propos, qu’est-ce que tu fais\nle week-end prochain ? D’après les prévisions\nmétéo, il fera beau toute la journée, et il y aura\nprobablement beaucoup de vent ! Ça te dit d’aller\nfaire de la planche à voile ?\nAu fait, je ne sais pas si tu es au courant, mais il\nparaît que notre groupe préféré passe en concert à\nNice au début du mois de septembre. Si on veut\naller les voir, il vaut mieux qu’on réserve nos\nplaces bien à l’avance.\nTiens-moi au courant ! À plus !\nMaxime",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        }
+      ]
+    },
+    {
+      "unitNumber": 27,
+      "unitId": "b1_u27",
+      "sourcePages": [
+        13
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 13,
+          "rawText": "2 être, 3 finir, 4 avoir, 5 prendre, 6 savoir, 7\nvouloir, 8 devoir.",
+          "items": {
+            "2": "être",
+            "3": "finir",
+            "4": "avoir",
+            "5": "prendre",
+            "6": "savoir",
+            "7": "vouloir",
+            "8": "devoir."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 13,
+          "rawText": "2 S, 3 S, 4 I, 5 I, 6 S, 7 S, 8 S.",
+          "items": {
+            "2": "S",
+            "3": "S",
+            "4": "I",
+            "5": "I",
+            "6": "S",
+            "7": "S",
+            "8": "S."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 13,
+          "rawText": "2 rendes, 3 puissiez , 4 fasse, 5 ait, 6 réussissent,\n7 soyons, 8 obtienne, 9 fassent, 10 refuse, 11\nchoisissent, 12 comprennes, 13 interviennent, 14\nfasse, 15 vendent, 16 ait.",
+          "items": {
+            "2": "rendes",
+            "3": "puissiez",
+            "4": "fasse",
+            "5": "ait",
+            "6": "réussissent",
+            "7": "soyons",
+            "8": "obtienne",
+            "9": "fassent",
+            "10": "refuse",
+            "11": "choisissent",
+            "12": "comprennes",
+            "13": "interviennent",
+            "14": "fasse",
+            "15": "vendent",
+            "16": "ait."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 13,
+          "rawText": "2 que j’apprenne à conduire\n3 que nous sortions car il pleut\n4 que nous allions la voir aujourd’hui\n5 que nous fassions nos réservations demain\n6 que je lui réponde demain\n7 que nous déplacions ce tableau\n8 que nous buvions un verre d’eau",
+          "items": {
+            "2": "que j’apprenne à conduire",
+            "3": "que nous sortions car il pleut",
+            "4": "que nous allions la voir aujourd’hui",
+            "5": "que nous fassions nos réservations demain",
+            "6": "que je lui réponde demain",
+            "7": "que nous déplacions ce tableau",
+            "8": "que nous buvions un verre d’eau"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 13,
+          "rawText": "2 Je ne pense pas qu’il le fasse très bientôt.\n3 Je ne crois pas qu’elle le dise ce soir.\n4 Je ne pense pas qu’il soit content de l’apprendre.\n5 Je ne crois pas qu’elle puisse venir au cinéma.\n6 Je ne suis pas convaincu que nous y arrivions.\n7 Je ne crois pas qu’elle aille à l’étranger cet été.\n8 Je ne pense pas qu’ils nous attendent ici.",
+          "items": {
+            "2": "Je ne pense pas qu’il le fasse très bientôt.",
+            "3": "Je ne crois pas qu’elle le dise ce soir.",
+            "4": "Je ne pense pas qu’il soit content de l’apprendre.",
+            "5": "Je ne crois pas qu’elle puisse venir au cinéma.",
+            "6": "Je ne suis pas convaincu que nous y arrivions.",
+            "7": "Je ne crois pas qu’elle aille à l’étranger cet été.",
+            "8": "Je ne pense pas qu’ils nous attendent ici."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 13,
+          "rawText": "Transcription et solution :\nPour être un bon écocitoyen, il faut…\n1 que tu tries soigneusement tous tes déchets.\n2 que tu utilises des énergies renouvelables.\n3 que tu prennes une douche au lieu d’un bain.\n4 que tu réduises ta consommation d’énergie.\n5 que tu privilégies la lumière naturelle.\n6 que tu évites les emballages plastiques.\n7 que tu achètes des fruits et des légumes de\nsaison.\n8 que tu choisisses des moyens de transport peu\npolluants.",
+          "items": {
+            "1": "que tu tries soigneusement tous tes déchets.",
+            "2": "que tu utilises des énergies renouvelables.",
+            "3": "que tu prennes une douche au lieu d’un bain.",
+            "4": "que tu réduises ta consommation d’énergie.",
+            "5": "que tu privilégies la lumière naturelle.",
+            "6": "que tu évites les emballages plastiques.",
+            "7": "que tu achètes des fruits et des légumes de saison.",
+            "8": "que tu choisisses des moyens de transport peu polluants."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        }
+      ]
+    },
+    {
+      "unitNumber": 28,
+      "unitId": "b1_u28",
+      "sourcePages": [
+        13,
+        14
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 13,
+          "rawText": "2 certitude, 3 doute, 4 improbabilité, 5 possibilité,\n6 doute, 7 certitude, 8 possibilité.",
+          "items": {
+            "2": "certitude",
+            "3": "doute",
+            "4": "improbabilité",
+            "5": "possibilité",
+            "6": "doute",
+            "7": "certitude",
+            "8": "possibilité."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 13,
+          "rawText": "2 est, 3 soit, 4 soit, 5 prendrons, 6 va, 7 puissions,\n8 aura.",
+          "items": {
+            "2": "est",
+            "3": "soit",
+            "4": "soit",
+            "5": "prendrons",
+            "6": "va",
+            "7": "puissions",
+            "8": "aura."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 14,
+          "rawText": "soient d’accord, sera ravie de venir avec nous,\nsoit d’accord, que ce soit une bonne idée,\npuisse venir.",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 14,
+          "rawText": "2 Nous ne sommes pas convaincus qu’elle dise\ntoute la vérité.\n3 Il ne me semble pas que tu aies compris toute la\nleçon de maths.\n4 Je ne crois pas que vous sachiez très bien où\nnous habitons.\n5 Nous ne sommes pas convaincus que tu puisses\nremporter cette course.\n6 Il n’est pas certain que nous finissions premiers\nau classement.",
+          "items": {
+            "2": "Nous ne sommes pas convaincus qu’elle dise toute la vérité.",
+            "3": "Il ne me semble pas que tu aies compris toute la leçon de maths.",
+            "4": "Je ne crois pas que vous sachiez très bien où nous habitons.",
+            "5": "Nous ne sommes pas convaincus que tu puisses remporter cette course.",
+            "6": "Il n’est pas certain que nous finissions premiers au classement."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 14,
+          "rawText": "2 viennent, 3 finirons, 4 arrives, 5 veuille, 6 soyez.",
+          "items": {
+            "2": "viennent",
+            "3": "finirons",
+            "4": "arrives",
+            "5": "veuille",
+            "6": "soyez."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 14,
+          "rawText": "Transcription et solution :\n1 Il est possible que les jeunes puissent\ntrouver du travail plus facilement qu’avant.\n2 Il est peu probable que les jeunes ne manifestent\nplus dans la rue.\n3 Il est évident que les jeunes seront beaucoup\nmieux informés.\n4 Il est probable qu’il y ait beaucoup plus\nd’emplois précaires.\n5 Il n’est pas certain qu’il n’y ait plus du tout de\nchômage.\n6 Je ne suis pas sûr que les jeunes aillent tous à\nl’université.\n7 Il est probable que les horaires soient beaucoup\nplus flexibles.\n8 Il se peut que de nouveaux métiers apparaissent.",
+          "items": {
+            "1": "Il est possible que les jeunes puissent trouver du travail plus facilement qu’avant.",
+            "2": "Il est peu probable que les jeunes ne manifestent plus dans la rue.",
+            "3": "Il est évident que les jeunes seront beaucoup mieux informés.",
+            "4": "Il est probable qu’il y ait beaucoup plus d’emplois précaires.",
+            "5": "Il n’est pas certain qu’il n’y ait plus du tout de chômage.",
+            "6": "Je ne suis pas sûr que les jeunes aillent tous à l’université.",
+            "7": "Il est probable que les horaires soient beaucoup plus flexibles.",
+            "8": "Il se peut que de nouveaux métiers apparaissent."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        }
+      ]
+    },
+    {
+      "unitNumber": 29,
+      "unitId": "b1_u29",
+      "sourcePages": [
+        14
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 14,
+          "rawText": "2 dois, 3 soyons, 4 puisse, 5 est, 6 a, 7 sache, 8\nveuille.",
+          "items": {
+            "2": "dois",
+            "3": "soyons",
+            "4": "puisse",
+            "5": "est",
+            "6": "a",
+            "7": "sache",
+            "8": "veuille."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 14,
+          "rawText": "2 Je ne crois pas qu’elle soit entièrement d’accord\navec moi. 3 Il n’espère pas que nous puissions\nl’accompagner à la soirée. 4 Vous ne croyez pas\nqu’il soit honnête et qu’il ait dit la vérité. 5 Elle ne\ndoute pas que tu saches répondre aux questions. 6\nTu n’estimes pas que je puisse lui donner une\nchance.",
+          "items": {
+            "2": "Je ne crois pas qu’elle soit entièrement d’accord avec moi",
+            "3": "Il n’espère pas que nous puissions l’accompagner à la soirée",
+            "4": "Vous ne croyez pas qu’il soit honnête et qu’il ait dit la vérité",
+            "5": "Elle ne doute pas que tu saches répondre aux questions",
+            "6": "Tu n’estimes pas que je puisse lui donner une chance."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 14,
+          "rawText": "Transcription et solution :\n1 Croyez-vous que le sport soit bénéfique\npour la santé ?\nOui, je crois que le sport est bénéfique pour la\nsanté.\n2 Pensez-vous qu’il faille dormir plus de 8\nheures par nuit ?\nOui, je pense qu’il faut dormir plus de 8 heures\npar nuit pour être reposé.\n3 Est-ce que tu penses que c’est une solution\nefficace ?\nNon, je ne pense pas que ce soit une solution\nefficace.\n4 Crois-tu que nous puissions venir avec toi\nen vacances ?\nOui, je crois que vous pouvez venir avec moi en\nvacances.\n5 Penses-tu qu’il soit important de faire de\nlongues études ?\nOui, je pense qu’il est important de faire de\nlongues études.\n6 Croyez-vous qu’il sache faire l’exercice\nsans se tromper ?\nNon, nous ne croyons pas qu’il sache faire\nl’exercice sans se tromper.",
+          "items": {
+            "1": "Croyez-vous que le sport soit bénéfique pour la santé ? Oui, je crois que le sport est bénéfique pour la santé.",
+            "2": "Pensez-vous qu’il faille dormir plus de 8 heures par nuit ? Oui, je pense qu’il faut dormir plus de 8 heures par nuit pour être reposé.",
+            "3": "Est-ce que tu penses que c’est une solution efficace ? Non, je ne pense pas que ce soit une solution efficace.",
+            "4": "Crois-tu que nous puissions venir avec toi en vacances ? Oui, je crois que vous pouvez venir avec moi en vacances.",
+            "5": "Penses-tu qu’il soit important de faire de longues études ? Oui, je pense qu’il est important de faire de longues études.",
+            "6": "Croyez-vous qu’il sache faire l’exercice sans se tromper ? Non, nous ne croyons pas qu’il sache faire l’exercice sans se tromper."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 14,
+          "rawText": "2 Croit-elle que vous vouliez déménager dans un\nautre quartier ? 3 Pense-t-il que je puisse réussir\nmon examen sans problème ? 4 Trouvez-vous que\ncette tablette soit très performante ? 5 Suppose-t-\nelle que nous allions avec elle à la piscine ? 6\nCrois-tu qu’il faille s’entraîner pour remporter le\nmatch ?",
+          "items": {
+            "2": "Croit-elle que vous vouliez déménager dans un autre quartier",
+            "3": "Pense-t-il que je puisse réussir mon examen sans problème",
+            "4": "Trouvez-vous que cette tablette soit très performante",
+            "5": "Suppose-t- elle que nous allions avec elle à la piscine",
+            "6": "Crois-tu qu’il faille s’entraîner pour remporter le match ?"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 30,
+      "unitId": "b1_u30",
+      "sourcePages": [
+        14,
+        15
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 14,
+          "rawText": "2 e, 3 b, 4 g, 5 h, 6 d, 7 a, 8 f.",
+          "items": {
+            "2": "e",
+            "3": "b",
+            "4": "g",
+            "5": "h",
+            "6": "d",
+            "7": "a",
+            "8": "f."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 14,
+          "rawText": "2 voir, 3 réussissent, 4 pouvoir, 5 puisses, 6 ait,\n7 viennes, 8 prendre.",
+          "items": {
+            "2": "voir",
+            "3": "réussissent",
+            "4": "pouvoir",
+            "5": "puisses",
+            "6": "ait",
+            "7": "viennes",
+            "8": "prendre."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 14,
+          "rawText": "2 Elle apprécie que ses copines se baignent quand\nil fait chaud. 3 Tu préfères qu’elles s’en aillent\navant qu’elles soient tristes. 4 Elle est déçue que\nje ne vienne pas avec vous au théâtre. 5 Il est\nsurprenant que tu ne saches pas utiliser cette\ntablette. 6 J’aime que vous mangiez des céréales\nau petit-déjeuner.",
+          "items": {
+            "2": "Elle apprécie que ses copines se baignent quand il fait chaud",
+            "3": "Tu préfères qu’elles s’en aillent avant qu’elles soient tristes",
+            "4": "Elle est déçue que je ne vienne pas avec vous au théâtre",
+            "5": "Il est surprenant que tu ne saches pas utiliser cette tablette",
+            "6": "J’aime que vous mangiez des céréales au petit-déjeuner."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 15,
+          "rawText": "Transcription et solution :\nSalut à tous !\nJe m’appelle Julien, j’ai 19 ans et je suis étudiant\nà l’université. Mes parents sont très contents que\nje fasse des études. J’apprécie moi aussi\nd’étudier, mais j’aime également faire du sport et\npuis j’adore voyager ! L’été prochain, je souhaite\npartir au Canada pour visiter les grands parcs\nnaturels. Ma copine préfèrerait que nous allions à\nla plage, car elle adore se baigner. J’aimerais que\nl’on puisse faire les deux, mais je doute que cela\nsoit possible…\nMon grand frère s’appelle Lucas et il a 22 ans.\nJ’aimerais aller faire de longues balades avec lui,\nmais il préfère jouer aux jeux vidéo. Mes parents\napprécieraient qu’il sorte mais lui, il n’en a jamais\nenvie ! Moi j’ai horreur de rester enfermé : on ne\nse ressemble pas du tout !",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        }
+      ]
+    },
+    {
+      "unitNumber": 31,
+      "unitId": "b1_u31",
+      "sourcePages": [
+        15
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 15,
+          "rawText": "2 f, 3 a, 4 g, 5 c, 6 h, 7 b, 8 d.",
+          "items": {
+            "2": "f",
+            "3": "a",
+            "4": "g",
+            "5": "c",
+            "6": "h",
+            "7": "b",
+            "8": "d."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 15,
+          "rawText": "2 comprenions, 3 remplissent, 4 puissiez, 5 sache,\n6 remporte, 7 boive, 8 sois.",
+          "items": {
+            "2": "comprenions",
+            "3": "remplissent",
+            "4": "puissiez",
+            "5": "sache",
+            "6": "remporte",
+            "7": "boive",
+            "8": "sois."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 15,
+          "rawText": "1 partent – aillent – viennent, 2 m’écriviez –\nsachiez – rendiez – veniez, 3 racontions –\ndonnions – arrêtions – allions, 4 puisse – surfe –\nenvoie – regarde.",
+          "items": {
+            "1": "partent – aillent – viennent",
+            "2": "m’écriviez – sachiez – rendiez – veniez",
+            "3": "racontions – donnions – arrêtions – allions",
+            "4": "puisse – surfe – envoie – regarde."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 15,
+          "rawText": "2 Elle a acheté cet ordinateur pour que son fils\npuisse travailler. 3 Nous avons pris des billets\npour que tu ailles au théâtre samedi soir. 4 Il s’est\narrêté sur le bord de la route pour que vous vous\nreposiez. 5 Tu as acheté un vélo tout neuf pour\nqu’il fasse un voyage cet été. 6 Il porte des\nlunettes de soleil pour ne pas qu’on le\nreconnaisse. 7 Ils ont écrit une longue lettre au\njournal pour qu’il la publie. 8 Avez-vous\ntéléphoné à l’agence pour que je voie\nl’appartement ?",
+          "items": {
+            "2": "Elle a acheté cet ordinateur pour que son fils puisse travailler",
+            "3": "Nous avons pris des billets pour que tu ailles au théâtre samedi soir",
+            "4": "Il s’est arrêté sur le bord de la route pour que vous vous reposiez",
+            "5": "Tu as acheté un vélo tout neuf pour qu’il fasse un voyage cet été",
+            "6": "Il porte des lunettes de soleil pour ne pas qu’on le reconnaisse",
+            "7": "Ils ont écrit une longue lettre au journal pour qu’il la publie",
+            "8": "Avez-vous téléphoné à l’agence pour que je voie l’appartement ?"
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 15,
+          "rawText": "Transcription et solution :\n1 Nous avons déménagé pour que tu puisses nous\nrendre visite plus souvent.\n2 Mes parents m’ont offert un séjour en\nAngleterre pour que j’apprenne l’anglais.\n3 Elle m’a téléphoné pour que je prenne le petit-\ndéjeuner avec elle.\n4 Nous avons travaillé tout l’été pour que tout soit\nfini avant votre arrivée.\n5 Elle m’a donné son numéro de téléphone pour\nque je l’appelle ce soir.\n6 Nous vous avons soutenu pour que vous\nréussissiez votre exploit.\n7 Elles lui ont dit toute la vérité pour qu’il ne soit\npas déçu.\n8 Il a fallu beaucoup de temps pour que vous\ncompreniez mon choix.",
+          "items": {
+            "1": "Nous avons déménagé pour que tu puisses nous rendre visite plus souvent.",
+            "2": "Mes parents m’ont offert un séjour en Angleterre pour que j’apprenne l’anglais.",
+            "3": "Elle m’a téléphoné pour que je prenne le petit- déjeuner avec elle.",
+            "4": "Nous avons travaillé tout l’été pour que tout soit fini avant votre arrivée.",
+            "5": "Elle m’a donné son numéro de téléphone pour que je l’appelle ce soir.",
+            "6": "Nous vous avons soutenu pour que vous réussissiez votre exploit.",
+            "7": "Elles lui ont dit toute la vérité pour qu’il ne soit pas déçu.",
+            "8": "Il a fallu beaucoup de temps pour que vous compreniez mon choix."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 15,
+          "rawText": "2 Les professeurs ont préparé les étudiants pour\nqu’ils passent leur examen. 3 Certains pays ont\ncréé des règles de circulation pour que les\nadolescents puissent conduire. 4 Les voyageurs\nattendent de manière ordonnée pour que la douane\nfasse tous les contrôles. 5 Il faut avoir un\ncomportement sportif pour que l’équipe remporte\nla compétition. 6 Nous devons nous entraîner pour\nque le spectacle de danse ait beaucoup de succès.",
+          "items": {
+            "2": "Les professeurs ont préparé les étudiants pour qu’ils passent leur examen",
+            "3": "Certains pays ont créé des règles de circulation pour que les adolescents puissent conduire",
+            "4": "Les voyageurs attendent de manière ordonnée pour que la douane fasse tous les contrôles",
+            "5": "Il faut avoir un comportement sportif pour que l’équipe remporte la compétition",
+            "6": "Nous devons nous entraîner pour que le spectacle de danse ait beaucoup de succès."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        }
+      ]
+    },
+    {
+      "unitNumber": 32,
+      "unitId": "b1_u32",
+      "sourcePages": [
+        15
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 15,
+          "rawText": "2 j, 3 f, 4 h, 5 d, 6 c, 7 a, 8 b, 9 g, 10 e.",
+          "items": {
+            "2": "j",
+            "3": "f",
+            "4": "h",
+            "5": "d",
+            "6": "c",
+            "7": "a",
+            "8": "b",
+            "9": "g",
+            "10": "e."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 15,
+          "rawText": "2 Parce que, 3 parce que, 4 Puisqu’, 5 Puisque, 6\nParce qu’, 7 Puisqu’, 8 parce qu’, 9 Puisque, 10\nparce qu’.",
+          "items": {
+            "2": "Parce que",
+            "3": "parce que",
+            "4": "Puisqu’",
+            "5": "Puisque",
+            "6": "Parce qu’",
+            "7": "Puisqu’",
+            "8": "parce qu’",
+            "9": "Puisque",
+            "10": "parce qu’."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 15,
+          "rawText": "2 grâce à, 3 à cause d’, 4 grâce à, 5 grâce à, 6 à\ncause de, 7 grâce à, 8 à cause de.",
+          "items": {
+            "2": "grâce à",
+            "3": "à cause d’",
+            "4": "grâce à",
+            "5": "grâce à",
+            "6": "à cause de",
+            "7": "grâce à",
+            "8": "à cause de."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 15,
+          "rawText": "2 Vu que, 3 Étant donné que, 4 parce qu’, 5 à\ncause de, 6 Sous prétexte qu’, 7 Comme, 8 Grâce\nà.",
+          "items": {
+            "2": "Vu que",
+            "3": "Étant donné que",
+            "4": "parce qu’",
+            "5": "à cause de",
+            "6": "Sous prétexte qu’",
+            "7": "Comme",
+            "8": "Grâce à."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 15,
+          "rawText": "Transcription et solution :\n1 Je ne pas peux venir chez toi ce soir parce que je\nsuis déjà prise.\n2 Puisque ma voiture est en panne, je vais\nprendre le métro.\n3 À cause de son mauvais caractère, elle n’a\npas beaucoup d’amis.\n4 Comme il a beaucoup plu, nous resterons à\nla maison aujourd’hui.\n5 Il a glissé et il s’est cassé une jambe parce\nqu’il y avait du verglas.\n6 Puisque tu n’as pas terminé tes devoirs, je\nne veux pas que tu sortes.\n7 Puisque les villes européennes sont très\npolluées, il faut avoir des attitudes plus\nécologiques.\n8 Ils ne veulent pas m’accompagner sous prétexte\nque je suis toujours en retard.",
+          "items": {
+            "1": "Je ne pas peux venir chez toi ce soir parce que je suis déjà prise.",
+            "2": "Puisque ma voiture est en panne, je vais prendre le métro.",
+            "3": "À cause de son mauvais caractère, elle n’a pas beaucoup d’amis.",
+            "4": "Comme il a beaucoup plu, nous resterons à la maison aujourd’hui.",
+            "5": "Il a glissé et il s’est cassé une jambe parce qu’il y avait du verglas.",
+            "6": "Puisque tu n’as pas terminé tes devoirs, je ne veux pas que tu sortes.",
+            "7": "Puisque les villes européennes sont très polluées, il faut avoir des attitudes plus écologiques.",
+            "8": "Ils ne veulent pas m’accompagner sous prétexte que je suis toujours en retard."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        }
+      ]
+    },
+    {
+      "unitNumber": 33,
+      "unitId": "b1_u33",
+      "sourcePages": [
+        16
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 16,
+          "rawText": "2 Nous avons manqué le bus, du coup nous\nsommes allés à la piscine à pied.\n3 Recopie cette adresse dans ton cahier, comme ça\ntu ne la perdras pas.\n4 Nous avons reçu un mail, par conséquent nous\ndevons y répondre.\n5 J’avais très faim quand je suis arrivé, alors j’ai\nmangé un sandwich au poulet.\n6 Mon cousin ne parle pas français, donc tu devras\nparler anglais avec lui.\n7 Mon ordinateur est en panne, du coup je dois le\nfaire réparer.\n8 Elle t’a donné sa nouvelle adresse, comme ça tu\npourras lui écrire.",
+          "items": {
+            "2": "Nous avons manqué le bus, du coup nous sommes allés à la piscine à pied.",
+            "3": "Recopie cette adresse dans ton cahier, comme ça tu ne la perdras pas.",
+            "4": "Nous avons reçu un mail, par conséquent nous devons y répondre.",
+            "5": "J’avais très faim quand je suis arrivé, alors j’ai mangé un sandwich au poulet.",
+            "6": "Mon cousin ne parle pas français, donc tu devras parler anglais avec lui.",
+            "7": "Mon ordinateur est en panne, du coup je dois le faire réparer.",
+            "8": "Elle t’a donné sa nouvelle adresse, comme ça tu pourras lui écrire."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 16,
+          "rawText": "2 c, 3 a, 4 h, 6 g, 8 e, 9 b, 10 f.",
+          "items": {
+            "2": "c",
+            "3": "a",
+            "4": "h",
+            "6": "g",
+            "8": "e",
+            "9": "b",
+            "10": "f."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 16,
+          "rawText": "2 Il faisait froid, c’est pourquoi il a allumé un feu.\n3 Elle parlait au téléphone, c’est pour cela qu’elle\na brûlé son rôti.\n4 Elle marchait beaucoup, donc elle a eu mal aux\npieds.\n5 Il était fatigué, si bien qu’il s’est endormi devant\nla télé.\n6 Il avait faim, par conséquent il s’est préparé un\nsandwich.",
+          "items": {
+            "2": "Il faisait froid, c’est pourquoi il a allumé un feu.",
+            "3": "Elle parlait au téléphone, c’est pour cela qu’elle a brûlé son rôti.",
+            "4": "Elle marchait beaucoup, donc elle a eu mal aux pieds.",
+            "5": "Il était fatigué, si bien qu’il s’est endormi devant la télé.",
+            "6": "Il avait faim, par conséquent il s’est préparé un sandwich."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 16,
+          "rawText": "Transcription et solution :\n1 Il a une telle envie de dormir qu’il ne se\ndéshabille pas avant de se coucher.\n2 Elle parle si bien anglais que tout le monde\npense qu’elle est anglaise.\n3 Nous étions tellement contents que nous avons\norganisé une grande fête.\n4 J’avais si froid que j’ai mis deux paires de\nchaussettes pour dormir.\n5 Vous étiez tellement tristes que vous n’avez rien\ndit pendant la soirée.\n6 Il avait un tel charme que tout le monde le\nregardait.\n7 Il était très gourmand, du coup il a fait un\nrégime alimentaire pour sa santé.\n8 Nous avions beaucoup d’idées, c’est pour cela\nque nous avons créé un nouveau projet.",
+          "items": {
+            "1": "Il a une telle envie de dormir qu’il ne se déshabille pas avant de se coucher.",
+            "2": "Elle parle si bien anglais que tout le monde pense qu’elle est anglaise.",
+            "3": "Nous étions tellement contents que nous avons organisé une grande fête.",
+            "4": "J’avais si froid que j’ai mis deux paires de chaussettes pour dormir.",
+            "5": "Vous étiez tellement tristes que vous n’avez rien dit pendant la soirée.",
+            "6": "Il avait un tel charme que tout le monde le regardait.",
+            "7": "Il était très gourmand, du coup il a fait un régime alimentaire pour sa santé.",
+            "8": "Nous avions beaucoup d’idées, c’est pour cela que nous avons créé un nouveau projet."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        }
+      ]
+    },
+    {
+      "unitNumber": 34,
+      "unitId": "b1_u34",
+      "sourcePages": [
+        16
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 16,
+          "rawText": "2 P, 3 P, 4 C, 5 P, 6 C.",
+          "items": {
+            "2": "P",
+            "3": "P",
+            "4": "C",
+            "5": "P",
+            "6": "C."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 16,
+          "rawText": "2 e, 3 a, 4 h, 5 b, 6 c, 7 d, 8 g.",
+          "items": {
+            "2": "e",
+            "3": "a",
+            "4": "h",
+            "5": "b",
+            "6": "c",
+            "7": "d",
+            "8": "g."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 16,
+          "rawText": "2 Il regarde toujours son portable dans l’espoir de\nrecevoir un texto. 3 Il participe à des émissions de\ntélévision en vue des élections. 4 Elle ne fait pas\nde bruit de peur de réveiller ses enfants. 5 Je fais\ndes économies afin de partir en vacances l’été\nprochain. 6 Tu téléphones à ta copine pour\nl’inviter au cinéma ce week-end.",
+          "items": {
+            "2": "Il regarde toujours son portable dans l’espoir de recevoir un texto",
+            "3": "Il participe à des émissions de télévision en vue des élections",
+            "4": "Elle ne fait pas de bruit de peur de réveiller ses enfants",
+            "5": "Je fais des économies afin de partir en vacances l’été prochain",
+            "6": "Tu téléphones à ta copine pour l’inviter au cinéma ce week-end."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 16,
+          "rawText": "2 changent, 3 comprenions, 4 voit, 5 puisse, 6\narriver, 7 comprenions, 8 éviter.",
+          "items": {
+            "2": "changent",
+            "3": "comprenions",
+            "4": "voit",
+            "5": "puisse",
+            "6": "arriver",
+            "7": "comprenions",
+            "8": "éviter."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 16,
+          "rawText": "Transcription et solution :\n1 Ils ont acheté des tablettes pour que les\nélèves puissent les utiliser à l’école.\n2 Elle a acheté une méthode d’espagnol pour que\nson mari apprenne cette langue.\n3 Ma mère fait attention à son argent afin que je\nm’achète un vélo.\n4 Il renonce à ce voyage de peur que sa femme ait\nun accident.\n5 Elle a acheté des billets pour que ses petits-\nenfants aillent au cirque ce week-end.\n6 Ils déménagent dans un autre quartier pour que\nleurs enfants soient plus près de l’école.\n7 Ils ne sont pas sortis ce week-end afin que\nleurs copains fassent leurs devoirs.\n8 Elles ont loué un DVD pour que leurs\ncousines puissent le regarder samedi soir.",
+          "items": {
+            "1": "Ils ont acheté des tablettes pour que les élèves puissent les utiliser à l’école.",
+            "2": "Elle a acheté une méthode d’espagnol pour que son mari apprenne cette langue.",
+            "3": "Ma mère fait attention à son argent afin que je m’achète un vélo.",
+            "4": "Il renonce à ce voyage de peur que sa femme ait un accident.",
+            "5": "Elle a acheté des billets pour que ses petits- enfants aillent au cirque ce week-end.",
+            "6": "Ils déménagent dans un autre quartier pour que leurs enfants soient plus près de l’école.",
+            "7": "Ils ne sont pas sortis ce week-end afin que leurs copains fassent leurs devoirs.",
+            "8": "Elles ont loué un DVD pour que leurs cousines puissent le regarder samedi soir."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        }
+      ]
+    },
+    {
+      "unitNumber": 35,
+      "unitId": "b1_u35",
+      "sourcePages": [
+        17
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 17,
+          "rawText": "2 e, 3 f, 4 a, 5 c, 6 b.",
+          "items": {
+            "2": "e",
+            "3": "f",
+            "4": "a",
+            "5": "c",
+            "6": "b."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 17,
+          "rawText": "2 concession, 3 concession, 4 opposition, 5\nconcession, 6 opposition, 7 concession, 8\nconcession.",
+          "items": {
+            "2": "concession",
+            "3": "concession",
+            "4": "opposition",
+            "5": "concession",
+            "6": "opposition",
+            "7": "concession",
+            "8": "concession."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 17,
+          "rawText": "2 Bien qu’, 3 même si, 4 Malgré, 5 par contre, 6\nsans, 7 par contre, 8 Malgré.",
+          "items": {
+            "2": "Bien qu’",
+            "3": "même si",
+            "4": "Malgré",
+            "5": "par contre",
+            "6": "sans",
+            "7": "par contre",
+            "8": "Malgré."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 17,
+          "rawText": "2 était, 3 fasses, 4 ait, 5 connaissent, 6 demandent,\n7 puissions, 8 écoutent.",
+          "items": {
+            "2": "était",
+            "3": "fasses",
+            "4": "ait",
+            "5": "connaissent",
+            "6": "demandent",
+            "7": "puissions",
+            "8": "écoutent."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 17,
+          "rawText": "Transcription et solution :\n1 Guillaume est passé chez nous, sans que je le\nvoie.\n2 Elle a acheté un CD pour ton anniversaire au\nlieu d’acheter un livre.\n3 Malgré le froid, Alice et Anaïs sont sorties se\npromener.\n4 Mes grands-parents sont partis en vacances sans\nque personne ne le sache.\n5 Ce film a eu beaucoup de succès en dépit d’une\nmauvaise critique.\n6 Mon frère est parti au cinéma au lieu de rester\ndans sa chambre.",
+          "items": {
+            "1": "Guillaume est passé chez nous, sans que je le voie.",
+            "2": "Elle a acheté un CD pour ton anniversaire au lieu d’acheter un livre.",
+            "3": "Malgré le froid, Alice et Anaïs sont sorties se promener.",
+            "4": "Mes grands-parents sont partis en vacances sans que personne ne le sache.",
+            "5": "Ce film a eu beaucoup de succès en dépit d’une mauvaise critique.",
+            "6": "Mon frère est parti au cinéma au lieu de rester dans sa chambre."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        }
+      ]
+    },
+    {
+      "unitNumber": 36,
+      "unitId": "b1_u36",
+      "sourcePages": [
+        17
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 17,
+          "rawText": "2 d, 3 c, 4 f, 5 a, 6 e.",
+          "items": {
+            "2": "d",
+            "3": "c",
+            "4": "f",
+            "5": "a",
+            "6": "e."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 17,
+          "rawText": "2 vas – verras, 3 acceptent – signerons, 4\nregardent – auront, 6 habitiez – aiderions, 7\npouvaient – achèteraient, 8 prenions – irions, 10\navait été – aurais acheté, 11 étais venu – aurais vu,\n12 avions pris – aurions assisté.",
+          "items": {
+            "2": "vas – verras",
+            "3": "acceptent – signerons",
+            "4": "regardent – auront",
+            "6": "habitiez – aiderions",
+            "7": "pouvaient – achèteraient",
+            "8": "prenions – irions",
+            "10": "avait été – aurais acheté",
+            "11": "étais venu – aurais vu",
+            "12": "avions pris – aurions assisté."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 17,
+          "rawText": "2 preniez, 3 choisisses, 4 rentres, 5 ait, 6 offriez.",
+          "items": {
+            "2": "preniez",
+            "3": "choisisses",
+            "4": "rentres",
+            "5": "ait",
+            "6": "offriez."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 17,
+          "rawText": "Transcription et solution :\nMonsieur Lambert a acheté la maison à la\ncampagne que vous voyez sur le dessin numéro 1.\nIl voudrait faire des transformations pour que sa\nmaison ressemble au dessin numéro 2. Pour\nl’instant, il n’a pas obtenu le prêt de sa banque\npour faire les travaux. Alors, il rêve…\n« Si j’avais de l’argent, je changerais d’abord les\nfenêtres. Je rajouterais une fenêtre au premier\nétage et une fenêtre sur le côté de la véranda. Je\nferais construire un garage derrière la maison et je\nchangerais la porte. J’enlèverais la clôture pour\nconstruire une piscine. Les arbres seraient sur le\ncôté et la piscine devant la maison. J’enlèverais\nles volets pour avoir plus de lumière. Ce serait une\ngrande maison, moderne et confortable, loin de la\nville. »",
+          "items": {},
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        }
+      ]
+    },
+    {
+      "unitNumber": 37,
+      "unitId": "b1_u37",
+      "sourcePages": [
+        17
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 17,
+          "rawText": "2 pendant, 3 à partir de, 4 Ça fait, 5 dès, 6 il y a.",
+          "items": {
+            "2": "pendant",
+            "3": "à partir de",
+            "4": "Ça fait",
+            "5": "dès",
+            "6": "il y a."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 17,
+          "rawText": "2 Ça fait / Voilà / Il y a, 3 jusqu’à, 4 pendant, 5 en,\n6 aprés.",
+          "items": {
+            "2": "Ça fait / Voilà / Il y a",
+            "3": "jusqu’à",
+            "4": "pendant",
+            "5": "en",
+            "6": "aprés."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 17,
+          "rawText": "2 avant qu’, 3 depuis que, 4 au moment où, 5\navant de, 6 alors qu’, 7 dès que, 8 en attendant\nque.",
+          "items": {
+            "2": "avant qu’",
+            "3": "depuis que",
+            "4": "au moment où",
+            "5": "avant de",
+            "6": "alors qu’",
+            "7": "dès que",
+            "8": "en attendant que."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 17,
+          "rawText": "2 entrais, 3 progresseront, 4 étions, 5 aie, 6 ait, 7\nest arrivée, 8 joueras.",
+          "items": {
+            "2": "entrais",
+            "3": "progresseront",
+            "4": "étions",
+            "5": "aie",
+            "6": "ait",
+            "7": "est arrivée",
+            "8": "joueras."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 17,
+          "rawText": "Transcription et solution :\n1 Ça fait plus de deux semaines que je ne surfe\nplus sur Internet.\n2 Ils s’amusaient tellement qu’ils sont restés chez\nlui jusqu’à minuit.\n3 Elle a été très rapide, car elle a fait ce parcours\nen moins d’une heure.\n4 Depuis que nous sommes partis, il n’y a pas eu\nune seule journée de beau temps.\n5 Nous vous rendrons visite dès que nous aurons\nquelques jours de vacances.\n6 Il a commencé son nouveau travail il y a environ\ntrois semaines.\n7 Nous devons nous dépêcher de rentrer avant\nqu’il ne se mette à pleuvoir.\n8 J’ai pris mon petit-déjeuner en attendant que\nvous finissiez de vous habiller.",
+          "items": {
+            "1": "Ça fait plus de deux semaines que je ne surfe plus sur Internet.",
+            "2": "Ils s’amusaient tellement qu’ils sont restés chez lui jusqu’à minuit.",
+            "3": "Elle a été très rapide, car elle a fait ce parcours en moins d’une heure.",
+            "4": "Depuis que nous sommes partis, il n’y a pas eu une seule journée de beau temps.",
+            "5": "Nous vous rendrons visite dès que nous aurons quelques jours de vacances.",
+            "6": "Il a commencé son nouveau travail il y a environ trois semaines.",
+            "7": "Nous devons nous dépêcher de rentrer avant qu’il ne se mette à pleuvoir.",
+            "8": "J’ai pris mon petit-déjeuner en attendant que vous finissiez de vous habiller."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        }
+      ]
+    },
+    {
+      "unitNumber": 38,
+      "unitId": "b1_u38",
+      "sourcePages": [
+        17,
+        18
+      ],
+      "exercises": [
+        {
+          "exerciseNumber": 1,
+          "sourcePage": 18,
+          "rawText": "2 PT, 3 PR, 4 PR, 5 PT, 6 PR.",
+          "items": {
+            "2": "PT",
+            "3": "PR",
+            "4": "PR",
+            "5": "PT",
+            "6": "PR."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 2,
+          "sourcePage": 18,
+          "rawText": "2 C’est lui qui a fait toute la programmation du\nfestival tout seul. 3 Ce sont elles qui mangent des\nbonbons toute la journée. 4 C’est moi qui ai\nenvoyé les invitations pour la fête des\nassociations. 5 C’est lui qui a eu beaucoup de\nsuccès cette année. 6 C’est nous qui voyageons en\ntrain pendant les vacances.",
+          "items": {
+            "2": "C’est lui qui a fait toute la programmation du festival tout seul",
+            "3": "Ce sont elles qui mangent des bonbons toute la journée",
+            "4": "C’est moi qui ai envoyé les invitations pour la fête des associations",
+            "5": "C’est lui qui a eu beaucoup de succès cette année",
+            "6": "C’est nous qui voyageons en train pendant les vacances."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 3,
+          "sourcePage": 18,
+          "rawText": "2 C’est le métro qu’il prend toujours pour aller au\nbureau. 3 C’est toi qui ne l’aides jamais à faire ses\nexercices de maths. 4 C’est nous qui téléphonons\nà Justine tous les matins. 5 C’est une belle voiture\nd’occasion que vous avez achetée. 6 Ce sont eux\nqui arrivent toujours à l’heure à notre rendez-\nvous.",
+          "items": {
+            "2": "C’est le métro qu’il prend toujours pour aller au bureau",
+            "3": "C’est toi qui ne l’aides jamais à faire ses exercices de maths",
+            "4": "C’est nous qui téléphonons à Justine tous les matins",
+            "5": "C’est une belle voiture d’occasion que vous avez achetée",
+            "6": "Ce sont eux qui arrivent toujours à l’heure à notre rendez- vous."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 4,
+          "sourcePage": 18,
+          "rawText": "2 C’est avec les Lambert qu’on y va ? 3 C’est à\nNice que tu l’as acheté ? 4 C’est nous qui venons\nde lui téléphoner. 5 C’est en Suisse qu’ils vont se\nrevoir ? 6 C’est à 17 heures qu’ils ont rendez-\nvous. 7 C’est Mathieu qui viendra chercher le\njournal. 8 C’est ce film de science-fiction qui leur\na fait peur.",
+          "items": {
+            "2": "C’est avec les Lambert qu’on y va",
+            "3": "C’est à Nice que tu l’as acheté",
+            "4": "C’est nous qui venons de lui téléphoner",
+            "5": "C’est en Suisse qu’ils vont se revoir",
+            "6": "C’est à 17 heures qu’ils ont rendez- vous",
+            "7": "C’est Mathieu qui viendra chercher le journal",
+            "8": "C’est ce film de science-fiction qui leur a fait peur."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 5,
+          "sourcePage": 18,
+          "rawText": "2 Ce qui me va bien, c’est le bleu. 3 Ce qui me\nferait plaisir, c’est aller dans un restaurant. 4 Ce\nque j’aime beaucoup en peinture, c’est\nl’impressionnisme. 5 Ce que j’admire de cette\npersonne, c’est l’esprit. 6 Ce qui m’attire\nénormément, ce sont les paysages africains.",
+          "items": {
+            "2": "Ce qui me va bien, c’est le bleu",
+            "3": "Ce qui me ferait plaisir, c’est aller dans un restaurant",
+            "4": "Ce que j’aime beaucoup en peinture, c’est l’impressionnisme",
+            "5": "Ce que j’admire de cette personne, c’est l’esprit",
+            "6": "Ce qui m’attire énormément, ce sont les paysages africains."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": false
+        },
+        {
+          "exerciseNumber": 6,
+          "sourcePage": 18,
+          "rawText": "Transcription et solution :\n1 Ce sont les livres que j’ai achetés la semaine\ndernière.\n2 C’est la voiture que quelqu’un a louée pour le\nvoyage.\n3 C’est l’hôtel où mes parents ont séjourné.\n4 Ce sont les amis sur qui nous pouvons compter.\n5 C’est le gâteau que ma mère a préparé hier soir.\n6 C’est la lettre de ma grand-mère que vous avez\nlue.\n7 C’est la chaise sur laquelle le professeur est\nassis.\n8 Ce sont les vêtements que j’ai mis dans ma\nvalise.",
+          "items": {
+            "1": "Ce sont les livres que j’ai achetés la semaine dernière.",
+            "2": "C’est la voiture que quelqu’un a louée pour le voyage.",
+            "3": "C’est l’hôtel où mes parents ont séjourné.",
+            "4": "Ce sont les amis sur qui nous pouvons compter.",
+            "5": "C’est le gâteau que ma mère a préparé hier soir.",
+            "6": "C’est la lettre de ma grand-mère que vous avez lue.",
+            "7": "C’est la chaise sur laquelle le professeur est assis.",
+            "8": "Ce sont les vêtements que j’ai mis dans ma valise."
+          },
+          "isOpenEnded": false,
+          "hasTranscriptAndSolution": true
+        }
+      ]
+    }
+  ],
+  "bilan": {
+    "sourcePages": [
+      18,
+      19,
+      20
+    ],
+    "exercises": [
+      {
+        "exerciseNumber": 1,
+        "sourcePage": 18,
+        "rawText": "1 celui, 2 celle, 3 celle-ci, 4 celui, 5 celui-ci,\n6 celles, 7 celui, 8 ceux.",
+        "items": {
+          "1": "celui",
+          "2": "celle",
+          "3": "celle-ci",
+          "4": "celui",
+          "5": "celui-ci",
+          "6": "celles",
+          "7": "celui",
+          "8": "ceux."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 2,
+        "sourcePage": 18,
+        "rawText": "1 Oui, c’est la leur. 2 Oui, ce sont les miennes.\n3 Non, ce n’est pas le nôtre. 4 Oui, ce sont les\nleurs. 5 Non, ce n’est pas le sien. 6 Oui, ce sont\nles miennes. 7 Non, ce ne sont pas les nôtres.\n8 Non, ce n’est pas le mien.",
+        "items": {
+          "1": "Oui, c’est la leur",
+          "2": "Oui, ce sont les miennes",
+          "3": "Non, ce n’est pas le nôtre",
+          "4": "Oui, ce sont les leurs",
+          "5": "Non, ce n’est pas le sien",
+          "6": "Oui, ce sont les miennes",
+          "7": "Non, ce ne sont pas les nôtres",
+          "8": "Non, ce n’est pas le mien."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 3,
+        "sourcePage": 18,
+        "rawText": "1 Oui, nous les leur offrons. 2 Oui, je le lui\nachète. 3 Non, je ne la lui donne pas. 4 Non,\nnous ne les leur laissons pas. 5 Oui, il les lui\noffre. 6 Non, nous ne le leur enverrons pas.\n7 Oui, je la leur dis. 8 Non, nous ne la lui\ndonnerons pas.",
+        "items": {
+          "1": "Oui, nous les leur offrons",
+          "2": "Oui, je le lui achète",
+          "3": "Non, je ne la lui donne pas",
+          "4": "Non, nous ne les leur laissons pas",
+          "5": "Oui, il les lui offre",
+          "6": "Non, nous ne le leur enverrons pas",
+          "7": "Oui, je la leur dis",
+          "8": "Non, nous ne la lui donnerons pas."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 4,
+        "sourcePage": 18,
+        "rawText": "1 tous, 2 tout, 3 Toutes, 4 tous, 5 toutes, 6\nTout, 7 tout, 8 toutes.",
+        "items": {
+          "1": "tous",
+          "2": "tout",
+          "3": "Toutes",
+          "4": "tous",
+          "5": "toutes",
+          "6": "Tout",
+          "7": "tout",
+          "8": "toutes."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 5,
+        "sourcePage": 18,
+        "rawText": "1 chaque, 2 Certains, 3 aucune, 4 Chacun, 5\nCertaines, 6 Chaque.",
+        "items": {
+          "1": "chaque",
+          "2": "Certains",
+          "3": "aucune",
+          "4": "Chacun",
+          "5": "Certaines",
+          "6": "Chaque."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 6,
+        "sourcePage": 18,
+        "rawText": "1 quelque, 2 quelques, 3 Quelle que, 4\nquelque, 5 quels que, 6 quelques.",
+        "items": {
+          "1": "quelque",
+          "2": "quelques",
+          "3": "Quelle que",
+          "4": "quelque",
+          "5": "quels que",
+          "6": "quelques."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 7,
+        "sourcePage": 18,
+        "rawText": "1 n’importe lequel, 2 n’importe qui, 3\nn’importe quelle, 4 n’importe comment, 5\nquelconque, 6 n’importe où.",
+        "items": {
+          "1": "n’importe lequel",
+          "2": "n’importe qui",
+          "3": "n’importe quelle",
+          "4": "n’importe comment",
+          "5": "quelconque",
+          "6": "n’importe où."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 8,
+        "sourcePage": 18,
+        "rawText": "1 où, 2 dont, 3 qu’, 4 qui, 5 qui, 6 que.",
+        "items": {
+          "1": "où",
+          "2": "dont",
+          "3": "qu’",
+          "4": "qui",
+          "5": "qui",
+          "6": "que."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 9,
+        "sourcePage": 18,
+        "rawText": "1 sans laquelle, 2 dans lequel, 3 sur qui, 4\navec lesquels, 5 pour qui, 6 par laquelle.",
+        "items": {
+          "1": "sans laquelle",
+          "2": "dans lequel",
+          "3": "sur qui",
+          "4": "avec lesquels",
+          "5": "pour qui",
+          "6": "par laquelle."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 10,
+        "sourcePage": 18,
+        "rawText": "1 de laquelle, 2 Lesquelles, 3 à laquelle, 4\nLequel, 5 Desquelles, 6 Lesquels, 7 Laquelle,\n8 Auquel.",
+        "items": {
+          "1": "de laquelle",
+          "2": "Lesquelles",
+          "3": "à laquelle",
+          "4": "Lequel",
+          "5": "Desquelles",
+          "6": "Lesquels",
+          "7": "Laquelle",
+          "8": "Auquel."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 11,
+        "sourcePage": 19,
+        "rawText": "1 Ils sont exceptionnels : ils ont traversé cette\népreuve courageusement. 2 Lorsque je suis\ndescendu de l’avion, mes amis m’ont accueilli\nchaleureusement. 3 Je ne suis pas surpris de\nsa réussite, car il a mené ce projet\npassionnément. 4 Tu peux avoir entièrement\nconfiance en lui : il conduit toujours\nprudemment. 5 Elle lui a demandé\naimablement de l’accompagner à la gare pour\nprendre son train. 6 Gabriel et Sébastien nous\nont démontré vigoureusement qu’ils avaient\nraison.",
+        "items": {
+          "1": "Ils sont exceptionnels : ils ont traversé cette épreuve courageusement",
+          "2": "Lorsque je suis descendu de l’avion, mes amis m’ont accueilli chaleureusement",
+          "3": "Je ne suis pas surpris de sa réussite, car il a mené ce projet passionnément",
+          "4": "Tu peux avoir entièrement confiance en lui : il conduit toujours prudemment",
+          "5": "Elle lui a demandé aimablement de l’accompagner à la gare pour prendre son train",
+          "6": "Gabriel et Sébastien nous ont démontré vigoureusement qu’ils avaient raison."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 12,
+        "sourcePage": 19,
+        "rawText": "1 Julien n’a ni faim ni soif. 2 Camille ne peut\npartir ni à la mer ni à la montagne. 3 Ni\nSophie ni moi ne pouvons vous accompagner.\n4 Ni le prof d’anglais ni le prof d’histoire\nn’étaient là hier. 5 Émilie ne peut ni boire ni\nmanger aujourd’hui. 6 Ni Julien ni Romain\nn’a terminé premier.",
+        "items": {
+          "1": "Julien n’a ni faim ni soif",
+          "2": "Camille ne peut partir ni à la mer ni à la montagne",
+          "3": "Ni Sophie ni moi ne pouvons vous accompagner",
+          "4": "Ni le prof d’anglais ni le prof d’histoire n’étaient là hier",
+          "5": "Émilie ne peut ni boire ni manger aujourd’hui",
+          "6": "Ni Julien ni Romain n’a terminé premier."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 13,
+        "sourcePage": 19,
+        "rawText": "1 vu – pu, 2 venue – allés, 3 vu – invités –\norganisée, 4 acheté, 5 mises, 6 fait.",
+        "items": {
+          "1": "vu – pu",
+          "2": "venue – allés",
+          "3": "vu – invités – organisée",
+          "4": "acheté",
+          "5": "mises",
+          "6": "fait."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 14,
+        "sourcePage": 19,
+        "rawText": "1 sont allés – se sont couchés, 2 sommes allés\n– nous sommes lavé, 3 se sont vues – se sont\nsouri, 4 sommes partis – nous sommes\namusés, 5 a économisé – s’est acheté, 6 a été\n– se sont ennuyées.",
+        "items": {
+          "1": "sont allés – se sont couchés",
+          "2": "sommes allés – nous sommes lavé",
+          "3": "se sont vues – se sont souri",
+          "4": "sommes partis – nous sommes amusés",
+          "5": "a économisé – s’est acheté",
+          "6": "a été – se sont ennuyées."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 15,
+        "sourcePage": 19,
+        "rawText": "Agent de police : Alors, où étiez-vous hier à\n18 heures ?\nAntoine : J’étais sur le quai du métro Opéra.\nAgent de police : Et que faisiez-vous ?\nAntoine : J’étais assis et j’attendais le métro.\nAgent de police : Qu’avez-vous vu ?\nAntoine : Un homme s’est approché d’une\njeune femme, et il lui a pris son sac.\nAgent de police : Et que s’est-il passé\nensuite ?\nAntoine : La jeune femme a crié. L’homme\nest parti dans un couloir. Il courait très vite !",
+        "items": {
+          "18": "heures ? Antoine : J’étais sur le quai du métro Opéra. Agent de police : Et que faisiez-vous ? Antoine : J’étais assis et j’attendais le métro. Agent de police : Qu’avez-vous vu ? Antoine : Un homme s’est approché d’une jeune femme, et il lui a pris son sac. Agent de police : Et que s’est-il passé ensuite ? Antoine : La jeune femme a crié. L’homme est parti dans un couloir. Il courait très vite !"
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 16,
+        "sourcePage": 19,
+        "rawText": "1 s’était levée, 2 étions partis, 3 avait acheté, 4\nétaient descendues, 5 avais offerte, 6 avions\npris, 7 aviez regardé, 8 était sortie.",
+        "items": {
+          "1": "s’était levée",
+          "2": "étions partis",
+          "3": "avait acheté",
+          "4": "étaient descendues",
+          "5": "avais offerte",
+          "6": "avions pris",
+          "7": "aviez regardé",
+          "8": "était sortie."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 17,
+        "sourcePage": 19,
+        "rawText": "1 Ils ont pu remporter le championnat cette\nannée en s’entraînant tous les jours. 2 Elle\ns’est fait mal au dos en portant des cartons\ntrès lourds. 3 Elle a réussi à préparer ce\ndélicieux repas en suivant des cours de\ncuisine. 4 Nous sommes allés au Canada en\nprenant l’avion. 5 J’ai appris à parler\nportugais en partant un an à Lisbonne. 6 On\npeut réussir à maigrir en faisant du sport et en\nmangeant moins.",
+        "items": {
+          "1": "Ils ont pu remporter le championnat cette année en s’entraînant tous les jours",
+          "2": "Elle s’est fait mal au dos en portant des cartons très lourds",
+          "3": "Elle a réussi à préparer ce délicieux repas en suivant des cours de cuisine",
+          "4": "Nous sommes allés au Canada en prenant l’avion",
+          "5": "J’ai appris à parler portugais en partant un an à Lisbonne",
+          "6": "On peut réussir à maigrir en faisant du sport et en mangeant moins."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 18,
+        "sourcePage": 19,
+        "rawText": "1 Un excellent film de science-fiction a été\nréalisé par le réalisateur Steven Spielberg. 2\nUne toute nouvelle tablette a été achetée par\nGuillaume et Thomas. 3 Une nouvelle école et\nun nouveau stade seront construits dans notre\nquartier. 4 Cette très jeune actrice italienne est\nconnue et respectée de tout le monde. 5 Le\ncésar du meilleur acteur a été remporté par\nRomain Duris. 6 L’année prochaine, une\nnouvelle compétition sera organisée par la\nfédération.",
+        "items": {
+          "1": "Un excellent film de science-fiction a été réalisé par le réalisateur Steven Spielberg",
+          "2": "Une toute nouvelle tablette a été achetée par Guillaume et Thomas",
+          "3": "Une nouvelle école et un nouveau stade seront construits dans notre quartier",
+          "4": "Cette très jeune actrice italienne est connue et respectée de tout le monde",
+          "5": "Le césar du meilleur acteur a été remporté par Romain Duris",
+          "6": "L’année prochaine, une nouvelle compétition sera organisée par la fédération."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 19,
+        "sourcePage": 19,
+        "rawText": "1 Pierre et Julien nous disent qu’ils ne veulent\npas faire leurs devoirs tout de suite. 2 Nicolas\nm’avait dit qu’il aimait beaucoup la montagne\net les sports d’hiver. 3 Sébastien nous a dit\nqu’il irait en vacances en Bretagne au mois de\njuillet. 4 Charlotte t’a dit qu’elle voulait aller\nau cinéma cet après-midi-là avec ses cousins.\n5 Camille a affirmé qu’elle partirait faire un\ngrand voyage avec Marine et Margaux. 6\nGabriel et Alexandre avaient dit qu’ils\nvoulaient faire des photos de la mer.",
+        "items": {
+          "1": "Pierre et Julien nous disent qu’ils ne veulent pas faire leurs devoirs tout de suite",
+          "2": "Nicolas m’avait dit qu’il aimait beaucoup la montagne et les sports d’hiver",
+          "3": "Sébastien nous a dit qu’il irait en vacances en Bretagne au mois de juillet",
+          "4": "Charlotte t’a dit qu’elle voulait aller au cinéma cet après-midi-là avec ses cousins",
+          "5": "Camille a affirmé qu’elle partirait faire un grand voyage avec Marine et Margaux",
+          "6": "Gabriel et Alexandre avaient dit qu’ils voulaient faire des photos de la mer."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 20,
+        "sourcePage": 19,
+        "rawText": "1 Je me demande si elle veut toujours avoir\nraison. 2 Je voudrais savoir s’ils ont fini de\njouer ensemble. 3 Je me demande si ça leur\nferait plaisir de venir. 4 Je ne sais pas s’ils\naimeraient partir à la mer. 5 Je voudrais savoir\noù elle a trouvé ce jeans. 6 Nous nous\ndemandons pourquoi il ne veut plus sortir\navec nous. 7 Je ne sais pas avec qui ils en ont\nparlé. 8 Je voudrais savoir d’où il est parti\npour son voyage en Afrique.",
+        "items": {
+          "1": "Je me demande si elle veut toujours avoir raison",
+          "2": "Je voudrais savoir s’ils ont fini de jouer ensemble",
+          "3": "Je me demande si ça leur ferait plaisir de venir",
+          "4": "Je ne sais pas s’ils aimeraient partir à la mer",
+          "5": "Je voudrais savoir où elle a trouvé ce jeans",
+          "6": "Nous nous demandons pourquoi il ne veut plus sortir avec nous",
+          "7": "Je ne sais pas avec qui ils en ont parlé",
+          "8": "Je voudrais savoir d’où il est parti pour son voyage en Afrique."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 21,
+        "sourcePage": 20,
+        "rawText": "1 plus – qu’, 2 comme quand, 3 moins – que,\n4 autant – qu’, 5 comme pendant, 6 autant\nque.",
+        "items": {
+          "1": "plus – qu’",
+          "2": "comme quand",
+          "3": "moins – que",
+          "4": "autant – qu’",
+          "5": "comme pendant",
+          "6": "autant que."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 22,
+        "sourcePage": 20,
+        "rawText": "1 la meilleure, 2 le pire / le plus mauvais, 3 le\nmoindre, 4 les meilleures, 5 la plus petite, 6\nles pires / les plus mauvaises.",
+        "items": {
+          "1": "la meilleure",
+          "2": "le pire / le plus mauvais",
+          "3": "le moindre",
+          "4": "les meilleures",
+          "5": "la plus petite",
+          "6": "les pires / les plus mauvaises."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 23,
+        "sourcePage": 20,
+        "rawText": "1 voudrons, 2 partiras, 3 arriveront, 4 devrez,\n5 préparera, 6 prendrai.",
+        "items": {
+          "1": "voudrons",
+          "2": "partiras",
+          "3": "arriveront",
+          "4": "devrez",
+          "5": "préparera",
+          "6": "prendrai."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 24,
+        "sourcePage": 20,
+        "rawText": "1 Il faudrait / Il aurait fallu écouter les\nconseils de vos amis.\n2 Nous préférerions / Nous aurions préféré ne\npas partir pendant les vacances.\n3 Vous devriez / Vous auriez dû étudier et\nréviser pour votre examen !\n4 Ils viendraient / Ils seraient venus vous voir\nbeaucoup plus souvent.\n5 Je pourrais / J’aurais pu m’acheter un\nnouvel ordinateur.\n6 Tu devrais / Tu aurais dû maintenir ce\nrythme jusqu’à la fin du mois.",
+        "items": {
+          "1": "Il faudrait / Il aurait fallu écouter les conseils de vos amis.",
+          "2": "Nous préférerions / Nous aurions préféré ne pas partir pendant les vacances.",
+          "3": "Vous devriez / Vous auriez dû étudier et réviser pour votre examen !",
+          "4": "Ils viendraient / Ils seraient venus vous voir beaucoup plus souvent.",
+          "5": "Je pourrais / J’aurais pu m’acheter un nouvel ordinateur.",
+          "6": "Tu devrais / Tu aurais dû maintenir ce rythme jusqu’à la fin du mois."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 25,
+        "sourcePage": 20,
+        "rawText": "1 c, 2 e, 3 a, 4 f, 5 b, 6 d.",
+        "items": {
+          "1": "c",
+          "2": "e",
+          "3": "a",
+          "4": "f",
+          "5": "b",
+          "6": "d."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 26,
+        "sourcePage": 20,
+        "rawText": "1 finisse, 2 aillent, 3 ait, 4 puisse, 5 vienne, 6\nremplissions.",
+        "items": {
+          "1": "finisse",
+          "2": "aillent",
+          "3": "ait",
+          "4": "puisse",
+          "5": "vienne",
+          "6": "remplissions."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 27,
+        "sourcePage": 20,
+        "rawText": "1 aura, 2 aille, 3 sache, 4 viendrons, 5 soyez,\n6 réussiras.",
+        "items": {
+          "1": "aura",
+          "2": "aille",
+          "3": "sache",
+          "4": "viendrons",
+          "5": "soyez",
+          "6": "réussiras."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 28,
+        "sourcePage": 20,
+        "rawText": "1 ayez, 2 apprendre, 3 soyons, 4 voir, 5\npuissiez, 6 devoir.",
+        "items": {
+          "1": "ayez",
+          "2": "apprendre",
+          "3": "soyons",
+          "4": "voir",
+          "5": "puissiez",
+          "6": "devoir."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 29,
+        "sourcePage": 20,
+        "rawText": "1 d – obtienne, 2 a – achetions, 3 f – puissent,\n4 e – fassent, 5 c – dise, 6 b – passions.",
+        "items": {
+          "1": "d – obtienne",
+          "2": "a – achetions",
+          "3": "f – puissent",
+          "4": "e – fassent",
+          "5": "c – dise",
+          "6": "b – passions."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 30,
+        "sourcePage": 20,
+        "rawText": "1 Sous prétexte qu’, 2 Vu que, 3 parce qu’, 4 à\ncause des, 5 Comme, 6 Étant donné que.",
+        "items": {
+          "1": "Sous prétexte qu’",
+          "2": "Vu que",
+          "3": "parce qu’",
+          "4": "à cause des",
+          "5": "Comme",
+          "6": "Étant donné que."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 31,
+        "sourcePage": 20,
+        "rawText": "1 Nous avions très faim, c’est pourquoi nous\navons mangé un sandwich. 2 Je n’ai pas\ncompris ce qu’il a dit, donc tu devras tout\nm’expliquer. 3 Elles ont raté le bus, du coup\nelles ne sont pas allées au lycée. 4 Il était très\ntard, par conséquent nous avons dû nous\ndépêcher. 5 Allez vous reposer, comme ça\nvous serez en forme pour la compétition. 6 Je\nn’avais pas envie de sortir, alors je suis resté\nchez moi.",
+        "items": {
+          "1": "Nous avions très faim, c’est pourquoi nous avons mangé un sandwich",
+          "2": "Je n’ai pas compris ce qu’il a dit, donc tu devras tout m’expliquer",
+          "3": "Elles ont raté le bus, du coup elles ne sont pas allées au lycée",
+          "4": "Il était très tard, par conséquent nous avons dû nous dépêcher",
+          "5": "Allez vous reposer, comme ça vous serez en forme pour la compétition",
+          "6": "Je n’avais pas envie de sortir, alors je suis resté chez moi."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 32,
+        "sourcePage": 20,
+        "rawText": "1 de peur de, 2 dans l’espoir d’, 3 dans\nl’espoir de, 4 dans l’espoir de, 5 de peur de, 6\nde peur de.",
+        "items": {
+          "1": "de peur de",
+          "2": "dans l’espoir d’",
+          "3": "dans l’espoir de",
+          "4": "dans l’espoir de",
+          "5": "de peur de",
+          "6": "de peur de."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 33,
+        "sourcePage": 20,
+        "rawText": "1 Bien qu’, 2 même si, 3 par contre, 4 au lieu\nde, 5 sans, 6 malgré.",
+        "items": {
+          "1": "Bien qu’",
+          "2": "même si",
+          "3": "par contre",
+          "4": "au lieu de",
+          "5": "sans",
+          "6": "malgré."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 34,
+        "sourcePage": 20,
+        "rawText": "1 étaient, 2 fassiez, 3 ait, 4 ayons, 5 soit, 6\nfait.",
+        "items": {
+          "1": "étaient",
+          "2": "fassiez",
+          "3": "ait",
+          "4": "ayons",
+          "5": "soit",
+          "6": "fait."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 35,
+        "sourcePage": 20,
+        "rawText": "1 sortions, 2 fasse, 3 aient, 4 était, 5 soyez, 6\nprennent.",
+        "items": {
+          "1": "sortions",
+          "2": "fasse",
+          "3": "aient",
+          "4": "était",
+          "5": "soyez",
+          "6": "prennent."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 36,
+        "sourcePage": 20,
+        "rawText": "1 ne pourrez pas, 2 serions, 3 veuille, 4 ayez,\n5 n’auriez pas eu, 6 n’aurions pas raté.",
+        "items": {
+          "1": "ne pourrez pas",
+          "2": "serions",
+          "3": "veuille",
+          "4": "ayez",
+          "5": "n’auriez pas eu",
+          "6": "n’aurions pas raté."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 37,
+        "sourcePage": 20,
+        "rawText": "1 au moment où, 2 depuis qu’, 3 Depuis que,\n4 avant qu’, 5 au moment où, 6 avant qu’.",
+        "items": {
+          "1": "au moment où",
+          "2": "depuis qu’",
+          "3": "Depuis que",
+          "4": "avant qu’",
+          "5": "au moment où",
+          "6": "avant qu’."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      },
+      {
+        "exerciseNumber": 38,
+        "sourcePage": 20,
+        "rawText": "1 C’est en Belgique qu’ils ont déménagé. 2\nC’est l’Everest qui est le plus haut sommet du\nmonde. 3 C’est sur la Tour Eiffel que nous\nsommes montés. 4 Ce sont Juliette et Camille\nqui sont venues nous voir. 5 C’est un très\ngrand tournoi qu’ils ont remporté. 6 C’est\nnous qui voulions louer une maison à la mer.",
+        "items": {
+          "1": "C’est en Belgique qu’ils ont déménagé",
+          "2": "C’est l’Everest qui est le plus haut sommet du monde",
+          "3": "C’est sur la Tour Eiffel que nous sommes montés",
+          "4": "Ce sont Juliette et Camille qui sont venues nous voir",
+          "5": "C’est un très grand tournoi qu’ils ont remporté",
+          "6": "C’est nous qui voulions louer une maison à la mer."
+        },
+        "isOpenEnded": false,
+        "hasTranscriptAndSolution": false
+      }
+    ]
+  }
+}

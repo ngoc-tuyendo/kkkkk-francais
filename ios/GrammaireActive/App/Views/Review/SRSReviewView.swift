@@ -6,6 +6,7 @@ import GrammaireCore
 
 struct SRSReviewView: View {
     @Environment(CurriculumStore.self) private var store
+    @Environment(VocabularyStore.self) private var vocab
     @Environment(SpeechService.self) private var speech
     @Environment(AppSettingsStore.self) private var settings
     @Environment(ToastCenter.self) private var toast
@@ -47,7 +48,16 @@ struct SRSReviewView: View {
         let fullCorrectSentenceFr: String
     }
 
+    private enum GrammarViewMode: String, Hashable {
+        case due
+        case all
+    }
+
     @State private var selectedLevelFilter: String = "all"
+    @State private var grammarViewMode: GrammarViewMode = .due
+    @State private var focusedCardId: String? = nil
+    @State private var showSearch: Bool = false
+    @State private var searchQuery: String = ""
     @State private var showAnswer: Bool = false
     @State private var inspectTheoryUnit: GrammarUnit?
     @State private var practiceTarget: ExercisePracticeTarget?
@@ -60,76 +70,180 @@ struct SRSReviewView: View {
     @State private var wordOrderIndices: [Int] = []
     @State private var attemptResult: EvaluationResult?
 
-    private var dueCards: [SRSCardRecord] {
-        let now = Date()
-        return allCards.filter { card in
-            guard card.nextReviewDate <= now else { return false }
+    /// Strictly grammar exercise SRS cards (vocabulary now lives in VocabularyStore -> Vocab tab)
+    private var grammarCards: [SRSCardRecord] {
+        allCards.filter { $0.exerciseId != "dictionary_quick" }
+    }
+
+    private var levelFilteredGrammarCards: [SRSCardRecord] {
+        grammarCards.filter { card in
             if selectedLevelFilter == "all" { return true }
             return card.levelId.lowercased() == selectedLevelFilter
         }
     }
 
+    private var filteredAllGrammarCards: [SRSCardRecord] {
+        let q = searchQuery.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !q.isEmpty else { return levelFilteredGrammarCards }
+        let normQ = DictionaryMatcher.normalize(q)
+        return levelFilteredGrammarCards.filter { card in
+            let unit = store.unit(for: card.unitId)
+            let unitCode = unit.map { "u\($0.unitNumber)" } ?? ""
+            let unitTitle = unit?.titleFr ?? ""
+            let haystack = "\(card.promptFr) \(card.expectedAnswer) \(card.explanationVi) \(card.grammarTag) \(card.levelId) \(unitCode) \(unitTitle)"
+            return DictionaryMatcher.normalize(haystack).contains(normQ)
+        }
+    }
+
+    private var dueCards: [SRSCardRecord] {
+        let now = Date()
+        return levelFilteredGrammarCards.filter { $0.nextReviewDate <= now }
+    }
+
+    private var isGrammarSearching: Bool {
+        !searchQuery.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+    }
+
+    private var activeReviewCard: SRSCardRecord? {
+        if let fid = focusedCardId {
+            return grammarCards.first(where: { $0.itemId == fid })
+        }
+        if grammarViewMode == .due && !isGrammarSearching {
+            return dueCards.first
+        }
+        return nil
+    }
+
+    private var activeTabDueCount: Int {
+        settings.selectedReviewTab == .vocab ? vocab.dueCount : dueCards.count
+    }
+
     var body: some View {
+        @Bindable var settings = settings
         VStack(spacing: 0) {
             FrostedHeaderBar {
                 VStack(spacing: 10) {
                     HStack {
-                        VStack(alignment: .leading, spacing: 1) {
-                            Text("Review (SRS)")
-                                .font(AppTheme.FontStyle.pageTitle)
-                                .foregroundStyle(AppTheme.textPrimary)
-                            Text("SM-2 spaced repetition")
-                                .font(AppTheme.FontStyle.micro)
-                                .foregroundStyle(AppTheme.textMuted)
-                        }
+                        Text("Review")
+                            .font(AppTheme.FontStyle.pageTitle)
+                            .foregroundStyle(AppTheme.textPrimary)
                         Spacer()
-                        Text("\(dueCards.count) due")
+                        Text("\(activeTabDueCount) due")
                             .font(.system(size: 11, weight: .bold).monospacedDigit())
-                            .foregroundStyle(dueCards.isEmpty ? DomainPalette.emerald.text : DomainPalette.rose.text)
+                            .foregroundStyle(activeTabDueCount == 0 ? DomainPalette.emerald.text : DomainPalette.rose.text)
                             .padding(.horizontal, 9)
                             .padding(.vertical, 4)
-                            .background(Capsule().fill(dueCards.isEmpty ? DomainPalette.emerald.softBg : DomainPalette.rose.softBg))
+                            .background(Capsule().fill(activeTabDueCount == 0 ? DomainPalette.emerald.softBg : DomainPalette.rose.softBg))
+
+                        IconActionButton(
+                            systemName: showSearch ? "xmark" : "magnifyingglass",
+                            label: showSearch ? "Close search" : (settings.selectedReviewTab == .vocab ? "Search vocabulary" : "Search grammar cards"),
+                            isActive: showSearch,
+                            size: 32
+                        ) {
+                            withAnimation(AppTheme.Motion.spring) {
+                                showSearch.toggle()
+                                if !showSearch { searchQuery = "" }
+                            }
+                        }
                     }
 
-                    FilterPillStrip(
-                        selection: $selectedLevelFilter,
-                        items: [
-                            FilterPillItem(value: "all", label: "All", count: countDue(for: nil)),
-                            FilterPillItem(value: "a1", label: "A1", count: countDue(for: "a1")),
-                            FilterPillItem(value: "a2", label: "A2", count: countDue(for: "a2")),
-                            FilterPillItem(value: "b1", label: "B1", count: countDue(for: "b1")),
-                            FilterPillItem(value: "b2", label: "B2", count: countDue(for: "b2"))
+                    SegmentedPillControl(
+                        selection: $settings.selectedReviewTab,
+                        options: [
+                            SegmentedPillOption(value: .vocab, title: "Vocab"),
+                            SegmentedPillOption(value: .grammar, title: "Grammar")
                         ]
                     )
-                }
-            }
 
-            ResettableScrollView(trigger: "\(selectedLevelFilter)|\(dueCards.first?.itemId ?? "")") {
-                Group {
-                    if let card = dueCards.first {
-                        reviewDeckView(card: card)
-                    } else {
-                        EmptyDashedState(
-                            icon: "sparkles",
-                            title: "No cards due!",
-                            subtitle: "Missed or accent-warning answers are automatically scheduled here via SM-2.\nTracked cards: \(allCards.count)"
+                    if showSearch {
+                        ExpandableSearchBar(
+                            text: $searchQuery,
+                            placeholder: settings.selectedReviewTab == .vocab
+                                ? "Search French, Vietnamese, or unit (e.g. U7)..."
+                                : "Search grammar card, answer, or unit (e.g. U7)..."
+                        )
+                        .transition(.opacity.combined(with: .move(edge: .top)))
+                    }
+
+                    if settings.selectedReviewTab == .grammar {
+                        FilterPillStrip(
+                            selection: $selectedLevelFilter,
+                            items: [
+                                FilterPillItem(value: "all", label: "All"),
+                                FilterPillItem(value: "a1", label: "A1"),
+                                FilterPillItem(value: "a2", label: "A2"),
+                                FilterPillItem(value: "b1", label: "B1"),
+                                FilterPillItem(value: "b2", label: "B2")
+                            ]
                         )
                     }
                 }
-                .padding(16)
-                .frame(maxWidth: 720)
-                .frame(maxWidth: .infinity)
             }
-            .background(Color.clear)
+
+            Group {
+                if settings.selectedReviewTab == .vocab {
+                    VocabStudioView(searchQuery: searchQuery)
+                } else {
+                    ResettableScrollView(
+                        trigger: "\(selectedLevelFilter)|\(grammarViewMode)|\(focusedCardId ?? activeReviewCard?.itemId ?? "")|\(isGrammarSearching)"
+                    ) {
+                        VStack(spacing: 12) {
+                            if let fid = focusedCardId, let card = grammarCards.first(where: { $0.itemId == fid }) {
+                                focusedCardBanner(card: card)
+                                reviewDeckView(card: card)
+                            } else {
+                                grammarModeBar
+
+                                if grammarViewMode == .due && !isGrammarSearching {
+                                    if let card = dueCards.first {
+                                        reviewDeckView(card: card)
+                                    } else {
+                                        EmptyDashedState(
+                                            icon: "sparkles",
+                                            title: "No grammar cards due!",
+                                            subtitle: levelFilteredGrammarCards.isEmpty
+                                                ? "Missed or accent-warning exercise answers are automatically scheduled here via SM-2."
+                                                : "All \(levelFilteredGrammarCards.count) tracked cards are up to date. You can still browse or review early in All.",
+                                            ctaTitle: levelFilteredGrammarCards.isEmpty ? nil : "Browse All (\(levelFilteredGrammarCards.count))",
+                                            onCTA: levelFilteredGrammarCards.isEmpty ? nil : {
+                                                withAnimation(AppTheme.Motion.spring) {
+                                                    grammarViewMode = .all
+                                                }
+                                            }
+                                        )
+                                    }
+                                } else {
+                                    grammarAllCardsSection
+                                }
+                            }
+                        }
+                        .padding(16)
+                        .frame(maxWidth: 720)
+                        .frame(maxWidth: .infinity)
+                    }
+                    .background(Color.clear)
+                }
+            }
+            .id(settings.selectedReviewTab)
+            .transition(.opacity.combined(with: .offset(y: 6)))
         }
-        .onChange(of: dueCards.first?.itemId) { _, newId in
+        .onChange(of: activeReviewCard?.itemId) { _, newId in
             if newId != activeCardId {
-                resetInteractiveState(for: dueCards.first)
+                resetInteractiveState(for: activeReviewCard)
             }
+        }
+        .onChange(of: selectedLevelFilter) { _, _ in
+            focusedCardId = nil
+        }
+        .onChange(of: settings.selectedReviewTab) { _, _ in
+            focusedCardId = nil
+            searchQuery = ""
+            showSearch = false
         }
         .onAppear {
-            if activeCardId != dueCards.first?.itemId {
-                resetInteractiveState(for: dueCards.first)
+            if activeCardId != activeReviewCard?.itemId {
+                resetInteractiveState(for: activeReviewCard)
             }
         }
         .sheet(item: $inspectTheoryUnit) { unit in
@@ -146,7 +260,7 @@ struct SRSReviewView: View {
 
     private func countDue(for levelId: String?) -> Int {
         let now = Date()
-        return allCards.filter { card in
+        return grammarCards.filter { card in
             card.nextReviewDate <= now && (levelId == nil || card.levelId.lowercased() == levelId)
         }.count
     }
@@ -303,6 +417,389 @@ struct SRSReviewView: View {
             h = ((h << 5) &+ h) &+ UInt64(b)
         }
         return h
+    }
+
+    // MARK: - Grammar Mode Bar & All Cards Browser
+
+    private var grammarModeBar: some View {
+        let total = levelFilteredGrammarCards.count
+        let due = dueCards.count
+        let mastered = levelFilteredGrammarCards.filter {
+            $0.repetitions >= 3 && $0.intervalDays >= 14 && $0.nextReviewDate > Date()
+        }.count
+        let learning = max(0, total - due - mastered)
+        let denom = max(1, total)
+        let masteredFrac = Double(mastered) / Double(denom)
+        let learningFrac = Double(learning) / Double(denom)
+
+        return VStack(spacing: 8) {
+            HStack(spacing: 8) {
+                HStack(spacing: 4) {
+                    grammarModePill(
+                        mode: .due,
+                        title: "Due",
+                        dotColor: due > 0 ? DomainPalette.rose.solid : nil
+                    )
+                    grammarModePill(
+                        mode: .all,
+                        title: "All Cards",
+                        dotColor: nil
+                    )
+                }
+                .padding(3)
+                .background(
+                    Capsule()
+                        .fill(AppTheme.subtleBg)
+                )
+                .overlay(
+                    Capsule()
+                        .stroke(AppTheme.border, lineWidth: 1)
+                )
+
+                Spacer(minLength: 4)
+
+                HStack(spacing: 9) {
+                    grammarStatDot(
+                        color: AppTheme.danger,
+                        text: "\(due) due"
+                    )
+                    grammarStatDot(
+                        color: AppTheme.warning,
+                        text: "\(learning) learning"
+                    )
+                    grammarStatDot(
+                        color: AppTheme.success,
+                        text: "\(mastered) mastered"
+                    )
+                }
+            }
+
+            if total > 0 {
+                MultiSegmentProgressBar(
+                    primaryFraction: masteredFrac,
+                    secondaryFraction: learningFrac,
+                    height: 4
+                )
+            }
+        }
+        .padding(.horizontal, 12)
+        .padding(.vertical, 9)
+        .background(
+            RoundedRectangle(cornerRadius: AppTheme.Radius.lg, style: .continuous)
+                .fill(AppTheme.cardBg)
+        )
+        .overlay(
+            RoundedRectangle(cornerRadius: AppTheme.Radius.lg, style: .continuous)
+                .stroke(AppTheme.border, lineWidth: 1)
+        )
+    }
+
+    private func grammarModePill(mode: GrammarViewMode, title: String, dotColor: Color?) -> some View {
+        let isActive = !isGrammarSearching && grammarViewMode == mode
+        return Button {
+            withAnimation(AppTheme.Motion.quick) {
+                if isGrammarSearching {
+                    searchQuery = ""
+                }
+                grammarViewMode = mode
+                focusedCardId = nil
+            }
+        } label: {
+            HStack(spacing: 5) {
+                if let dotColor {
+                    Circle()
+                        .fill(isActive ? Color.white : dotColor)
+                        .frame(width: 6, height: 6)
+                }
+                Text(title)
+                    .font(.system(size: 12, weight: .bold))
+            }
+            .foregroundStyle(isActive ? AppTheme.activePillText : AppTheme.textMuted)
+            .padding(.horizontal, 12)
+            .frame(height: 28)
+            .background(
+                Capsule()
+                    .fill(isActive ? AppTheme.activePillBg : Color.clear)
+            )
+        }
+        .buttonStyle(.plain)
+    }
+
+    private func grammarStatDot(color: Color, text: String) -> some View {
+        HStack(spacing: 4) {
+            Circle()
+                .fill(color)
+                .frame(width: 6, height: 6)
+            Text(text)
+                .font(.system(size: 11, weight: .semibold).monospacedDigit())
+                .foregroundStyle(AppTheme.textMuted)
+        }
+    }
+
+    private func focusedCardBanner(card: SRSCardRecord) -> some View {
+        let badge = scheduleBadge(for: card)
+        return HStack(spacing: 8) {
+            Button {
+                speech.stop()
+                withAnimation(AppTheme.Motion.spring) {
+                    focusedCardId = nil
+                }
+            } label: {
+                HStack(spacing: 5) {
+                    Image(systemName: "chevron.left")
+                        .font(.system(size: 11, weight: .bold))
+                    Text("All Cards")
+                        .font(.system(size: 12.5, weight: .bold))
+                }
+                .foregroundStyle(AppTheme.textPrimary)
+                .padding(.horizontal, 10)
+                .frame(height: 30)
+                .background(Capsule().fill(AppTheme.cardBg))
+                .overlay(Capsule().stroke(AppTheme.border, lineWidth: 1))
+            }
+            .buttonStyle(.plain)
+
+            Spacer()
+
+            Text(card.nextReviewDate <= Date() ? "Due now" : "Early · \(badge.label)")
+                .font(.system(size: 11, weight: .bold).monospacedDigit())
+                .foregroundStyle(badge.palette.text)
+                .padding(.horizontal, 9)
+                .padding(.vertical, 4)
+                .background(Capsule().fill(badge.palette.softBg))
+        }
+    }
+
+    @ViewBuilder
+    private var grammarAllCardsSection: some View {
+        if filteredAllGrammarCards.isEmpty {
+            if isGrammarSearching {
+                EmptyDashedState(
+                    icon: "magnifyingglass",
+                    title: "No matching grammar cards",
+                    subtitle: "Try a different French phrase, answer, or unit number.",
+                    ctaTitle: "Clear Search",
+                    onCTA: { searchQuery = "" }
+                )
+            } else {
+                EmptyDashedState(
+                    icon: "tray",
+                    title: "No grammar cards tracked yet",
+                    subtitle: "When you miss an exercise item or get an accent warning, it is automatically added here for SM-2 review."
+                )
+            }
+        } else {
+            LazyVStack(spacing: 9) {
+                ForEach(filteredAllGrammarCards, id: \.itemId) { card in
+                    grammarAllCardRow(card)
+                }
+            }
+        }
+    }
+
+    private func grammarAllCardRow(_ card: SRSCardRecord) -> some View {
+        let cefr = CEFRLevel(levelId: card.levelId) ?? .a1
+        let palette = DomainPalette.forCEFR(cefr)
+        let ctx = resolveContext(for: card)
+        let schedule = scheduleBadge(for: card)
+        let previewPrompt = cardPreviewPrompt(card: card, ctx: ctx)
+        let cleanAnswer = card.expectedAnswer.trimmingCharacters(in: .whitespacesAndNewlines)
+
+        return HStack(alignment: .top, spacing: 10) {
+            // CEFR color rail (matches VocabStudioView wordCard)
+            RoundedRectangle(cornerRadius: 3, style: .continuous)
+                .fill(palette.solid)
+                .frame(width: 4)
+                .padding(.vertical, 2)
+
+            VStack(alignment: .leading, spacing: 6) {
+                // Header chips: source unit/ex + schedule status
+                HStack(spacing: 6) {
+                    Text(compactSourceBadgeText(card: card, ctx: ctx, cefr: cefr))
+                        .font(.system(size: 10.5, weight: .bold).monospacedDigit())
+                        .foregroundStyle(palette.text)
+                        .padding(.horizontal, 7)
+                        .padding(.vertical, 2.5)
+                        .background(Capsule().fill(palette.softBg))
+                        .lineLimit(1)
+
+                    Spacer(minLength: 4)
+
+                    Text(schedule.label)
+                        .font(.system(size: 10.5, weight: .bold).monospacedDigit())
+                        .foregroundStyle(schedule.palette.text)
+                        .padding(.horizontal, 7)
+                        .padding(.vertical, 2.5)
+                        .background(Capsule().fill(schedule.palette.softBg))
+                        .lineLimit(1)
+                }
+
+                // Tappable prompt + answer preview opens focused interactive review
+                Button {
+                    withAnimation(AppTheme.Motion.spring) {
+                        focusedCardId = card.itemId
+                    }
+                } label: {
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text(previewPrompt)
+                            .font(.system(size: 14, weight: .semibold))
+                            .foregroundStyle(AppTheme.textPrimary)
+                            .multilineTextAlignment(.leading)
+                            .lineLimit(2)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+
+                        if !cleanAnswer.isEmpty {
+                            HStack(spacing: 4) {
+                                Image(systemName: "arrow.turn.down.right")
+                                    .font(.system(size: 9.5, weight: .bold))
+                                    .foregroundStyle(DomainPalette.emerald.text)
+                                Text(cleanAnswer)
+                                    .font(.system(size: 12.5, weight: .semibold))
+                                    .foregroundStyle(DomainPalette.emerald.text)
+                                    .lineLimit(1)
+                            }
+                        }
+                    }
+                    .contentShape(Rectangle())
+                }
+                .buttonStyle(.plain)
+
+                // Footer metadata + compact icon actions
+                HStack(spacing: 8) {
+                    Text(cardStatsSummary(card))
+                        .font(.system(size: 10.5, weight: .medium).monospacedDigit())
+                        .foregroundStyle(AppTheme.textSubtle)
+                        .lineLimit(1)
+
+                    Spacer()
+
+                    IconActionButton(
+                        systemName: ctx.audioFile != nil ? "headphones" : "speaker.wave.2",
+                        label: "Listen",
+                        size: 28
+                    ) {
+                        speech.playExerciseAudio(
+                            audioFile: ctx.audioFile,
+                            startSec: ctx.audioStartSec,
+                            endSec: ctx.audioEndSec,
+                            fallbackText: ctx.fullCorrectSentenceFr,
+                            slow: settings.slowSpeechDefault
+                        )
+                    }
+
+                    Button {
+                        withAnimation(AppTheme.Motion.spring) {
+                            focusedCardId = card.itemId
+                        }
+                    } label: {
+                        HStack(spacing: 4) {
+                            Image(systemName: "play.fill")
+                                .font(.system(size: 9.5, weight: .bold))
+                            Text("Review")
+                                .font(.system(size: 11, weight: .bold))
+                        }
+                        .foregroundStyle(palette.text)
+                        .padding(.horizontal, 9)
+                        .frame(height: 28)
+                        .background(Capsule().fill(palette.softBg))
+                        .overlay(Capsule().stroke(palette.border, lineWidth: 1))
+                    }
+                    .buttonStyle(.plain)
+
+                    IconActionButton(
+                        systemName: "trash",
+                        label: "Remove from Review",
+                        isDestructive: true,
+                        size: 28
+                    ) {
+                        removeCard(card)
+                    }
+                }
+            }
+        }
+        .padding(12)
+        .background(
+            RoundedRectangle(cornerRadius: AppTheme.Radius.lg, style: .continuous)
+                .fill(AppTheme.cardBg)
+        )
+        .overlay(
+            RoundedRectangle(cornerRadius: AppTheme.Radius.lg, style: .continuous)
+                .stroke(card.nextReviewDate <= Date() ? DomainPalette.rose.border.opacity(0.65) : AppTheme.border, lineWidth: 1)
+        )
+    }
+
+    private func compactSourceBadgeText(card: SRSCardRecord, ctx: ResolvedReviewContext, cefr: CEFRLevel) -> String {
+        if let unit = ctx.unit, let ex = ctx.exercise {
+            return "\(cefr.rawValue) · U\(unit.unitNumber) Ex \(ex.exerciseNumber)"
+        }
+        if let unit = ctx.unit {
+            return "\(cefr.rawValue) · U\(unit.unitNumber)"
+        }
+        return "\(cefr.rawValue) · \(card.grammarTag)"
+    }
+
+    private func scheduleBadge(for card: SRSCardRecord) -> (label: String, palette: DomainPalette) {
+        let delta = card.nextReviewDate.timeIntervalSinceNow
+        if delta <= 0 {
+            return ("Due now", .rose)
+        }
+        if delta < 3600 {
+            return ("In <1h", .amber)
+        }
+        if delta < 86_400 {
+            let hours = max(1, Int(ceil(delta / 3600)))
+            return ("In \(hours)h", .amber)
+        }
+        let days = max(1, Int(ceil(delta / 86_400)))
+        if days == 1 {
+            return ("Tomorrow", .blue)
+        }
+        if days >= 21 {
+            return ("In \(days)d", .emerald)
+        }
+        return ("In \(days)d", .blue)
+    }
+
+    private func cardStatsSummary(_ card: SRSCardRecord) -> String {
+        var parts: [String] = []
+        if card.repetitions > 0 {
+            parts.append("\(card.repetitions) streak")
+        } else {
+            parts.append("New")
+        }
+        if card.lapses > 0 {
+            parts.append("\(card.lapses) \(card.lapses == 1 ? "lapse" : "lapses")")
+        }
+        if card.intervalDays > 0 {
+            parts.append("\(card.intervalDays)d int")
+        }
+        return parts.joined(separator: " · ")
+    }
+
+    private func cardPreviewPrompt(card: SRSCardRecord, ctx: ResolvedReviewContext) -> String {
+        switch ctx.kind {
+        case .inlineChoice(let item):
+            let before = item.beforeBlank.trimmingCharacters(in: .whitespacesAndNewlines)
+            let after = item.afterBlank.trimmingCharacters(in: .whitespacesAndNewlines)
+            return "\(before) ___ \(after)"
+                .replacingOccurrences(of: "' ", with: "'")
+                .replacingOccurrences(of: "  ", with: " ")
+                .trimmingCharacters(in: .whitespacesAndNewlines)
+        case .fillInBlank(let item):
+            return item.template.trimmingCharacters(in: .whitespacesAndNewlines)
+        case .wordOrder(let item):
+            return item.tokens.joined(separator: " / ")
+        case .categorize(let item, _):
+            return item.text
+        case .matchingPair(let pair, _):
+            return "\(pair.left) → ?"
+        case .crossword(let payload):
+            let clueList = payload.words.prefix(2).map(\.clueVi).joined(separator: " · ")
+            return clueList.isEmpty ? card.promptFr : clueList
+        case .dictionary, .generic:
+            let p = card.promptFr.trimmingCharacters(in: .whitespacesAndNewlines)
+            return p.isEmpty ? ctx.fullCorrectSentenceFr : p
+        }
     }
 
     // MARK: - Rich Contextual Review Deck
@@ -1199,15 +1696,29 @@ struct SRSReviewView: View {
 
     private func grade(_ card: SRSCardRecord, quality: SRSReviewQuality) {
         speech.stop()
+        let wasFocusedFromAll = (focusedCardId == card.itemId)
         card.applyReview(quality: quality)
         try? modelContext.save()
+        let nextInterval = card.intervalDays
+
         withAnimation(AppTheme.Motion.spring) {
-            resetInteractiveState(for: dueCards.first)
+            if wasFocusedFromAll {
+                focusedCardId = nil
+                resetInteractiveState(for: nil)
+            } else {
+                resetInteractiveState(for: dueCards.first)
+            }
+        }
+
+        if wasFocusedFromAll {
+            let label = nextInterval <= 1 ? "tomorrow" : "in \(nextInterval)d"
+            toast.show("Saved · Next review \(label)")
         }
     }
 
     private func removeCard(_ card: SRSCardRecord) {
         speech.stop()
+        let wasFocused = (focusedCardId == card.itemId)
         let snapshot = AppBackupPayload.SRSCardSnapshot(
             itemId: card.itemId,
             levelId: card.levelId,
@@ -1226,9 +1737,12 @@ struct SRSReviewView: View {
         )
 
         withAnimation(AppTheme.Motion.spring) {
+            if wasFocused {
+                focusedCardId = nil
+            }
             modelContext.delete(card)
             try? modelContext.save()
-            resetInteractiveState(for: dueCards.first)
+            resetInteractiveState(for: activeReviewCard)
         }
 
         let ctx = modelContext

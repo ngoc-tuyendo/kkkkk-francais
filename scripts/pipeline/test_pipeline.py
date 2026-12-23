@@ -17,12 +17,17 @@ for _d in (PIPELINE_DIR, SCRIPTS_DIR):
 
 from book_utils import (  # noqa: E402
     REPO_ROOT,
+    answer_key_for_unit,
     compute_unit_plans,
+    load_answer_key,
+    load_cd_transcripts,
     load_json,
     summarize_verification_report,
     validate_unit_dict,
+    verify_cd_transcripts_timings,
+    verify_unit_against_answer_key,
 )
-from verify_unit import preserve_audio_metadata  # noqa: E402
+from verify_unit import preserve_audio_metadata, preserve_transcript_audio_metadata  # noqa: E402
 
 
 class PipelineTests(unittest.TestCase):
@@ -121,6 +126,69 @@ class PipelineTests(unittest.TestCase):
         broken_cat["exercises"][5]["payload"]["items"][0]["categoryId"] = "cat_Z"
         issues = validate_unit_dict(broken_cat, expected_id="a1_u02")
         self.assertTrue(any("categoryId" in i for i in issues), issues)
+
+    def test_transcript_audio_metadata_preservation(self) -> None:
+        orig = {
+            "schemaVersion": "1.0.0",
+            "levelId": "a1",
+            "ipaAudio": {"trackNumber": 43, "audioFile": "a1_cd_43.mp3"},
+            "tracks": [
+                {
+                    "unitNumber": 1,
+                    "exerciseNumber": 6,
+                    "sourcePage": 92,
+                    "trackNumber": 1,
+                    "sourceFile": "01 Traccia 1.mp3",
+                    "audioFile": "a1_cd_01.mp3",
+                    "durationSec": 32.6,
+                    "items": ["Ils sont grands et fort."],
+                    "itemTimings": [
+                        {"itemIndex": 1, "textFr": "Ils sont grands et fort.", "startSec": 7.74, "endSec": 9.6}
+                    ],
+                }
+            ],
+        }
+        repaired_tracks = [
+            {
+                "unitNumber": 1,
+                "exerciseNumber": 6,
+                "sourcePage": 92,
+                "items": ["Ils sont grands et forts."],
+            }
+        ]
+        merged = preserve_transcript_audio_metadata(orig, repaired_tracks)
+        self.assertEqual(merged["ipaAudio"]["audioFile"], "a1_cd_43.mp3")
+        t = merged["tracks"][0]
+        self.assertEqual(t["audioFile"], "a1_cd_01.mp3")
+        self.assertEqual(t["durationSec"], 32.6)
+        self.assertEqual(t["itemTimings"][0]["startSec"], 7.74)
+        self.assertEqual(t["itemTimings"][0]["textFr"], "Ils sont grands et forts.")
+
+    def test_all_four_answer_keys_loaded_and_deterministic_checker(self) -> None:
+        expected_counts = {"a1": 34, "a2": 31, "b1": 38, "b2": 36}
+        for lvl, expected_u in expected_counts.items():
+            ak = load_answer_key(lvl)
+            self.assertIsNotNone(ak, f"Missing answer_key.json for {lvl}")
+            self.assertEqual(ak["unitCount"], expected_u, f"{lvl} unit count mismatch")
+            self.assertGreater(ak["totalExercises"], 150)
+
+        # Deterministic Answer Key checker catches a deliberately wrong inline_choice answer
+        u1 = load_json(REPO_ROOT / "data" / "levels" / "a1" / "units" / "a1_u01.json")
+        ak_u1 = answer_key_for_unit(load_answer_key("a1"), 1)
+        self.assertIsNotNone(ak_u1)
+        clean_findings = verify_unit_against_answer_key(u1, ak_u1)
+        self.assertEqual([f for f in clean_findings if f["severity"] == "critical"], [])
+
+        broken = copy.deepcopy(u1)
+        broken["exercises"][1]["payload"]["items"][0]["correctOption"] = "suis"  # should be 'est'
+        bad_findings = verify_unit_against_answer_key(broken, ak_u1)
+        self.assertTrue(any(f["severity"] == "critical" and f["axis"] == "answer_key_mismatch" for f in bad_findings))
+
+    def test_a1_cd_transcript_timings_are_valid(self) -> None:
+        cd = load_cd_transcripts("a1")
+        self.assertIsNotNone(cd)
+        issues = verify_cd_transcripts_timings(cd)
+        self.assertEqual(issues, [], f"CD timing issues: {issues}")
 
 
 if __name__ == "__main__":

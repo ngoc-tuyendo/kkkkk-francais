@@ -123,6 +123,30 @@ final class DictionaryService {
         return merged
     }
 
+    /// Provides clean French/Vietnamese distractor entries from the bundled A1 dictionary
+    /// so Vocab Quick Quiz always has 4 choices even when the user has only a few saved words.
+    func fallbackQuizDistractors(excludingHeadword: String, limit: Int = 6) -> [DictionaryEntry] {
+        let excludedNorm = DictionaryMatcher.normalize(excludingHeadword)
+        let pool: [DictionaryEntry] = {
+            if !offlineEntries.isEmpty { return offlineEntries }
+            if let catalog = try? ContentLoader.load(
+                DictionaryCatalog.self,
+                resourceName: "dictionary_a1",
+                subdirectory: "Resources",
+                bundle: resourceBundle
+            ) {
+                return catalog.entries
+            }
+            return cachedAIEntries
+        }()
+        return Array(
+            pool
+                .filter { DictionaryMatcher.normalize($0.headword) != excludedNorm && !$0.meaningVi.isEmpty }
+                .shuffled()
+                .prefix(limit)
+        )
+    }
+
     /// Resolves Gemini API Key from Settings (UserDefaults), environment, or local .env (MAC_PREVIEW).
     func resolvedAPIKey(userConfiguredKey: String) -> String? {
         let trimmed = userConfiguredKey.trimmingCharacters(in: .whitespacesAndNewlines)
