@@ -1,0 +1,1239 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u27",
+  "unitNumber": 27,
+  "moduleId": "a1_m04",
+  "titleFr": "Le présent des verbes en -ir, -ire, -tre (3ème groupe)",
+  "titleVi": "Hiện tại động từ nhóm 3",
+  "subtitleVi": "Học cách chia động từ nhóm 3 kết thúc bằng -ir, -ire, -tre ở thì hiện tại.",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    64,
+    65,
+    66
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_tenses"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u22"
+  ],
+  "nextInSpiralUnitIds": [
+    "a2_u01"
+  ],
+  "autoEvaluationIds": [],
+  "grammarLesson": {
+    "summaryVi": "Unit này giới thiệu cách chia các động từ thuộc nhóm 3 (3ème groupe) có tận cùng bằng -ir, -ire và -tre ở thì hiện tại (le présent).",
+    "tables": [
+      {
+        "id": "a1_u27_tbl_01",
+        "titleFr": "ÉCRIRE (décrire, inscrire, ...)",
+        "titleVi": "Nhóm -rire (Écrire, décrire, inscrire...)",
+        "headers": [
+          "Pronom",
+          "Écrire"
+        ],
+        "rows": [
+          [
+            "J'",
+            "écris"
+          ],
+          [
+            "Tu",
+            "écris"
+          ],
+          [
+            "Il/Elle/On",
+            "écrit"
+          ],
+          [
+            "Nous",
+            "écrivons"
+          ],
+          [
+            "Vous",
+            "écrivez"
+          ],
+          [
+            "Ils/Elles",
+            "écrivent"
+          ]
+        ]
+      },
+      {
+        "id": "a1_u27_tbl_02",
+        "titleFr": "LIRE (interdire, conduire, construire, traduire, plaire...)",
+        "titleVi": "Nhóm -ire (Lire, interdire, conduire...)",
+        "headers": [
+          "Pronom",
+          "Lire"
+        ],
+        "rows": [
+          [
+            "Je",
+            "lis"
+          ],
+          [
+            "Tu",
+            "lis"
+          ],
+          [
+            "Il/Elle/On",
+            "lit"
+          ],
+          [
+            "Nous",
+            "lisons"
+          ],
+          [
+            "Vous",
+            "lisez"
+          ],
+          [
+            "Ils/Elles",
+            "lisent"
+          ]
+        ]
+      },
+      {
+        "id": "a1_u27_tbl_03",
+        "titleFr": "DORMIR (partir, sortir..)",
+        "titleVi": "Nhóm -ir (Dormir, partir, sortir...)",
+        "headers": [
+          "Pronom",
+          "Dormir"
+        ],
+        "rows": [
+          [
+            "Je",
+            "dors"
+          ],
+          [
+            "Tu",
+            "dors"
+          ],
+          [
+            "Il/Elle/On",
+            "dort"
+          ],
+          [
+            "Nous",
+            "dormons"
+          ],
+          [
+            "Vous",
+            "dormez"
+          ],
+          [
+            "Ils/Elles",
+            "dorment"
+          ]
+        ]
+      },
+      {
+        "id": "a1_u27_tbl_04",
+        "titleFr": "METTRE (permettre, battre, promettre...)",
+        "titleVi": "Nhóm -tre (Mettre, permettre, battre...)",
+        "headers": [
+          "Pronom",
+          "Mettre"
+        ],
+        "rows": [
+          [
+            "Je",
+            "mets"
+          ],
+          [
+            "Tu",
+            "mets"
+          ],
+          [
+            "Il/Elle/On",
+            "met"
+          ],
+          [
+            "Nous",
+            "mettons"
+          ],
+          [
+            "Vous",
+            "mettez"
+          ],
+          [
+            "Ils/Elles",
+            "mettent"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a1_u27_rule_01",
+        "kind": "rule",
+        "bodyFr": "Les verbes en -ire ont deux conjugaisons possibles (type écrire avec -v- au pluriel, ou type lire sans -v-).",
+        "bodyVi": "Các động từ tận cùng bằng -ire có hai cách chia chính: nhóm thêm -v- ở số nhiều (như écrire) và nhóm giữ nguyên gốc từ (như lire).",
+        "titleFr": "Les verbes en -ire",
+        "titleVi": "Động từ tận cùng bằng -ire",
+        "examples": [
+          {
+            "fr": "J'écris - Nous écrivons",
+            "vi": "Tôi viết - Chúng tôi viết",
+            "highlight": "écriv"
+          },
+          {
+            "fr": "Je lis - Nous lisons",
+            "vi": "Tôi đọc - Chúng tôi đọc",
+            "highlight": "lis"
+          }
+        ]
+      },
+      {
+        "id": "a1_u27_rule_02",
+        "kind": "rule",
+        "bodyFr": "Suivent la conjugaison normale (-s ; -s ; -t ; -ons ; -ez ; -ent). Mais au singulier, on ne met pas la lettre qui précède la terminaison de l'infinitif.",
+        "bodyVi": "Các động từ này tuân theo đuôi chia thông thường (-s, -s, -t, -ons, -ez, -ent). Tuy nhiên ở ngôi số ít, bỏ phụ âm đứng trước đuôi nguyên thể (ví dụ: dormir -> je dors).",
+        "titleFr": "Les verbes en -ir et -tre",
+        "titleVi": "Động từ tận cùng bằng -ir và -tre",
+        "examples": [
+          {
+            "fr": "Je dors, Tu dors, Il dort",
+            "vi": "Tôi ngủ, Bạn ngủ, Anh ấy ngủ",
+            "highlight": "dors / dort"
+          }
+        ]
+      },
+      {
+        "id": "a1_u27_rule_03",
+        "kind": "tip_vi",
+        "bodyFr": "Attention aux consonnes muettes à la fin des formes singulières (je/tu/il) pour les verbes en -ir et -tre.",
+        "bodyVi": "Người Việt thường hay quên phát âm hoặc viết thiếu các phụ âm cuối ở ngôi số ít (ví dụ: s, t) vì tiếng Việt không có phụ âm cuối tương tự.",
+        "titleFr": "Attention aux consonnes finales",
+        "titleVi": "Lưu ý cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u27_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec les verbes qui font sens.",
+      "instructionVi": "Điền các động từ phù hợp với nghĩa của câu.",
+      "sourcePage": 64,
+      "grammarTag": "group_3_verbs_vocab",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u27_ex01_i01",
+            "template": "1 ___ dans un lit.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Dormir"
+                ]
+              }
+            ],
+            "explanationVi": "Dormir (ngủ) là hành động thực hiện trong giường."
+          },
+          {
+            "id": "a1_u27_ex01_i02",
+            "template": "2 ___ un article de journal.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Lire"
+                ]
+              }
+            ],
+            "explanationVi": "Lire (đọc) một bài báo."
+          },
+          {
+            "id": "a1_u27_ex01_i03",
+            "template": "3 ___ aux enfants de jouer.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Permettre"
+                ]
+              }
+            ],
+            "explanationVi": "Permettre (cho phép) trẻ em chơi."
+          },
+          {
+            "id": "a1_u27_ex01_i04",
+            "template": "4 ___ un texte du français à l'anglais.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Traduire"
+                ]
+              }
+            ],
+            "explanationVi": "Traduire (dịch) một văn bản từ tiếng Pháp sang tiếng Anh."
+          },
+          {
+            "id": "a1_u27_ex01_i05",
+            "template": "5 ___ avec un stylo noir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Écrire"
+                ]
+              }
+            ],
+            "explanationVi": "Écrire (viết) bằng bút mực đen."
+          },
+          {
+            "id": "a1_u27_ex01_i06",
+            "template": "6 ___ de la maison pour aller dans le jardin.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Sortir"
+                ]
+              }
+            ],
+            "explanationVi": "Sortir (đi ra) khỏi nhà để ra vườn."
+          },
+          {
+            "id": "a1_u27_ex01_i07",
+            "template": "7 ___ un blouson parce qu'il fait froid.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Mettre"
+                ]
+              }
+            ],
+            "explanationVi": "Mettre (mặc/đội/đi) áo khoác vì trời lạnh."
+          },
+          {
+            "id": "a1_u27_ex01_i08",
+            "template": "8 ___ un candidat à un examen.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Inscrire"
+                ]
+              }
+            ],
+            "explanationVi": "Inscrire (đăng ký cho) một thí sinh dự thi."
+          },
+          {
+            "id": "a1_u27_ex01_i09",
+            "template": "9 ___ une moto.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Conduire"
+                ]
+              }
+            ],
+            "explanationVi": "Conduire (lái) xe máy."
+          },
+          {
+            "id": "a1_u27_ex01_i10",
+            "template": "10 ___ en vacances.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Partir"
+                ]
+              }
+            ],
+            "explanationVi": "Partir (khởi hành/đi) nghỉ mát."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a1_u27_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Conjugue au présent les verbes entre parenthèses.",
+      "instructionVi": "Chia các động từ trong ngoặc ở thì hiện tại.",
+      "sourcePage": 64,
+      "grammarTag": "present_ire_verbs",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u27_ex02_i01",
+            "template": "1 Pierre (écrire) ___ un mail à Simon.",
+            "blanks": [
+              {
+                "accepted": [
+                  "écrit"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Pierre (Il) đi với đuôi -t của động từ écrire: écrit."
+          },
+          {
+            "id": "a1_u27_ex02_i02",
+            "template": "2 Ils (décrire) ___ les faits avec précision.",
+            "blanks": [
+              {
+                "accepted": [
+                  "décrivent"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Ils đi với đuôi -ent của động từ nhóm écrire: décrivent."
+          },
+          {
+            "id": "a1_u27_ex02_i03",
+            "template": "3 Vous (inscrire) ___ votre adresse sur le questionnaire.",
+            "blanks": [
+              {
+                "accepted": [
+                  "inscrivez"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Vous đi với đuôi -ez: inscrivez."
+          },
+          {
+            "id": "a1_u27_ex02_i04",
+            "template": "4 Le médecin (prescire) ___ des médicament à ses malades.",
+            "blanks": [
+              {
+                "accepted": [
+                  "prescrit"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Le médecin (Il) đi với đuôi -t: prescrit."
+          },
+          {
+            "id": "a1_u27_ex02_i05",
+            "template": "5 Nous (réécrire) ___ toute la liste des invités.",
+            "blanks": [
+              {
+                "accepted": [
+                  "réécrivons"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Nous đi với đuôi -ons: réécrivons."
+          }
+        ]
+      },
+      "points": 5
+    },
+    {
+      "id": "a1_u27_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Conjugue au présent les verbes entre parenthèses.",
+      "instructionVi": "Chia các động từ trong ngoặc ở thì hiện tại.",
+      "sourcePage": 65,
+      "grammarTag": "present_ire_lire_verbs",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u27_ex03_i01",
+            "template": "1 Claude et Julie (lire) ___ l'article sur le journal.",
+            "blanks": [
+              {
+                "accepted": [
+                  "lisent"
+                ]
+              }
+            ],
+            "explanationVi": "Claude et Julie tương đương với Ils, chia động từ lire thành lisent."
+          },
+          {
+            "id": "a1_u27_ex03_i02",
+            "template": "2 Le professeur (interdire) ___ le téléphone portable en classe.",
+            "blanks": [
+              {
+                "accepted": [
+                  "interdit"
+                ]
+              }
+            ],
+            "explanationVi": "Le professeur (Il) chia động từ interdire thành interdit."
+          },
+          {
+            "id": "a1_u27_ex03_i03",
+            "template": "3 Cet homme (construire) ___ seul sa maison.",
+            "blanks": [
+              {
+                "accepted": [
+                  "construit"
+                ]
+              }
+            ],
+            "explanationVi": "Cet homme (Il) chia động từ construire thành construit."
+          },
+          {
+            "id": "a1_u27_ex03_i04",
+            "template": "4 Je (traduire) ___ la lettre de ma correspondante espagnole.",
+            "blanks": [
+              {
+                "accepted": [
+                  "traduis"
+                ]
+              }
+            ],
+            "explanationVi": "Je đi với động từ traduire chia thành traduis."
+          },
+          {
+            "id": "a1_u27_ex03_i05",
+            "template": "5 Cette exposition (plaire) ___ beaucoup aux élèves.",
+            "blanks": [
+              {
+                "accepted": [
+                  "plaît",
+                  "plait"
+                ]
+              }
+            ],
+            "explanationVi": "Cette exposition (Elle) chia động từ plaire thành plaît."
+          },
+          {
+            "id": "a1_u27_ex03_i06",
+            "template": "6 Les Français (élire) ___ un nouveau président de la République.",
+            "blanks": [
+              {
+                "accepted": [
+                  "élisent"
+                ]
+              }
+            ],
+            "explanationVi": "Les Français (Ils) chia động từ élire thành élisent."
+          },
+          {
+            "id": "a1_u27_ex03_i07",
+            "template": "7 Vous (relire) ___ ce roman pour la troisième fois.",
+            "blanks": [
+              {
+                "accepted": [
+                  "relisez"
+                ]
+              }
+            ],
+            "explanationVi": "Vous đi với động từ relire chia thành relisez."
+          },
+          {
+            "id": "a1_u27_ex03_i08",
+            "template": "8 Tu (interdire) ___ à ton chien de venir sur le canapé.",
+            "blanks": [
+              {
+                "accepted": [
+                  "interdis"
+                ]
+              }
+            ],
+            "explanationVi": "Tu đi với động từ interdire chia thành interdis."
+          }
+        ]
+      },
+      "points": 8
+    },
+    {
+      "id": "a1_u27_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Conjugue au présent les verbes entre parenthèses.",
+      "instructionVi": "Chia các động từ trong ngoặc ở thì hiện tại.",
+      "sourcePage": 65,
+      "grammarTag": "present_ir_verbs",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u27_ex04_i01",
+            "template": "1 Vous (dormir) ___ à la maison samedi soir ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "dormez"
+                ]
+              }
+            ],
+            "explanationVi": "Vous đi với dormer chia thành dormez."
+          },
+          {
+            "id": "a1_u27_ex04_i02",
+            "template": "2 Ils (partir) ___ en vacances le 15 juillet.",
+            "blanks": [
+              {
+                "accepted": [
+                  "partent"
+                ]
+              }
+            ],
+            "explanationVi": "Ils đi với partir chia thành partent."
+          },
+          {
+            "id": "a1_u27_ex04_i03",
+            "template": "3 Nous (sortir) ___ du cinéma à 17h00.",
+            "blanks": [
+              {
+                "accepted": [
+                  "sortons"
+                ]
+              }
+            ],
+            "explanationVi": "Nous đi với sortir chia thành sortons."
+          },
+          {
+            "id": "a1_u27_ex04_i04",
+            "template": "4 Je (sortir) ___ pour aller faire des courses.",
+            "blanks": [
+              {
+                "accepted": [
+                  "sors"
+                ]
+              }
+            ],
+            "explanationVi": "Je đi với sortir chia thành sors."
+          },
+          {
+            "id": "a1_u27_ex04_i05",
+            "template": "5 La maman (endormir) ___ son enfant.",
+            "blanks": [
+              {
+                "accepted": [
+                  "endort"
+                ]
+              }
+            ],
+            "explanationVi": "La maman (Elle) chia endormir thành endort."
+          },
+          {
+            "id": "a1_u27_ex04_i06",
+            "template": "6 Quand (partir) ___ - vous ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "partez"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ vous đi với partir thành partez."
+          },
+          {
+            "id": "a1_u27_ex04_i07",
+            "template": "7 Vous (sortir) ___ sans blouson ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "sortez"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ vous đi với sortir thành sortez."
+          },
+          {
+            "id": "a1_u27_ex04_i08",
+            "template": "8 Quand (repartir) ___ - tu pour New-York ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "repars"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ tu đi với repartir thành repars."
+          }
+        ]
+      },
+      "points": 8
+    },
+    {
+      "id": "a1_u27_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Conjugue au présent les verbes entre parenthèses.",
+      "instructionVi": "Chia các động từ trong ngoặc ở thì hiện tại.",
+      "sourcePage": 65,
+      "grammarTag": "present_tre_verbs",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u27_ex05_i01",
+            "template": "1 Je (mettre) ___ des œufs dans le gâteau.",
+            "blanks": [
+              {
+                "accepted": [
+                  "mets"
+                ]
+              }
+            ],
+            "explanationVi": "Je đi với mettre chia thành mets."
+          },
+          {
+            "id": "a1_u27_ex05_i02",
+            "template": "2 Tu (permettre) ___ aux enfants de jouer devant la maison.",
+            "blanks": [
+              {
+                "accepted": [
+                  "permets"
+                ]
+              }
+            ],
+            "explanationVi": "Tu đi với permettre chia thành permets."
+          },
+          {
+            "id": "a1_u27_ex05_i03",
+            "template": "3 Nous (permettre) ___ à notre fille de faire de la danse seulement si elle étudie.",
+            "blanks": [
+              {
+                "accepted": [
+                  "permettons"
+                ]
+              }
+            ],
+            "explanationVi": "Nous đi với permettre chia thành permettons."
+          },
+          {
+            "id": "a1_u27_ex05_i04",
+            "template": "4 Vous ___ (promettre) des choses difficiles à respecter.",
+            "blanks": [
+              {
+                "accepted": [
+                  "promettez"
+                ]
+              }
+            ],
+            "explanationVi": "Vous đi với promettre chia thành promettez."
+          },
+          {
+            "id": "a1_u27_ex05_i05",
+            "template": "5 Les garçons (remettre) ___ leur chambre en ordre.",
+            "blanks": [
+              {
+                "accepted": [
+                  "remettent"
+                ]
+              }
+            ],
+            "explanationVi": "Les garçons (Ils) đi với remettre chia thành remettent."
+          },
+          {
+            "id": "a1_u27_ex05_i06",
+            "template": "6 Mes frères (mettre) ___ du temps à arriver.",
+            "blanks": [
+              {
+                "accepted": [
+                  "mettent"
+                ]
+              }
+            ],
+            "explanationVi": "Mes frères (Ils) đi với mettre chia thành mettent."
+          },
+          {
+            "id": "a1_u27_ex05_i07",
+            "template": "7 Ce questionnaire (permettre) ___ de s'abonner.",
+            "blanks": [
+              {
+                "accepted": [
+                  "permet"
+                ]
+              }
+            ],
+            "explanationVi": "Ce questionnaire (Il) đi với permettre chia thành permet."
+          },
+          {
+            "id": "a1_u27_ex05_i08",
+            "template": "8 Aujourd'hui, je (mettre) ___ mon pull rouge.",
+            "blanks": [
+              {
+                "accepted": [
+                  "mets"
+                ]
+              }
+            ],
+            "explanationVi": "Je đi với mettre chia thành mets."
+          }
+        ]
+      },
+      "points": 8
+    },
+    {
+      "id": "a1_u27_ex06",
+      "exerciseNumber": 6,
+      "type": "fill_in_blank",
+      "instructionFr": "Transforme les phrases selon le modèle.",
+      "instructionVi": "Biến đổi các câu theo mẫu.",
+      "sourcePage": 65,
+      "grammarTag": "sentence_transform_questions",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u27_ex06_i01",
+            "template": "1 J'écris une lettre. Et vous ?\n___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous écrivez une lettre",
+                  "Vous écrivez une lettre ?"
+                ]
+              }
+            ],
+            "explanationVi": "Đổi j'écris thành vous écrivez."
+          },
+          {
+            "id": "a1_u27_ex06_i02",
+            "template": "2 Je décris ma maison. Et vous ?\n___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous décrivez votre maison",
+                  "Vous décrivez votre maison ?"
+                ]
+              }
+            ],
+            "explanationVi": "Đổi je décris ma maison thành vous décrivez votre maison."
+          },
+          {
+            "id": "a1_u27_ex06_i03",
+            "template": "3 J'inscris Pierre au tennis. Et vous ?\n___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous inscrivez Pierre au Tennis",
+                  "Vous inscrivez Pierre au tennis",
+                  "Vous inscrivez Pierre au Tennis ?"
+                ]
+              }
+            ],
+            "explanationVi": "Đổi j'inscris thành vous inscrivez."
+          },
+          {
+            "id": "a1_u27_ex06_i04",
+            "template": "4 Je prescris ce médicament. Et vous ?\n___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous prescrivez ce médicament",
+                  "Vous prescrivez ce médicament ?"
+                ]
+              }
+            ],
+            "explanationVi": "Đổi je prescris thành vous prescrivez."
+          },
+          {
+            "id": "a1_u27_ex06_i05",
+            "template": "5 J'interdis d'entrer dans ma chambre. Et vous ?\n___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous interdisez d’entrer dans votre chambre",
+                  "Vous interdisez d'entrer dans votre chambre",
+                  "Vous interdisez d’entrer dans votre chambre ?"
+                ]
+              }
+            ],
+            "explanationVi": "Đổi j'interdis thành vous interdisez, ma thành votre."
+          },
+          {
+            "id": "a1_u27_ex06_i06",
+            "template": "6 Je transcris cet enregistrement. Et vous ?\n___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous transcrivez cet enregistrement",
+                  "Vous transcrivez cet enregistrement ?"
+                ]
+              }
+            ],
+            "explanationVi": "Đổi je transcris thành vous transcrivez."
+          },
+          {
+            "id": "a1_u27_ex06_i07",
+            "template": "7 Je conduis une voiture. Et vous ?\n___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous conduisez une voiture",
+                  "Vous conduisez une voiture ?"
+                ]
+              }
+            ],
+            "explanationVi": "Đổi je conduis thành vous conduisez."
+          },
+          {
+            "id": "a1_u27_ex06_i08",
+            "template": "8 Je plais à mes copains. Et vous ?\n___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous plaisez à vos copains",
+                  "Vous plaisez à vos copains ?"
+                ]
+              }
+            ],
+            "explanationVi": "Đổi je plais thành vous plaisez, mes thành vos."
+          }
+        ]
+      },
+      "points": 8,
+      "example": {
+        "promptFr": "Je lis le journal.",
+        "answerFr": "Vous lisez le journal ?",
+        "noteVi": "Chuyển từ ngôi je sang vous dưới dạng câu hỏi."
+      }
+    },
+    {
+      "id": "a1_u27_ex07",
+      "exerciseNumber": 7,
+      "type": "fill_in_blank",
+      "instructionFr": "Conjugue les verbes à la personne indiquée.",
+      "instructionVi": "Chia các động từ theo ngôi được chỉ định.",
+      "sourcePage": 66,
+      "grammarTag": "conjugate_nous_form",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u27_ex07_i01",
+            "template": "1 Tu interdis de sortir, nous ___ de fumer.",
+            "blanks": [
+              {
+                "accepted": [
+                  "interdisons"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ interdire chia với nous thành interdisons."
+          },
+          {
+            "id": "a1_u27_ex07_i02",
+            "template": "2 Tu plais à Julie, nous ___ à Patrick.",
+            "blanks": [
+              {
+                "accepted": [
+                  "plaisons"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ plaire chia với nous thành plaisons."
+          },
+          {
+            "id": "a1_u27_ex07_i03",
+            "template": "3 Tu conduis une petite voiture, nous ___ une grosse moto.",
+            "blanks": [
+              {
+                "accepted": [
+                  "conduisons"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ conduire chia với nous thành conduisons."
+          },
+          {
+            "id": "a1_u27_ex07_i04",
+            "template": "4 Tu construis un garage, nous ___ une villa.",
+            "blanks": [
+              {
+                "accepted": [
+                  "construisons"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ construire chia với nous thành construisons."
+          },
+          {
+            "id": "a1_u27_ex07_i05",
+            "template": "5 Tu traduis une phrase, nous ___ le texte.",
+            "blanks": [
+              {
+                "accepted": [
+                  "traduisons"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ traduire chia với nous thành traduisons."
+          },
+          {
+            "id": "a1_u27_ex07_i06",
+            "template": "6 Tu cuis la viande, nous ___ la tarte.",
+            "blanks": [
+              {
+                "accepted": [
+                  "cuisons"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ cuire chia với nous thành cuisons."
+          },
+          {
+            "id": "a1_u27_ex07_i07",
+            "template": "7 Tu écris un mail, nous ___ une carte postale.",
+            "blanks": [
+              {
+                "accepted": [
+                  "écrivons"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ écrire chia với nous thành écrivons."
+          },
+          {
+            "id": "a1_u27_ex07_i08",
+            "template": "8 Tu décris ton école, nous ___ notre école.",
+            "blanks": [
+              {
+                "accepted": [
+                  "décrivons"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ décrire chia với nous thành décrivons."
+          }
+        ]
+      },
+      "points": 8,
+      "example": {
+        "promptFr": "Tu lis un livre, nous lisons le journal.",
+        "answerFr": "nous lisons",
+        "noteVi": "Chuyển từ tu sang nous."
+      }
+    },
+    {
+      "id": "a1_u27_ex08",
+      "exerciseNumber": 8,
+      "type": "fill_in_blank",
+      "instructionFr": "Transforme les phrases à la personne indiquée.",
+      "instructionVi": "Biến đổi các câu theo ngôi được chỉ định.",
+      "sourcePage": 66,
+      "grammarTag": "sentence_transform_person",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u27_ex08_i01",
+            "template": "1 Il bat le tapis.\nVous ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "battez le tapis",
+                  "Vous battez le tapis."
+                ]
+              }
+            ],
+            "explanationVi": "Đổi il bat thành vous battez."
+          },
+          {
+            "id": "a1_u27_ex08_i02",
+            "template": "2 Il permet de sortir.\nJe ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "permets de sortir",
+                  "Je permets de sortir."
+                ]
+              }
+            ],
+            "explanationVi": "Đổi il permet thành je permets."
+          },
+          {
+            "id": "a1_u27_ex08_i03",
+            "template": "3 Il promet de venir.\nNous ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "promettons de venir",
+                  "Nous promettons de venir."
+                ]
+              }
+            ],
+            "explanationVi": "Đổi il promet thành nous promettons."
+          },
+          {
+            "id": "a1_u27_ex08_i04",
+            "template": "4 Il commet une erreur.\nTu ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "commets une erreur",
+                  "Tu commets une erreur."
+                ]
+              }
+            ],
+            "explanationVi": "Đổi il commet thành tu commets."
+          },
+          {
+            "id": "a1_u27_ex08_i05",
+            "template": "5 Il admet l’erreur.\nIls ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "admettent l’erreur",
+                  "admettent l'erreur",
+                  "Ils admettent l’erreur."
+                ]
+              }
+            ],
+            "explanationVi": "Đổi il admet thành ils admettent."
+          },
+          {
+            "id": "a1_u27_ex08_i06",
+            "template": "6 Il remet de l’ordre.\nNous ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "remettons de l’ordre",
+                  "remettons de l'ordre",
+                  "Nous remettons de l’ordre."
+                ]
+              }
+            ],
+            "explanationVi": "Đổi il remet thành nous remettons."
+          },
+          {
+            "id": "a1_u27_ex08_i07",
+            "template": "7 Il retransmet ce film.\nVous ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "retransmettez ce film",
+                  "Vous retransmettez ce film."
+                ]
+              }
+            ],
+            "explanationVi": "Đổi il retransmet thành vous retransmettez."
+          },
+          {
+            "id": "a1_u27_ex08_i08",
+            "template": "8 Il transmet l’ordre.\nTu ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "transmets l’ordre",
+                  "transmets l'ordre",
+                  "Tu transmets l’ordre."
+                ]
+              }
+            ],
+            "explanationVi": "Đổi il transmet thành tu transmets."
+          }
+        ]
+      },
+      "points": 8,
+      "example": {
+        "promptFr": "Il met du beurre. Ils mettent du beurre.",
+        "answerFr": "Ils mettent du beurre.",
+        "noteVi": "Chuyển từ ngôi il sang ils."
+      }
+    },
+    {
+      "id": "a1_u27_ex09",
+      "exerciseNumber": 9,
+      "type": "fill_in_blank",
+      "instructionFr": "Trouve dans la grille les verbes suivants cachés horizontalement ou verticalement.",
+      "instructionVi": "Tìm trong bảng các động từ sau được ẩn theo chiều ngang hoặc dọc.",
+      "sourcePage": 66,
+      "grammarTag": "word_search_verbs",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u27_ex09_i01",
+            "template": "1 Permettre 3ème pers. pluriel : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "permettent"
+                ]
+              }
+            ],
+            "explanationVi": "Permettre ở ngôi ils/elles hiện tại là permettent."
+          },
+          {
+            "id": "a1_u27_ex09_i02",
+            "template": "2 Mettre 2ème pers. singulier : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "mets"
+                ]
+              }
+            ],
+            "explanationVi": "Mettre ở ngôi tu hiện tại là mets."
+          },
+          {
+            "id": "a1_u27_ex09_i03",
+            "template": "3 Dormir 1ère pers. pluriel : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "dormons"
+                ]
+              }
+            ],
+            "explanationVi": "Dormir ở ngôi nous hiện tại là dormons."
+          },
+          {
+            "id": "a1_u27_ex09_i04",
+            "template": "4 Lire 2ème pers. pluriel : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "lisez"
+                ]
+              }
+            ],
+            "explanationVi": "Lire ở ngôi vous hiện tại là lisez."
+          },
+          {
+            "id": "a1_u27_ex09_i05",
+            "template": "5 Mettre 2ème pers. pluriel : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "mettez"
+                ]
+              }
+            ],
+            "explanationVi": "Mettre ở ngôi vous hiện tại là mettez."
+          },
+          {
+            "id": "a1_u27_ex09_i06",
+            "template": "6 Permettre 3ème pers. singulier : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "permet"
+                ]
+              }
+            ],
+            "explanationVi": "Permettre ở ngôi il/elle/on hiện tại là permet."
+          },
+          {
+            "id": "a1_u27_ex09_i07",
+            "template": "7 Partir 1ère pers. singulier : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "pars"
+                ]
+              }
+            ],
+            "explanationVi": "Partir ở ngôi je hiện tại là pars."
+          }
+        ]
+      },
+      "points": 7
+    }
+  ]
+}

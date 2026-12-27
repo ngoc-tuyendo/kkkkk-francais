@@ -1,0 +1,1296 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u22",
+  "unitNumber": 22,
+  "moduleId": "a1_m04",
+  "titleFr": "Le présent des verbes en -ir (2ème groupe)",
+  "titleVi": "Hiện tại động từ nhóm 2 (-ir)",
+  "subtitleVi": "Học cách chia và sử dụng các động từ nhóm 2 tận cùng là -ir ở thì hiện tại.",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    53,
+    54,
+    55,
+    94
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_tenses"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u08"
+  ],
+  "nextInSpiralUnitIds": [
+    "a1_u27"
+  ],
+  "autoEvaluationIds": [],
+  "grammarLesson": {
+    "summaryVi": "Bài học giới thiệu cách chia các động từ nhóm 2 (tận cùng bằng -ir) ở thì hiện tại với các đuôi đặc trưng (-is, -is, -it, -issons, -issez, -issent) và phân biệt với động từ nhóm 3.",
+    "tables": [
+      {
+        "id": "a1_u22_tbl_01",
+        "titleFr": "FINIR",
+        "titleVi": "Chia động từ FINIR (nhóm 2)",
+        "headers": [
+          "Pronom",
+          "Forme"
+        ],
+        "rows": [
+          [
+            "Je",
+            "finis"
+          ],
+          [
+            "Tu",
+            "finis"
+          ],
+          [
+            "Il / Elle / On",
+            "finit"
+          ],
+          [
+            "Nous",
+            "finissons"
+          ],
+          [
+            "Vous",
+            "finissez"
+          ],
+          [
+            "Ils / Elles",
+            "finissent"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a1_u22_rule_01",
+        "kind": "rule",
+        "bodyFr": "Voici d'autres verbes du 2ème groupe se conjuguant comme finir : Choisir, Agir, Réussir, Réfléchir, Bâtir, Maigrir, Remplir, Agrandir, Rougir, Définir.",
+        "bodyVi": "Các động từ nhóm 2 khác được chia giống như 'finir' có tận cùng là -ir và thêm đuôi -iss- ở các ngôi số nhiều.",
+        "titleFr": "Les verbes du 2ème groupe",
+        "titleVi": "Động từ nhóm 2",
+        "examples": [
+          {
+            "fr": "Je choisis un film.",
+            "vi": "Tôi chọn một bộ phim.",
+            "highlight": "choisis"
+          },
+          {
+            "fr": "Nous finissons nos devoirs.",
+            "vi": "Chúng tôi làm xong bài tập.",
+            "highlight": "finissons"
+          }
+        ]
+      },
+      {
+        "id": "a1_u22_rule_02",
+        "kind": "attention",
+        "bodyFr": "Tous les verbes en -ir n'appartiennent pas au 2ème groupe. Il existe des verbes en -ir qui appartiennent au 3ème groupe et suivent une autre conjugaison.",
+        "bodyVi": "Không phải tất cả các động từ tận cùng bằng -ir đều thuộc nhóm 2. Có những động từ tận cùng bằng -ir thuộc nhóm 3 và được chia theo quy tắc khác (ví dụ: partir, venir...).",
+        "titleFr": "Attention !",
+        "titleVi": "Chú ý !",
+        "examples": [
+          {
+            "fr": "partir -> je pars (3ème groupe)",
+            "vi": "rời đi -> tôi rời đi (nhóm 3)"
+          }
+        ]
+      },
+      {
+        "id": "a1_u22_rule_03",
+        "kind": "tip_vi",
+        "bodyFr": "Retenez bien le radical avec -iss- aux personnes du pluriel (nous, vous, ils/elles) pour les verbes du 2ème groupe.",
+        "bodyVi": "Hãy ghi nhớ phần gốc kèm thêm -iss- ở các ngôi số nhiều (nous, vous, ils/elles) đối với động từ nhóm 2, điểm này khác biệt với động từ nhóm 3 (như partir -> nous partons).",
+        "titleFr": "Mẹo cho học viên Việt Nam",
+        "titleVi": "Lưu ý đuôi -iss- ở số nhiều"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u22_ex01",
+      "exerciseNumber": 1,
+      "type": "matching_pairs",
+      "instructionFr": "Relie par une flèche les sujets à leur forme verbale.",
+      "instructionVi": "Nối các đại từ chủ ngữ với dạng chia động từ tương ứng.",
+      "sourcePage": 53,
+      "grammarTag": "finir_conjugation",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "pairs": [
+          {
+            "id": "a1_u22_ex01_p1",
+            "left": "Je",
+            "right": "finis",
+            "explanationVi": "Ngôi 'Je' đi với đuôi -is."
+          },
+          {
+            "id": "a1_u22_ex01_p2",
+            "left": "Tu",
+            "right": "finis",
+            "explanationVi": "Ngôi 'Tu' đi với đuôi -is."
+          },
+          {
+            "id": "a1_u22_ex01_p3",
+            "left": "Il / Elle / On",
+            "right": "finit",
+            "explanationVi": "Ngôi số ít đi với đuôi -it."
+          },
+          {
+            "id": "a1_u22_ex01_p4",
+            "left": "Nous",
+            "right": "finissons",
+            "explanationVi": "Ngôi 'Nous' đi với đuôi -issons."
+          },
+          {
+            "id": "a1_u22_ex01_p5",
+            "left": "Vous",
+            "right": "finissez",
+            "explanationVi": "Ngôi 'Vous' đi với đuôi -issez."
+          },
+          {
+            "id": "a1_u22_ex01_p6",
+            "left": "Ils / Elles",
+            "right": "finissent",
+            "explanationVi": "Ngôi số nhiều đi với đuôi -issent."
+          }
+        ]
+      },
+      "points": 6
+    },
+    {
+      "id": "a1_u22_ex02",
+      "exerciseNumber": 2,
+      "type": "matching_pairs",
+      "instructionFr": "Associe les verbes à l'expression qui fait sens.",
+      "instructionVi": "Nối các động từ với cụm từ có nghĩa phù hợp.",
+      "sourcePage": 53,
+      "grammarTag": "verb_collocations",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "pairs": [
+          {
+            "id": "a1_u22_ex02_p1",
+            "left": "Finir",
+            "right": "ses devoirs",
+            "explanationVi": "Finir ses devoirs = Hoàn thành bài tập về nhà."
+          },
+          {
+            "id": "a1_u22_ex02_p2",
+            "left": "Choisir",
+            "right": "un métier",
+            "explanationVi": "Choisir un métier = Lựa chọn một nghề nghiệp."
+          },
+          {
+            "id": "a1_u22_ex02_p3",
+            "left": "Grossir",
+            "right": "parce qu'on mange trop",
+            "explanationVi": "Grossir parce qu'on mange trop = Tăng cân vì ăn quá nhiều."
+          },
+          {
+            "id": "a1_u22_ex02_p4",
+            "left": "Réfléchir",
+            "right": "à un problème important",
+            "explanationVi": "Réfléchir à un problème important = Suy nghĩ về một vấn đề quan trọng."
+          },
+          {
+            "id": "a1_u22_ex02_p5",
+            "left": "Définir",
+            "right": "une date pour un rendez-vous",
+            "explanationVi": "Définir une date pour un rendez-vous = Xác định một ngày hẹn."
+          },
+          {
+            "id": "a1_u22_ex02_p6",
+            "left": "Agir",
+            "right": "sans réfléchir",
+            "explanationVi": "Agir sans réfléchir = Hành động mà không suy nghĩ."
+          }
+        ]
+      },
+      "points": 6
+    },
+    {
+      "id": "a1_u22_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Conjugue avec le verbe Choisir.",
+      "instructionVi": "Chia động từ Choisir theo các chủ ngữ cho trước.",
+      "sourcePage": 53,
+      "grammarTag": "choisir_present",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u22_ex03_i01",
+            "template": "1 Elles ___ l'atelier cuisine.",
+            "blanks": [
+              {
+                "accepted": [
+                  "choisissent"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Elles' đi với đuôi -issent -> choisissent."
+          },
+          {
+            "id": "a1_u22_ex03_i02",
+            "template": "2 Nous ___ la solution de facilité.",
+            "blanks": [
+              {
+                "accepted": [
+                  "choisissons"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Nous' đi với đuôi -issons -> choisissons."
+          },
+          {
+            "id": "a1_u22_ex03_i03",
+            "template": "3 Je ___ de travailler la nuit.",
+            "blanks": [
+              {
+                "accepted": [
+                  "choisis"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Je' đi với đuôi -is -> choisis."
+          },
+          {
+            "id": "a1_u22_ex03_i04",
+            "template": "4 Il ___ deux croissants et une brioche.",
+            "blanks": [
+              {
+                "accepted": [
+                  "choisit"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Il' đi với đuôi -it -> choisit."
+          },
+          {
+            "id": "a1_u22_ex03_i05",
+            "template": "5 Vous ___ de ne pas revenir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "choisissez"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Vous' đi với đuôi -issez -> choisissez."
+          },
+          {
+            "id": "a1_u22_ex03_i06",
+            "template": "6 Que ___ - tu ? Le rouge ou le blanc.",
+            "blanks": [
+              {
+                "accepted": [
+                  "choisis"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'tu' đi với đuôi -is -> choisis."
+          },
+          {
+            "id": "a1_u22_ex03_i07",
+            "template": "7 On ___ de manger au restaurant.",
+            "blanks": [
+              {
+                "accepted": [
+                  "choisit"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'On' đi với đuôi -it -> choisit."
+          },
+          {
+            "id": "a1_u22_ex03_i08",
+            "template": "8 ___ - vous de rester ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Choisissez"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'vous' đi với đuôi -issez, viết hoa đầu câu -> Choisissez."
+          },
+          {
+            "id": "a1_u22_ex03_i09",
+            "template": "9 Nous ___ nos amis avec soin.",
+            "blanks": [
+              {
+                "accepted": [
+                  "choisissons"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Nous' đi với đuôi -issons -> choisissons."
+          },
+          {
+            "id": "a1_u22_ex03_i10",
+            "template": "10 Mon frère ___ la Fac de médecine.",
+            "blanks": [
+              {
+                "accepted": [
+                  "choisit"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Mon frère' (ngôi il) đi với đuôi -it -> choisit."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a1_u22_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Mets au pluriel comme dans l'exemple.",
+      "instructionVi": "Chuyển sang số nhiều như ví dụ.",
+      "sourcePage": 53,
+      "grammarTag": "singular_to_plural",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u22_ex04_i01",
+            "template": "1 Ils ___ s'ils ne mangent pas.",
+            "blanks": [
+              {
+                "accepted": [
+                  "faiblissent"
+                ]
+              }
+            ],
+            "explanationVi": "'Il faiblit' chuyển sang số nhiều thành 'Ils faiblissent'."
+          },
+          {
+            "id": "a1_u22_ex04_i02",
+            "template": "2 Vous ___ la qualité du produit.",
+            "blanks": [
+              {
+                "accepted": [
+                  "garantissez"
+                ]
+              }
+            ],
+            "explanationVi": "'Tu garantis' chuyển sang số nhiều ngôi Vous thành 'Vous garantissez'."
+          },
+          {
+            "id": "a1_u22_ex04_i03",
+            "template": "3 Nous ___ au professeur.",
+            "blanks": [
+              {
+                "accepted": [
+                  "obéissons"
+                ]
+              }
+            ],
+            "explanationVi": "'J'obéis' chuyển sang số nhiều ngôi Nous thành 'Nous obéissons'."
+          },
+          {
+            "id": "a1_u22_ex04_i04",
+            "template": "4 Les arbres ___ en automne.",
+            "blanks": [
+              {
+                "accepted": [
+                  "jaunissent"
+                ]
+              }
+            ],
+            "explanationVi": "'L'arbre jaunit' chuyển sang số nhiều 'Les arbres jaunissent'."
+          },
+          {
+            "id": "a1_u22_ex04_i05",
+            "template": "5 Les voisines ___ quand elles parlent.",
+            "blanks": [
+              {
+                "accepted": [
+                  "rougissent"
+                ]
+              }
+            ],
+            "explanationVi": "'La voisine rougit' chuyển sang số nhiều 'Les voisines rougissent'."
+          },
+          {
+            "id": "a1_u22_ex04_i06",
+            "template": "6 Vous ___ vos forces pour réussir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "unissez"
+                ]
+              }
+            ],
+            "explanationVi": "'Tu unis' chuyển sang số nhiều ngôi Vous thành 'Vous unissez'."
+          }
+        ]
+      },
+      "points": 6,
+      "example": {
+        "promptFr": "Cette plante fleurit au printemps.",
+        "answerFr": "Ces plantes fleurissent au printemps.",
+        "noteVi": "Chuyển chủ ngữ và động từ sang số nhiều."
+      }
+    },
+    {
+      "id": "a1_u22_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Mets au singulier.",
+      "instructionVi": "Chuyển sang số ít.",
+      "sourcePage": 54,
+      "grammarTag": "plural_to_singular",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u22_ex05_i01",
+            "template": "1 Tu ne ___ pas !",
+            "blanks": [
+              {
+                "accepted": [
+                  "vieillis"
+                ]
+              }
+            ],
+            "explanationVi": "'Vous ne vieillissez pas !' chuyển sang ngôi Tu thành 'Tu ne vieillis pas !'."
+          },
+          {
+            "id": "a1_u22_ex05_i02",
+            "template": "2 Le chocolat ___ avec la chaleur.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ramollit"
+                ]
+              }
+            ],
+            "explanationVi": "'Les chocolats ramollissent' chuyển sang số ít thành 'Le chocolat ramollit'."
+          },
+          {
+            "id": "a1_u22_ex05_i03",
+            "template": "3 Je ___ ce projet.",
+            "blanks": [
+              {
+                "accepted": [
+                  "définis"
+                ]
+              }
+            ],
+            "explanationVi": "'Nous définissons' chuyển sang ngôi Je thành 'Je définis'."
+          },
+          {
+            "id": "a1_u22_ex05_i04",
+            "template": "4 La Bande Dessinée me ___ beaucoup.",
+            "blanks": [
+              {
+                "accepted": [
+                  "divertit"
+                ]
+              }
+            ],
+            "explanationVi": "'Les Bandes Dessinées me divertissent' chuyển sang số ít thành 'La Bande Dessinée me divertit'."
+          },
+          {
+            "id": "a1_u22_ex05_i05",
+            "template": "5 Tu ___ seule ta maison.",
+            "blanks": [
+              {
+                "accepted": [
+                  "bâtis"
+                ]
+              }
+            ],
+            "explanationVi": "'Vous bâtissez' chuyển sang ngôi Tu thành 'Tu bâtis'."
+          },
+          {
+            "id": "a1_u22_ex05_i06",
+            "template": "6 Je ___ les verres des invités.",
+            "blanks": [
+              {
+                "accepted": [
+                  "remplis"
+                ]
+              }
+            ],
+            "explanationVi": "'Nous remplissons' chuyển sang ngôi Je thành 'Je remplis'."
+          }
+        ]
+      },
+      "points": 6
+    },
+    {
+      "id": "a1_u22_ex06",
+      "exerciseNumber": 6,
+      "type": "fill_in_blank",
+      "instructionFr": "Conjugue les verbes entre parenthèses.",
+      "instructionVi": "Chia động từ trong ngoặc ở thì hiện tại.",
+      "sourcePage": 54,
+      "grammarTag": "conjugate_parentheses",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u22_ex06_i01",
+            "template": "1 Elle ___ (choisir) une belle robe ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "choisit"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Elle đi với đuôi -it -> choisit."
+          },
+          {
+            "id": "a1_u22_ex06_i02",
+            "template": "2 Les ouvriers ___ (bâtir) un nouvel hôpital.",
+            "blanks": [
+              {
+                "accepted": [
+                  "bâtissent"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Les ouvriers (ils) đi với đuôi -issent -> bâtissent."
+          },
+          {
+            "id": "a1_u22_ex06_i03",
+            "template": "3 Je ___ (maigrir) parce que je suis au régime.",
+            "blanks": [
+              {
+                "accepted": [
+                  "maigris"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Je đi với đuôi -is -> maigris."
+          },
+          {
+            "id": "a1_u22_ex06_i04",
+            "template": "4 Nous ___ (finir) nos exercices.",
+            "blanks": [
+              {
+                "accepted": [
+                  "finissons"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Nous đi với đuôi -issons -> finissons."
+          },
+          {
+            "id": "a1_u22_ex06_i05",
+            "template": "5 Pierre et Julien ___ (réfléchir) aux problèmes de calcul.",
+            "blanks": [
+              {
+                "accepted": [
+                  "réfléchissent"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Pierre et Julien (ils) đi với đuôi -issent -> réfléchissent."
+          },
+          {
+            "id": "a1_u22_ex06_i06",
+            "template": "6 Tu ___ (grandir) à toute vitesse !",
+            "blanks": [
+              {
+                "accepted": [
+                  "grandis"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Tu đi với đuôi -is -> grandis."
+          },
+          {
+            "id": "a1_u22_ex06_i07",
+            "template": "7 Rémi ___ (réagir) comme un adulte.",
+            "blanks": [
+              {
+                "accepted": [
+                  "réagit"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Rémi (il) đi với đuôi -it -> réagit."
+          },
+          {
+            "id": "a1_u22_ex06_i08",
+            "template": "8 Les élèves de Mme Raquin ___ (obéir) toujours.",
+            "blanks": [
+              {
+                "accepted": [
+                  "obéissent"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ số nhiều Les élèves đi với đuôi -issent -> obéissent."
+          },
+          {
+            "id": "a1_u22_ex06_i09",
+            "template": "9 Laure ne ___ (rougir) pas facilement.",
+            "blanks": [
+              {
+                "accepted": [
+                  "rougit"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Laure (elle) đi với đuôi -it -> rougit."
+          },
+          {
+            "id": "a1_u22_ex06_i10",
+            "template": "10 Nous ___ (agrandir) notre nouvelle maison.",
+            "blanks": [
+              {
+                "accepted": [
+                  "agrandissons"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Nous đi với đuôi -issons -> agrandissons."
+          },
+          {
+            "id": "a1_u22_ex06_i11",
+            "template": "11 Les filles ___ (remplir) le questionnaire ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "remplissent"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Les filles (elles) đi với đuôi -issent -> remplissent."
+          },
+          {
+            "id": "a1_u22_ex06_i12",
+            "template": "12 Je ___ (réussir) bien ce gâteau au chocolat.",
+            "blanks": [
+              {
+                "accepted": [
+                  "réussis"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Je đi với đuôi -is -> réussis."
+          },
+          {
+            "id": "a1_u22_ex06_i13",
+            "template": "13 Elle ___ (définir) le mot.",
+            "blanks": [
+              {
+                "accepted": [
+                  "définit"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Elle đi với đuôi -it -> définit."
+          },
+          {
+            "id": "a1_u22_ex06_i14",
+            "template": "14 Les ouvriers ___ (démolir) l'immeuble.",
+            "blanks": [
+              {
+                "accepted": [
+                  "démolissent"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Les ouvriers (ils) đi với đuôi -issent -> démolissent."
+          },
+          {
+            "id": "a1_u22_ex06_i15",
+            "template": "15 Nous ___ (agir).",
+            "blanks": [
+              {
+                "accepted": [
+                  "agissons"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Nous đi với đuôi -issons -> agissons."
+          }
+        ]
+      },
+      "points": 15,
+      "example": {
+        "promptFr": "Je (finir) mon travail.",
+        "answerFr": "Je finis mon travail.",
+        "noteVi": "Chia động từ finir với ngôi Je."
+      }
+    },
+    {
+      "id": "a1_u22_ex07",
+      "exerciseNumber": 7,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec les lettres qui manquent.",
+      "instructionVi": "Điền các chữ cái còn thiếu.",
+      "sourcePage": 54,
+      "grammarTag": "complete_letters",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u22_ex07_i01",
+            "template": "1 (grandir) : je gr___d___",
+            "blanks": [
+              {
+                "accepted": [
+                  "an"
+                ]
+              },
+              {
+                "accepted": [
+                  "is"
+                ]
+              }
+            ],
+            "explanationVi": "Dạng chia ngôi Je của grandir là grandis (chữ thiếu: an và is)."
+          },
+          {
+            "id": "a1_u22_ex07_i02",
+            "template": "2 (brunir) : elle b___n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "ru"
+                ]
+              },
+              {
+                "accepted": [
+                  "it"
+                ]
+              }
+            ],
+            "explanationVi": "Dạng chia ngôi elle của brunir là brunit (chữ thiếu: ru và it)."
+          },
+          {
+            "id": "a1_u22_ex07_i03",
+            "template": "3 (avertir) : nous a___rti___ns",
+            "blanks": [
+              {
+                "accepted": [
+                  "v"
+                ]
+              },
+              {
+                "accepted": [
+                  "sso"
+                ]
+              }
+            ],
+            "explanationVi": "Dạng chia ngôi nous của avertir là avertissons (chữ thiếu: v và sso)."
+          },
+          {
+            "id": "a1_u22_ex07_i04",
+            "template": "4 (mincir) : vous min___i___z",
+            "blanks": [
+              {
+                "accepted": [
+                  "c"
+                ]
+              },
+              {
+                "accepted": [
+                  "sse"
+                ]
+              }
+            ],
+            "explanationVi": "Dạng chia ngôi vous của mincir là mincissez (chữ thiếu: c và sse)."
+          },
+          {
+            "id": "a1_u22_ex07_i05",
+            "template": "5 (gravir) : ils g___a___is___t",
+            "blanks": [
+              {
+                "accepted": [
+                  "r"
+                ]
+              },
+              {
+                "accepted": [
+                  "v"
+                ]
+              },
+              {
+                "accepted": [
+                  "sen"
+                ]
+              }
+            ],
+            "explanationVi": "Dạng chia ngôi ils của gravir là gravissent (chữ thiếu: r, v, sen)."
+          },
+          {
+            "id": "a1_u22_ex07_i06",
+            "template": "6 (bondir) : tu b___d___",
+            "blanks": [
+              {
+                "accepted": [
+                  "on"
+                ]
+              },
+              {
+                "accepted": [
+                  "is"
+                ]
+              }
+            ],
+            "explanationVi": "Dạng chia ngôi tu của bondir là bondis (chữ thiếu: on và is)."
+          },
+          {
+            "id": "a1_u22_ex07_i07",
+            "template": "7 (réussir) : elles réu___i___e___",
+            "blanks": [
+              {
+                "accepted": [
+                  "ss"
+                ]
+              },
+              {
+                "accepted": [
+                  "ss"
+                ]
+              },
+              {
+                "accepted": [
+                  "nt"
+                ]
+              }
+            ],
+            "explanationVi": "Dạng chia ngôi elles của réussir là réussissent (chữ thiếu: ss, ss, nt)."
+          },
+          {
+            "id": "a1_u22_ex07_i08",
+            "template": "8 (atterrir) : nous a___e___iss___",
+            "blanks": [
+              {
+                "accepted": [
+                  "tt"
+                ]
+              },
+              {
+                "accepted": [
+                  "rr"
+                ]
+              },
+              {
+                "accepted": [
+                  "ons"
+                ]
+              }
+            ],
+            "explanationVi": "Dạng chia ngôi nous của atterrir là atterrissons (chữ thiếu: tt, rr, ons)."
+          },
+          {
+            "id": "a1_u22_ex07_i09",
+            "template": "9 (choisir) : je ch___s___",
+            "blanks": [
+              {
+                "accepted": [
+                  "oi"
+                ]
+              },
+              {
+                "accepted": [
+                  "is"
+                ]
+              }
+            ],
+            "explanationVi": "Dạng chia ngôi je của choisir là choisis (chữ thiếu: oi và is)."
+          },
+          {
+            "id": "a1_u22_ex07_i10",
+            "template": "10 (remplir) : vous r___pli___",
+            "blanks": [
+              {
+                "accepted": [
+                  "em"
+                ]
+              },
+              {
+                "accepted": [
+                  "ssez"
+                ]
+              }
+            ],
+            "explanationVi": "Dạng chia ngôi vous của remplir là remplissez (chữ thiếu: em và ssez)."
+          }
+        ]
+      },
+      "points": 23
+    },
+    {
+      "id": "a1_u22_ex08",
+      "exerciseNumber": 8,
+      "type": "fill_in_blank",
+      "instructionFr": "Souligne la terminaison et écris le verbe à l'infinitif.",
+      "instructionVi": "Gạch chân phần đuôi và viết dạng nguyên thể của động từ.",
+      "sourcePage": 54,
+      "grammarTag": "find_infinitive",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u22_ex08_i01",
+            "template": "1 L'armée envahit le territoire. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "envahir"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ chia 'envahit' có nguyên thể là 'envahir'."
+          },
+          {
+            "id": "a1_u22_ex08_i02",
+            "template": "2 Les voitures ne ralentissent pas. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "ralentir"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ chia 'ralentissent' có nguyên thể là 'ralentir'."
+          },
+          {
+            "id": "a1_u22_ex08_i03",
+            "template": "3 Nous applaudissons les acteurs. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "applaudir"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ chia 'applaudissons' có nguyên thể là 'applaudir'."
+          },
+          {
+            "id": "a1_u22_ex08_i04",
+            "template": "4 Elles affranchissent les lettres. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "affranchir"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ chia 'affranchissent' có nguyên thể là 'affranchir'."
+          },
+          {
+            "id": "a1_u22_ex08_i05",
+            "template": "5 Ils franchissent la frontière. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "franchir"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ chia 'franchissent' có nguyên thể là 'franchir'."
+          },
+          {
+            "id": "a1_u22_ex08_i06",
+            "template": "6 Vous ne réagissez pas vite. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "réagir"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ chia 'réagissez' có nguyên thể là 'réagir'."
+          },
+          {
+            "id": "a1_u22_ex08_i07",
+            "template": "7 Nous aboutissons à la fin. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "aboutir"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ chia 'aboutissons' có nguyên thể là 'aboutir'."
+          },
+          {
+            "id": "a1_u22_ex08_i08",
+            "template": "8 L'eau jaillit de la fontaine. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "jaillir"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ chia 'jaillit' có nguyên thể là 'jaillir'."
+          },
+          {
+            "id": "a1_u22_ex08_i09",
+            "template": "9 La maman nourrit le bébé. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "nourrir"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ chia 'nourrit' có nguyên thể là 'nourrir'."
+          },
+          {
+            "id": "a1_u22_ex08_i10",
+            "template": "10 Ils définissent les règles. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "définir"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ chia 'définissent' có nguyên thể là 'définir'."
+          }
+        ]
+      },
+      "points": 10,
+      "example": {
+        "promptFr": "L'avion atterrit à vingt heures trente.",
+        "answerFr": "atterrir",
+        "noteVi": "Viết động từ ở dạng nguyên thể."
+      }
+    },
+    {
+      "id": "a1_u22_ex09",
+      "exerciseNumber": 9,
+      "type": "inline_choice",
+      "instructionFr": "Écoute le CD et souligne le verbe que tu entends.",
+      "instructionVi": "Nghe CD và chọn động từ bạn nghe thấy.",
+      "sourcePage": 55,
+      "grammarTag": "listening_identification",
+      "difficulty": 2,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u22_ex09_i01",
+            "beforeBlank": "1",
+            "options": [
+              "Nous avertissons",
+              "Vous avertissez"
+            ],
+            "correctOption": "Nous avertissons",
+            "afterBlank": "nos amis du danger.",
+            "explanationVi": "Băng âm thanh đọc: 'Nous avertissons nos amis du danger.'",
+            "audioStartSec": 10.12,
+            "audioEndSec": 13.06,
+            "audioTranscriptFr": "Nous avertissons nos amis du danger."
+          },
+          {
+            "id": "a1_u22_ex09_i02",
+            "beforeBlank": "2 Le blanc",
+            "options": [
+              "agrandit",
+              "grandit"
+            ],
+            "correctOption": "agrandit",
+            "afterBlank": "l'appartement.",
+            "explanationVi": "Băng âm thanh đọc: 'Le blanc agrandit l'appartement.'",
+            "audioStartSec": 17.22,
+            "audioEndSec": 19.8,
+            "audioTranscriptFr": "Le blanc agrandit l'appartement."
+          },
+          {
+            "id": "a1_u22_ex09_i03",
+            "beforeBlank": "3 Il faut",
+            "options": [
+              "affranchir",
+              "franchir"
+            ],
+            "correctOption": "affranchir",
+            "afterBlank": "cette lettre.",
+            "explanationVi": "Băng âm thanh đọc: 'Il faut affranchir cette lettre.'",
+            "audioStartSec": 24.32,
+            "audioEndSec": 26.78,
+            "audioTranscriptFr": "Il faut affranchir cette lettre."
+          },
+          {
+            "id": "a1_u22_ex09_i04",
+            "beforeBlank": "4 Tes parents",
+            "options": [
+              "réagissent",
+              "agissent"
+            ],
+            "correctOption": "réagissent",
+            "afterBlank": "toujours comme ça ?",
+            "explanationVi": "Băng âm thanh đọc: 'Tes parents réagissent toujours comme ça ?'",
+            "audioStartSec": 30.84,
+            "audioEndSec": 33.26,
+            "audioTranscriptFr": "Tes parents réagissent toujours comme ça ?"
+          },
+          {
+            "id": "a1_u22_ex09_i05",
+            "beforeBlank": "5 Elle",
+            "options": [
+              "réagit",
+              "agit"
+            ],
+            "correctOption": "agit",
+            "afterBlank": "rapidement.",
+            "explanationVi": "Băng âm thanh đọc: 'Elle agit rapidement.'",
+            "audioStartSec": 37.56,
+            "audioEndSec": 39.28,
+            "audioTranscriptFr": "Elle agit rapidement."
+          },
+          {
+            "id": "a1_u22_ex09_i06",
+            "beforeBlank": "6",
+            "options": [
+              "Elle brunit",
+              "Elles brunissent"
+            ],
+            "correctOption": "Elle brunit",
+            "afterBlank": "au soleil.",
+            "explanationVi": "Băng âm thanh đọc: 'Elle brunit au soleil.'",
+            "audioStartSec": 43.46,
+            "audioEndSec": 45.86,
+            "audioTranscriptFr": "Elle brunit au soleil."
+          },
+          {
+            "id": "a1_u22_ex09_i07",
+            "beforeBlank": "7 Ces enfants",
+            "options": [
+              "agrandit",
+              "grandissent"
+            ],
+            "correctOption": "grandissent",
+            "afterBlank": "bien.",
+            "explanationVi": "Băng âm thanh đọc: 'Ces enfants grandissent bien.'",
+            "audioStartSec": 50,
+            "audioEndSec": 52.22,
+            "audioTranscriptFr": "Ces enfants grandissent bien."
+          },
+          {
+            "id": "a1_u22_ex09_i08",
+            "beforeBlank": "8",
+            "options": [
+              "Je choisis",
+              "Tu choisis"
+            ],
+            "correctOption": "Je choisis",
+            "afterBlank": "un film.",
+            "explanationVi": "Băng âm thanh đọc: 'Je choisis un film.'",
+            "audioStartSec": 56.22,
+            "audioEndSec": 58.42,
+            "audioTranscriptFr": "Je choisis un film."
+          },
+          {
+            "id": "a1_u22_ex09_i09",
+            "beforeBlank": "9 Il",
+            "options": [
+              "rougit",
+              "rougissent"
+            ],
+            "correctOption": "rougit",
+            "afterBlank": "aussi.",
+            "explanationVi": "Băng âm thanh đọc: 'Il rougit aussi.'",
+            "audioStartSec": 63.64,
+            "audioEndSec": 65.04,
+            "audioTranscriptFr": "Il rougit aussi. animaux."
+          },
+          {
+            "id": "a1_u22_ex09_i10",
+            "beforeBlank": "10 Ils",
+            "options": [
+              "finit",
+              "finissent"
+            ],
+            "correctOption": "finissent",
+            "afterBlank": "leurs devoirs.",
+            "explanationVi": "Băng âm thanh đọc: 'Ils finissent leurs devoirs.'",
+            "audioStartSec": 69.36,
+            "audioEndSec": 71.14,
+            "audioTranscriptFr": "Ils finissent leurs devoirs."
+          },
+          {
+            "id": "a1_u22_ex09_i11",
+            "beforeBlank": "11 Il",
+            "options": [
+              "réussissent",
+              "réussit"
+            ],
+            "correctOption": "réussit",
+            "afterBlank": "tout.",
+            "explanationVi": "Băng âm thanh đọc: 'Il réussit tout.'",
+            "audioStartSec": 76,
+            "audioEndSec": 77.26,
+            "audioTranscriptFr": "Il réussit tout."
+          },
+          {
+            "id": "a1_u22_ex09_i12",
+            "beforeBlank": "12 Vous",
+            "options": [
+              "remplissons",
+              "remplissez"
+            ],
+            "correctOption": "remplissez",
+            "afterBlank": "une fiche.",
+            "explanationVi": "Băng âm thanh đọc: 'Vous remplissez une fiche.'",
+            "audioStartSec": 81.44,
+            "audioEndSec": 83.64,
+            "audioTranscriptFr": "Vous remplissez une fiche."
+          }
+        ]
+      },
+      "points": 12,
+      "cdTrackNumber": 31,
+      "audioFile": "a1_cd_31.mp3"
+    },
+    {
+      "id": "a1_u22_ex10",
+      "exerciseNumber": 10,
+      "type": "free_writing",
+      "instructionFr": "Retrouve dans la grille les verbes suivants.",
+      "instructionVi": "Tìm các động từ trong ô chữ.",
+      "sourcePage": 55,
+      "grammarTag": "word_search",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "promptsFr": [
+          "Retrouve dans la grille les verbes suivants: finis, obéissez, grandissent, réagis, réagit, brunissent, choisissons, maigrit, avertissons, rougis, réussissez, agissez, finit."
+        ],
+        "referenceAnswersFr": [
+          "finis",
+          "obéissez",
+          "grandissent",
+          "réagis",
+          "réagit",
+          "brunissent",
+          "choisissons",
+          "maigrit",
+          "avertissons",
+          "rougis",
+          "réussissez",
+          "agissez",
+          "finit"
+        ],
+        "rubricVi": "Trò chơi tìm từ trong lưới ô chữ để nhận diện và củng cố các dạng chia hiện tại của động từ nhóm 2."
+      },
+      "points": 12
+    }
+  ]
+}

@@ -1,0 +1,749 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u33",
+  "unitNumber": 33,
+  "moduleId": "a1_m05",
+  "titleFr": "Les verbes en -eter, -eler, -e/é + consonne + er",
+  "titleVi": "Động từ biến đổi chính tả nhóm 1",
+  "subtitleVi": "Học cách chia các động từ nhóm 1 có sự thay đổi chính tả ở thân từ như -eler, -eter, -e + phụ âm + er và -é + phụ âm + er.",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    78,
+    79,
+    95
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_tenses"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u32"
+  ],
+  "nextInSpiralUnitIds": [],
+  "autoEvaluationIds": [],
+  "grammarLesson": {
+    "summaryVi": "Các động từ nhóm 1 tận cùng bằng -eler, -eter hoặc có nguyên âm e/é trước phụ âm cuối của phần gốc có sự biến đổi phụ âm (nhân đôi phụ âm) hoặc thêm dấu sắc/huyền (accent grave) ở các ngôi số ít và ngôi thứ 3 số nhiều.",
+    "tables": [
+      {
+        "id": "a1_u33_tbl_01",
+        "titleFr": "APPELER / JETER",
+        "titleVi": "Động từ nhân đôi phụ âm",
+        "headers": [
+          "APPELER (gọi)",
+          "JETER (ném)"
+        ],
+        "rows": [
+          [
+            "J'appelle / Tu appelles / Il appelle",
+            "Je jette / Tu jettes / Il jette"
+          ],
+          [
+            "Nous appelons / Vous appelez / Ils appellent",
+            "Nous jetons / Vous jetez / Ils jettent"
+          ]
+        ]
+      },
+      {
+        "id": "a1_u33_tbl_02",
+        "titleFr": "MODELER / ACHETER",
+        "titleVi": "Động từ đổi e thành è",
+        "headers": [
+          "MODELER (nặn)",
+          "ACHETER (mua)"
+        ],
+        "rows": [
+          [
+            "Je modèle / Tu modèles / Il modèle",
+            "J'achète / Tu achètes / Il achète"
+          ],
+          [
+            "Nous modelons / Vous modelez / Ils modèlent",
+            "Nous achetons / Vous achetez / Ils achètent"
+          ]
+        ]
+      },
+      {
+        "id": "a1_u33_tbl_03",
+        "titleFr": "LEVER / PRÉFÉRER",
+        "titleVi": "Động từ đổi e/é thành è",
+        "headers": [
+          "LEVER (nâng lên)",
+          "PRÉFÉRER (thích hơn)"
+        ],
+        "rows": [
+          [
+            "Je lève / Tu lèves / Il lève",
+            "Je préfère / Tu préfères / Il préfère"
+          ],
+          [
+            "Nous levons / Vous levez / Ils lèvent",
+            "Nous préférons / Vous préférez / Ils préfèrent"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a1_u33_rule_01",
+        "kind": "rule",
+        "bodyFr": "Les verbes en -eler et en -eter redoublent la consonne l ou t devant un e muet (à la 1ère, 2e, 3e personne du singulier et à la 3e du pluriel).",
+        "bodyVi": "Các động từ tận cùng bằng -eler và -eter nhân đôi phụ âm l hoặc t khi đứng trước một âm e câm (ở các ngôi 1, 2, 3 số ít và ngôi 3 số nhiều).",
+        "titleFr": "Doublement de la consonne",
+        "titleVi": "Nhân đôi phụ âm",
+        "examples": [
+          {
+            "fr": "j'appelle, ils appellent",
+            "vi": "tôi gọi, họ gọi",
+            "highlight": "ll"
+          },
+          {
+            "fr": "je jette, ils jettent",
+            "vi": "tôi ném, họ ném",
+            "highlight": "tt"
+          }
+        ]
+      },
+      {
+        "id": "a1_u33_rule_02",
+        "kind": "rule",
+        "bodyFr": "Le e qui précède la dernière consonne prend un accent grave (-è) devant un e muet.",
+        "bodyVi": "Nguyên âm e đứng trước phụ âm cuối cùng chuyển thành dấu huyền (-è) khi đứng trước âm e câm.",
+        "titleFr": "Accent grave (-è)",
+        "titleVi": "Dấu huyền (-è)",
+        "examples": [
+          {
+            "fr": "j'achète, nous achetons",
+            "vi": "tôi mua, chúng tôi mua",
+            "highlight": "è"
+          }
+        ]
+      },
+      {
+        "id": "a1_u33_rule_03",
+        "kind": "tip_vi",
+        "bodyFr": "Attention aux formes nous et vous qui gardent la prononciation et l'orthographe de base (sans doublement ni accent grave), contrairement aux formes du singulier.",
+        "bodyVi": "Hãy chú ý các ngôi nous và vous giữ nguyên cách viết và phát âm cơ bản (không nhân đôi phụ âm hay thêm dấu huyền), khác với các ngôi số ít.",
+        "titleFr": "Astuce pour les Vietnamiens",
+        "titleVi": "Mẹo cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u33_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Écoute le CD et indique si le son qui précède la terminaison est ouvert ou fermé.",
+      "instructionVi": "Nghe đĩa CD và cho biết âm tiết đứng trước đuôi chia là nguyên âm mở hay đóng.",
+      "sourcePage": 78,
+      "grammarTag": "verbes_eter_eler",
+      "difficulty": 2,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u33_ex01_i01",
+            "template": "1 je jette ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "FERMÉ",
+                  "fermé"
+                ]
+              }
+            ],
+            "explanationVi": "je jette",
+            "audioTranscriptFr": "je jette",
+            "audioStartSec": 7.06,
+            "audioEndSec": 8.16
+          },
+          {
+            "id": "a1_u33_ex01_i02",
+            "template": "2 nous jetons ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "OUVERT",
+                  "ouvert"
+                ]
+              }
+            ],
+            "explanationVi": "nous jetons",
+            "audioTranscriptFr": "nous jetons",
+            "audioStartSec": 11.94,
+            "audioEndSec": 13.04
+          },
+          {
+            "id": "a1_u33_ex01_i03",
+            "template": "3 ils achètent ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "FERMÉ",
+                  "fermé"
+                ]
+              }
+            ],
+            "explanationVi": "ils achètent",
+            "audioTranscriptFr": "ils achètent",
+            "audioStartSec": 17.86,
+            "audioEndSec": 19.02
+          },
+          {
+            "id": "a1_u33_ex01_i04",
+            "template": "4 elle gèle ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "FERMÉ",
+                  "fermé"
+                ]
+              }
+            ],
+            "explanationVi": "elle gèle",
+            "audioTranscriptFr": "elle gèle",
+            "audioStartSec": 22.46,
+            "audioEndSec": 23.68
+          },
+          {
+            "id": "a1_u33_ex01_i05",
+            "template": "5 vous levez ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "OUVERT",
+                  "ouvert"
+                ]
+              }
+            ],
+            "explanationVi": "vous levez",
+            "audioTranscriptFr": "vous levez",
+            "audioStartSec": 27.84,
+            "audioEndSec": 28.76
+          },
+          {
+            "id": "a1_u33_ex01_i06",
+            "template": "6 nous appelons ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "OUVERT",
+                  "ouvert"
+                ]
+              }
+            ],
+            "explanationVi": "nous appelons",
+            "audioTranscriptFr": "nous appelons",
+            "audioStartSec": 32.62,
+            "audioEndSec": 33.72
+          },
+          {
+            "id": "a1_u33_ex01_i07",
+            "template": "7 tu préfères ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "FERMÉ",
+                  "fermé"
+                ]
+              }
+            ],
+            "explanationVi": "tu préfères",
+            "audioTranscriptFr": "tu préfères",
+            "audioStartSec": 37.76,
+            "audioEndSec": 38.78
+          },
+          {
+            "id": "a1_u33_ex01_i08",
+            "template": "8 nous réglons ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "OUVERT",
+                  "ouvert"
+                ]
+              }
+            ],
+            "explanationVi": "nous réglons",
+            "audioTranscriptFr": "nous réglons",
+            "audioStartSec": 42.28,
+            "audioEndSec": 43.26
+          },
+          {
+            "id": "a1_u33_ex01_i09",
+            "template": "9 vous amenez ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "OUVERT",
+                  "ouvert"
+                ]
+              }
+            ],
+            "explanationVi": "vous amenez",
+            "audioTranscriptFr": "vous amenez",
+            "audioStartSec": 47.34,
+            "audioEndSec": 48.3
+          },
+          {
+            "id": "a1_u33_ex01_i10",
+            "template": "10 elle transfère ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "FERMÉ",
+                  "fermé"
+                ]
+              }
+            ],
+            "explanationVi": "elle transfère",
+            "audioTranscriptFr": "elle transfère",
+            "audioStartSec": 51.62,
+            "audioEndSec": 53.5
+          },
+          {
+            "id": "a1_u33_ex01_i11",
+            "template": "11 je succède ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "FERMÉ",
+                  "fermé"
+                ]
+              }
+            ],
+            "explanationVi": "je succède",
+            "audioTranscriptFr": "je succède",
+            "audioStartSec": 57.16,
+            "audioEndSec": 58.42
+          },
+          {
+            "id": "a1_u33_ex01_i12",
+            "template": "12 ils répètent ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "FERMÉ",
+                  "fermé"
+                ]
+              }
+            ],
+            "explanationVi": "ils répètent",
+            "audioTranscriptFr": "ils répètent",
+            "audioStartSec": 61.7,
+            "audioEndSec": 62.96
+          },
+          {
+            "id": "a1_u33_ex01_i13",
+            "template": "13 je projette ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "FERMÉ",
+                  "fermé"
+                ]
+              }
+            ],
+            "explanationVi": "je projette",
+            "audioTranscriptFr": "je projette",
+            "audioStartSec": 67.54,
+            "audioEndSec": 68.82
+          },
+          {
+            "id": "a1_u33_ex01_i14",
+            "template": "14 nous trompetons ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "OUVERT",
+                  "ouvert"
+                ]
+              }
+            ],
+            "explanationVi": "nous trompetons",
+            "audioTranscriptFr": "nous trompetons",
+            "audioStartSec": 73.36,
+            "audioEndSec": 74.62
+          },
+          {
+            "id": "a1_u33_ex01_i15",
+            "template": "15 vous projetez ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "OUVERT",
+                  "ouvert"
+                ]
+              }
+            ],
+            "explanationVi": "vous projetez",
+            "audioTranscriptFr": "vous projetez",
+            "audioStartSec": 80.28,
+            "audioEndSec": 81.34
+          },
+          {
+            "id": "a1_u33_ex01_i16",
+            "template": "16 elle projette ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "FERMÉ",
+                  "fermé"
+                ]
+              }
+            ],
+            "explanationVi": "elle projette",
+            "audioTranscriptFr": "elle projette",
+            "audioStartSec": 85.88,
+            "audioEndSec": 87.04
+          },
+          {
+            "id": "a1_u33_ex01_i17",
+            "template": "17 Nous appelons ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "OUVERT",
+                  "ouvert"
+                ]
+              }
+            ],
+            "explanationVi": "Nous appelons",
+            "audioTranscriptFr": "Nous appelons",
+            "audioStartSec": 92.76,
+            "audioEndSec": 93.7
+          },
+          {
+            "id": "a1_u33_ex01_i18",
+            "template": "18 tu appelles ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "FERMÉ",
+                  "fermé"
+                ]
+              }
+            ],
+            "explanationVi": "tu appelles",
+            "audioTranscriptFr": "tu appelles",
+            "audioStartSec": 97.42,
+            "audioEndSec": 98.66
+          },
+          {
+            "id": "a1_u33_ex01_i19",
+            "template": "19 nous épelons ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "OUVERT",
+                  "ouvert"
+                ]
+              }
+            ],
+            "explanationVi": "nous épelons",
+            "audioTranscriptFr": "nous épelons",
+            "audioStartSec": 102.94,
+            "audioEndSec": 103.92
+          },
+          {
+            "id": "a1_u33_ex01_i20",
+            "template": "20 elle ficelle ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "FERMÉ",
+                  "fermé"
+                ]
+              }
+            ],
+            "explanationVi": "elle ficelle",
+            "audioTranscriptFr": "elle ficelle",
+            "audioStartSec": 107.88,
+            "audioEndSec": 109.36
+          }
+        ]
+      },
+      "points": 20,
+      "cdTrackNumber": 42,
+      "audioFile": "a1_cd_42.mp3"
+    },
+    {
+      "id": "a1_u33_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Conjugue les phrases suivantes à toutes les personnes.",
+      "instructionVi": "Chia các câu sau ở tất cả các ngôi.",
+      "sourcePage": 79,
+      "grammarTag": "conjugaison_toutes_personnes",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u33_ex02_i01",
+            "template": "1. J’achète\n___\nIl achète\nNous achetons\nVous achetez\nIls achètent",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu achètes",
+                  "tu achètes"
+                ]
+              }
+            ],
+            "explanationVi": "Chia động từ acheter ở ngôi tu."
+          },
+          {
+            "id": "a1_u33_ex02_i02",
+            "template": "2. Je jette\nTu jettes\n___\nNous jetons\nVous jetez\nIls jettent",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il jette",
+                  "Elle jette",
+                  "il jette",
+                  "elle jette"
+                ]
+              }
+            ],
+            "explanationVi": "Chia động từ jeter ở ngôi il/elle."
+          },
+          {
+            "id": "a1_u33_ex02_i03",
+            "template": "3. Je règle\nTu règles\nIl règle\n___\nVous réglez\nIls règlent",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous réglons",
+                  "nous réglons"
+                ]
+              }
+            ],
+            "explanationVi": "Chia động từ régler ở ngôi nous."
+          },
+          {
+            "id": "a1_u33_ex02_i04",
+            "template": "4. Je projette\nTu projettes\nIl projette\nNous projetons\n___\nIls projettent",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous projetez",
+                  "vous projetez"
+                ]
+              }
+            ],
+            "explanationVi": "Chia động từ projeter ở ngôi vous."
+          },
+          {
+            "id": "a1_u33_ex02_i05",
+            "template": "5. Je modèle\nTu modèles\nIl modèle\n___\nVous modelez\nIls modèlent",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous modelons",
+                  "nous modelons"
+                ]
+              }
+            ],
+            "explanationVi": "Chia động từ modeler ở ngôi nous."
+          },
+          {
+            "id": "a1_u33_ex02_i06",
+            "template": "6. Je gèle\nTu gèles\nIl gèle\nNous gelons\n___\nIls gèlent",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous gelez",
+                  "vous gelez"
+                ]
+              }
+            ],
+            "explanationVi": "Chia động từ geler ở ngôi vous."
+          },
+          {
+            "id": "a1_u33_ex02_i07",
+            "template": "7. Je pèle\nTu pèles\nIl pèle\nNous pelons\n___\nIls pèlent",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous pelez",
+                  "vous pelez"
+                ]
+              }
+            ],
+            "explanationVi": "Chia động từ peler ở ngôi vous."
+          },
+          {
+            "id": "a1_u33_ex02_i08",
+            "template": "8. J’appelle\nTu appelles\nIl appelle\nNous appelons\n___\nIls appellent",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous appelez",
+                  "vous appelez"
+                ]
+              }
+            ],
+            "explanationVi": "Chia động từ appeler ở ngôi vous."
+          }
+        ]
+      },
+      "points": 48,
+      "example": {
+        "promptFr": "J'achète un journal.",
+        "answerFr": "Tu achètes, Il/Elle achète, Nous achetons, Vous achetez, Ils/Elles achètent",
+        "noteVi": "Ví dụ mẫu cách chia động từ theo ngôi."
+      }
+    },
+    {
+      "id": "a1_u33_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases avec le verbe au présent de l’indicatif.",
+      "instructionVi": "Hoàn thành các câu với động từ ở thời hiện tại chỉ định.",
+      "sourcePage": 79,
+      "grammarTag": "present_indicatif",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u33_ex03_i01",
+            "template": "1. Je me ___ (peser) tous les matins.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pèse",
+                  "Pèse"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ peser chia với je thành pèse (đổi e thành è)."
+          },
+          {
+            "id": "a1_u33_ex03_i02",
+            "template": "2. Ils ___ (crever) souvent ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "crèvent",
+                  "Crèvent"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ crever chia với ils thành crèvent."
+          },
+          {
+            "id": "a1_u33_ex03_i03",
+            "template": "3. Vous ___ (semer) des légumes ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "semez",
+                  "Semez"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ semer chia với vous giữ nguyên gốc semez."
+          },
+          {
+            "id": "a1_u33_ex03_i04",
+            "template": "4. Elle nous ___ (mener) en bateau.",
+            "blanks": [
+              {
+                "accepted": [
+                  "mène",
+                  "Mène"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ mener chia với elle thành mène."
+          },
+          {
+            "id": "a1_u33_ex03_i05",
+            "template": "5. La marchande ___ (peser) les fruits.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pèse",
+                  "Pèse"
+                ]
+              }
+            ],
+            "explanationVi": "La marchande tương đương ngôi elle, chia thành pèse."
+          },
+          {
+            "id": "a1_u33_ex03_i06",
+            "template": "6. Vous ___ (crever) les ballons.",
+            "blanks": [
+              {
+                "accepted": [
+                  "crevez",
+                  "Crevez"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ crever chia với vous thành crevez."
+          },
+          {
+            "id": "a1_u33_ex03_i07",
+            "template": "7. Ce paysan ___ (semer) du blé.",
+            "blanks": [
+              {
+                "accepted": [
+                  "sème",
+                  "Sème"
+                ]
+              }
+            ],
+            "explanationVi": "Ce paysan tương đương ngôi il, chia thành sème."
+          },
+          {
+            "id": "a1_u33_ex03_i08",
+            "template": "8. Ils ___ (lever) toujours la main.",
+            "blanks": [
+              {
+                "accepted": [
+                  "lèvent",
+                  "Lèvent"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ lever chia với ils thành lèvent."
+          },
+          {
+            "id": "a1_u33_ex03_i09",
+            "template": "9. Vous ___ (lever) la chaise.",
+            "blanks": [
+              {
+                "accepted": [
+                  "levez",
+                  "Levez"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ lever chia với vous thành levez."
+          },
+          {
+            "id": "a1_u33_ex03_i10",
+            "template": "10. Nous ___ (amener) les enfants au jardin zoologique.",
+            "blanks": [
+              {
+                "accepted": [
+                  "amenons",
+                  "Amenons"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ amener chia với nous thành amenons."
+          }
+        ]
+      },
+      "points": 10,
+      "example": {
+        "promptFr": "Tu amènes (amener) Pierre à la gare ?",
+        "answerFr": "amènes",
+        "noteVi": "Ví dụ mẫu chia động từ amener."
+      }
+    }
+  ]
+}

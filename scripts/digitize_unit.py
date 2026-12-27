@@ -199,21 +199,63 @@ def get_gemini_client():
     return genai.Client(api_key=api_key)
 
 
+def compress_image_for_api(img_path: Path, max_dim: int = 1400, quality: int = 82) -> tuple[bytes, str]:
+    """Compresses large 200-DPI PNG scans to crisp ~180KB JPEGs via native macOS sips (cached in /tmp)."""
+    if img_path.suffix.lower() in {".jpg", ".jpeg"}:
+        return img_path.read_bytes(), "image/jpeg"
+    cache_dir = Path("/tmp/grammaire_jpeg_cache")
+    cache_dir.mkdir(parents=True, exist_ok=True)
+    # Include parent dir name (level) + mtime so cache is level-safe and auto-invalidates on re-render
+    mtime = int(img_path.stat().st_mtime)
+    level_tag = img_path.parent.parent.name
+    cached = cache_dir / f"{level_tag}_{img_path.stem}_{max_dim}_q{quality}_{mtime}.jpg"
+    if cached.is_file() and cached.stat().st_size > 1000:
+        return cached.read_bytes(), "image/jpeg"
+    try:
+        subprocess.run(
+            [
+                "/usr/bin/sips",
+                "-s",
+                "format",
+                "jpeg",
+                "-s",
+                "formatOptions",
+                str(quality),
+                "-Z",
+                str(max_dim),
+                str(img_path),
+                "--out",
+                str(cached),
+            ],
+            capture_output=True,
+            check=True,
+        )
+        if cached.is_file() and cached.stat().st_size > 1000:
+            return cached.read_bytes(), "image/jpeg"
+    except Exception:
+        pass
+    return img_path.read_bytes(), "image/png"
+
+
 def build_image_inputs(client: Any, image_paths: list[Path]) -> tuple[list[dict[str, Any]], list[Any]]:
-    """Encodes images inline (base64) or uploads via Files API if total size exceeds INLINE_BYTES_LIMIT."""
-    total_bytes = sum(p.stat().st_size for p in image_paths)
+    """Compresses scans to sharp JPEGs and encodes inline (base64) or via Files API if > INLINE_BYTES_LIMIT."""
+    compressed: list[tuple[Path, bytes, str]] = []
+    for img_path in image_paths:
+        raw_bytes, mime = compress_image_for_api(img_path)
+        compressed.append((img_path, raw_bytes, mime))
+
+    total_bytes = sum(len(b) for _, b, _ in compressed)
     parts: list[dict[str, Any]] = []
     uploaded_files: list[Any] = []
 
     use_files_api = total_bytes > INLINE_BYTES_LIMIT
-    for img_path in image_paths:
-        mime = "image/jpeg" if img_path.suffix.lower() in {".jpg", ".jpeg"} else "image/png"
+    for img_path, raw_bytes, mime in compressed:
         if use_files_api:
             up = client.files.upload(file=str(img_path))
             uploaded_files.append(up)
             parts.append({"type": "image", "uri": up.uri, "mime_type": up.mime_type or mime})
         else:
-            b64 = base64.b64encode(img_path.read_bytes()).decode("ascii")
+            b64 = base64.b64encode(raw_bytes).decode("ascii")
             parts.append({"type": "image", "data": b64, "mime_type": mime})
     return parts, uploaded_files
 
@@ -273,7 +315,7 @@ def call_gemini_structured(
                 err_str = str(exc).lower()
                 is_recoverable = any(
                     k in err_str
-                    for k in ("500", "503", "internal", "service_unavailable", "high demand", "timeout", "timed out", "429", "rate limit", "404", "not_found", "not found")
+                    for k in ("500", "503", "internal", "service_unavailable", "high demand", "timeout", "timed out", "429", "rate limit", "404", "not_found", "not found", "recitation")
                 )
                 if is_recoverable and idx + 1 < len(candidates):
                     print(f"   WARN: Model '{cand_model}' unavailable ({type(exc).__name__}); falling back to '{candidates[idx + 1]}'...", flush=True)
@@ -798,6 +840,8 @@ def cmd_digitize_units(
                     schema_dict=schema_dict,
                     temperature=0.1,
                     fallback_models=fallback_models,
+                    timeout_seconds=150.0,
+                    thinking_level="low",
                 )
                 extracted = ExtractedUnit.model_validate_json(raw_json)
                 candidate = normalize_extracted_unit(

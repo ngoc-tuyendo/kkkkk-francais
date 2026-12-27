@@ -305,7 +305,7 @@
       "titleFr": "Adjectifs démonstratifs et adjectifs possessifs",
       "titleVi": "Tính từ chỉ định và tính từ sở hữu",
       "sourcePage": 35,
-      "isAvailable": false,
+      "isAvailable": true,
       "conceptIds": [
         "concept_articles"
       ],
@@ -325,7 +325,7 @@
       "titleFr": "Les nombres",
       "titleVi": "Số đếm trong tiếng Pháp",
       "sourcePage": 38,
-      "isAvailable": false,
+      "isAvailable": true,
       "conceptIds": [
         "concept_communication"
       ],
@@ -343,7 +343,7 @@
       "titleFr": "Dire l'heure",
       "titleVi": "Cách nói giờ",
       "sourcePage": 40,
-      "isAvailable": false,
+      "isAvailable": true,
       "conceptIds": [
         "concept_prepositions",
         "concept_communication"
@@ -363,7 +363,7 @@
       "titleFr": "Situer dans l'espace",
       "titleVi": "Định vị trong không gian",
       "sourcePage": 42,
-      "isAvailable": false,
+      "isAvailable": true,
       "conceptIds": [
         "concept_prepositions"
       ],
@@ -380,7 +380,7 @@
       "titleFr": "Exprimer le moment et se situer dans le temps",
       "titleVi": "Diễn đạt thời điểm và thời gian",
       "sourcePage": 44,
-      "isAvailable": false,
+      "isAvailable": true,
       "conceptIds": [
         "concept_prepositions"
       ],
@@ -399,7 +399,7 @@
       "titleFr": "Les verbes irréguliers faire, venir, dire",
       "titleVi": "Động từ bất quy tắc faire, venir, dire",
       "sourcePage": 46,
-      "isAvailable": false,
+      "isAvailable": true,
       "conceptIds": [
         "concept_verbs_aux"
       ],
@@ -418,7 +418,7 @@
       "titleFr": "Les verbes impersonnels simples",
       "titleVi": "Động từ vô nhân xưng (il faut, il pleut...)",
       "sourcePage": 48,
-      "isAvailable": false,
+      "isAvailable": true,
       "conceptIds": [
         "concept_verbs_aux"
       ],
@@ -437,7 +437,7 @@
       "titleFr": "Écrire une lettre amicale, une carte postale",
       "titleVi": "Viết thư thân mật và bưu thiếp",
       "sourcePage": 50,
-      "isAvailable": false,
+      "isAvailable": true,
       "conceptIds": [
         "concept_communication"
       ],
@@ -454,7 +454,7 @@
       "titleFr": "Le présent des verbes en -ir (2ème groupe)",
       "titleVi": "Hiện tại động từ nhóm 2 (-ir)",
       "sourcePage": 53,
-      "isAvailable": false,
+      "isAvailable": true,
       "conceptIds": [
         "concept_tenses"
       ],
@@ -473,7 +473,7 @@
       "titleFr": "Les adjectifs numéraux ordinaux",
       "titleVi": "Số thứ tự (premier, deuxième...)",
       "sourcePage": 56,
-      "isAvailable": false,
+      "isAvailable": true,
       "conceptIds": [
         "concept_gender_number"
       ],
@@ -490,7 +490,7 @@
       "titleFr": "Les verbes vouloir, pouvoir, devoir",
       "titleVi": "Động từ vouloir, pouvoir, devoir",
       "sourcePage": 58,
-      "isAvailable": false,
+      "isAvailable": true,
       "conceptIds": [
         "concept_verbs_aux"
       ],
@@ -509,7 +509,7 @@
       "titleFr": "Donner un ordre : l'impératif",
       "titleVi": "Thức mệnh lệnh (l'impératif)",
       "sourcePage": 60,
-      "isAvailable": false,
+      "isAvailable": true,
       "conceptIds": [
         "concept_tenses"
       ],
@@ -528,7 +528,7 @@
       "titleFr": "a/à – et/est – on/ont – son/sont – ces/ses – ou/où",
       "titleVi": "Các cặp từ đồng âm dễ nhầm lẫn",
       "sourcePage": 62,
-      "isAvailable": false,
+      "isAvailable": true,
       "conceptIds": [
         "concept_verbs_aux",
         "concept_articles"
@@ -548,7 +548,7 @@
       "titleFr": "Le présent des verbes en -ir, -ire, -tre (3ème groupe)",
       "titleVi": "Hiện tại động từ nhóm 3",
       "sourcePage": 64,
-      "isAvailable": false,
+      "isAvailable": true,
       "conceptIds": [
         "concept_tenses"
       ],
@@ -567,7 +567,7 @@
       "titleFr": "Exprimer une quantité",
       "titleVi": "Diễn đạt số lượng (mạo từ bộ phận)",
       "sourcePage": 67,
-      "isAvailable": false,
+      "isAvailable": true,
       "conceptIds": [
         "concept_articles"
       ],
@@ -586,7 +586,7 @@
       "titleFr": "Les pronoms toniques",
       "titleVi": "Đại từ nhấn mạnh (moi, toi, lui...)",
       "sourcePage": 70,
-      "isAvailable": false,
+      "isAvailable": true,
       "conceptIds": [
         "concept_pronouns"
       ],
@@ -605,7 +605,7 @@
       "titleFr": "C'est, Ce sont – Il / Elle est, Ils / Elles sont",
       "titleVi": "Phân biệt C'est và Il/Elle est",
       "sourcePage": 72,
-      "isAvailable": false,
+      "isAvailable": true,
       "conceptIds": [
         "concept_sentences",
         "concept_verbs_aux"
@@ -624,7 +624,7 @@
       "titleFr": "Les gallicismes",
       "titleVi": "Tương lai gần, quá khứ gần & đang diễn ra",
       "sourcePage": 74,
-      "isAvailable": false,
+      "isAvailable": true,
       "conceptIds": [
         "concept_tenses"
       ],
@@ -645,7 +645,7 @@
       "titleFr": "Les verbes en -cer et -ger",
       "titleVi": "Động từ đuôi -cer và -ger",
       "sourcePage": 76,
-      "isAvailable": false,
+      "isAvailable": true,
       "conceptIds": [
         "concept_tenses"
       ],
@@ -664,7 +664,7 @@
       "titleFr": "Les verbes en -eter, -eler, -e/é + consonne + er",
       "titleVi": "Động từ biến đổi chính tả nhóm 1",
       "sourcePage": 78,
-      "isAvailable": false,
+      "isAvailable": true,
       "conceptIds": [
         "concept_tenses"
       ],
@@ -681,7 +681,7 @@
       "titleFr": "Inviter, accepter ou refuser une invitation",
       "titleVi": "Mời, chấp nhận hoặc từ chối lời mời",
       "sourcePage": 80,
-      "isAvailable": false,
+      "isAvailable": true,
       "conceptIds": [
         "concept_communication"
       ],

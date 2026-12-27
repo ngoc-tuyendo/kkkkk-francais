@@ -1,0 +1,1307 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u15",
+  "levelId": "a1",
+  "cefrLevel": "A1",
+  "unitNumber": 15,
+  "moduleId": "a1_m03",
+  "titleFr": "Les nombres",
+  "titleVi": "Số đếm trong tiếng Pháp",
+  "subtitleVi": "Đọc, viết và nghe hiểu các số đếm tiếng Pháp từ 0 đến 1000, kèm mẹo nhớ 70–99.",
+  "sourcePages": [
+    38,
+    39,
+    93
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_communication"
+  ],
+  "prerequisiteUnitIds": [],
+  "nextInSpiralUnitIds": [
+    "a1_u16",
+    "a1_u23"
+  ],
+  "autoEvaluationIds": [],
+  "grammarLesson": {
+    "summaryVi": "Học cách đọc, viết và nghe phân biệt số đếm tiếng Pháp từ 0 đến 100 (và 1000), bao gồm quy tắc ghép gạch nối, từ nối « et » với số tận cùng bằng 1, và hệ đếm đặc thù 70–99.",
+    "tables": [
+      {
+        "id": "a1_u15_tbl_01",
+        "titleFr": "Les nombres de 0 à 100",
+        "titleVi": "Bảng số đếm từ 0 đến 100",
+        "headers": [
+          "0 – 9",
+          "10 – 19",
+          "20 – 29",
+          "30 – 100"
+        ],
+        "rows": [
+          [
+            "0 zéro",
+            "10 dix",
+            "20 vingt",
+            "30 trente"
+          ],
+          [
+            "1 un",
+            "11 onze",
+            "21 vingt et un",
+            "40 quarante"
+          ],
+          [
+            "2 deux",
+            "12 douze",
+            "22 vingt-deux",
+            "50 cinquante"
+          ],
+          [
+            "3 trois",
+            "13 treize",
+            "23 vingt-trois",
+            "60 soixante"
+          ],
+          [
+            "4 quatre",
+            "14 quatorze",
+            "24 vingt-quatre",
+            "70 soixante-dix"
+          ],
+          [
+            "5 cinq",
+            "15 quinze",
+            "25 vingt-cinq",
+            "80 quatre-vingts"
+          ],
+          [
+            "6 six",
+            "16 seize",
+            "26 vingt-six",
+            "90 quatre-vingt-dix"
+          ],
+          [
+            "7 sept",
+            "17 dix-sept",
+            "27 vingt-sept",
+            "100 cent"
+          ],
+          [
+            "8 huit",
+            "18 dix-huit",
+            "28 vingt-huit",
+            "—"
+          ],
+          [
+            "9 neuf",
+            "19 dix-neuf",
+            "29 vingt-neuf",
+            "—"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a1_u15_r01",
+        "kind": "rule",
+        "titleFr": "Formation des nombres composés (21–99)",
+        "titleVi": "Cách ghép số hàng chục và hàng đơn vị",
+        "bodyFr": "On utilise « et » pour 21, 31, 41, 51, 61 et 71 (vingt et un, soixante et onze), mais PAS pour 81 (quatre-vingt-un) ni 91 (quatre-vingt-onze). Les autres nombres composés prennent un trait d'union.",
+        "bodyVi": "Dùng « et » trước số 1 với 21, 31, 41, 51, 61 và 71 (vingt et un, soixante et onze), nhưng KHÔNG dùng « et » ở 81 (quatre-vingt-un), 91 (quatre-vingt-onze) và 101 (cent un).",
+        "examples": [
+          {
+            "fr": "21 = vingt et un · 71 = soixante et onze",
+            "vi": "Có « et » ở 21 đến 71",
+            "highlight": "et"
+          },
+          {
+            "fr": "81 = quatre-vingt-un · 91 = quatre-vingt-onze",
+            "vi": "Không có « et » ở 81 và 91",
+            "highlight": "quatre-vingt-un"
+          }
+        ]
+      },
+      {
+        "id": "a1_u15_r02",
+        "kind": "attention",
+        "titleFr": "Attention : 70, 80, 90",
+        "titleVi": "Lưu ý hệ đếm 70, 80, 90",
+        "bodyFr": "70 = soixante-dix (60 + 10), 80 = quatre-vingts (4 × 20, avec -s), 90 = quatre-vingt-dix (4 × 20 + 10, sans -s). Devant un autre chiffre, « quatre-vingts » perd son -s (81 = quatre-vingt-un).",
+        "bodyVi": "70 tính bằng 60+10 (soixante-dix), 80 là 4×20 (quatre-vingts có -s), 90 là 4×20+10 (quatre-vingt-dix bỏ -s). Khi có số theo sau, « quatre-vingts » mất chữ -s.",
+        "examples": [
+          {
+            "fr": "79 = soixante-dix-neuf · 99 = quatre-vingt-dix-neuf",
+            "vi": "79 = 60+19 · 99 = 80+19",
+            "highlight": "soixante-dix-neuf"
+          }
+        ]
+      },
+      {
+        "id": "a1_u15_r03",
+        "kind": "tip_vi",
+        "titleFr": "Mẹo nghe phân biệt cho người Việt",
+        "titleVi": "Tránh nhầm six/seize, deux/douze, soixante-dix/soixante-douze",
+        "bodyFr": "Écoute bien la finale : six [sis] vs seize [sɛz], deux [dø] vs douze [duz], quatre-vingt-trois vs quatre-vingt-treize.",
+        "bodyVi": "Khi nghe số tiếng Pháp rất dễ nhầm các cặp: six / seize (6 / 16), deux / douze (2 / 12), sept / cent (7 / 100), soixante-dix / soixante-douze (70 / 72). Hãy chú ý nguyên âm cuối và nghe lặp lại nhiều lần.",
+        "examples": [
+          {
+            "fr": "six [sis] ≠ seize [sɛz] · deux [dø] ≠ douze [duz]",
+            "vi": "6 khác 16 · 2 khác 12",
+            "highlight": "seize"
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u15_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Trouve les 11 nombres cachés dans le serpent : truoprundeuxfrtreizegrenimseptiluahuitdixvinatrentecinqquarantedropiutecixnvingtetunbcent",
+      "instructionVi": "Tìm 11 số đếm tiếng Pháp ẩn trong chuỗi chữ con rắn theo thứ tự từ trái sang phải.",
+      "sourcePage": 38,
+      "grammarTag": "numbers_0_100",
+      "difficulty": 1,
+      "points": 11,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u15_ex01_i01",
+            "template": "1. truopr[___]deux...",
+            "blanks": [
+              {
+                "accepted": [
+                  "un",
+                  "1"
+                ]
+              }
+            ],
+            "explanationVi": "Số ẩn đầu tiên trong chuỗi là « un » (1)."
+          },
+          {
+            "id": "a1_u15_ex01_i02",
+            "template": "2. ...un[___]fr...",
+            "blanks": [
+              {
+                "accepted": [
+                  "deux",
+                  "2"
+                ]
+              }
+            ],
+            "explanationVi": "Số ẩn thứ 2 là « deux » (2)."
+          },
+          {
+            "id": "a1_u15_ex01_i03",
+            "template": "3. ...fr[___]grenim...",
+            "blanks": [
+              {
+                "accepted": [
+                  "treize",
+                  "13"
+                ]
+              }
+            ],
+            "explanationVi": "Số ẩn thứ 3 là « treize » (13)."
+          },
+          {
+            "id": "a1_u15_ex01_i04",
+            "template": "4. ...grenim[___]ilua...",
+            "blanks": [
+              {
+                "accepted": [
+                  "sept",
+                  "7"
+                ]
+              }
+            ],
+            "explanationVi": "Số ẩn thứ 4 là « sept » (7)."
+          },
+          {
+            "id": "a1_u15_ex01_i05",
+            "template": "5. ...ilua[___]dix...",
+            "blanks": [
+              {
+                "accepted": [
+                  "huit",
+                  "8"
+                ]
+              }
+            ],
+            "explanationVi": "Số ẩn thứ 5 là « huit » (8)."
+          },
+          {
+            "id": "a1_u15_ex01_i06",
+            "template": "6. ...huit[___]vina...",
+            "blanks": [
+              {
+                "accepted": [
+                  "dix",
+                  "10"
+                ]
+              }
+            ],
+            "explanationVi": "Số ẩn thứ 6 là « dix » (10)."
+          },
+          {
+            "id": "a1_u15_ex01_i07",
+            "template": "7. ...vina[___]cinq...",
+            "blanks": [
+              {
+                "accepted": [
+                  "trente",
+                  "30"
+                ]
+              }
+            ],
+            "explanationVi": "Số ẩn thứ 7 là « trente » (30)."
+          },
+          {
+            "id": "a1_u15_ex01_i08",
+            "template": "8. ...trente[___]quarante...",
+            "blanks": [
+              {
+                "accepted": [
+                  "cinq",
+                  "5"
+                ]
+              }
+            ],
+            "explanationVi": "Số ẩn thứ 8 là « cinq » (5)."
+          },
+          {
+            "id": "a1_u15_ex01_i09",
+            "template": "9. ...cinq[___]dropiute...",
+            "blanks": [
+              {
+                "accepted": [
+                  "quarante",
+                  "40"
+                ]
+              }
+            ],
+            "explanationVi": "Số ẩn thứ 9 là « quarante » (40)."
+          },
+          {
+            "id": "a1_u15_ex01_i10",
+            "template": "10. ...cixn[___]bcent",
+            "blanks": [
+              {
+                "accepted": [
+                  "vingt et un",
+                  "vingtetun",
+                  "21"
+                ]
+              }
+            ],
+            "explanationVi": "Số ẩn thứ 10 là « vingt et un » (21)."
+          },
+          {
+            "id": "a1_u15_ex01_i11",
+            "template": "11. ...vingtetunb[___]",
+            "blanks": [
+              {
+                "accepted": [
+                  "cent",
+                  "100"
+                ]
+              }
+            ],
+            "explanationVi": "Số ẩn thứ 11 ở cuối chuỗi là « cent » (100)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u15_ex02",
+      "exerciseNumber": 2,
+      "type": "listening_fill_blank",
+      "instructionFr": "Écoute le CD et écris les nombres en chiffres puis en lettres.",
+      "instructionVi": "Nghe đĩa CD và viết các số đếm bằng chữ tiếng Pháp.",
+      "sourcePage": 38,
+      "grammarTag": "numbers_listening",
+      "difficulty": 2,
+      "points": 20,
+      "hasAudio": true,
+      "cdTrackNumber": 21,
+      "audioFile": "a1_cd_21.mp3",
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u15_ex02_i01",
+            "template": "1. (11) ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "onze",
+                  "11 onze"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "onze",
+            "explanationVi": "11 viết là « onze ».",
+            "audioStartSec": 7.5,
+            "audioEndSec": 25.32
+          },
+          {
+            "id": "a1_u15_ex02_i02",
+            "template": "2. (12) ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "douze",
+                  "12 douze"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "douze",
+            "explanationVi": "12 viết là « douze ».",
+            "audioStartSec": 27.06,
+            "audioEndSec": 43.32
+          },
+          {
+            "id": "a1_u15_ex02_i03",
+            "template": "3. (1) ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "un",
+                  "1 un"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "un",
+            "explanationVi": "1 viết là « un ».",
+            "audioStartSec": 45.86,
+            "audioEndSec": 62.56
+          },
+          {
+            "id": "a1_u15_ex02_i04",
+            "template": "4. (2) ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "deux",
+                  "2 deux"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "deux",
+            "explanationVi": "2 viết là « deux ».",
+            "audioStartSec": 64.9,
+            "audioEndSec": 83.62
+          },
+          {
+            "id": "a1_u15_ex02_i05",
+            "template": "5. (18) ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "dix-huit",
+                  "dix huit",
+                  "18 dix-huit"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "dix-huit",
+            "explanationVi": "18 viết là « dix-huit ».",
+            "audioStartSec": 85.94,
+            "audioEndSec": 97.96
+          },
+          {
+            "id": "a1_u15_ex02_i06",
+            "template": "6. (16) ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "seize",
+                  "16 seize"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "seize",
+            "explanationVi": "16 viết là « seize »."
+          },
+          {
+            "id": "a1_u15_ex02_i07",
+            "template": "7. (20) ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "vingt",
+                  "20 vingt"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "vingt",
+            "explanationVi": "20 viết là « vingt »."
+          },
+          {
+            "id": "a1_u15_ex02_i08",
+            "template": "8. (23) ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "vingt-trois",
+                  "vingt trois",
+                  "23 vingt-trois"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "vingt-trois",
+            "explanationVi": "23 viết là « vingt-trois »."
+          },
+          {
+            "id": "a1_u15_ex02_i09",
+            "template": "9. (60) ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "soixante",
+                  "60 soixante"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "soixante",
+            "explanationVi": "60 viết là « soixante »."
+          },
+          {
+            "id": "a1_u15_ex02_i10",
+            "template": "10. (50) ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "cinquante",
+                  "50 cinquante"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "cinquante",
+            "explanationVi": "50 viết là « cinquante »."
+          },
+          {
+            "id": "a1_u15_ex02_i11",
+            "template": "11. (70) ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "soixante-dix",
+                  "soixante dix",
+                  "70 soixante-dix"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "soixante-dix",
+            "explanationVi": "70 = 60 + 10 = « soixante-dix »."
+          },
+          {
+            "id": "a1_u15_ex02_i12",
+            "template": "12. (15) ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "quinze",
+                  "15 quinze"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "quinze",
+            "explanationVi": "15 viết là « quinze »."
+          },
+          {
+            "id": "a1_u15_ex02_i13",
+            "template": "13. (5) ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "cinq",
+                  "5 cinq"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "cinq",
+            "explanationVi": "5 viết là « cinq »."
+          },
+          {
+            "id": "a1_u15_ex02_i14",
+            "template": "14. (45 / 55) ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "quarante-cinq",
+                  "cinquante-cinq",
+                  "quarante cinq",
+                  "cinquante cinq"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "cinquante-cinq",
+            "explanationVi": "CD đọc « cinquante-cinq » (55); bản đáp án ghi « quarante-cinq » (45) — chấp nhận cả hai."
+          },
+          {
+            "id": "a1_u15_ex02_i15",
+            "template": "15. (47) ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "quarante-sept",
+                  "quarante sept",
+                  "47 quarante-sept"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "quarante-sept",
+            "explanationVi": "47 viết là « quarante-sept »."
+          },
+          {
+            "id": "a1_u15_ex02_i16",
+            "template": "16. (80) ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "quatre-vingts",
+                  "quatre vingts",
+                  "80 quatre-vingts"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "quatre-vingts",
+            "explanationVi": "80 đứng một mình có chữ -s: « quatre-vingts »."
+          },
+          {
+            "id": "a1_u15_ex02_i17",
+            "template": "17. (19) ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "dix-neuf",
+                  "dix neuf",
+                  "19 dix-neuf"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "dix-neuf",
+            "explanationVi": "19 viết là « dix-neuf »."
+          },
+          {
+            "id": "a1_u15_ex02_i18",
+            "template": "18. (4) ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "quatre",
+                  "4 quatre"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "quatre",
+            "explanationVi": "4 viết là « quatre »."
+          },
+          {
+            "id": "a1_u15_ex02_i19",
+            "template": "19. (10) ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "dix",
+                  "10 dix"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "dix",
+            "explanationVi": "10 viết là « dix »."
+          },
+          {
+            "id": "a1_u15_ex02_i20",
+            "template": "20. (6) ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "six",
+                  "6 six"
+                ]
+              }
+            ],
+            "audioTranscriptFr": "six",
+            "explanationVi": "6 viết là « six »."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u15_ex03",
+      "exerciseNumber": 3,
+      "type": "listening_fill_blank",
+      "instructionFr": "Écoute le CD et écris les nombres en lettres puis en chiffres.",
+      "instructionVi": "Nghe đĩa CD và viết 10 số kết thúc bằng 1 (từ 1 đến 101).",
+      "sourcePage": 38,
+      "grammarTag": "numbers_ending_in_one",
+      "difficulty": 2,
+      "points": 10,
+      "hasAudio": true,
+      "cdTrackNumber": 22,
+      "audioFile": "a1_cd_22.mp3",
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u15_ex03_i01",
+            "template": "1. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Un",
+                  "un",
+                  "un 1"
+                ]
+              }
+            ],
+            "audioStartSec": 8.44,
+            "audioEndSec": 8.86,
+            "audioTranscriptFr": "Un",
+            "explanationVi": "1 = « Un »."
+          },
+          {
+            "id": "a1_u15_ex03_i02",
+            "template": "2. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Onze",
+                  "onze",
+                  "onze 11"
+                ]
+              }
+            ],
+            "audioStartSec": 11.96,
+            "audioEndSec": 12.8,
+            "audioTranscriptFr": "Onze",
+            "explanationVi": "11 = « Onze »."
+          },
+          {
+            "id": "a1_u15_ex03_i03",
+            "template": "3. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vingt et un",
+                  "vingt et un",
+                  "vingt et un 21"
+                ]
+              }
+            ],
+            "audioStartSec": 17.08,
+            "audioEndSec": 18.0,
+            "audioTranscriptFr": "Vingt et un",
+            "explanationVi": "21 dùng « et »: « Vingt et un »."
+          },
+          {
+            "id": "a1_u15_ex03_i04",
+            "template": "4. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Trente et un",
+                  "trente et un",
+                  "trente et un 31"
+                ]
+              }
+            ],
+            "audioStartSec": 22.7,
+            "audioEndSec": 23.5,
+            "audioTranscriptFr": "Trente et un",
+            "explanationVi": "31 dùng « et »: « Trente et un »."
+          },
+          {
+            "id": "a1_u15_ex03_i05",
+            "template": "5. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Quarante et un",
+                  "quarante et un",
+                  "quarante et un 41"
+                ]
+              }
+            ],
+            "audioStartSec": 27.52,
+            "audioEndSec": 28.48,
+            "audioTranscriptFr": "Quarante et un",
+            "explanationVi": "41 dùng « et »: « Quarante et un »."
+          },
+          {
+            "id": "a1_u15_ex03_i06",
+            "template": "6. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Cinquante et un",
+                  "cinquante et un",
+                  "cinquante et un 51"
+                ]
+              }
+            ],
+            "audioStartSec": 31.56,
+            "audioEndSec": 32.74,
+            "audioTranscriptFr": "Cinquante et un",
+            "explanationVi": "51 dùng « et »: « Cinquante et un »."
+          },
+          {
+            "id": "a1_u15_ex03_i07",
+            "template": "7. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Soixante et un",
+                  "soixante et un",
+                  "soixante et un 61"
+                ]
+              }
+            ],
+            "audioStartSec": 36.52,
+            "audioEndSec": 37.64,
+            "audioTranscriptFr": "Soixante et un",
+            "explanationVi": "61 dùng « et »: « Soixante et un »."
+          },
+          {
+            "id": "a1_u15_ex03_i08",
+            "template": "8. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Soixante et onze",
+                  "soixante et onze",
+                  "soixante et onze 71"
+                ]
+              }
+            ],
+            "audioStartSec": 41.84,
+            "audioEndSec": 43.16,
+            "audioTranscriptFr": "Soixante et onze",
+            "explanationVi": "71 = 60 + 11: « Soixante et onze »."
+          },
+          {
+            "id": "a1_u15_ex03_i09",
+            "template": "9. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Quatre-vingt-onze",
+                  "Quatre-vingt onze",
+                  "quatre-vingt-onze",
+                  "quatre-vingt onze"
+                ]
+              }
+            ],
+            "audioStartSec": 47.68,
+            "audioEndSec": 48.92,
+            "audioTranscriptFr": "Quatre-vingt onze",
+            "explanationVi": "91 KHÔNG có « et » và bỏ -s ở vingts: « Quatre-vingt-onze »."
+          },
+          {
+            "id": "a1_u15_ex03_i10",
+            "template": "10. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Cent un",
+                  "cent un",
+                  "cent un 101"
+                ]
+              }
+            ],
+            "audioStartSec": 52.18,
+            "audioEndSec": 53.3,
+            "audioTranscriptFr": "Cent un",
+            "explanationVi": "101 KHÔNG có « et »: « Cent un »."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u15_ex04",
+      "exerciseNumber": 4,
+      "type": "inline_choice",
+      "instructionFr": "Écoute le CD et entoure le nombre que tu entends.",
+      "instructionVi": "Nghe đĩa CD và chọn đúng số bạn nghe được.",
+      "sourcePage": 38,
+      "grammarTag": "numbers_minimal_pairs",
+      "difficulty": 2,
+      "points": 8,
+      "hasAudio": true,
+      "cdTrackNumber": 23,
+      "audioFile": "a1_cd_23.mp3",
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u15_ex04_i01",
+            "beforeBlank": "1.",
+            "options": [
+              "six",
+              "seize"
+            ],
+            "correctOption": "six",
+            "afterBlank": "",
+            "explanationVi": "Đĩa CD đọc « six » (6).",
+            "audioStartSec": 8.34,
+            "audioEndSec": 28.24,
+            "audioTranscriptFr": "1 six • 2 onze • 3 douze • 4 sept • 5 soixante-douze"
+          },
+          {
+            "id": "a1_u15_ex04_i02",
+            "beforeBlank": "2.",
+            "options": [
+              "un",
+              "onze"
+            ],
+            "correctOption": "onze",
+            "afterBlank": "",
+            "explanationVi": "Đĩa CD đọc « onze » (11).",
+            "audioStartSec": 30.22,
+            "audioEndSec": 43.96,
+            "audioTranscriptFr": "6 cent cinq • 7 quatre-vingt treize • 8 soixante-seize"
+          },
+          {
+            "id": "a1_u15_ex04_i03",
+            "beforeBlank": "3.",
+            "options": [
+              "deux",
+              "douze"
+            ],
+            "correctOption": "douze",
+            "afterBlank": "",
+            "explanationVi": "Đĩa CD đọc « douze » (12)."
+          },
+          {
+            "id": "a1_u15_ex04_i04",
+            "beforeBlank": "4.",
+            "options": [
+              "sept",
+              "cent"
+            ],
+            "correctOption": "sept",
+            "afterBlank": "",
+            "explanationVi": "Đĩa CD đọc « sept » (7)."
+          },
+          {
+            "id": "a1_u15_ex04_i05",
+            "beforeBlank": "5.",
+            "options": [
+              "soixante-dix",
+              "soixante-douze"
+            ],
+            "correctOption": "soixante-douze",
+            "afterBlank": "",
+            "explanationVi": "Đĩa CD đọc « soixante-douze » (72)."
+          },
+          {
+            "id": "a1_u15_ex04_i06",
+            "beforeBlank": "6.",
+            "options": [
+              "cinq-cent",
+              "cent-cinq"
+            ],
+            "correctOption": "cent-cinq",
+            "afterBlank": "",
+            "explanationVi": "Đĩa CD đọc « cent cinq » (105)."
+          },
+          {
+            "id": "a1_u15_ex04_i07",
+            "beforeBlank": "7.",
+            "options": [
+              "quatre-vingt treize",
+              "quatre-vingt trois"
+            ],
+            "correctOption": "quatre-vingt treize",
+            "afterBlank": "",
+            "explanationVi": "Đĩa CD đọc « quatre-vingt-treize » (93)."
+          },
+          {
+            "id": "a1_u15_ex04_i08",
+            "beforeBlank": "8.",
+            "options": [
+              "soixante-seize",
+              "soixante-sept"
+            ],
+            "correctOption": "soixante-seize",
+            "afterBlank": "",
+            "explanationVi": "Đĩa CD đọc « soixante-seize » (76)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u15_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Trouve le résultat de ces opérations et écris-les en lettres.",
+      "instructionVi": "Tính kết quả các phép toán sau và viết bằng chữ tiếng Pháp.",
+      "sourcePage": 39,
+      "grammarTag": "numbers_arithmetic",
+      "difficulty": 2,
+      "points": 16,
+      "hasAudio": false,
+      "example": {
+        "promptFr": "5 × 5 =",
+        "answerFr": "25 vingt-cinq",
+        "noteVi": "Tính kết quả rồi viết bằng chữ tiếng Pháp."
+      },
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u15_ex05_i01",
+            "template": "1. 9 × 9 = ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "quatre-vingt-un",
+                  "quatre-vingt un",
+                  "81 quatre-vingt-un",
+                  "81 quatre-vingt un"
+                ]
+              }
+            ],
+            "explanationVi": "9 × 9 = 81 = « quatre-vingt-un » (không có -s và không có « et »)."
+          },
+          {
+            "id": "a1_u15_ex05_i02",
+            "template": "2. 7 × 4 = ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "vingt-huit",
+                  "28 vingt-huit"
+                ]
+              }
+            ],
+            "explanationVi": "7 × 4 = 28 = « vingt-huit »."
+          },
+          {
+            "id": "a1_u15_ex05_i03",
+            "template": "3. 12 × 3 = ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "trente-six",
+                  "36 trente-six"
+                ]
+              }
+            ],
+            "explanationVi": "12 × 3 = 36 = « trente-six »."
+          },
+          {
+            "id": "a1_u15_ex05_i04",
+            "template": "4. 64 + 15 = ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "soixante-dix-neuf",
+                  "soixante-dix neuf",
+                  "79 soixante-dix-neuf"
+                ]
+              }
+            ],
+            "explanationVi": "64 + 15 = 79 = « soixante-dix-neuf » (60 + 19)."
+          },
+          {
+            "id": "a1_u15_ex05_i05",
+            "template": "5. 47 − 9 = ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "trente-huit",
+                  "38 trente-huit"
+                ]
+              }
+            ],
+            "explanationVi": "47 − 9 = 38 = « trente-huit »."
+          },
+          {
+            "id": "a1_u15_ex05_i06",
+            "template": "6. 12 + 7 = ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "dix-neuf",
+                  "dix neuf",
+                  "19 dix-neuf"
+                ]
+              }
+            ],
+            "explanationVi": "12 + 7 = 19 = « dix-neuf »."
+          },
+          {
+            "id": "a1_u15_ex05_i07",
+            "template": "7. 53 + 9 = ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "soixante-deux",
+                  "soixante deux",
+                  "62 soixante-deux"
+                ]
+              }
+            ],
+            "explanationVi": "53 + 9 = 62 = « soixante-deux »."
+          },
+          {
+            "id": "a1_u15_ex05_i08",
+            "template": "8. 90 + 9 = ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "quatre-vingt-dix-neuf",
+                  "quatre-vingt dix neuf",
+                  "99 quatre-vingt-dix-neuf"
+                ]
+              }
+            ],
+            "explanationVi": "90 + 9 = 99 = « quatre-vingt-dix-neuf » (80 + 19)."
+          },
+          {
+            "id": "a1_u15_ex05_i09",
+            "template": "9. 97 + 10 = ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "cent sept",
+                  "cent-sept",
+                  "107 cent sept"
+                ]
+              }
+            ],
+            "explanationVi": "97 + 10 = 107 = « cent sept »."
+          },
+          {
+            "id": "a1_u15_ex05_i10",
+            "template": "10. 6 × 7 = ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "quarante-deux",
+                  "42 quarante-deux"
+                ]
+              }
+            ],
+            "explanationVi": "6 × 7 = 42 = « quarante-deux »."
+          },
+          {
+            "id": "a1_u15_ex05_i11",
+            "template": "11. 121 : 11 = ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "onze",
+                  "11 onze"
+                ]
+              }
+            ],
+            "explanationVi": "121 : 11 = 11 = « onze »."
+          },
+          {
+            "id": "a1_u15_ex05_i12",
+            "template": "12. 900 + 100 = ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "mille",
+                  "1000 mille"
+                ]
+              }
+            ],
+            "explanationVi": "900 + 100 = 1000 = « mille » (bất biến, không thêm -s)."
+          },
+          {
+            "id": "a1_u15_ex05_i13",
+            "template": "13. 7 × 3 = ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "vingt et un",
+                  "21 vingt et un"
+                ]
+              }
+            ],
+            "explanationVi": "7 × 3 = 21 = « vingt et un »."
+          },
+          {
+            "id": "a1_u15_ex05_i14",
+            "template": "14. 10 + 20 = ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "trente",
+                  "30 trente"
+                ]
+              }
+            ],
+            "explanationVi": "10 + 20 = 30 = « trente »."
+          },
+          {
+            "id": "a1_u15_ex05_i15",
+            "template": "15. 9 : 3 = ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "trois",
+                  "3 trois"
+                ]
+              }
+            ],
+            "explanationVi": "9 : 3 = 3 = « trois »."
+          },
+          {
+            "id": "a1_u15_ex05_i16",
+            "template": "16. 4 + 3 = ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "sept",
+                  "7 sept"
+                ]
+              }
+            ],
+            "explanationVi": "4 + 3 = 7 = « sept »."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_u15_ex06",
+      "exerciseNumber": 6,
+      "type": "image_prompt_fill",
+      "instructionFr": "Regarde le dessin et dis le nombre d'objets.",
+      "instructionVi": "Quan sát bức tranh căn bếp và viết số lượng từng đồ vật bằng tiếng Pháp.",
+      "sourcePage": 39,
+      "grammarTag": "numbers_counting",
+      "difficulty": 2,
+      "points": 8,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u15_ex06_i01",
+            "template": "1. verres ? ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "quinze",
+                  "15"
+                ]
+              }
+            ],
+            "visualCue": "🥛",
+            "visualCaptionVi": "Trong tranh căn bếp có 15 chiếc cốc thủy tinh trên kệ và bàn.",
+            "explanationVi": "15 = « quinze » (quinze verres)."
+          },
+          {
+            "id": "a1_u15_ex06_i02",
+            "template": "2. assiettes ? ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "vingt",
+                  "20"
+                ]
+              }
+            ],
+            "visualCue": "🍽️",
+            "visualCaptionVi": "Chồng đĩa bên trái và trên kệ bên phải tổng cộng có 20 chiếc đĩa.",
+            "explanationVi": "20 = « vingt » (vingt assiettes)."
+          },
+          {
+            "id": "a1_u15_ex06_i03",
+            "template": "3. bouteilles ? ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "cinq",
+                  "5"
+                ]
+              }
+            ],
+            "visualCue": "🍾",
+            "visualCaptionVi": "Có 3 chai ở giá dưới và 2 chai trên mặt bếp = 5 chai.",
+            "explanationVi": "5 = « cinq » (cinq bouteilles)."
+          },
+          {
+            "id": "a1_u15_ex06_i04",
+            "template": "4. fourchettes ? ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "sept",
+                  "7"
+                ]
+              }
+            ],
+            "visualCue": "🍴",
+            "visualCaptionVi": "Tổng cộng có 7 chiếc nĩa rải rác trên bàn bếp và kệ.",
+            "explanationVi": "7 = « sept » (sept fourchettes)."
+          },
+          {
+            "id": "a1_u15_ex06_i05",
+            "template": "5. cuillères ? ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "treize",
+                  "13"
+                ]
+              }
+            ],
+            "visualCue": "🥄",
+            "visualCaptionVi": "Trong hũ đựng và trên bàn bếp có tất cả 13 chiếc thìa.",
+            "explanationVi": "13 = « treize » (treize cuillères)."
+          },
+          {
+            "id": "a1_u15_ex06_i06",
+            "template": "6. couteaux ? ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "quatre",
+                  "4"
+                ]
+              }
+            ],
+            "visualCue": "🔪",
+            "visualCaptionVi": "Trong tranh có tổng cộng 4 con dao.",
+            "explanationVi": "4 = « quatre » (quatre couteaux)."
+          },
+          {
+            "id": "a1_u15_ex06_i07",
+            "template": "7. torchons ? ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "trois",
+                  "3"
+                ]
+              }
+            ],
+            "visualCue": "🧺",
+            "visualCaptionVi": "Có 3 chiếc khăn lau bếp vắt trên thanh treo.",
+            "explanationVi": "3 = « trois » (trois torchons)."
+          },
+          {
+            "id": "a1_u15_ex06_i08",
+            "template": "8. cartes postales ? ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "huit",
+                  "8"
+                ]
+              }
+            ],
+            "visualCue": "🖼️",
+            "visualCaptionVi": "Trên cánh tủ lạnh gắn tổng cộng 8 tấm bưu thiếp.",
+            "explanationVi": "8 = « huit » (huit cartes postales)."
+          }
+        ]
+      }
+    }
+  ]
+}

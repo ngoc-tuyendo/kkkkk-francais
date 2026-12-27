@@ -1,0 +1,673 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u29",
+  "unitNumber": 29,
+  "moduleId": "a1_m05",
+  "titleFr": "Les pronoms toniques",
+  "titleVi": "Đại từ nhấn mạnh (moi, toi, lui...)",
+  "subtitleVi": "Nắm vững cách sử dụng các đại từ nhấn mạnh trong tiếng Pháp (moi, toi, lui, elle, nous, vous, eux, elles).",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    70,
+    71,
+    95
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_pronouns"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u01"
+  ],
+  "nextInSpiralUnitIds": [
+    "a2_u05"
+  ],
+  "autoEvaluationIds": [],
+  "grammarLesson": {
+    "summaryVi": "Đại từ nhấn mạnh (pronoms toniques) đứng một mình, đứng sau giới từ (avec, pour...), dùng sau 'c'est / ce sont', hoặc dùng để nhấn mạnh/chủ thể tương phản trong câu.",
+    "tables": [
+      {
+        "id": "a1_u29_tbl_01",
+        "titleFr": "LES PRONOMS SUJETS ET TONIQUES",
+        "titleVi": "Bảng đối chiếu đại từ chủ ngữ và đại từ nhấn mạnh",
+        "headers": [
+          "Sujets",
+          "Toniques"
+        ],
+        "rows": [
+          [
+            "Je",
+            "Moi"
+          ],
+          [
+            "Tu",
+            "Toi"
+          ],
+          [
+            "Il",
+            "Lui"
+          ],
+          [
+            "Elle",
+            "Elle"
+          ],
+          [
+            "Nous",
+            "Nous"
+          ],
+          [
+            "Vous",
+            "Vous"
+          ],
+          [
+            "Ils",
+            "Eux"
+          ],
+          [
+            "Elles",
+            "Elles"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a1_u29_rule_01",
+        "kind": "rule",
+        "bodyFr": "Les pronoms toniques s'utilisent :\n• quand le pronom est seul (« Qui vient avec nous ? » – « Moi ! »)\n• avec c'est, ce sont (Luc ? C'est lui.)\n• avec une préposition (Il parle avec lui. / Elle part sans toi.)\n• quand le pronom est renforcé (Moi aussi, j'aime le chocolat.)\n• quand il y a un contraste (Moi, je travaille et lui, il ne fait rien.)",
+        "bodyVi": "Đại từ nhấn mạnh được dùng khi:\n• Đại từ đứng một mình trong câu trả lời ngắn.\n• Đứng sau 'c'est' hoặc 'ce sont'.\n• Đứng sau một giới từ (avec, pour, sans, chez...).\n• Đi kèm với 'aussi' (cũng vậy) hoặc 'non plus' (cũng không).\n• Đứng đầu câu để nhấn mạnh sự tương phản giữa các chủ thể.",
+        "titleFr": "Utilisation des pronoms toniques",
+        "titleVi": "Các trường hợp sử dụng đại từ nhấn mạnh",
+        "examples": [
+          {
+            "fr": "Qui veut un dessert ? – Nous !",
+            "vi": "Ai muốn ăn món tráng miệng? – Chúng tôi!",
+            "highlight": "Nous"
+          },
+          {
+            "fr": "Ce cadeau est pour eux.",
+            "vi": "Món quà này dành cho họ.",
+            "highlight": "eux"
+          },
+          {
+            "fr": "Moi, je travaille et lui, il ne fait rien.",
+            "vi": "Tôi thì làm việc, còn nó thì chẳng làm gì cả.",
+            "highlight": "Moi / lui"
+          }
+        ]
+      },
+      {
+        "id": "a1_u29_rule_02",
+        "kind": "tip_vi",
+        "bodyFr": "Attention aux formes masculines : « il » devient « lui » et « ils » devient « eux ». Ne dites pas « c'est il » ou « pour ils » !",
+        "bodyVi": "Cần chú ý biến đổi của ngôi nam: 'il' chuyển thành 'lui', 'ils' chuyển thành 'eux' khi đứng sau 'c'est' hoặc giới từ. Không được nói 'c'est il' hay 'avec ils'. Đối với đồng tình khẳng định dùng 'moi aussi' (tôi cũng vậy), đồng tình phủ định dùng 'moi non plus' (tôi cũng không).",
+        "titleFr": "Remarque pour les apprenants vietnamiens",
+        "titleVi": "Lưu ý quan trọng cho người Việt",
+        "examples": [
+          {
+            "fr": "Elle n'est pas là et eux non plus.",
+            "vi": "Cô ấy không có ở đây và họ cũng không.",
+            "highlight": "eux non plus"
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u29_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Réponds avec un pronom tonique.",
+      "instructionVi": "Trả lời bằng một đại từ nhấn mạnh (dùng c'est / ce sont + đại từ tonique).",
+      "sourcePage": 70,
+      "grammarTag": "disjunctive_pronouns",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u29_ex01_i01",
+            "template": "« C'est Julie qui a un nouveau vélo ? »\n« Oui, ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "c'est elle",
+                  "C'est elle"
+                ]
+              }
+            ],
+            "explanationVi": "Julie là nữ số ít (elle) -> C'est elle."
+          },
+          {
+            "id": "a1_u29_ex01_i02",
+            "template": "« Ce sont Martin et Joël qui organisent la boum ? »\n« Oui, ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "ce sont eux",
+                  "Ce sont eux"
+                ]
+              }
+            ],
+            "explanationVi": "Martin và Joël là nam số nhiều (ils) -> Ce sont eux."
+          },
+          {
+            "id": "a1_u29_ex01_i03",
+            "template": "« C'est Luc qui habite ici ? »\n« Oui, ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "c'est lui",
+                  "C'est lui"
+                ]
+              }
+            ],
+            "explanationVi": "Luc là nam số ít (il) -> C'est lui."
+          },
+          {
+            "id": "a1_u29_ex01_i04",
+            "template": "« C'est moi qui doit ranger ? »\n« Oui, ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "c'est toi",
+                  "C'est toi"
+                ]
+              }
+            ],
+            "explanationVi": "Hỏi 'moi' (tôi) thì câu trả lời là 'toi' (bạn) -> C'est toi."
+          },
+          {
+            "id": "a1_u29_ex01_i05",
+            "template": "« Ce sont les cousines de Muriel ? »\n« Oui, ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "ce sont elles",
+                  "Ce sont elles"
+                ]
+              }
+            ],
+            "explanationVi": "Les cousines là danh từ nữ số nhiều (elles) -> Ce sont elles."
+          },
+          {
+            "id": "a1_u29_ex01_i06",
+            "template": "« Ce sont les parents de Catherine là-bas ? »\n« Oui, ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "ce sont eux",
+                  "Ce sont eux"
+                ]
+              }
+            ],
+            "explanationVi": "Les parents là nam/hỗn hợp số nhiều (ils) -> Ce sont eux."
+          },
+          {
+            "id": "a1_u29_ex01_i07",
+            "template": "« C'est nous qui préparons les sandwichs ? »\n« Oui, ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "c'est vous",
+                  "C'est vous"
+                ]
+              }
+            ],
+            "explanationVi": "Hỏi 'nous' (chúng tôi) thì câu trả lời là 'vous' (các bạn) -> C'est vous."
+          },
+          {
+            "id": "a1_u29_ex01_i08",
+            "template": "« Qui achète le pain, c'est Pierre ? »\n« Oui, ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "c'est lui",
+                  "C'est lui"
+                ]
+              }
+            ],
+            "explanationVi": "Pierre là nam số ít -> C'est lui."
+          },
+          {
+            "id": "a1_u29_ex01_i09",
+            "template": "« Qui reste avec nous, c'est Amandine ? »\n« Oui, ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "c'est elle",
+                  "C'est elle"
+                ]
+              }
+            ],
+            "explanationVi": "Amandine là nữ số ít -> C'est elle."
+          },
+          {
+            "id": "a1_u29_ex01_i10",
+            "template": "« Qui est ton professeur, Mme Raquin ? »\n« Oui, ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "c'est elle",
+                  "C'est elle"
+                ]
+              }
+            ],
+            "explanationVi": "Mme Raquin là nữ số ít -> C'est elle."
+          }
+        ]
+      },
+      "points": 10,
+      "example": {
+        "promptFr": "« Qui téléphone, c'est Marc ? »",
+        "answerFr": "« Oui, c'est lui. »",
+        "noteVi": "Marc là nam số ít -> c'est lui."
+      }
+    },
+    {
+      "id": "a1_u29_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Réponds avec aussi (si la question est affirmative) ou non plus (si la question est négative).",
+      "instructionVi": "Trả lời bằng aussi (nếu câu hỏi là khẳng định) hoặc non plus (nếu câu hỏi là phủ định).",
+      "sourcePage": 70,
+      "grammarTag": "disjunctive_pronouns",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u29_ex02_i01",
+            "template": "« Elle aime les croissants, et Christine ? »\n« ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle aussi.",
+                  "elle aussi.",
+                  "Elle aussi",
+                  "elle aussi"
+                ]
+              }
+            ],
+            "explanationVi": "Câu hỏi khẳng định, Christine là nữ số ít (elle) -> elle aussi."
+          },
+          {
+            "id": "a1_u29_ex02_i02",
+            "template": "« Vous buvez du vin, et votre mari ? »\n« ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Lui aussi.",
+                  "lui aussi.",
+                  "Lui aussi",
+                  "lui aussi"
+                ]
+              }
+            ],
+            "explanationVi": "Câu hỏi khẳng định, votre mari là nam số ít (lui) -> lui aussi."
+          },
+          {
+            "id": "a1_u29_ex02_i03",
+            "template": "« Tu ne viens pas à la piscine, et ton frère ? »\n« ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Lui non plus.",
+                  "lui non plus.",
+                  "Lui non plus",
+                  "lui non plus"
+                ]
+              }
+            ],
+            "explanationVi": "Câu hỏi phủ định (ne... pas), ton frère là nam số ít (lui) -> lui non plus."
+          },
+          {
+            "id": "a1_u29_ex02_i04",
+            "template": "« Vous allez patiner, et toi ? »\n« ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Moi aussi.",
+                  "moi aussi.",
+                  "Moi aussi",
+                  "moi aussi"
+                ]
+              }
+            ],
+            "explanationVi": "Câu hỏi khẳng định, hỏi về 'toi' thì trả lời là 'moi' -> moi aussi."
+          },
+          {
+            "id": "a1_u29_ex02_i05",
+            "template": "« Elle ne joue pas à cache-cache, et toi ? »\n« ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Moi non plus.",
+                  "moi non plus.",
+                  "Moi non plus",
+                  "moi non plus"
+                ]
+              }
+            ],
+            "explanationVi": "Câu hỏi phủ định, hỏi về 'toi' thì trả lời là 'moi' -> moi non plus."
+          },
+          {
+            "id": "a1_u29_ex02_i06",
+            "template": "« Ils ne prennent pas le bus, et vous ? »\n« ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous non plus.",
+                  "nous non plus.",
+                  "Nous non plus",
+                  "nous non plus"
+                ]
+              }
+            ],
+            "explanationVi": "Câu hỏi phủ định, hỏi về 'vous' thì trả lời là 'nous' -> nous non plus."
+          },
+          {
+            "id": "a1_u29_ex02_i07",
+            "template": "« Je fais du sport, et toi ? »\n« ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Moi aussi.",
+                  "moi aussi.",
+                  "Moi aussi",
+                  "moi aussi"
+                ]
+              }
+            ],
+            "explanationVi": "Câu hỏi khẳng định, hỏi về 'toi' -> moi aussi."
+          },
+          {
+            "id": "a1_u29_ex02_i08",
+            "template": "« Je pars en vacances, et Paul et Jacques ? »\n« ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Eux aussi.",
+                  "eux aussi.",
+                  "Eux aussi",
+                  "eux aussi"
+                ]
+              }
+            ],
+            "explanationVi": "Câu hỏi khẳng định, Paul et Jacques là nam số nhiều (eux) -> eux aussi."
+          },
+          {
+            "id": "a1_u29_ex02_i09",
+            "template": "« Il n'est pas là, et Charles ? »\n« ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Lui non plus.",
+                  "lui non plus.",
+                  "Lui non plus",
+                  "lui non plus"
+                ]
+              }
+            ],
+            "explanationVi": "Câu hỏi phủ định (n'est pas), Charles là nam số ít (lui) -> lui non plus."
+          },
+          {
+            "id": "a1_u29_ex02_i10",
+            "template": "« Je ne sais pas skier, et Aurélie ? »\n« ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle non plus.",
+                  "elle non plus.",
+                  "Elle non plus",
+                  "elle non plus"
+                ]
+              }
+            ],
+            "explanationVi": "Câu hỏi phủ định (ne sais pas), Aurélie là nữ số ít (elle) -> elle non plus."
+          }
+        ]
+      },
+      "points": 10,
+      "example": {
+        "promptFr": "« Tu viens au cinéma, et Marc ? » -> « Lui aussi. »\n« Elle ne veut pas de thé, et toi ? » -> « Moi non plus. »",
+        "noteVi": "Khẳng định dùng pronom + aussi; Phủ định dùng pronom + non plus."
+      }
+    },
+    {
+      "id": "a1_u29_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases, selon le modèle.",
+      "instructionVi": "Hoàn thành các câu theo mẫu (điền đại từ nhấn mạnh thích hợp).",
+      "sourcePage": 71,
+      "grammarTag": "disjunctive_pronouns",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u29_ex03_i01",
+            "template": "Nous allons faire une promenade mais, ___ , vous restez devant la télé.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vous"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ là 'vous' nên đại từ nhấn mạnh tương ứng là 'vous'."
+          },
+          {
+            "id": "a1_u29_ex03_i02",
+            "template": "Elle lit beaucoup mais son frère, ___ , ne lit jamais.",
+            "blanks": [
+              {
+                "accepted": [
+                  "lui"
+                ]
+              }
+            ],
+            "explanationVi": "Son frère là nam số ít (il) nên đại từ nhấn mạnh là 'lui'."
+          },
+          {
+            "id": "a1_u29_ex03_i03",
+            "template": "___ , ils sont sympathiques mais, ___ , elles sont méchantes.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Eux",
+                  "eux"
+                ]
+              },
+              {
+                "accepted": [
+                  "elles",
+                  "Elles"
+                ]
+              }
+            ],
+            "explanationVi": "'ils' tương ứng với đại từ tonique 'eux'; 'elles' tương ứng với 'elles'."
+          },
+          {
+            "id": "a1_u29_ex03_i04",
+            "template": "Nous patinons bien mais, ___ , tu patines mal.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toi"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'tu' tương ứng với đại từ tonique 'toi'."
+          },
+          {
+            "id": "a1_u29_ex03_i05",
+            "template": "Il va au cinéma et, ___ , vous allez où ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "vous"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'vous' tương ứng đại từ tonique 'vous'."
+          },
+          {
+            "id": "a1_u29_ex03_i06",
+            "template": "Vous allez dans le jardin et, ___ , j'apporte à manger.",
+            "blanks": [
+              {
+                "accepted": [
+                  "moi"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'j'' (je) tương ứng với đại từ tonique 'moi'."
+          }
+        ]
+      },
+      "points": 6,
+      "example": {
+        "promptFr": "« Je dois étudier ; toi, tu es toujours libre. »",
+        "noteVi": "Chủ ngữ 'tu' tương ứng đại từ tonique 'toi'."
+      }
+    },
+    {
+      "id": "a1_u29_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Écoute le CD, complète les dialogues et retrouve le dessin de chaque dialogue.",
+      "instructionVi": "Nghe CD, hoàn thành các đoạn hội thoại bằng đại từ nhấn mạnh.",
+      "sourcePage": 71,
+      "grammarTag": "disjunctive_pronouns",
+      "difficulty": 3,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u29_ex04_i01",
+            "template": "1\nClaire : Tu vas où cet après-midi ?\nMarc : Je vais à la piscine, et ___ ?\nClaire : ___ , je dois faire mes devoirs.\nMarc : Tu ne veux pas venir ___ ?\nClaire : Si, mais je ne peux pas.\nMarc : ___ aussi, j'ai des devoirs mais je les fais après avec Luc.\nClaire : C'est une bonne idée ! Je viens ___ aussi, et je fais mes devoirs après, avec ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "toi"
+                ]
+              },
+              {
+                "accepted": [
+                  "Moi",
+                  "moi"
+                ]
+              },
+              {
+                "accepted": [
+                  "avec nous",
+                  "nous"
+                ]
+              },
+              {
+                "accepted": [
+                  "Moi",
+                  "moi"
+                ]
+              },
+              {
+                "accepted": [
+                  "moi",
+                  "Moi"
+                ]
+              },
+              {
+                "accepted": [
+                  "vous"
+                ]
+              }
+            ],
+            "explanationVi": "Điền các đại từ tonique tương ứng theo bài nghe CD: et toi / Moi, je / avec nous / Moi aussi / moi aussi / avec vous.",
+            "audioTranscriptFr": "A: Tu vas où cet après-midi ?\nB: Je vais à la piscine, et toi ?\nA: Moi, je dois faire mes devoirs.\nB: Tu ne veux pas venir avec nous ?\nA: Si, mais je ne peux pas.\nB: Moi aussi j'ai des devoirs mais je les fais après avec Luc.\nA: C'est une bonne idée! Je viens aussi, et je fais mes devoirs après, avec vous !",
+            "visualCue": "📚",
+            "visualCaptionVi": "Bức tranh A: Nhóm học sinh đang làm bài tập.",
+            "audioStartSec": 8.74,
+            "audioEndSec": 10.2
+          },
+          {
+            "id": "a1_u29_ex04_i02",
+            "template": "2\nJulie : Il est nouveau ___ , c'est qui ?\nSimon : C'est mon cousin Alain.\nJulie : Il est breton, ___ aussi ?\nSimon : Oui, mais, ___ , il habite à Nantes.\nJulie : ___ aussi, j'ai des cousins à Nantes, mais ___ , ils sont plus grands. Ils travaillent.",
+            "blanks": [
+              {
+                "accepted": [
+                  "lui"
+                ]
+              },
+              {
+                "accepted": [
+                  "lui"
+                ]
+              },
+              {
+                "accepted": [
+                  "lui"
+                ]
+              },
+              {
+                "accepted": [
+                  "Moi",
+                  "moi"
+                ]
+              },
+              {
+                "accepted": [
+                  "eux"
+                ]
+              }
+            ],
+            "explanationVi": "Điền các đại từ tonique theo bài nghe CD: nouveau lui / lui aussi / lui, il / Moi aussi / eux, ils.",
+            "audioTranscriptFr": "A: Il est nouveau lui, c'est qui ?\nB: C'est mon cousin Alain.\nA: Il est breton, lui aussi ?\nB: Oui, mais, lui, il habite à Nantes.\nA: Moi aussi, j'ai des cousins à Nantes, mais eux, ils sont plus grands. Ils travaillent.",
+            "visualCue": "🧑‍🤝‍🧑",
+            "visualCaptionVi": "Bức tranh C: Các bạn nam nữ đang trò chuyện về anh họ Alain.",
+            "audioStartSec": 10.64,
+            "audioEndSec": 12.14
+          },
+          {
+            "id": "a1_u29_ex04_i03",
+            "template": "3\nLaura : Regarde ! C'est ___ ma copine !\nKévin : Et ___ , c'est qui ?\nLaura : C'est son frère, il s'appelle Maurice.\nKévin : ___ , je ne le connais pas !\nLaura : C'est normal il est nouveau ! Sa sœur est sympa mais ___ , il est très timide.",
+            "blanks": [
+              {
+                "accepted": [
+                  "elle"
+                ]
+              },
+              {
+                "accepted": [
+                  "lui"
+                ]
+              },
+              {
+                "accepted": [
+                  "Moi",
+                  "moi"
+                ]
+              },
+              {
+                "accepted": [
+                  "lui"
+                ]
+              }
+            ],
+            "explanationVi": "Điền các đại từ tonique theo bài nghe CD: C'est elle / Et lui / Moi, je / mais lui, il.",
+            "audioTranscriptFr": "A: Regarde! C'est elle ma copine !\nB: Et lui, c'est qui ?\nA: C'est son frère, il s'appelle Maurice.\nB: Moi, je ne le connais pas !\nA: C'est normal il est nouveau! Sa sœur et sympa mais lui, il est très timide.",
+            "visualCue": "👥",
+            "visualCaptionVi": "Bức tranh B: Hai bạn chỉ một cậu bạn mới rất nhút nhát đứng xa.",
+            "audioStartSec": 12.9,
+            "audioEndSec": 14.52
+          }
+        ]
+      },
+      "points": 11,
+      "cdTrackNumber": 37,
+      "audioFile": "a1_cd_37.mp3"
+    }
+  ]
+}

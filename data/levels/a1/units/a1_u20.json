@@ -1,0 +1,509 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u20",
+  "unitNumber": 20,
+  "moduleId": "a1_m03",
+  "titleFr": "Les verbes impersonnels simples",
+  "titleVi": "Động từ vô nhân xưng (il faut, il pleut...)",
+  "subtitleVi": "Học về các động từ vô nhân xưng trong tiếng Pháp như il faut, il y a và các hiện tượng thời tiết.",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    48,
+    49,
+    94
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_verbs_aux"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u19"
+  ],
+  "nextInSpiralUnitIds": [
+    "b1_u01"
+  ],
+  "autoEvaluationIds": [],
+  "grammarLesson": {
+    "summaryVi": "Động từ vô nhân xưng chỉ được chia ở ngôi thứ ba số ít (il). Chủ ngữ 'il' không chỉ người hay vật cụ thể mà dùng cho hiện tượng thời tiết, sự tồn tại (il y a), hoặc sự bắt buộc (il faut).",
+    "tables": [],
+    "rules": [
+      {
+        "id": "a1_u20_rule_01",
+        "kind": "rule",
+        "bodyFr": "Pour indiquer l'existence d'une personne ou d'une chose.",
+        "bodyVi": "Dùng để chỉ sự tồn tại của một người hoặc một vật.",
+        "titleFr": "Il y a",
+        "titleVi": "Cấu trúc il y a",
+        "examples": [
+          {
+            "fr": "Il y a un chien sur la route.",
+            "vi": "Có một con chó trên đường.",
+            "highlight": "Il y a"
+          }
+        ]
+      },
+      {
+        "id": "a1_u20_rule_02",
+        "kind": "rule",
+        "bodyFr": "Pour exprimer une obligation.",
+        "bodyVi": "Dùng để diễn tả sự bắt buộc hoặc cần thiết.",
+        "titleFr": "Il faut",
+        "titleVi": "Cấu trúc il faut",
+        "examples": [
+          {
+            "fr": "Il faut partir avant la nuit.",
+            "vi": "Phải khởi hành trước khi trời tối.",
+            "highlight": "Il faut"
+          }
+        ]
+      },
+      {
+        "id": "a1_u20_rule_03",
+        "kind": "rule",
+        "bodyFr": "Les verbes impersonnels décrivent les conditions météorologiques (il pleut, il neige, il fait beau...).",
+        "bodyVi": "Các động từ vô nhân xưng mô tả thời tiết luôn đi với 'il' không có nghĩa cụ thể.",
+        "titleFr": "Les verbes météo",
+        "titleVi": "Các động từ thời tiết",
+        "examples": [
+          {
+            "fr": "Il pleut / Il fait beau.",
+            "vi": "Trời mưa / Trời đẹp.",
+            "highlight": "il pleut"
+          }
+        ]
+      },
+      {
+        "id": "a1_u20_rule_04",
+        "kind": "tip_vi",
+        "bodyFr": "Ne traduisez pas mot à mot 'il y a' ou 'il faut' avec un sujet personnel. Le 'il' est purement grammatical.",
+        "bodyVi": "Trong tiếng Việt ta nói 'có' hoặc 'phải' mà không cần chủ ngữ, nhưng tiếng Pháp bắt buộc phải giữ chữ 'il' vô nhân xưng này.",
+        "titleFr": "Attention aux confusions",
+        "titleVi": "Mẹo cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u20_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Souligne les verbes impersonnels.",
+      "instructionVi": "Gạch chân các động từ vô nhân xưng trong đoạn văn.",
+      "sourcePage": 48,
+      "grammarTag": "impersonal_verbs_identification",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u20_ex01_i01",
+            "template": "Martin a rendez-vous à 18.00. Il regarde dehors avant de sortir. ___ ! Il est content. Il prend un parapluie et des gants et il va à son rendez-vous chez Sophie. Sur le chemin, il fait des boules de neige, il regarde le beau paysage. ___ beaucoup d’enfants dans les rues qui jouent avec la neige. Mais il est prudent car s’___ et ___ , peut-être qu’___ aussi. Martin arrive chez Sophie, il est en retard mais Sophie est à la porte, elle dit : « Viens vite, ___ à la maison. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il neige"
+                ]
+              },
+              {
+                "accepted": [
+                  "Il y a"
+                ]
+              },
+              {
+                "accepted": [
+                  "il fait froid"
+                ]
+              },
+              {
+                "accepted": [
+                  "il y a du vent"
+                ]
+              },
+              {
+                "accepted": [
+                  "il gèle"
+                ]
+              },
+              {
+                "accepted": [
+                  "il fait plus chaud"
+                ]
+              }
+            ],
+            "explanationVi": "Xác định các cấu trúc vô nhân xưng xuất hiện trong đoạn văn như Il neige, Il y a, il fait froid, il y a du vent, il gèle, il fait plus chaud."
+          }
+        ]
+      },
+      "points": 6
+    },
+    {
+      "id": "a1_u20_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases en t'aidant des dessins.",
+      "instructionVi": "Hoàn thành các câu dựa vào các hình minh họa.",
+      "sourcePage": 48,
+      "grammarTag": "weather_expressions",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u20_ex02_i01",
+            "template": "1 ___ depuis ce matin sur le Jura",
+            "blanks": [
+              {
+                "accepted": [
+                  "il neige"
+                ]
+              }
+            ],
+            "explanationVi": "Hình ảnh bông tuyết rơi tương ứng với 'il neige'.",
+            "visualCue": "❄️",
+            "visualCaptionVi": "Tuyết rơi"
+          },
+          {
+            "id": "a1_u20_ex02_i02",
+            "template": "2 La tempête est violente, ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "il grêle"
+                ]
+              }
+            ],
+            "explanationVi": "Hình ảnh mưa đá tương ứng với 'il grêle'.",
+            "visualCue": "🧊",
+            "visualCaptionVi": "Mưa đá"
+          },
+          {
+            "id": "a1_u20_ex02_i03",
+            "template": "3 Ferme les fenêtres parce qu'___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il pleut"
+                ]
+              }
+            ],
+            "explanationVi": "Hình ảnh trời mưa tương ứng với 'il pleut'.",
+            "visualCue": "🌧️",
+            "visualCaptionVi": "Trời mưa"
+          },
+          {
+            "id": "a1_u20_ex02_i04",
+            "template": "4 La température est très basse, ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "il fait froid"
+                ]
+              }
+            ],
+            "explanationVi": "Hình ảnh người mặc áo ấm và kem que tượng trưng cho 'il fait froid'.",
+            "visualCue": "🥶",
+            "visualCaptionVi": "Trời lạnh"
+          },
+          {
+            "id": "a1_u20_ex02_i05",
+            "template": "5 À la campagne, les orages sont très forts, quand ___ , j'ai un peu peur.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il tonne"
+                ]
+              }
+            ],
+            "explanationVi": "Hình ảnh sấm chớp tương ứng với 'il tonne'.",
+            "visualCue": "⚡",
+            "visualCaptionVi": "Sấm sét"
+          },
+          {
+            "id": "a1_u20_ex02_i06",
+            "template": "6 Aujourd'hui, l'aéroport est fermé parce que ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il y a du brouillard"
+                ]
+              }
+            ],
+            "explanationVi": "Hình ảnh sương mù dày đặc tương ứng với 'il y a du brouillard'.",
+            "visualCue": "🌫️",
+            "visualCaptionVi": "Sương mù"
+          },
+          {
+            "id": "a1_u20_ex02_i07",
+            "template": "7 ___ . Nous ne pouvons pas prendre la voiture.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il gèle"
+                ]
+              }
+            ],
+            "explanationVi": "Hình ảnh băng giá tượng trưng cho 'Il gèle'.",
+            "visualCue": "🧊",
+            "visualCaptionVi": "Đóng băng"
+          },
+          {
+            "id": "a1_u20_ex02_i08",
+            "template": "8 On va à la piscine ? ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il fait beau"
+                ]
+              }
+            ],
+            "explanationVi": "Hình ảnh mặt trời tỏa sáng tương ứng với 'Il fait beau' hoặc 'Il fait chaud'. Dựa trên đáp án chuẩn.",
+            "visualCue": "☀️",
+            "visualCaptionVi": "Trời đẹp/nắng"
+          }
+        ]
+      },
+      "points": 8
+    },
+    {
+      "id": "a1_u20_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases avec il y a et il faut.",
+      "instructionVi": "Hoàn thành các câu với il y a hoặc il faut.",
+      "sourcePage": 49,
+      "grammarTag": "il_y_a_il_faut",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u20_ex03_i01",
+            "template": "1 ___ du monde dans les rues, ce soir !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il y a"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ sự tồn tại của đông người trên phố dùng 'Il y a'."
+          },
+          {
+            "id": "a1_u20_ex03_i02",
+            "template": "2 ___ aller chercher Marie à la bibliothèque.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il faut"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ nghĩa vụ phải làm gì dùng 'Il faut'."
+          },
+          {
+            "id": "a1_u20_ex03_i03",
+            "template": "3 ___ souvent lui expliquer deux fois les choses.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il faut"
+                ]
+              }
+            ],
+            "explanationVi": "Diễn tả sự cần thiết phải giải thích dùng 'Il faut'."
+          },
+          {
+            "id": "a1_u20_ex03_i04",
+            "template": "4 Demain, ___ se lever de bonne heure.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il faut"
+                ]
+              }
+            ],
+            "explanationVi": "Diễn tả việc bắt buộc phải dậy sớm dùng 'il faut'."
+          },
+          {
+            "id": "a1_u20_ex03_i05",
+            "template": "5 ___ toujours du bon pain dans cette boulangerie",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il y a"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ sự tồn tại của bánh mì ngon dùng 'Il y a'."
+          },
+          {
+            "id": "a1_u20_ex03_i06",
+            "template": "6 ___ des lunettes sur la table, elles sont à toi ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il y a"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ sự hiện diện của cặp kính trên bàn dùng 'Il y a'."
+          }
+        ]
+      },
+      "points": 6,
+      "example": {
+        "promptFr": "___ du courage pour sauter...",
+        "answerFr": "Il faut",
+        "noteVi": "Ví dụ mẫu trong sách."
+      }
+    },
+    {
+      "id": "a1_u20_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Écoute le CD et complète le texte.",
+      "instructionVi": "Nghe CD và hoàn thành đoạn văn.",
+      "sourcePage": 49,
+      "grammarTag": "listening_weather",
+      "difficulty": 2,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u20_ex04_i01",
+            "template": "1 Aujourd'hui, ___ sur le nord de la France et ___ sur presque tout le pays.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il y a du brouillard"
+                ]
+              },
+              {
+                "accepted": [
+                  "il pleut"
+                ]
+              }
+            ],
+            "explanationVi": "Điền cụm từ thời tiết theo băng ghi âm.",
+            "audioTranscriptFr": "Aujourd'hui, il y a du brouillard sur le nord de la France et il pleut sur presque tout le pays.",
+            "audioStartSec": 8.38,
+            "audioEndSec": 14.98
+          },
+          {
+            "id": "a1_u20_ex04_i02",
+            "template": "2 Souvent, en mars, ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il grêle"
+                ]
+              }
+            ],
+            "explanationVi": "Điền động từ mô tả mưa đá trong đoạn ghi âm.",
+            "audioTranscriptFr": "Souvent, en mars, il grêle.",
+            "audioStartSec": 19.7,
+            "audioEndSec": 22.48
+          },
+          {
+            "id": "a1_u20_ex04_i03",
+            "template": "3 L'été ___ , heureusement à la mer ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il fait chaud"
+                ]
+              },
+              {
+                "accepted": [
+                  "il y a du vent"
+                ]
+              }
+            ],
+            "explanationVi": "Điền các cấu trúc thời tiết mùa hè.",
+            "audioTranscriptFr": "L'été il fait chaud, heureusement à la mer il y a du vent.",
+            "audioStartSec": 29.24,
+            "audioEndSec": 31.52
+          },
+          {
+            "id": "a1_u20_ex04_i04",
+            "template": "4 ___ parce qu'___ et ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il gèle"
+                ]
+              },
+              {
+                "accepted": [
+                  "il fait froid"
+                ]
+              },
+              {
+                "accepted": [
+                  "il neige"
+                ]
+              }
+            ],
+            "explanationVi": "Điền các hiện tượng băng giá, lạnh và tuyết.",
+            "audioTranscriptFr": "Il gèle parce qu'il fait froid et il neige.",
+            "audioStartSec": 36.24,
+            "audioEndSec": 39.44
+          },
+          {
+            "id": "a1_u20_ex04_i05",
+            "template": "5 ___ , tu viens marcher avec moi ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il fait beau"
+                ]
+              }
+            ],
+            "explanationVi": "Diễn tả thời tiết đẹp.",
+            "audioTranscriptFr": "Il fait beau, tu viens marcher avec moi ?",
+            "audioStartSec": 44.42,
+            "audioEndSec": 46.74
+          },
+          {
+            "id": "a1_u20_ex04_i06",
+            "template": "6 Quelle tempête ! Écoute... ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il tonne"
+                ]
+              }
+            ],
+            "explanationVi": "Diễn tả hiện tượng sấm sét.",
+            "audioTranscriptFr": "Quelle tempête! Écoute... Il tonne !",
+            "audioStartSec": 51.86,
+            "audioEndSec": 55.42
+          }
+        ]
+      },
+      "points": 7,
+      "cdTrackNumber": 30,
+      "audioFile": "a1_cd_30.mp3"
+    },
+    {
+      "id": "a1_u20_ex05",
+      "exerciseNumber": 5,
+      "type": "free_writing",
+      "instructionFr": "Écris quelques phrases en utilisant des verbes impersonnels simples.",
+      "instructionVi": "Viết một vài câu sử dụng các động từ vô nhân xưng đơn giản.",
+      "sourcePage": 49,
+      "grammarTag": "free_production_impersonal",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "promptsFr": [
+          "Écris quelques phrases en utilisant des verbes impersonnels simples."
+        ],
+        "referenceAnswersFr": [
+          "Aujourd'hui, il fait beau et il y a du soleil. En hiver, il neige souvent à la montagne. Il faut étudier le français tous les jours."
+        ],
+        "rubricVi": "Tự kiểm tra: Sử dụng đúng cấu trúc il y a, il faut hoặc các động từ thời tiết với chủ ngữ 'il'."
+      }
+    }
+  ]
+}

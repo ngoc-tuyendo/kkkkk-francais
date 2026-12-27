@@ -1,0 +1,1437 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u26",
+  "unitNumber": 26,
+  "moduleId": "a1_m04",
+  "titleFr": "a/à – et/est – on/ont – son/sont – ces/ses – ou/où",
+  "titleVi": "Các cặp từ đồng âm dễ nhầm lẫn",
+  "subtitleVi": "Phân biệt các cặp từ đồng âm tiếng Pháp: a/à, et/est, on/ont, son/sont, ces/ses, ou/où",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    62,
+    63,
+    94
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_verbs_aux",
+    "concept_articles"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u01",
+    "a1_u06",
+    "a1_u14"
+  ],
+  "nextInSpiralUnitIds": [],
+  "autoEvaluationIds": [],
+  "grammarLesson": {
+    "summaryVi": "Unit này giới thiệu và luyện tập cách phân biệt các cặp từ đồng âm (homophones) trong tiếng Pháp - những từ phát âm giống nhau nhưng có nghĩa và từ loại khác nhau.",
+    "tables": [],
+    "rules": [
+      {
+        "id": "a1_u26_rule_01",
+        "kind": "attention",
+        "bodyFr": "Ces mots sont des homophones : ils ont la même prononciation mais n'ont pas le même sens.",
+        "bodyVi": "Những từ này là từ đồng âm: chúng phát âm giống nhau nhưng khác nghĩa.",
+        "titleFr": "Homophones",
+        "titleVi": "Từ đồng âm",
+        "examples": [
+          {
+            "fr": "Il a 12 ans.",
+            "vi": "Cậu ấy 12 tuổi.",
+            "highlight": "a"
+          },
+          {
+            "fr": "Il va à la gare.",
+            "vi": "Anh ấy đi ra nhà ga.",
+            "highlight": "à"
+          }
+        ]
+      },
+      {
+        "id": "a1_u26_rule_02",
+        "kind": "tip_vi",
+        "bodyFr": "Faites attention au contexte et à la nature grammaticale (verbe, préposition, conjonction, pronom, adjectif) pour choisir la bonne orthographe.",
+        "bodyVi": "Người Việt Nam thường dễ nhầm lẫn các từ đồng âm do phát âm giống nhau. Hãy luôn xác định từ loại trong câu (động từ, giới từ, liên từ, đại từ, tính từ) để điền chính xác.",
+        "titleFr": "Astuce pour les apprenants vietnamiens",
+        "titleVi": "Mẹo cho người học tiếng Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u26_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec a ou à.",
+      "instructionVi": "Điền a hoặc à vào chỗ trống.",
+      "sourcePage": 62,
+      "grammarTag": "a_vs_a",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u26_ex01_i01",
+            "template": "Il ___ un nouveau vélo.",
+            "blanks": [
+              {
+                "accepted": [
+                  "a"
+                ]
+              }
+            ],
+            "explanationVi": "'a' là dạng chia của động từ avoir ở ngôi thứ 3 số ít (il)."
+          },
+          {
+            "id": "a1_u26_ex01_i02",
+            "template": "Marie ___ une belle voix.",
+            "blanks": [
+              {
+                "accepted": [
+                  "a"
+                ]
+              }
+            ],
+            "explanationVi": "'a' là động từ avoir đi với chủ ngữ Marie (il/elle)."
+          },
+          {
+            "id": "a1_u26_ex01_i03",
+            "template": "Elle vient ___ la maison ___ quatre heures.",
+            "blanks": [
+              {
+                "accepted": [
+                  "à"
+                ]
+              },
+              {
+                "accepted": [
+                  "à"
+                ]
+              }
+            ],
+            "explanationVi": "'à' là giới từ chỉ địa điểm và thời gian."
+          },
+          {
+            "id": "a1_u26_ex01_i04",
+            "template": "La fête ___ lieu ce soir ___ la mairie.",
+            "blanks": [
+              {
+                "accepted": [
+                  "a"
+                ]
+              },
+              {
+                "accepted": [
+                  "à"
+                ]
+              }
+            ],
+            "explanationVi": "'a' (avoir) trong thành ngữ 'avoir lieu', 'à' là giới từ chỉ địa điểm."
+          },
+          {
+            "id": "a1_u26_ex01_i05",
+            "template": "Il ___ une tante ___ Paris.",
+            "blanks": [
+              {
+                "accepted": [
+                  "a"
+                ]
+              },
+              {
+                "accepted": [
+                  "à"
+                ]
+              }
+            ],
+            "explanationVi": "'a' là động từ avoir, 'à' là giới từ chỉ nơi chốn."
+          },
+          {
+            "id": "a1_u26_ex01_i06",
+            "template": "Nous devons partir ___ six heures.",
+            "blanks": [
+              {
+                "accepted": [
+                  "à"
+                ]
+              }
+            ],
+            "explanationVi": "'à' dùng trước thời gian."
+          },
+          {
+            "id": "a1_u26_ex01_i07",
+            "template": "Ils vont ___ la piscine.",
+            "blanks": [
+              {
+                "accepted": [
+                  "à"
+                ]
+              }
+            ],
+            "explanationVi": "'à' là giới từ chỉ hướng đi đến địa điểm."
+          },
+          {
+            "id": "a1_u26_ex01_i08",
+            "template": "Il ___ mal ___ la tête.",
+            "blanks": [
+              {
+                "accepted": [
+                  "a"
+                ]
+              },
+              {
+                "accepted": [
+                  "à"
+                ]
+              }
+            ],
+            "explanationVi": "'a' trong cấu trúc avoir mal, 'à' trong cụm à la tête."
+          },
+          {
+            "id": "a1_u26_ex01_i09",
+            "template": "Il ne peut pas être ___ six heures ___ la gare.",
+            "blanks": [
+              {
+                "accepted": [
+                  "à"
+                ]
+              },
+              {
+                "accepted": [
+                  "à"
+                ]
+              }
+            ],
+            "explanationVi": "'à' dùng trước giờ và địa điểm."
+          },
+          {
+            "id": "a1_u26_ex01_i10",
+            "template": "Elle ___ une belle maison ___ la campagne.",
+            "blanks": [
+              {
+                "accepted": [
+                  "a"
+                ]
+              },
+              {
+                "accepted": [
+                  "à"
+                ]
+              }
+            ],
+            "explanationVi": "'a' là động từ avoir, 'à' là giới từ chỉ nơi chốn."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a1_u26_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec et ou est.",
+      "instructionVi": "Điền et hoặc est vào chỗ trống.",
+      "sourcePage": 62,
+      "grammarTag": "et_vs_est",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u26_ex02_i01",
+            "template": "Le livre ___ sur la table.",
+            "blanks": [
+              {
+                "accepted": [
+                  "est"
+                ]
+              }
+            ],
+            "explanationVi": "'est' là động từ être ở ngôi thứ 3 số ít."
+          },
+          {
+            "id": "a1_u26_ex02_i02",
+            "template": "La solution ___ facile ___ rapide.",
+            "blanks": [
+              {
+                "accepted": [
+                  "est"
+                ]
+              },
+              {
+                "accepted": [
+                  "et"
+                ]
+              }
+            ],
+            "explanationVi": "'est' là động từ être, 'et' là liên từ 'và'."
+          },
+          {
+            "id": "a1_u26_ex02_i03",
+            "template": "Marc ___ Pierre viennent ce soir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "et"
+                ]
+              }
+            ],
+            "explanationVi": "'et' nối hai chủ ngữ Marc và Pierre."
+          },
+          {
+            "id": "a1_u26_ex02_i04",
+            "template": "Marc n'___ pas sportif.",
+            "blanks": [
+              {
+                "accepted": [
+                  "est"
+                ]
+              }
+            ],
+            "explanationVi": "'est' là trợ động từ trong cấu trúc phủ định của động từ être."
+          },
+          {
+            "id": "a1_u26_ex02_i05",
+            "template": "Elle ___ souriante ___ sympathique.",
+            "blanks": [
+              {
+                "accepted": [
+                  "est"
+                ]
+              },
+              {
+                "accepted": [
+                  "et"
+                ]
+              }
+            ],
+            "explanationVi": "'est' là động từ être, 'et' nối hai tính từ."
+          },
+          {
+            "id": "a1_u26_ex02_i06",
+            "template": "Quelle heure ___ -il ? Il ___ six heures.",
+            "blanks": [
+              {
+                "accepted": [
+                  "est"
+                ]
+              },
+              {
+                "accepted": [
+                  "est"
+                ]
+              }
+            ],
+            "explanationVi": "Cả hai chỗ trống đều dùng động từ être ('est')."
+          },
+          {
+            "id": "a1_u26_ex02_i07",
+            "template": "Il ___ grand, blond ___ antipathique.",
+            "blanks": [
+              {
+                "accepted": [
+                  "est"
+                ]
+              },
+              {
+                "accepted": [
+                  "et"
+                ]
+              }
+            ],
+            "explanationVi": "'est' là động từ être, 'et' nối các tính từ."
+          },
+          {
+            "id": "a1_u26_ex02_i08",
+            "template": "Elle n'___ pas contente.",
+            "blanks": [
+              {
+                "accepted": [
+                  "est"
+                ]
+              }
+            ],
+            "explanationVi": "'est' là động từ être ở thể phủ định."
+          },
+          {
+            "id": "a1_u26_ex02_i09",
+            "template": "Il n'___ pas à la maison.",
+            "blanks": [
+              {
+                "accepted": [
+                  "est"
+                ]
+              }
+            ],
+            "explanationVi": "'est' là động từ être chỉ trạng thái/vị trí."
+          },
+          {
+            "id": "a1_u26_ex02_i10",
+            "template": "Où ___ la gare ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "est"
+                ]
+              }
+            ],
+            "explanationVi": "'est' là động từ être."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a1_u26_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec on ou ont.",
+      "instructionVi": "Điền on hoặc ont vào chỗ trống.",
+      "sourcePage": 62,
+      "grammarTag": "on_vs_ont",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u26_ex03_i01",
+            "template": "___ sonne à la porte.",
+            "blanks": [
+              {
+                "accepted": [
+                  "On"
+                ]
+              }
+            ],
+            "explanationVi": "'On' là đại từ nhân xưng chủ ngữ bất định."
+          },
+          {
+            "id": "a1_u26_ex03_i02",
+            "template": "Les enfants ___ une gentille institutrice.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ont"
+                ]
+              }
+            ],
+            "explanationVi": "'ont' là động từ avoir chia ở ngôi ils/elles."
+          },
+          {
+            "id": "a1_u26_ex03_i03",
+            "template": "___ dit que nos voisins ___ aussi une maison à la campagne.",
+            "blanks": [
+              {
+                "accepted": [
+                  "On"
+                ]
+              },
+              {
+                "accepted": [
+                  "ont"
+                ]
+              }
+            ],
+            "explanationVi": "'On' làm chủ ngữ cho 'dit', 'ont' là động từ avoir của 'nos voisins'."
+          },
+          {
+            "id": "a1_u26_ex03_i04",
+            "template": "Ils n'___ pas leur tenue de sport.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ont"
+                ]
+              }
+            ],
+            "explanationVi": "'ont' là động từ avoir đi với chủ ngữ Ils."
+          },
+          {
+            "id": "a1_u26_ex03_i05",
+            "template": "Elles ___ beaucoup d'amis qui ___ les vacances en juillet.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ont"
+                ]
+              },
+              {
+                "accepted": [
+                  "ont"
+                ]
+              }
+            ],
+            "explanationVi": "Cả hai chỗ trống đều dùng 'ont' (động từ avoir)."
+          },
+          {
+            "id": "a1_u26_ex03_i06",
+            "template": "___ pense qu'ils ___ une maladie très grave.",
+            "blanks": [
+              {
+                "accepted": [
+                  "On"
+                ]
+              },
+              {
+                "accepted": [
+                  "ont"
+                ]
+              }
+            ],
+            "explanationVi": "'On' là đại từ chủ ngữ, 'ont' là động từ avoir."
+          },
+          {
+            "id": "a1_u26_ex03_i07",
+            "template": "___ a toujours besoin d'amis.",
+            "blanks": [
+              {
+                "accepted": [
+                  "On"
+                ]
+              }
+            ],
+            "explanationVi": "'On' là đại từ chủ ngữ."
+          },
+          {
+            "id": "a1_u26_ex03_i08",
+            "template": "___ raconte qu'ils ___ toutes les vidéos de Walt Disney.",
+            "blanks": [
+              {
+                "accepted": [
+                  "On"
+                ]
+              },
+              {
+                "accepted": [
+                  "ont"
+                ]
+              }
+            ],
+            "explanationVi": "'On' là đại từ chủ ngữ, 'ont' là động từ avoir."
+          },
+          {
+            "id": "a1_u26_ex03_i09",
+            "template": "Les enfants ___ des devoirs pour demain.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ont"
+                ]
+              }
+            ],
+            "explanationVi": "'ont' là động từ avoir chia cho chủ ngữ số nhiều 'Les enfants'."
+          },
+          {
+            "id": "a1_u26_ex03_i10",
+            "template": "___ appelle les Courbet ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "On"
+                ]
+              }
+            ],
+            "explanationVi": "'On' là đại từ chủ ngữ."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a1_u26_ex04",
+      "exerciseNumber": 4,
+      "type": "sentence_transform",
+      "instructionFr": "Forme des phrases avec le mot indiqué.",
+      "instructionVi": "Đặt câu với từ được chỉ định.",
+      "sourcePage": 62,
+      "grammarTag": "production_a_et_on",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u26_ex04_i01",
+            "template": "1 (a)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle a un chat."
+                ]
+              }
+            ],
+            "explanationVi": "Ví dụ sử dụng động từ 'a'."
+          },
+          {
+            "id": "a1_u26_ex04_i02",
+            "template": "2 (à)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle va à la maison."
+                ]
+              }
+            ],
+            "explanationVi": "Ví dụ sử dụng giới từ 'à'."
+          },
+          {
+            "id": "a1_u26_ex04_i03",
+            "template": "3 (est)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il est très beau."
+                ]
+              }
+            ],
+            "explanationVi": "Ví dụ sử dụng động từ 'est'."
+          },
+          {
+            "id": "a1_u26_ex04_i04",
+            "template": "4 (et)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Jean et Luc sont sympa."
+                ]
+              }
+            ],
+            "explanationVi": "Ví dụ sử dụng liên từ 'et'."
+          },
+          {
+            "id": "a1_u26_ex04_i05",
+            "template": "5 (on)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "On mange bien dans ce restaurant-ci."
+                ]
+              }
+            ],
+            "explanationVi": "Ví dụ sử dụng đại từ 'on'."
+          },
+          {
+            "id": "a1_u26_ex04_i06",
+            "template": "6 (ont)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils ont parlé avec Marc."
+                ]
+              }
+            ],
+            "explanationVi": "Ví dụ sử dụng động từ 'ont'."
+          }
+        ]
+      },
+      "points": 6
+    },
+    {
+      "id": "a1_u26_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec son ou sont.",
+      "instructionVi": "Điền son hoặc sont vào chỗ trống.",
+      "sourcePage": 63,
+      "grammarTag": "son_vs_sont",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u26_ex05_i01",
+            "template": "Il fait ___ jardin le dimanche.",
+            "blanks": [
+              {
+                "accepted": [
+                  "son"
+                ]
+              }
+            ],
+            "explanationVi": "'son' là tính từ sở hữu giống đực số ít."
+          },
+          {
+            "id": "a1_u26_ex05_i02",
+            "template": "___ pull et ___ pantalon ___ sales.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Son"
+                ]
+              },
+              {
+                "accepted": [
+                  "son"
+                ]
+              },
+              {
+                "accepted": [
+                  "sont"
+                ]
+              }
+            ],
+            "explanationVi": "'Son' và 'son' là tính từ sở hữu, 'sont' là động từ être."
+          },
+          {
+            "id": "a1_u26_ex05_i03",
+            "template": "Il raconte ___ aventure avec ___ frère.",
+            "blanks": [
+              {
+                "accepted": [
+                  "son"
+                ]
+              },
+              {
+                "accepted": [
+                  "son"
+                ]
+              }
+            ],
+            "explanationVi": "Cả hai chỗ trống đều dùng tính từ sở hữu 'son'."
+          },
+          {
+            "id": "a1_u26_ex05_i04",
+            "template": "Ils ___ en retard.",
+            "blanks": [
+              {
+                "accepted": [
+                  "sont"
+                ]
+              }
+            ],
+            "explanationVi": "'sont' là động từ être ở ngôi ils."
+          },
+          {
+            "id": "a1_u26_ex05_i05",
+            "template": "Elles ne ___ pas libres demain.",
+            "blanks": [
+              {
+                "accepted": [
+                  "sont"
+                ]
+              }
+            ],
+            "explanationVi": "'sont' là động từ être ở thể phủ định."
+          },
+          {
+            "id": "a1_u26_ex05_i06",
+            "template": "Sa sœur et ___ amie ___ chez elles.",
+            "blanks": [
+              {
+                "accepted": [
+                  "son"
+                ]
+              },
+              {
+                "accepted": [
+                  "sont"
+                ]
+              }
+            ],
+            "explanationVi": "'son' đứng trước danh từ giống cái bắt đầu bằng nguyên âm (amie), 'sont' là động từ."
+          },
+          {
+            "id": "a1_u26_ex05_i07",
+            "template": "___ travail est intéressant.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Son"
+                ]
+              }
+            ],
+            "explanationVi": "'Son' là tính từ sở hữu."
+          },
+          {
+            "id": "a1_u26_ex05_i08",
+            "template": "Il veut venir voir ___ grand-père.",
+            "blanks": [
+              {
+                "accepted": [
+                  "son"
+                ]
+              }
+            ],
+            "explanationVi": "'son' là tính từ sở hữu."
+          },
+          {
+            "id": "a1_u26_ex05_i09",
+            "template": "Sophie et Bruno ___ dans les bois.",
+            "blanks": [
+              {
+                "accepted": [
+                  "sont"
+                ]
+              }
+            ],
+            "explanationVi": "'sont' là động từ être chia cho chủ ngữ số nhiều."
+          },
+          {
+            "id": "a1_u26_ex05_i10",
+            "template": "___ ordinateur et ___ bureau ___ vieux.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Son"
+                ]
+              },
+              {
+                "accepted": [
+                  "son"
+                ]
+              },
+              {
+                "accepted": [
+                  "sont"
+                ]
+              }
+            ],
+            "explanationVi": "'Son' và 'son' là tính từ sở hữu, 'sont' là động từ être."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a1_u26_ex06",
+      "exerciseNumber": 6,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec ses ou ces.",
+      "instructionVi": "Điền ses hoặc ces vào chỗ trống.",
+      "sourcePage": 63,
+      "grammarTag": "ses_vs_ces",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u26_ex06_i01",
+            "template": "___ livres sont à Pierre.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ces"
+                ]
+              }
+            ],
+            "explanationVi": "'Ces' là tính từ chỉ định số nhiều (những cuốn sách này)."
+          },
+          {
+            "id": "a1_u26_ex06_i02",
+            "template": "Marie n'a pas ___ lunettes.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ses"
+                ]
+              }
+            ],
+            "explanationVi": "'ses' là tính từ sở hữu số nhiều chỉ đồ vật của cô ấy."
+          },
+          {
+            "id": "a1_u26_ex06_i03",
+            "template": "Elle fait ___ devoirs.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ses"
+                ]
+              }
+            ],
+            "explanationVi": "'ses' là tính từ sở hữu số nhiều."
+          },
+          {
+            "id": "a1_u26_ex06_i04",
+            "template": "Marc invite ___ amis chez lui.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ses"
+                ]
+              }
+            ],
+            "explanationVi": "'ses' là tính từ sở hữu số nhiều."
+          },
+          {
+            "id": "a1_u26_ex06_i05",
+            "template": "Elle vient toujours avec ___ amies et ___ parents.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ses"
+                ]
+              },
+              {
+                "accepted": [
+                  "ses"
+                ]
+              }
+            ],
+            "explanationVi": "Cả hai chỗ trống đều dùng tính từ sở hữu số nhiều 'ses'."
+          },
+          {
+            "id": "a1_u26_ex06_i06",
+            "template": "___ tableaux ne sont pas très beaux.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ces"
+                ]
+              }
+            ],
+            "explanationVi": "'Ces' là tính từ chỉ định số nhiều."
+          },
+          {
+            "id": "a1_u26_ex06_i07",
+            "template": "Elle range ___ affaires.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ses"
+                ]
+              }
+            ],
+            "explanationVi": "'ses' là tính từ sở hữu chỉ đồ đạc của cô ấy."
+          },
+          {
+            "id": "a1_u26_ex06_i08",
+            "template": "___ garçons, ce sont les amis de Jacques.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ces"
+                ]
+              }
+            ],
+            "explanationVi": "'Ces' là tính từ chỉ định số nhiều (những cậu bé này)."
+          },
+          {
+            "id": "a1_u26_ex06_i09",
+            "template": "___ enfants, ce sont les enfants du maire.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ces"
+                ]
+              }
+            ],
+            "explanationVi": "'Ces' là tính từ chỉ định số nhiều."
+          },
+          {
+            "id": "a1_u26_ex06_i10",
+            "template": "J'aime ___ chaussures, tu les achètes, maman ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "ces"
+                ]
+              }
+            ],
+            "explanationVi": "'ces' là tính từ chỉ định số nhiều."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a1_u26_ex07",
+      "exerciseNumber": 7,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec où ou bien ou.",
+      "instructionVi": "Điền où hoặc ou vào chỗ trống.",
+      "sourcePage": 63,
+      "grammarTag": "ou_vs_ou",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u26_ex07_i01",
+            "template": "Tu vas ___ en Suisse ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "où"
+                ]
+              }
+            ],
+            "explanationVi": "'où' là trạng từ nghi vấn chỉ nơi chốn (đâu, ở đâu)."
+          },
+          {
+            "id": "a1_u26_ex07_i02",
+            "template": "Tu veux un thé froid ___ un jus d'orange ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "ou"
+                ]
+              }
+            ],
+            "explanationVi": "'ou' là liên từ biểu thị sự lựa chọn (hoặc)."
+          },
+          {
+            "id": "a1_u26_ex07_i03",
+            "template": "Pierre, il est ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "où"
+                ]
+              }
+            ],
+            "explanationVi": "'où' hỏi vị trí."
+          },
+          {
+            "id": "a1_u26_ex07_i04",
+            "template": "Il téléphone ___ il envoie une fax ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "ou"
+                ]
+              }
+            ],
+            "explanationVi": "'ou' dùng để lựa chọn giữa hai hành động."
+          },
+          {
+            "id": "a1_u26_ex07_i05",
+            "template": "Il est rouge ___ bleu, ton pull ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "ou"
+                ]
+              }
+            ],
+            "explanationVi": "'ou' dùng để lựa chọn màu sắc."
+          },
+          {
+            "id": "a1_u26_ex07_i06",
+            "template": "___ travaille-t-il ? En France ___ en Suisse ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Où",
+                  "où"
+                ]
+              },
+              {
+                "accepted": [
+                  "ou"
+                ]
+              }
+            ],
+            "explanationVi": "'Où' hỏi nơi làm việc, 'ou' dùng để lựa chọn quốc gia."
+          },
+          {
+            "id": "a1_u26_ex07_i07",
+            "template": "Ils vont ___ en vacances ? À la mer ___ à la montagne ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "où"
+                ]
+              },
+              {
+                "accepted": [
+                  "ou"
+                ]
+              }
+            ],
+            "explanationVi": "'où' hỏi địa điểm, 'ou' lựa chọn địa điểm."
+          },
+          {
+            "id": "a1_u26_ex07_i08",
+            "template": "Tu étudies ___ tu joues ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "ou"
+                ]
+              }
+            ],
+            "explanationVi": "'ou' dùng để lựa chọn hoạt động."
+          },
+          {
+            "id": "a1_u26_ex07_i09",
+            "template": "Tu étudies ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "où"
+                ]
+              }
+            ],
+            "explanationVi": "'où' hỏi nơi học tập."
+          },
+          {
+            "id": "a1_u26_ex07_i10",
+            "template": "Il va ___ à l'école ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "où"
+                ]
+              }
+            ],
+            "explanationVi": "'où' hỏi hướng đi/địa điểm."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a1_u26_ex08",
+      "exerciseNumber": 8,
+      "type": "sentence_transform",
+      "instructionFr": "Forme des phrases avec le mot indiqué.",
+      "instructionVi": "Đặt câu với từ được chỉ định.",
+      "sourcePage": 63,
+      "grammarTag": "production_homophones",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u26_ex08_i01",
+            "template": "1 (son)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Son chien est malade"
+                ]
+              }
+            ],
+            "explanationVi": "Ví dụ đặt câu với tính từ sở hữu 'son'."
+          },
+          {
+            "id": "a1_u26_ex08_i02",
+            "template": "2 (sont)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il sont très contents",
+                  "Ils sont très contents"
+                ]
+              }
+            ],
+            "explanationVi": "Ví dụ đặt câu với động từ 'sont'."
+          },
+          {
+            "id": "a1_u26_ex08_i03",
+            "template": "3 (ses)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ses amis sont sympa"
+                ]
+              }
+            ],
+            "explanationVi": "Ví dụ đặt câu với tính từ sở hữu 'ses'."
+          },
+          {
+            "id": "a1_u26_ex08_i04",
+            "template": "4 (cet)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Cet hôtel est très cher !"
+                ]
+              }
+            ],
+            "explanationVi": "Ví dụ đặt câu với tính từ chỉ định 'cet'."
+          },
+          {
+            "id": "a1_u26_ex08_i05",
+            "template": "5 (où)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Où es-tu ?"
+                ]
+              }
+            ],
+            "explanationVi": "Ví dụ đặt câu hỏi với 'où'."
+          },
+          {
+            "id": "a1_u26_ex08_i06",
+            "template": "6 (ou)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu veux du chocolat ou du gâteau ?"
+                ]
+              }
+            ],
+            "explanationVi": "Ví dụ đặt câu lựa chọn với 'ou'."
+          }
+        ]
+      },
+      "points": 6
+    },
+    {
+      "id": "a1_u26_ex09",
+      "exerciseNumber": 9,
+      "type": "fill_in_blank",
+      "instructionFr": "Écoute le CD et complète les phrases.",
+      "instructionVi": "Nghe CD và điền vào câu.",
+      "sourcePage": 63,
+      "grammarTag": "listening_homophones",
+      "difficulty": 2,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u26_ex09_i01",
+            "template": "Tu ___ un peu d'argent pour les glaces ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "as"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền động từ 'as' (avoir).",
+            "audioTranscriptFr": "Tu as un peu d'argent pour les glaces ?",
+            "audioStartSec": 10,
+            "audioEndSec": 12.5
+          },
+          {
+            "id": "a1_u26_ex09_i02",
+            "template": "Il ___ une belle maison ___ la mer.",
+            "blanks": [
+              {
+                "accepted": [
+                  "a"
+                ]
+              },
+              {
+                "accepted": [
+                  "à"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền 'a' (avoir) và 'à' (giới từ).",
+            "audioTranscriptFr": "Il a une belle maison à la mer.",
+            "audioStartSec": 16.94,
+            "audioEndSec": 19.88
+          },
+          {
+            "id": "a1_u26_ex09_i03",
+            "template": "Il ___ en Italie.",
+            "blanks": [
+              {
+                "accepted": [
+                  "est"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền 'est' (être).",
+            "audioTranscriptFr": "Il est en Italie.",
+            "audioStartSec": 24.32,
+            "audioEndSec": 25.64
+          },
+          {
+            "id": "a1_u26_ex09_i04",
+            "template": "Elle ___ petite et très jolie.",
+            "blanks": [
+              {
+                "accepted": [
+                  "est"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền 'est' (être).",
+            "audioTranscriptFr": "Elle est petite et très jolie.",
+            "audioStartSec": 29.66,
+            "audioEndSec": 32.4
+          },
+          {
+            "id": "a1_u26_ex09_i05",
+            "template": "Les enfants ___ besoin de toi.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ont"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền 'ont' (avoir).",
+            "audioTranscriptFr": "Les enfants ont besoin de toi.",
+            "audioStartSec": 36.9,
+            "audioEndSec": 39.04
+          },
+          {
+            "id": "a1_u26_ex09_i06",
+            "template": "___ frère ___ beau !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Le",
+                  "Son"
+                ]
+              },
+              {
+                "accepted": [
+                  "est"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền 'Le' (hoặc Son) và 'est'.",
+            "audioTranscriptFr": "Son frère est beau !",
+            "audioStartSec": 42.52,
+            "audioEndSec": 44.12
+          },
+          {
+            "id": "a1_u26_ex09_i07",
+            "template": "Tu veux du miel ___ de la confiture ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "et",
+                  "ou"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền liên từ.",
+            "audioTranscriptFr": "Tu veux du miel ou de la confiture ?",
+            "audioStartSec": 49.32,
+            "audioEndSec": 51.96
+          },
+          {
+            "id": "a1_u26_ex09_i08",
+            "template": "___ est la gare ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Où"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền 'Où'.",
+            "audioTranscriptFr": "Où est la gare ?",
+            "audioStartSec": 55.58,
+            "audioEndSec": 56.72
+          },
+          {
+            "id": "a1_u26_ex09_i09",
+            "template": "J'aime bien ___ livres.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ces"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền 'ces'.",
+            "audioTranscriptFr": "J'aime bien ces livres.",
+            "audioStartSec": 61.3,
+            "audioEndSec": 62.9
+          },
+          {
+            "id": "a1_u26_ex09_i10",
+            "template": "___ aime bien venir ici en hiver !",
+            "blanks": [
+              {
+                "accepted": [
+                  "On"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền 'On'.",
+            "audioTranscriptFr": "On aime bien venir ici en hiver !",
+            "audioStartSec": 67.02,
+            "audioEndSec": 69.62
+          },
+          {
+            "id": "a1_u26_ex09_i11",
+            "template": "___ a de la chance.",
+            "blanks": [
+              {
+                "accepted": [
+                  "On"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền 'On'.",
+            "audioTranscriptFr": "On a de la chance.",
+            "audioStartSec": 74.1,
+            "audioEndSec": 75.56
+          },
+          {
+            "id": "a1_u26_ex09_i12",
+            "template": "Ses sœurs ___ onze ans.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ont"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền 'ont'.",
+            "audioTranscriptFr": "Ses sœurs ont onze ans.",
+            "audioStartSec": 78.94,
+            "audioEndSec": 81.24
+          },
+          {
+            "id": "a1_u26_ex09_i13",
+            "template": "Ma maman ___ mon papa ___ en ville.",
+            "blanks": [
+              {
+                "accepted": [
+                  "et"
+                ]
+              },
+              {
+                "accepted": [
+                  "sont"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền 'et' và 'sont'.",
+            "audioTranscriptFr": "Ma maman et mon papa sont en ville.",
+            "audioStartSec": 86.2,
+            "audioEndSec": 89.18
+          },
+          {
+            "id": "a1_u26_ex09_i14",
+            "template": "Ces deux robes ___ à Martine.",
+            "blanks": [
+              {
+                "accepted": [
+                  "sont"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền 'sont'.",
+            "audioTranscriptFr": "Ces deux robes sont à Martine.",
+            "audioStartSec": 93.42,
+            "audioEndSec": 96.08
+          },
+          {
+            "id": "a1_u26_ex09_i15",
+            "template": "___ ___ ses amies ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Où"
+                ]
+              },
+              {
+                "accepted": [
+                  "sont"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền 'Où' và 'sont'.",
+            "audioTranscriptFr": "Où sont ses amies ?",
+            "audioStartSec": 100.16,
+            "audioEndSec": 101.48
+          }
+        ]
+      },
+      "points": 15,
+      "cdTrackNumber": 34,
+      "audioFile": "a1_cd_34.mp3"
+    }
+  ]
+}

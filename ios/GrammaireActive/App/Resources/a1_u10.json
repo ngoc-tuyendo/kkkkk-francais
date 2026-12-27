@@ -1130,7 +1130,7 @@
             ],
             "audioTranscriptFr": "« Salut, Luc ! — Salut, Chloé. Tu vas bien ? »",
             "audioStartSec": 6.88,
-            "audioEndSec": 10.28,
+            "audioEndSec": 7.86,
             "explanationVi": "Hai người bạn chào nhau ngay đầu đoạn hội thoại: « Salut, Luc ! » — « Salut, Chloé. » → Họ tên là Luc và Chloé."
           },
           {
@@ -1150,8 +1150,8 @@
               }
             ],
             "audioTranscriptFr": "Ouais, ça va. Tu vas à la bibliothèque ? — Non, je vais à la piscine. Il fait beau !",
-            "audioStartSec": 10.66,
-            "audioEndSec": 16.02,
+            "audioStartSec": 8.3,
+            "audioEndSec": 10.28,
             "explanationVi": "Luc trả lời Chloé: « Non, je vais à la piscine. » → Anh ấy đi đến hồ bơi."
           },
           {
@@ -1179,8 +1179,8 @@
               }
             ],
             "audioTranscriptFr": "Ton père t'accompagne ? — Non j'y vais en bus. Tu as envie de venir avec moi ?",
-            "audioStartSec": 16.58,
-            "audioEndSec": 20.92,
+            "audioStartSec": 10.66,
+            "audioEndSec": 13.12,
             "explanationVi": "Luc nói: « Non j'y vais en bus. » → Anh ấy đi bằng xe buýt (en bus)."
           },
           {
@@ -1214,8 +1214,8 @@
               }
             ],
             "audioTranscriptFr": "Oui, je remonte chercher mes affaires et demander la permission à ma mère.",
-            "audioStartSec": 21.32,
-            "audioEndSec": 25.4,
+            "audioStartSec": 13.62,
+            "audioEndSec": 16.02,
             "explanationVi": "Chloé nói: « Oui, je remonte chercher mes affaires et demander la permission à ma mère » → Để lấy đồ và xin phép mẹ."
           },
           {
@@ -1239,8 +1239,8 @@
               }
             ],
             "audioTranscriptFr": "Non, je vais à la piscine. Il fait beau !",
-            "audioStartSec": 13.62,
-            "audioEndSec": 16.02,
+            "audioStartSec": 16.58,
+            "audioEndSec": 17.78,
             "explanationVi": "Luc giải thích: « Il fait beau ! » → Bởi vì trời đẹp (Parce qu'il fait beau)."
           }
         ]

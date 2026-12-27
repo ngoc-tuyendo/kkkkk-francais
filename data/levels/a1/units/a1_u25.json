@@ -1,0 +1,812 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u25",
+  "unitNumber": 25,
+  "moduleId": "a1_m04",
+  "titleFr": "Donner un ordre : l'impératif",
+  "titleVi": "Thức mệnh lệnh (l'impératif)",
+  "subtitleVi": "Học cách sử dụng thức mệnh lệnh để đưa ra mệnh lệnh, lời khuyên hoặc yêu cầu trong tiếng Pháp.",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    60,
+    61
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_tenses"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u08"
+  ],
+  "nextInSpiralUnitIds": [
+    "a2_u05"
+  ],
+  "autoEvaluationIds": [
+    "a1_ae_21"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Thức mệnh lệnh (l'impératif) dùng để đưa ra mệnh lệnh. Nó chỉ có 3 ngôi: tu, nous, vous, và không dùng đại từ nhân xưng.",
+    "tables": [
+      {
+        "id": "a1_u25_tbl_01",
+        "titleFr": "Présent — Impératif — Impératif négatif",
+        "titleVi": "Hiện tại — Mệnh lệnh khẳng định — Mệnh lệnh phủ định",
+        "headers": [
+          "PRÉSENT",
+          "IMPÉRATIF",
+          "IMPÉRATIF NÉGATIF"
+        ],
+        "rows": [
+          [
+            "Tu regardes",
+            "Regarde !",
+            "Ne regarde pas !"
+          ],
+          [
+            "Nous regardons",
+            "Regardons !",
+            "Ne regardons pas !"
+          ],
+          [
+            "Vous regardez",
+            "Regardez !",
+            "Ne regardez pas !"
+          ]
+        ]
+      },
+      {
+        "id": "a1_u25_tbl_02",
+        "titleFr": "Écouter — Aller — Finir",
+        "titleVi": "Các ví dụ chia động từ ở thức mệnh lệnh",
+        "headers": [
+          "ÉCOUTER",
+          "ALLER",
+          "FINIR"
+        ],
+        "rows": [
+          [
+            "Écoute !",
+            "Va !",
+            "Finis !"
+          ],
+          [
+            "Écoutons !",
+            "Allons !",
+            "Finissons !"
+          ],
+          [
+            "Écoutez !",
+            "Allez !",
+            "Finissez !"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a1_u25_rule_01",
+        "kind": "rule",
+        "bodyFr": "L'impératif s'utilise pour donner un ordre. Il y a seulement trois personnes : tu, nous, vous de l'indicatif présent sans le pronom personnel.",
+        "bodyVi": "Thức mệnh lệnh dùng để ra lệnh. Chỉ có 3 ngôi: tu, nous, vous chia theo thì hiện tại nhưng bỏ đại từ nhân xưng đi.",
+        "titleFr": "L'impératif",
+        "titleVi": "Thức mệnh lệnh",
+        "examples": [
+          {
+            "fr": "Regarde !",
+            "vi": "Hãy nhìn kìa!"
+          }
+        ]
+      },
+      {
+        "id": "a1_u25_rule_02",
+        "kind": "attention",
+        "bodyFr": "On ne met pas de -s à la première personne de l'impératif pour les verbes en -er.",
+        "bodyVi": "Không thêm -s ở ngôi thứ nhất số ít (tu) của động từ nhóm 1 (kết thúc bằng -er) và động từ aller ở thể mệnh lệnh.",
+        "titleFr": "Attention !",
+        "titleVi": "Chú ý !",
+        "examples": [
+          {
+            "fr": "Va !",
+            "vi": "Đi đi!"
+          },
+          {
+            "fr": "Écoute !",
+            "vi": "Hãy nghe!"
+          }
+        ]
+      },
+      {
+        "id": "a1_u25_rule_03",
+        "kind": "tip_vi",
+        "bodyFr": "Attention à la suppression du -s final pour les verbes en -er à la deuxième personne du singulier (tu).",
+        "bodyVi": "Người Việt hay quên bỏ chữ -s ở đuôi của động từ nhóm -er khi chia ở ngôi 'tu' ở thể mệnh lệnh (ví dụ viết 'Parles !' là sai, phải là 'Parle !').",
+        "titleFr": "Mẹo cho người Việt",
+        "titleVi": "Mẹo học tập"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u25_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Forme l'impératif de ces verbes.",
+      "instructionVi": "Hãy chia các động từ sau sang thức mệnh lệnh.",
+      "sourcePage": 60,
+      "grammarTag": "imperatif_formation",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u25_ex01_i01",
+            "template": "1 Remercier : ___ ! ___ ! ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Remercie",
+                  "remercie"
+                ]
+              },
+              {
+                "accepted": [
+                  "Remercions",
+                  "remercionis"
+                ]
+              },
+              {
+                "accepted": [
+                  "Remerciez",
+                  "remerciez"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ nhóm 1 chia mệnh lệnh bỏ s ở ngôi tu: Remercie ! Remercions ! Remerciez !"
+          },
+          {
+            "id": "a1_u25_ex01_i02",
+            "template": "2 Étudier : ___ ! ___ ! ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Étudie",
+                  "étudie"
+                ]
+              },
+              {
+                "accepted": [
+                  "Étudions",
+                  "étudions"
+                ]
+              },
+              {
+                "accepted": [
+                  "Étudiez",
+                  "étudiez"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ nhóm 1 chia mệnh lệnh: Étudie ! Étudions ! Étudiez !"
+          },
+          {
+            "id": "a1_u25_ex01_i03",
+            "template": "3 Finis : ___ ! – ___ ! – ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Finis",
+                  "finis"
+                ]
+              },
+              {
+                "accepted": [
+                  "Finissons",
+                  "finissons"
+                ]
+              },
+              {
+                "accepted": [
+                  "Finissez",
+                  "finissez"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ nhóm 2 giữ nguyên dạng chia hiện tại: Finis ! Finissons ! Finissez !"
+          },
+          {
+            "id": "a1_u25_ex01_i04",
+            "template": "4 Réagis : ___ ! – ___ ! – ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Réagis",
+                  "réagis"
+                ]
+              },
+              {
+                "accepted": [
+                  "Réagissons",
+                  "réagissons"
+                ]
+              },
+              {
+                "accepted": [
+                  "Réagissez",
+                  "réagissez"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ nhóm 2: Réagis ! Réagissons ! Réagissez !"
+          }
+        ]
+      },
+      "points": 12
+    },
+    {
+      "id": "a1_u25_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Un professeur donne des ordres à ses élèves. Mets les verbes à la troisième personne de l'impératif.",
+      "instructionVi": "Một giáo viên ra lệnh cho học sinh. Hãy chuyển các động từ sang ngôi vous (ngôi thứ 2 số nhiều / lịch sự).",
+      "sourcePage": 60,
+      "grammarTag": "imperatif_vous",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u25_ex02_i01",
+            "template": "1 Entrer doucement\n___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Entrez doucement",
+                  "entrez doucement"
+                ]
+              }
+            ],
+            "explanationVi": "Ngôi vous của entrer là entrez."
+          },
+          {
+            "id": "a1_u25_ex02_i02",
+            "template": "2 Ne pas copier\n___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ne copiez pas",
+                  "ne copiez pas"
+                ]
+              }
+            ],
+            "explanationVi": "Thể phủ định mệnh lệnh: Ne + động từ + pas."
+          },
+          {
+            "id": "a1_u25_ex02_i03",
+            "template": "3 Ne pas parler\n___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ne parlez pas",
+                  "ne parlez pas"
+                ]
+              }
+            ],
+            "explanationVi": "Chia vous với ne... pas."
+          },
+          {
+            "id": "a1_u25_ex02_i04",
+            "template": "4 Regarder le tableau\n___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Regardez le tableau",
+                  "regardez le tableau"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ regarder chia ngôi vous."
+          },
+          {
+            "id": "a1_u25_ex02_i05",
+            "template": "5 Finir l'exercice 2\n___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Finissez l’exercice 2",
+                  "Finissez l'exercice 2",
+                  "finissez l'exercice 2"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ finir chia ngôi vous."
+          },
+          {
+            "id": "a1_u25_ex02_i06",
+            "template": "6 Faire attention\n___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Faites attention",
+                  "faites attention"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ faire chia ngôi vous là faites."
+          }
+        ]
+      },
+      "points": 6,
+      "example": {
+        "promptFr": "Ranger vos cahiers",
+        "answerFr": "Rangez vos cahiers !",
+        "noteVi": "Ví dụ mẫu trong sách."
+      }
+    },
+    {
+      "id": "a1_u25_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Une maman donne des ordres à sa fille. Mets les verbes à la première personne de l'impératif.",
+      "instructionVi": "Một người mẹ ra lệnh cho con gái. Hãy chia động từ ở ngôi tu.",
+      "sourcePage": 60,
+      "grammarTag": "imperatif_tu",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u25_ex03_i01",
+            "template": "1 Manger ta soupe\n___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Mange ta soupe",
+                  "mange ta soupe"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ nhóm 1 bỏ s ở ngôi tu."
+          },
+          {
+            "id": "a1_u25_ex03_i02",
+            "template": "2 Faire tes devoirs\n___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Fais tes devoirs",
+                  "fais tes devoirs"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ faire giữ nguyên s ở ngôi tu."
+          },
+          {
+            "id": "a1_u25_ex03_i03",
+            "template": "3 Venir ici\n___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Viens ici",
+                  "viens ici"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ venir ở ngôi tu là viens."
+          },
+          {
+            "id": "a1_u25_ex03_i04",
+            "template": "4 Aller à la boulangerie\n___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Va à la boulangerie",
+                  "va à la boulangerie"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ aller mất s ở ngôi tu thành 'Va'."
+          },
+          {
+            "id": "a1_u25_ex03_i05",
+            "template": "5 Acheter une baguette\n___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Achète une baguette",
+                  "achète une baguette"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ acheter đổi e thành è ở ngôi tu."
+          },
+          {
+            "id": "a1_u25_ex03_i06",
+            "template": "6 Poste cette lettre\n___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Poste cette lettre",
+                  "poste cette lettre"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ poster chia ngôi tu."
+          }
+        ]
+      },
+      "points": 6,
+      "example": {
+        "promptFr": "Ranger ta chambre",
+        "answerFr": "Range ta chambre !",
+        "noteVi": "Ví dụ mẫu."
+      }
+    },
+    {
+      "id": "a1_u25_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Mets ces ordres à la forme négative.",
+      "instructionVi": "Chuyển các câu mệnh lệnh sau sang thể phủ định.",
+      "sourcePage": 61,
+      "grammarTag": "imperatif_negatif",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u25_ex04_i01",
+            "template": "1 Viens à la maison !\n___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ne viens pas à la maison",
+                  "ne viens pas à la maison"
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định của Viens là Ne viens pas."
+          },
+          {
+            "id": "a1_u25_ex04_i02",
+            "template": "2 Réagissez !\n___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ne réagissez pas",
+                  "ne réagissez pas"
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định của Réagissez là Ne réagissez pas."
+          },
+          {
+            "id": "a1_u25_ex04_i03",
+            "template": "3 Achète ce journal !\n___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "N’achète pas ce journal",
+                  "Ne achète pas ce journal",
+                  "n'achète pas ce journal"
+                ]
+              }
+            ],
+            "explanationVi": "Ne đứng trước nguyên âm đổi thành N'."
+          },
+          {
+            "id": "a1_u25_ex04_i04",
+            "template": "4 Raconte cette histoire !\n___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ne raconte pas cette histoire",
+                  "ne raconte pas cette histoire"
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định dạng Ne... pas."
+          },
+          {
+            "id": "a1_u25_ex04_i05",
+            "template": "5 Grossis !\n___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ne grossis pas",
+                  "ne grossis pas"
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định của Grossis."
+          },
+          {
+            "id": "a1_u25_ex04_i06",
+            "template": "6 Invite tes copains !\n___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "N’invite pas tes copains",
+                  "Ne invite pas tes copains",
+                  "n'invite pas tes copains"
+                ]
+              }
+            ],
+            "explanationVi": "Ne lược bỏ trước chữ cái nguyên âm (invite)."
+          }
+        ]
+      },
+      "points": 6,
+      "example": {
+        "promptFr": "Poste cette lettre !",
+        "answerFr": "Ne poste pas cette lettre !",
+        "noteVi": "Ví dụ mẫu."
+      }
+    },
+    {
+      "id": "a1_u25_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les ordres suivants.",
+      "instructionVi": "Hoàn thành các câu mệnh lệnh sau bằng động từ cho trong ngoặc.",
+      "sourcePage": 61,
+      "grammarTag": "imperatif_completer",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u25_ex05_i01",
+            "template": "1 Pierre, Jean, ___ (regarder) ce désordre !",
+            "blanks": [
+              {
+                "accepted": [
+                  "regardez",
+                  "Regardez"
+                ]
+              }
+            ],
+            "explanationVi": "Pierre et Jean là số nhiều (vous)."
+          },
+          {
+            "id": "a1_u25_ex05_i02",
+            "template": "2 Les enfants, ___ (venir) vers moi !",
+            "blanks": [
+              {
+                "accepted": [
+                  "venez",
+                  "Venez"
+                ]
+              }
+            ],
+            "explanationVi": "Les enfants tương đương ngôi vous."
+          },
+          {
+            "id": "a1_u25_ex05_i03",
+            "template": "3 Marie, ___ (téléphoner) à Martine !",
+            "blanks": [
+              {
+                "accepted": [
+                  "téléphone",
+                  "Téléphone"
+                ]
+              }
+            ],
+            "explanationVi": "Marie là ngôi tu (bỏ s)."
+          },
+          {
+            "id": "a1_u25_ex05_i04",
+            "template": "4 Mon chéri, ___ (chercher) tes clés !",
+            "blanks": [
+              {
+                "accepted": [
+                  "cherche",
+                  "Cherche"
+                ]
+              }
+            ],
+            "explanationVi": "Mon chéri dùng ngôi tu."
+          },
+          {
+            "id": "a1_u25_ex05_i05",
+            "template": "5 Les enfants, ___ (choisir) un jeu !",
+            "blanks": [
+              {
+                "accepted": [
+                  "choisissez",
+                  "Choisissez"
+                ]
+              }
+            ],
+            "explanationVi": "Ngôi vous của choisir."
+          },
+          {
+            "id": "a1_u25_ex05_i06",
+            "template": "6 Michel, ___ (maigrir) un peu !",
+            "blanks": [
+              {
+                "accepted": [
+                  "maigris",
+                  "Maigris"
+                ]
+              }
+            ],
+            "explanationVi": "Ngôi tu của maigrir."
+          },
+          {
+            "id": "a1_u25_ex05_i07",
+            "template": "7 Pauline, ___ (faire) un effort !",
+            "blanks": [
+              {
+                "accepted": [
+                  "fais",
+                  "Fais"
+                ]
+              }
+            ],
+            "explanationVi": "Ngôi tu của faire."
+          },
+          {
+            "id": "a1_u25_ex05_i08",
+            "template": "8 Papa, ___ (ralentir) un peu !",
+            "blanks": [
+              {
+                "accepted": [
+                  "ralentis",
+                  "Ralentis"
+                ]
+              }
+            ],
+            "explanationVi": "Ngôi tu của ralentir."
+          },
+          {
+            "id": "a1_u25_ex05_i09",
+            "template": "9 Les filles, ___ (réfléchir) un peu !",
+            "blanks": [
+              {
+                "accepted": [
+                  "réfléchissez",
+                  "Réfléchissez"
+                ]
+              }
+            ],
+            "explanationVi": "Ngôi vous của réfléchi."
+          },
+          {
+            "id": "a1_u25_ex05_i10",
+            "template": "10 Marc, ___ (aller) dehors !",
+            "blanks": [
+              {
+                "accepted": [
+                  "va",
+                  "Va"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ aller ở ngôi tu là va (không có s)."
+          }
+        ]
+      },
+      "points": 10,
+      "example": {
+        "promptFr": "Marie, ___ (venir) ici !",
+        "answerFr": "viens",
+        "noteVi": "Ví dụ mẫu."
+      }
+    },
+    {
+      "id": "a1_u25_ex06",
+      "exerciseNumber": 6,
+      "type": "crossword_grid",
+      "instructionFr": "Complète la grille.",
+      "instructionVi": "Điền vào ô chữ theo các gợi ý.",
+      "sourcePage": 61,
+      "grammarTag": "imperatif_mots_croises",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "rows": 19,
+        "cols": 20,
+        "words": [
+          {
+            "id": "w1",
+            "direction": "across",
+            "row": 4,
+            "col": 11,
+            "answer": "PARLE",
+            "clueVi": "H2: Verbe parler, impératif, 1ère pers. (tu)"
+          },
+          {
+            "id": "w2",
+            "direction": "across",
+            "row": 7,
+            "col": 8,
+            "answer": "VENEZ",
+            "clueVi": "H4: Verbe venir, impératif, 3ème pers. (vous)"
+          },
+          {
+            "id": "w3",
+            "direction": "across",
+            "row": 9,
+            "col": 7,
+            "answer": "TENEZ",
+            "clueVi": "H5: Verbe tenir, impératif, 3ème pers. (vous)"
+          },
+          {
+            "id": "w4",
+            "direction": "across",
+            "row": 11,
+            "col": 0,
+            "answer": "REGARDONS",
+            "clueVi": "H6: Verbe regarder, impératif, 2ème pers. (nous)"
+          },
+          {
+            "id": "w5",
+            "direction": "across",
+            "row": 12,
+            "col": 10,
+            "answer": "SUIVEZ",
+            "clueVi": "H7: Verbe suivre, impératif, 3ème pers. (vous)"
+          },
+          {
+            "id": "w6",
+            "direction": "across",
+            "row": 14,
+            "col": 14,
+            "answer": "OUVREZ",
+            "clueVi": "H8: Verbe ouvrir, impératif, 3ème pers. (vous)"
+          },
+          {
+            "id": "w7",
+            "direction": "across",
+            "row": 18,
+            "col": 7,
+            "answer": "PREPAREZ",
+            "clueVi": "H9: Verbe préparer, impératif, 3ème pers. (vous)"
+          },
+          {
+            "id": "w8",
+            "direction": "down",
+            "row": 0,
+            "col": 15,
+            "answer": "MANGE",
+            "clueVi": "V1: Verbe manger, impératif, 1ère pers. (tu)"
+          },
+          {
+            "id": "w9",
+            "direction": "down",
+            "row": 5,
+            "col": 10,
+            "answer": "MANGEONS",
+            "clueVi": "V3: Verbe manger, impératif, 2ème pers. (nous)"
+          },
+          {
+            "id": "w10",
+            "direction": "down",
+            "row": 7,
+            "col": 8,
+            "answer": "VIENS",
+            "clueVi": "V4: Verbe venir, impératif, 1ère pers. (tu)"
+          },
+          {
+            "id": "w11",
+            "direction": "down",
+            "row": 11,
+            "col": 1,
+            "answer": "ENTRONS",
+            "clueVi": "V5: Verbe entrer, impératif, 2ème pers. (nous)"
+          },
+          {
+            "id": "w12",
+            "direction": "down",
+            "row": 12,
+            "col": 14,
+            "answer": "ECOUTEZ",
+            "clueVi": "V6: Verbe écouter, impératif, 3ème pers. (vous)"
+          }
+        ],
+        "prefilledCells": []
+      },
+      "points": 12
+    }
+  ]
+}

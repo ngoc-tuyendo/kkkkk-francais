@@ -1,0 +1,530 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u17",
+  "unitNumber": 17,
+  "moduleId": "a1_m03",
+  "titleFr": "Situer dans l'espace",
+  "titleVi": "Định vị trong không gian",
+  "subtitleVi": "Học cách sử dụng các giới từ chỉ vị trí và cấu trúc il y a để định vị đồ vật, con người trong không gian.",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    42,
+    43,
+    94
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_prepositions"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u02"
+  ],
+  "nextInSpiralUnitIds": [],
+  "autoEvaluationIds": [
+    "a1_ae_18"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Unit này giới thiệu cách dùng cấu trúc 'il y a' để chỉ sự tồn tại và các giới từ chỉ vị trí trong không gian (sur, sous, dans, derrière, devant, entre, à côté de).",
+    "tables": [],
+    "rules": [
+      {
+        "id": "a1_u17_rule_01",
+        "kind": "rule",
+        "bodyFr": "Pour indiquer la présence de quelqu'un ou quelque chose on utilise : Il y a (invariable).",
+        "bodyVi": "Để chỉ sự có mặt hoặc sự tồn tại của ai đó hoặc cái gì đó, ta dùng cấu trúc 'il y a' (không thay đổi theo số ít hay số nhiều của danh từ theo sau).",
+        "titleFr": "Il y a",
+        "titleVi": "Cấu trúc Il y a",
+        "examples": [
+          {
+            "fr": "Il y a des filles et des garçons.",
+            "vi": "Có những cô gái và những cậu con trai.",
+            "highlight": "Il y a"
+          },
+          {
+            "fr": "Il y a une table pour travailler.",
+            "vi": "Có một cái bàn để làm việc.",
+            "highlight": "Il y a"
+          }
+        ]
+      },
+      {
+        "id": "a1_u17_rule_02",
+        "kind": "rule",
+        "bodyFr": "Pour situer dans l'espace on utilise les prépositions de lieu : sur, sous, dans, derrière, devant, entre, à côté (de).",
+        "bodyVi": "Để định vị trong không gian, ta dùng các giới từ chỉ vị trí như: trên (sur), dưới (sous), trong (dans), phía sau (derrière), phía trước (devant), giữa (entre), bên cạnh (à côté de).",
+        "titleFr": "Les prépositions de lieu",
+        "titleVi": "Các giới từ chỉ vị trí",
+        "examples": [
+          {
+            "fr": "Le ballon est sur le cube.",
+            "vi": "Quả bóng ở trên hình lập phương.",
+            "highlight": "sur"
+          },
+          {
+            "fr": "Le ballon est sous le cube.",
+            "vi": "Quả bóng ở dưới hình lập phương.",
+            "highlight": "sous"
+          },
+          {
+            "fr": "Le ballon est dans le cube.",
+            "vi": "Quả bóng ở trong hình lập phương.",
+            "highlight": "dans"
+          }
+        ]
+      },
+      {
+        "id": "a1_u17_rule_03",
+        "kind": "tip_vi",
+        "bodyFr": "Attention aux contractions avec les articles définis : à + le = au, à + les = aux, de + le = du, de + les = des.",
+        "bodyVi": "Hãy chú ý các mạo từ kết hợp với giới từ à và de (ví dụ: à + le = au, de + le = du) khi sử dụng giới từ à côté de hoặc các cụm từ chỉ vị trí có chứa mạo từ xác định.",
+        "titleFr": "Conseil pour les Vietnamiens",
+        "titleVi": "Mẹo cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u17_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Regarde les dessins et complète les phrases.",
+      "instructionVi": "Nhìn các hình vẽ và hoàn thành các câu.",
+      "sourcePage": 42,
+      "grammarTag": "prepositions_of_place",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u17_ex01_i01",
+            "template": "1 Les enfants sont ___ le jardin.",
+            "blanks": [
+              {
+                "accepted": [
+                  "dans",
+                  "Dans"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'dans' (trong) vì trẻ em đang ở trong khu vườn.",
+            "visualCue": "🌳",
+            "visualCaptionVi": "Trẻ em trong vườn"
+          },
+          {
+            "id": "a1_u17_ex01_i02",
+            "template": "2 Le pull est ___ la chaise.",
+            "blanks": [
+              {
+                "accepted": [
+                  "sur",
+                  "Sur"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'sur' (trên) vì chiếc áo len nằm ở trên ghế.",
+            "visualCue": "🪑",
+            "visualCaptionVi": "Áo len trên ghế"
+          },
+          {
+            "id": "a1_u17_ex01_i03",
+            "template": "3 Le chat est ___ la table.",
+            "blanks": [
+              {
+                "accepted": [
+                  "sous",
+                  "Sous"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'sous' (dưới) vì con mèo ở dưới gầm bàn.",
+            "visualCue": "🐈",
+            "visualCaptionVi": "Con mèo dưới gầm bàn"
+          },
+          {
+            "id": "a1_u17_ex01_i04",
+            "template": "4 La fontaine est ___ les maisons.",
+            "blanks": [
+              {
+                "accepted": [
+                  "entre",
+                  "Entre"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'entre' (ở giữa) vì đài phun nước nằm giữa các ngôi nhà.",
+            "visualCue": "⛲",
+            "visualCaptionVi": "Đài phun nước giữa các ngôi nhà"
+          },
+          {
+            "id": "a1_u17_ex01_i05",
+            "template": "5 Le stylo est ___ du livre.",
+            "blanks": [
+              {
+                "accepted": [
+                  "à côté",
+                  "a cote"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'à côté' (bên cạnh) kết hợp với 'du' tạo thành 'à côté du livre'.",
+            "visualCue": "📖",
+            "visualCaptionVi": "Cây bút bên cạnh cuốn sách"
+          },
+          {
+            "id": "a1_u17_ex01_i06",
+            "template": "6 Marc est ___ le cinéma.",
+            "blanks": [
+              {
+                "accepted": [
+                  "devant",
+                  "Devant"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'devant' (phía trước) vì Marc đứng trước rạp chiếu phim.",
+            "visualCue": "🎦",
+            "visualCaptionVi": "Marc trước rạp chiếu phim"
+          }
+        ]
+      },
+      "points": 6
+    },
+    {
+      "id": "a1_u17_ex02",
+      "exerciseNumber": 2,
+      "type": "free_writing",
+      "instructionFr": "Regarde le dessin et décris-le.",
+      "instructionVi": "Nhìn bức tranh và mô tả nó.",
+      "sourcePage": 43,
+      "grammarTag": "il_y_a_prepositions",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "promptsFr": [
+          "Regarde le dessin de la page 43 et écris des phrases avec 'il y a' et les prépositions."
+        ],
+        "referenceAnswersFr": [
+          "Il y a trois enfants dans la voiture.",
+          "Il y a un homme devant la voiture.",
+          "Il y a une femme derrière la voiture.",
+          "Il y a un chat sous la voiture.",
+          "Il y a des valises sur la voiture.",
+          "Le garçon est assis entre deux filles.",
+          "Il y a un ballon à côté de la voiture.",
+          "Il y a una valise à côté de l'homme.",
+          "Il y a une fontaine derrière la femme."
+        ],
+        "rubricVi": "Kiểm tra xem câu sử dụng đúng cấu trúc 'il y a' hoặc các định vị không gian (sur, sous, dans, devant, derrière, entre, à côté de) tương ứng với hình vẽ xe hơi và gia đình."
+      },
+      "example": {
+        "promptFr": "Exemple dans le livre",
+        "answerFr": "Il y a un garçon dans la voiture.",
+        "noteVi": "Sử dụng cấu trúc il y a và các giới từ để mô tả các đối tượng trong tranh."
+      }
+    },
+    {
+      "id": "a1_u17_ex03",
+      "exerciseNumber": 3,
+      "type": "word_order",
+      "instructionFr": "Remets les mots dans le bon ordre puis écoute le CD pour vérifier.",
+      "instructionVi": "Sắp xếp lại các từ theo đúng thứ tự rồi nghe CD để kiểm tra.",
+      "sourcePage": 43,
+      "grammarTag": "word_order_spatial",
+      "difficulty": 2,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u17_ex03_i01",
+            "tokens": [
+              "dans",
+              "sont",
+              "le",
+              "les",
+              "cahier",
+              "exercices"
+            ],
+            "acceptedSentences": [
+              "Les exercices sont dans le cahier."
+            ],
+            "explanationVi": "Chủ ngữ 'Les exercices' đứng đầu, tiếp theo là động từ 'sont' và trạng ngữ chỉ vị trí 'dans le cahier'.",
+            "audioTranscriptFr": "Les exercices sont dans le cahier.",
+            "audioStartSec": 8.16,
+            "audioEndSec": 11.02
+          },
+          {
+            "id": "a1_u17_ex03_i02",
+            "tokens": [
+              "garage",
+              "la",
+              "le",
+              "voiture",
+              "est",
+              "dans"
+            ],
+            "acceptedSentences": [
+              "La voiture est dans le garage."
+            ],
+            "explanationVi": "Sắp xếp theo cấu trúc: Chủ ngữ (La voiture) + động từ (est) + giới từ (dans le garage).",
+            "audioTranscriptFr": "La voiture est dans le garage.",
+            "audioStartSec": 14.28,
+            "audioEndSec": 17.34
+          },
+          {
+            "id": "a1_u17_ex03_i03",
+            "tokens": [
+              "cinéma",
+              "la",
+              "du",
+              "boulangerie",
+              "à",
+              "côté",
+              "est"
+            ],
+            "acceptedSentences": [
+              "La boulangerie est à côté du cinéma.",
+              "la boulangerie est à côté du cinéma."
+            ],
+            "explanationVi": "Tiệm bánh (La boulangerie) + est + à côté du cinéma.",
+            "audioTranscriptFr": "la boulangerie est à côté du cinéma.",
+            "audioStartSec": 21.0,
+            "audioEndSec": 23.98
+          },
+          {
+            "id": "a1_u17_ex03_i04",
+            "tokens": [
+              "sont",
+              "les",
+              "la",
+              "enfants",
+              "télévision",
+              "devant"
+            ],
+            "acceptedSentences": [
+              "Les enfants sont devant la télévision."
+            ],
+            "explanationVi": "Các em nhỏ (Les enfants) + sont + devant la télévision.",
+            "audioTranscriptFr": "Les enfants sont devant la télévision.",
+            "audioStartSec": 27.42,
+            "audioEndSec": 30.74
+          },
+          {
+            "id": "a1_u17_ex03_i05",
+            "tokens": [
+              "derrière",
+              "sac",
+              "à",
+              "dos",
+              "ton",
+              "le",
+              "est",
+              "divan"
+            ],
+            "acceptedSentences": [
+              "Ton sac à dos est derrière le divan."
+            ],
+            "explanationVi": "Ba lô của bạn (Ton sac à dos) + est + derrière le divan.",
+            "audioTranscriptFr": "Ton sac à dos est derrière le divan.",
+            "audioStartSec": 35.24,
+            "audioEndSec": 37.98
+          },
+          {
+            "id": "a1_u17_ex03_i06",
+            "tokens": [
+              "sur",
+              "les",
+              "la",
+              "sont",
+              "verres",
+              "table"
+            ],
+            "acceptedSentences": [
+              "Les verres sont sur la table."
+            ],
+            "explanationVi": "Những chiếc ly (Les verres) + sont + sur la table.",
+            "audioTranscriptFr": "Les verres sont sur la table.",
+            "audioStartSec": 41.52,
+            "audioEndSec": 44.34
+          },
+          {
+            "id": "a1_u17_ex03_i07",
+            "tokens": [
+              "ta",
+              "les",
+              "jouets",
+              "chaise",
+              "sont",
+              "sous"
+            ],
+            "acceptedSentences": [
+              "Les jouets sont sous ta chaise."
+            ],
+            "explanationVi": "Đồ chơi (Les jouets) + sont + sous ta chaise.",
+            "audioTranscriptFr": "Les jouets sont sous ta chaise.",
+            "audioStartSec": 48.68,
+            "audioEndSec": 50.84
+          },
+          {
+            "id": "a1_u17_ex03_i08",
+            "tokens": [
+              "a",
+              "sur",
+              "un",
+              "Marc",
+              "beau",
+              "le",
+              "poster",
+              "mur"
+            ],
+            "acceptedSentences": [
+              "Marc a un beau poster sur le mur."
+            ],
+            "explanationVi": "Marc + a + un beau poster + sur le mur.",
+            "audioTranscriptFr": "Marc a un beau poster sur le mur.",
+            "audioStartSec": 54.66,
+            "audioEndSec": 56.9
+          }
+        ]
+      },
+      "points": 8,
+      "cdTrackNumber": 26,
+      "audioFile": "a1_cd_26.mp3"
+    },
+    {
+      "id": "a1_u17_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Écoute le CD et complète les phrases.",
+      "instructionVi": "Nghe CD và hoàn thành các câu.",
+      "sourcePage": 43,
+      "grammarTag": "listening_spatial_text",
+      "difficulty": 3,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u17_ex04_i01",
+            "template": "Bonjour messieurs-dames. Nous sommes ___ l'Hirondelle...",
+            "blanks": [
+              {
+                "accepted": [
+                  "sur",
+                  "Sur"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng giới từ 'sur' để chỉ vị trí ở trên phương tiện (tàu thủy).",
+            "audioTranscriptFr": "Bonjour messieurs-dames. Nous sommes sur l'Hirondelle, bateau-mouche qui vous donne une vue exceptionnelle de Paris.",
+            "visualCue": "🚢",
+            "visualCaptionVi": "Chuyến tham quan trên sông Seine",
+            "audioStartSec": 4.96,
+            "audioEndSec": 46.22
+          },
+          {
+            "id": "a1_u17_ex04_i02",
+            "template": "Nous sommes ___ du Pont-Neuf...",
+            "blanks": [
+              {
+                "accepted": [
+                  "à côté",
+                  "a cote"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'à côté' (bên cạnh) kết hợp với 'du' tạo thành 'à côté du Pont-Neuf'.",
+            "audioTranscriptFr": "Nous sommes à côté du Pont-Neuf, le plus vieux pont de Paris.",
+            "audioStartSec": 49.8,
+            "audioEndSec": 89.32
+          },
+          {
+            "id": "a1_u17_ex04_i03",
+            "template": "___ vous, l'Île St-Louis est un quartier...",
+            "blanks": [
+              {
+                "accepted": [
+                  "Devant",
+                  "devant"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'devant' (phía trước) chỉ vị trí của hòn đảo so với người nghe.",
+            "audioTranscriptFr": "Devant vous, l'Île St-Louis est un quartier très recherché."
+          },
+          {
+            "id": "a1_u17_ex04_i04",
+            "template": "Nous passons ___ le Pont St-Louis. Sur votre droite...",
+            "blanks": [
+              {
+                "accepted": [
+                  "sous",
+                  "Sous"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'sous' (dưới) vì thuyền đi qua bên dưới cầu.",
+            "audioTranscriptFr": "Nous passons sous le Pont St-Louis. Sur votre droite admirez l'Hôtel de ville..."
+          },
+          {
+            "id": "a1_u17_ex04_i05",
+            "template": "___, le Louvre où vous pouvez admirer...",
+            "blanks": [
+              {
+                "accepted": [
+                  "Derrière",
+                  "derrière"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'derrière' (phía sau) để chỉ vị trí của viện bảo tàng Louvre.",
+            "audioTranscriptFr": "Derrière, le Louvre où vous pouvez admirer la Joconde de Léonard de Vinci."
+          },
+          {
+            "id": "a1_u17_ex04_i06",
+            "template": "___ le Louvre et la Concorde, il y a...",
+            "blanks": [
+              {
+                "accepted": [
+                  "Entre",
+                  "entre"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'entre' (giữa) vì vườn Tuileries nằm giữa Louvre và Concorde.",
+            "audioTranscriptFr": "Entre le Louvre et la Concorde, il y a le jardin des Tuileries."
+          },
+          {
+            "id": "a1_u17_ex04_i07",
+            "template": "La Place de la Concorde est célèbre... ___ y a un obélisque...",
+            "blanks": [
+              {
+                "accepted": [
+                  "il y",
+                  "il y a"
+                ]
+              }
+            ],
+            "explanationVi": "Sử dụng cấu trúc tồn tại 'il y a' (có một đài kỷ niệm).",
+            "audioTranscriptFr": "La Place de la Concorde est célèbre pour son obélisque que l'Égypte a offert à Napoléon 1er."
+          },
+          {
+            "id": "a1_u17_ex04_i08",
+            "template": "Nous avançons un peu et admirez, ___ vous, la magnifique Tour Eiffel.",
+            "blanks": [
+              {
+                "accepted": [
+                  "devant",
+                  "Devant"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'devant' (phía trước) để chỉ tháp Eiffel hiện ra trước mặt du khách.",
+            "audioTranscriptFr": "Nous avançons un peu et admirez, devant vous, la magnifique Tour Eiffel."
+          }
+        ]
+      },
+      "points": 8,
+      "cdTrackNumber": 27,
+      "audioFile": "a1_cd_27.mp3"
+    }
+  ]
+}

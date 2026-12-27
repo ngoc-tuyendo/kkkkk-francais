@@ -1,0 +1,821 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u23",
+  "unitNumber": 23,
+  "moduleId": "a1_m04",
+  "titleFr": "Les adjectifs numéraux ordinaux",
+  "titleVi": "Số thứ tự (premier, deuxième...)",
+  "subtitleVi": "Học cách thành lập và sử dụng tính từ chỉ số thứ tự trong tiếng Pháp (premier, deuxième, troisième...).",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    56,
+    57,
+    94
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_gender_number"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u15"
+  ],
+  "nextInSpiralUnitIds": [],
+  "autoEvaluationIds": [],
+  "grammarLesson": {
+    "summaryVi": "Tính từ chỉ số thứ tự (adjectifs numéraux ordinaux) dùng để chỉ thứ tự, vị trí. Chúng được thành lập bằng cách thêm đuôi -ième vào số đếm và hợp giống, số với danh từ đứng sau/trước nó.",
+    "tables": [
+      {
+        "id": "a1_u23_tbl_01",
+        "titleFr": "Les adjectifs numéraux ordinaux",
+        "titleVi": "Bảng tính từ chỉ số thứ tự",
+        "headers": [
+          "Chữ số",
+          "Số thứ tự (FR)",
+          "Chữ số",
+          "Số thứ tự (FR)"
+        ],
+        "rows": [
+          [
+            "1er",
+            "premier - première",
+            "20ème",
+            "vingtième"
+          ],
+          [
+            "2ème",
+            "deuxième - second / seconde",
+            "21ème",
+            "vingt et unième"
+          ],
+          [
+            "3ème",
+            "troisième",
+            "22ème",
+            "vingt-deuxième"
+          ],
+          [
+            "4ème",
+            "quatrième",
+            "23ème",
+            "vingt-troisième"
+          ],
+          [
+            "5ème",
+            "cinquième",
+            "24ème",
+            "vingt-quatrième"
+          ],
+          [
+            "6ème",
+            "sixième",
+            "25ème",
+            "vingt-cinquième"
+          ],
+          [
+            "7ème",
+            "septième",
+            "26ème",
+            "vingt-sixième"
+          ],
+          [
+            "8ème",
+            "huitième",
+            "27ème",
+            "vingt-septième"
+          ],
+          [
+            "9ème",
+            "neuvième",
+            "28ème",
+            "vingt-huitième"
+          ],
+          [
+            "10ème",
+            "dixième",
+            "29ème",
+            "vingt-neuvième"
+          ],
+          [
+            "11ème",
+            "onzième",
+            "30ème",
+            "trentième"
+          ],
+          [
+            "12ème",
+            "douzième",
+            "40ème",
+            "quarantième"
+          ],
+          [
+            "13ème",
+            "treizième",
+            "50ème",
+            "cinquantième"
+          ],
+          [
+            "14ème",
+            "quatorzième",
+            "60ème",
+            "soixantième"
+          ],
+          [
+            "15ème",
+            "quinzième",
+            "70ème",
+            "soixante-dixième"
+          ],
+          [
+            "16ème",
+            "seizième",
+            "80ème",
+            "quatre-vingtième"
+          ],
+          [
+            "17ème",
+            "dix-septième",
+            "90ème",
+            "quatre-vingt-dixième"
+          ],
+          [
+            "18ème",
+            "dix-huitième",
+            "100ème",
+            "centième"
+          ],
+          [
+            "19ème",
+            "dix-neuvième",
+            "",
+            ""
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a1_u23_rule_01",
+        "kind": "rule",
+        "bodyFr": "Les adjectifs numéraux ordinaux s'accordent en genre et en nombre avec le nom qu'ils qualifient.",
+        "bodyVi": "Tính từ chỉ số thứ tự hòa hợp về giống (đực/cái) và số (ít/nhiều) với danh từ mà nó bổ nghĩa.",
+        "titleFr": "Accord des adjectifs numéraux ordinaux",
+        "titleVi": "Quy tắc hòa hợp giống và số",
+        "examples": [
+          {
+            "fr": "Les premiers froids.",
+            "vi": "Những đợt rét đầu tiên.",
+            "highlight": "premiers"
+          }
+        ]
+      },
+      {
+        "id": "a1_u23_rule_02",
+        "kind": "attention",
+        "bodyFr": "On utilise second à la place de deuxième quand les éléments ne sont que 2.",
+        "bodyVi": "Dùng 'second' (giống cái: seconde) thay cho 'deuxième' khi tập hợp chỉ có đúng 2 phần tử (không có phần tử thứ 3).",
+        "titleFr": "Usage de second / deuxième",
+        "titleVi": "Cách dùng second và deuxième",
+        "examples": [
+          {
+            "fr": "Clarisse est la seconde fille.",
+            "vi": "Clarisse là đứa con thứ hai (và nhà chỉ có 2 con).",
+            "highlight": "seconde"
+          }
+        ]
+      },
+      {
+        "id": "a1_u23_rule_03",
+        "kind": "tip_vi",
+        "bodyFr": "Attentions aux modifications : 5 -> cinquième (ajouter u), 9 -> neuvième (f devient v), e final s'efface (quatre -> quatrième).",
+        "bodyVi": "Lưu ý quy tắc chính tả: 5 thêm 'u' thành 'cinquième'; 9 đổi 'f' thành 'v' thành 'neuvième'; các số tận cùng bằng 'e' bỏ 'e' trước khi thêm '-ième' (quatre -> quatrième).",
+        "titleFr": "Remarques d'orthographe",
+        "titleVi": "Mẹo biến đổi chính tả cần lưu ý",
+        "examples": [
+          {
+            "fr": "cinq -> cinquième, neuf -> neuvième, quatre -> quatrième",
+            "vi": "5 -> thứ 5, 9 -> thứ 9, 4 -> thứ 4",
+            "highlight": "cinquième, neuvième, quatrième"
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u23_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Regarde le dessin et complète avec l'adjectif numéral ordinal correct.",
+      "instructionVi": "Nhìn tranh và hoàn thành câu với tính từ chỉ số thứ tự phù hợp.",
+      "sourcePage": 56,
+      "grammarTag": "ordinal_numbers",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u23_ex01_i01",
+            "template": "1 Caroline est en ___ position.",
+            "blanks": [
+              {
+                "accepted": [
+                  "première"
+                ]
+              }
+            ],
+            "explanationVi": "Caroline đứng vị trí thứ nhất (số 1), 'position' là danh từ giống cái nên dùng 'première'.",
+            "visualCue": "🏃‍♀️1️⃣",
+            "visualCaptionVi": "Caroline về đích vị trí thứ 1."
+          },
+          {
+            "id": "a1_u23_ex01_i02",
+            "template": "2 Lucas est ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "deuxième",
+                  "second"
+                ]
+              }
+            ],
+            "explanationVi": "Lucas ở vị trí thứ 2 trong cuộc đua.",
+            "visualCue": "🛼2️⃣",
+            "visualCaptionVi": "Lucas đứng thứ 2."
+          },
+          {
+            "id": "a1_u23_ex01_i03",
+            "template": "3 Alexandre est en ___ position.",
+            "blanks": [
+              {
+                "accepted": [
+                  "troisième"
+                ]
+              }
+            ],
+            "explanationVi": "Alexandre đứng vị trí thứ 3.",
+            "visualCue": "🛼3️⃣",
+            "visualCaptionVi": "Alexandre đứng thứ 3."
+          },
+          {
+            "id": "a1_u23_ex01_i04",
+            "template": "4 Maud est ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quatrième"
+                ]
+              }
+            ],
+            "explanationVi": "Maud đứng vị trí thứ 4.",
+            "visualCue": "🛼4️⃣",
+            "visualCaptionVi": "Maud đứng thứ 4."
+          },
+          {
+            "id": "a1_u23_ex01_i05",
+            "template": "5 Julie est ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "cinquième"
+                ]
+              }
+            ],
+            "explanationVi": "Julie đứng vị trí thứ 5.",
+            "visualCue": "🛼5️⃣",
+            "visualCaptionVi": "Julie đứng thứ 5."
+          },
+          {
+            "id": "a1_u23_ex01_i06",
+            "template": "6 Le chien est ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "sixième",
+                  "dernier"
+                ]
+              }
+            ],
+            "explanationVi": "Chú chó đứng vị trí thứ 6 (hoặc cuối cùng).",
+            "visualCue": "🐕6️⃣",
+            "visualCaptionVi": "Chú chó chạy vị trí thứ 6."
+          }
+        ]
+      },
+      "points": 6,
+      "example": {
+        "promptFr": "1 Caroline est en premier position.",
+        "answerFr": "première",
+        "noteVi": "vì 'position' là danh từ giống cái số ít nên dùng 'première'"
+      }
+    },
+    {
+      "id": "a1_u23_ex02",
+      "exerciseNumber": 2,
+      "type": "listening_fill_blank",
+      "instructionFr": "Transforme les nombres cardinaux en nombres ordinaux, puis écoute le CD et vérifie.",
+      "instructionVi": "Chuyển các số đếm thành số thứ tự, sau đó nghe đĩa CD và kiểm tra.",
+      "sourcePage": 57,
+      "grammarTag": "ordinal_numbers",
+      "difficulty": 2,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u23_ex02_i01",
+            "template": "1 onze : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "onzième"
+                ]
+              }
+            ],
+            "explanationVi": "11 -> thứ 11 (onzième).",
+            "audioTranscriptFr": "1 onzième • 2 treizième • 3 quinzième • 4 dix-huitième",
+            "audioStartSec": 8.6,
+            "audioEndSec": 24.06
+          },
+          {
+            "id": "a1_u23_ex02_i02",
+            "template": "2 treize : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "treizième"
+                ]
+              }
+            ],
+            "explanationVi": "13 -> thứ 13 (treizième).",
+            "audioTranscriptFr": "1 onzième • 2 treizième • 3 quinzième • 4 dix-huitième",
+            "audioStartSec": 27.94,
+            "audioEndSec": 39.82
+          },
+          {
+            "id": "a1_u23_ex02_i03",
+            "template": "3 quinze : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "quinzième"
+                ]
+              }
+            ],
+            "explanationVi": "15 -> thứ 15 (quinzième).",
+            "audioTranscriptFr": "1 onzième • 2 treizième • 3 quinzième • 4 dix-huitième",
+            "audioStartSec": 43.06,
+            "audioEndSec": 49.66
+          },
+          {
+            "id": "a1_u23_ex02_i04",
+            "template": "4 dix-huit : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "dix-huitième"
+                ]
+              }
+            ],
+            "explanationVi": "18 -> thứ 18 (dix-huitième).",
+            "audioTranscriptFr": "1 onzième • 2 treizième • 3 quinzième • 4 dix-huitième",
+            "audioStartSec": 52.66,
+            "audioEndSec": 54.08
+          },
+          {
+            "id": "a1_u23_ex02_i05",
+            "template": "5 vingt-deux : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "vingt-deuxième"
+                ]
+              }
+            ],
+            "explanationVi": "22 -> thứ 22 (vingt-deuxième).",
+            "audioTranscriptFr": "5 vingt-deuxième • 6 trente-cinquième • 7 trente-neuvième"
+          },
+          {
+            "id": "a1_u23_ex02_i06",
+            "template": "6 trente-cinq : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "trente-cinquième"
+                ]
+              }
+            ],
+            "explanationVi": "35 -> thứ 35 (trente-cinquième).",
+            "audioTranscriptFr": "5 vingt-deuxième • 6 trente-cinquième • 7 trente-neuvième"
+          },
+          {
+            "id": "a1_u23_ex02_i07",
+            "template": "7 trente-neuf : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "trente-neuvième"
+                ]
+              }
+            ],
+            "explanationVi": "39 -> thứ 39 (trente-neuvième).",
+            "audioTranscriptFr": "5 vingt-deuxième • 6 trente-cinquième • 7 trente-neuvième"
+          },
+          {
+            "id": "a1_u23_ex02_i08",
+            "template": "8 quarante et un : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "quarante et unième"
+                ]
+              }
+            ],
+            "explanationVi": "41 -> thứ 41 (quarante et unième).",
+            "audioTranscriptFr": "8 quarante et unième • 9 cinquante-quatrième"
+          },
+          {
+            "id": "a1_u23_ex02_i09",
+            "template": "9 cinquante-quatre : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "cinquante-quatrième"
+                ]
+              }
+            ],
+            "explanationVi": "54 -> thứ 54 (cinquante-quatrième).",
+            "audioTranscriptFr": "8 quarante et unième • 9 cinquante-quatrième"
+          },
+          {
+            "id": "a1_u23_ex02_i10",
+            "template": "10 soixante : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "soixantième"
+                ]
+              }
+            ],
+            "explanationVi": "60 -> thứ 60 (soixantième).",
+            "audioTranscriptFr": "10 soixantième"
+          }
+        ]
+      },
+      "points": 10,
+      "cdTrackNumber": 32,
+      "example": {
+        "promptFr": "1 onze",
+        "answerFr": "onzième",
+        "noteVi": "onze -> onzième"
+      },
+      "audioFile": "a1_cd_32.mp3"
+    },
+    {
+      "id": "a1_u23_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec les adjectifs numéraux ordinaux indiqués entre parenthèses et accorde en genre et en nombre si nécessaire.",
+      "instructionVi": "Hoàn thành với các tính từ chỉ số thứ tự trong ngoặc và hòa hợp giống/số nếu cần thiết.",
+      "sourcePage": 57,
+      "grammarTag": "ordinal_numbers_agreement",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u23_ex03_i01",
+            "template": "1 Ce sont les ___ (1) pluies.",
+            "blanks": [
+              {
+                "accepted": [
+                  "premières"
+                ]
+              }
+            ],
+            "explanationVi": "'pluies' là danh từ giống cái số nhiều nên 'premier' chuyển thành 'premières'."
+          },
+          {
+            "id": "a1_u23_ex03_i02",
+            "template": "2 C'est le ___ (5) bonbon que tu manges !",
+            "blanks": [
+              {
+                "accepted": [
+                  "cinquième"
+                ]
+              }
+            ],
+            "explanationVi": "'bonbon' là danh từ giống đực số ít nên dùng 'cinquième'."
+          },
+          {
+            "id": "a1_u23_ex03_i03",
+            "template": "3 Ils sont ___ (12).",
+            "blanks": [
+              {
+                "accepted": [
+                  "douzièmes"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Ils' số nhiều nên 'douzième' thêm 's' -> 'douzièmes'."
+          },
+          {
+            "id": "a1_u23_ex03_i04",
+            "template": "4 Marion et Claire fêtent leur ___ (19) anniversaire.",
+            "blanks": [
+              {
+                "accepted": [
+                  "dix-neuvième"
+                ]
+              }
+            ],
+            "explanationVi": "'anniversaire' là danh từ giống đực số ít nên dùng 'dix-neuvième'."
+          },
+          {
+            "id": "a1_u23_ex03_i05",
+            "template": "5 Je suis ___ (4) de ma classe.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quatrième"
+                ]
+              }
+            ],
+            "explanationVi": "Số thứ tự 4 là 'quatrième'."
+          },
+          {
+            "id": "a1_u23_ex03_i06",
+            "template": "6 Nous sommes ___ (2) de notre classe.",
+            "blanks": [
+              {
+                "accepted": [
+                  "deuxièmes",
+                  "seconds"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Nous' số nhiều nên 'deuxième' thêm 's' -> 'deuxièmes' (hoặc 'seconds')."
+          },
+          {
+            "id": "a1_u23_ex03_i07",
+            "template": "7 Vous êtes arrivés en ___ (8) position.",
+            "blanks": [
+              {
+                "accepted": [
+                  "huitième"
+                ]
+              }
+            ],
+            "explanationVi": "'position' là danh từ giống cái số ít nên dùng 'huitième'."
+          },
+          {
+            "id": "a1_u23_ex03_i08",
+            "template": "8 C'est la ___ (3) fois que je vais en Espagne.",
+            "blanks": [
+              {
+                "accepted": [
+                  "troisième"
+                ]
+              }
+            ],
+            "explanationVi": "'fois' là danh từ giống cái số ít nên dùng 'troisième'."
+          }
+        ]
+      },
+      "points": 8
+    },
+    {
+      "id": "a1_u23_ex04",
+      "exerciseNumber": 4,
+      "type": "inline_choice",
+      "instructionFr": "Complète avec l'adjectif qui convient.",
+      "instructionVi": "Hoàn thành câu bằng cách chọn tính từ (số đếm hoặc số thứ tự) phù hợp.",
+      "sourcePage": 57,
+      "grammarTag": "cardinal_vs_ordinal",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u23_ex04_i01",
+            "beforeBlank": "1 Le",
+            "options": [
+              "deux",
+              "deuxième"
+            ],
+            "correctOption": "deux",
+            "afterBlank": "septembre, c'est son anniversaire.",
+            "explanationVi": "Dùng số đếm cho ngày trong tháng: 'le deux septembre' (ngày 2 tháng 9)."
+          },
+          {
+            "id": "a1_u23_ex04_i02",
+            "beforeBlank": "2 Il y a",
+            "options": [
+              "seize",
+              "seizième"
+            ],
+            "correctOption": "seize",
+            "afterBlank": "garçons dans sa classe.",
+            "explanationVi": "Chỉ số lượng cậu bé nên dùng số đếm 'seize' (16 cậu bé)."
+          },
+          {
+            "id": "a1_u23_ex04_i03",
+            "beforeBlank": "3 Marc arrive toujours le",
+            "options": [
+              "un",
+              "premier"
+            ],
+            "correctOption": "premier",
+            "afterBlank": ".",
+            "explanationVi": "Đến đầu tiên (thứ nhất) nên dùng số thứ tự 'premier'."
+          },
+          {
+            "id": "a1_u23_ex04_i04",
+            "beforeBlank": "4 Hélène a",
+            "options": [
+              "vingt-quatre",
+              "vingt-quatrième"
+            ],
+            "correctOption": "vingt-quatre",
+            "afterBlank": "ans.",
+            "explanationVi": "Nói về tuổi dùng số đếm 'vingt-quatre' (24 tuổi)."
+          },
+          {
+            "id": "a1_u23_ex04_i05",
+            "beforeBlank": "5 C'est la",
+            "options": [
+              "dix",
+              "dixième"
+            ],
+            "correctOption": "dixième",
+            "afterBlank": "fois que je lis ce livre.",
+            "explanationVi": "Lần thứ 10 nên dùng số thứ tự 'dixième'."
+          },
+          {
+            "id": "a1_u23_ex04_i06",
+            "beforeBlank": "6 Nous habitons au",
+            "options": [
+              "neuf",
+              "neuvième"
+            ],
+            "correctOption": "neuvième",
+            "afterBlank": "étage de cet immeuble.",
+            "explanationVi": "Tầng thứ 9 dùng số thứ tự 'neuvième' (étage là danh từ giống đực)."
+          },
+          {
+            "id": "a1_u23_ex04_i07",
+            "beforeBlank": "7 Chez eux, ils ont",
+            "options": [
+              "trois",
+              "troisièmes"
+            ],
+            "correctOption": "trois",
+            "afterBlank": "chats.",
+            "explanationVi": "Chỉ số lượng 3 con mèo nên dùng số đếm 'trois'."
+          },
+          {
+            "id": "a1_u23_ex04_i08",
+            "beforeBlank": "8 Dans cette école, il y a plus de",
+            "options": [
+              "six-cent",
+              "six-centièmes"
+            ],
+            "correctOption": "six-cent",
+            "afterBlank": "élèves.",
+            "explanationVi": "Chỉ tổng số lượng hơn 600 học sinh nên dùng số đếm 'six-cent'."
+          }
+        ]
+      },
+      "points": 8
+    },
+    {
+      "id": "a1_u23_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Souligne les fautes et réécris chaque phrase correctement comme dans l'exemple.",
+      "instructionVi": "Tìm lỗi sai và viết lại mỗi câu cho đúng như trong ví dụ.",
+      "sourcePage": 57,
+      "grammarTag": "error_correction",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u23_ex05_i01",
+            "template": "1 Prenez votre livre à la page quinzes.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Prenez votre livre à la page quinze.",
+                  "Prenez votre livre à la page quinze"
+                ]
+              }
+            ],
+            "explanationVi": "Sau 'page' dùng số đếm 'quinze' bất biến, không thêm 's'."
+          },
+          {
+            "id": "a1_u23_ex05_i02",
+            "template": "2 Les Dubois ont deux enfants, Clarisse est la second.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les Dubois ont deux enfants, Clarisse est la seconde.",
+                  "Les Dubois ont deux enfants, Clarisse est la seconde",
+                  "Les Dubois ont deux enfantes, Clarisse est la seconde.",
+                  "Les Dubois ont deux enfantes, Clarisse est la seconde"
+                ]
+              }
+            ],
+            "explanationVi": "Clarisse là con gái nên 'second' phải đổi sang giống cái thành 'seconde'."
+          },
+          {
+            "id": "a1_u23_ex05_i03",
+            "template": "3 J'habite au quatre étage de cet immeuble.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "J'habite au quatrième étage de cet immeuble.",
+                  "J'habite au quatrième étage de cet immeuble",
+                  "J’habite au quatrième étage de cet immeuble.",
+                  "J’habite au quatrième étage de cet immeuble"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ vị trí tầng nhà phải dùng số thứ tự 'quatrième' chứ không dùng số đếm 'quatre'."
+          },
+          {
+            "id": "a1_u23_ex05_i04",
+            "template": "4 Mathieu est le troisièmes à réussir cet examen.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Mathieu est le troisième à réussir cet examen.",
+                  "Mathieu est le troisième à réussir cet examen"
+                ]
+              }
+            ],
+            "explanationVi": "Mathieu là chủ ngữ số ít nên 'troisième' không có 's' ở cuối."
+          },
+          {
+            "id": "a1_u23_ex05_i05",
+            "template": "5 Ils ont quatres enfants.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils ont quatre enfants.",
+                  "Ils ont quatre enfants"
+                ]
+              }
+            ],
+            "explanationVi": "Số đếm 'quatre' là từ bất biến, không bao giờ thêm 's'."
+          },
+          {
+            "id": "a1_u23_ex05_i06",
+            "template": "6 Il y a vingt-et-un élèves dans cette classe.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il y a vingt et un élèves dans cette classe.",
+                  "Il y a vingt et un élèves dans cette classe"
+                ]
+              }
+            ],
+            "explanationVi": "Cách viết chính xác là 'vingt et un' (không dùng dấu gạch nối giữa vingt-et-un)."
+          },
+          {
+            "id": "a1_u23_ex05_i07",
+            "template": "7 Une année a cinquante deux semaines.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Une année a cinquante-deux semaines.",
+                  "Une année a cinquante-deux semaines"
+                ]
+              }
+            ],
+            "explanationVi": "Các số ghép dưới 100 phải có dấu gạch nối: 'cinquante-deux'."
+          },
+          {
+            "id": "a1_u23_ex05_i08",
+            "template": "8 C'est la premier fois que je vais chez elle.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "C'est la première fois que je vais chez elle.",
+                  "C'est la première fois que je vais chez elle",
+                  "C’est la première fois que je vais chez elle.",
+                  "C’est la première fois que je vais chez elle"
+                ]
+              }
+            ],
+            "explanationVi": "'fois' là danh từ giống cái nên phải dùng dạng giống cái 'première'."
+          }
+        ]
+      },
+      "points": 8,
+      "example": {
+        "promptFr": "Les enfants sont toujours les premier à vouloir jouer.",
+        "answerFr": "Les enfants sont toujours les premiers à vouloir jouer.",
+        "noteVi": "'premier' phải thêm 's' thành 'premiers' để hợp giống số với 'les enfants'."
+      }
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u34",
+  "unitNumber": 34,
+  "moduleId": "a1_m05",
+  "titleFr": "Inviter, accepter ou refuser une invitation",
+  "titleVi": "Mời, chấp nhận hoặc từ chối lời mời",
+  "subtitleVi": "Học cách viết thư mời, chấp nhận hoặc từ chối lời mời bằng tiếng Pháp.",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    80,
+    81
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_communication"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u24"
+  ],
+  "nextInSpiralUnitIds": [],
+  "autoEvaluationIds": [
+    "a1_ae_16",
+    "a1_ae_21"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Unit này hướng dẫn cách đưa ra lời mời, phản hồi lại lời mời (đồng ý hoặc từ chối) qua email, cùng với các cấu trúc câu giao tiếp thông dụng.",
+    "tables": [],
+    "rules": [
+      {
+        "id": "a1_u34_rule_01",
+        "kind": "rule",
+        "bodyFr": "Pour inviter quelqu'un, on utilise des formules comme : 'Est-ce que tu veux venir... ?', 'Tu viens avec moi ?', 'Veux-tu venir ?'.",
+        "bodyVi": "Để mời ai đó, chúng ta sử dụng các mẫu câu như: 'Bạn có muốn đến không?', 'Bạn đi cùng mình chứ?', 'Bạn có muốn đi không?'",
+        "titleFr": "Inviter",
+        "titleVi": "Mời",
+        "examples": [
+          {
+            "fr": "Est-ce que tu veux venir avec nous ?",
+            "vi": "Bạn có muốn đi cùng chúng mình không?"
+          }
+        ]
+      },
+      {
+        "id": "a1_u34_rule_02",
+        "kind": "rule",
+        "bodyFr": "Pour accepter ou refuser une invitation, on remercie la personne et on explique sa décision.",
+        "bodyVi": "Để chấp nhận hoặc từ chối một lời mời, chúng ta cảm ơn người mời và giải thích quyết định của mình.",
+        "titleFr": "Répondre à une invitation",
+        "titleVi": "Đáp lại lời mời",
+        "examples": [
+          {
+            "fr": "Je te remercie pour ton invitation mais...",
+            "vi": "Cảm ơn lời mời của bạn nhưng..."
+          }
+        ]
+      },
+      {
+        "id": "a1_u34_rule_03",
+        "kind": "tip_vi",
+        "bodyFr": "Attention à bien distinguer le niveau de langue (familier vs soutenu) lorsque vous invitez des amis ou des personnes plus âgées.",
+        "bodyVi": "Hãy chú ý phân biệt mức độ ngôn ngữ (thân mật hay lịch sự) khi mời bạn bè hoặc người lớn tuổi.",
+        "titleFr": "Conseil pour les Vietnamiens",
+        "titleVi": "Mẹo cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u34_ex01",
+      "exerciseNumber": 1,
+      "type": "matching_pairs",
+      "instructionFr": "Souligne les différentes formules utilisées pour inviter dans les trois premiers mails et classe-les de la plus familière à la plus formelle.",
+      "instructionVi": "Gạch chân các công thức mời khác nhau được sử dụng trong ba email đầu tiên và sắp xếp chúng từ thân mật nhất đến trang trọng nhất.",
+      "sourcePage": 80,
+      "grammarTag": "inviter_forms",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "pairs": [
+          {
+            "id": "a1_u34_ex01_p1",
+            "left": "1",
+            "right": "Patrick",
+            "explanationVi": "Patrick sử dụng mẫu câu gần gũi trong email 3."
+          },
+          {
+            "id": "a1_u34_ex01_p2",
+            "left": "2",
+            "right": "Sophie",
+            "explanationVi": "Sophie sử dụng cấu trúc ở email 1."
+          },
+          {
+            "id": "a1_u34_ex01_p3",
+            "left": "3",
+            "right": "Luc",
+            "explanationVi": "Luc sử dụng cấu trúc ở email 2."
+          }
+        ]
+      },
+      "points": 3
+    },
+    {
+      "id": "a1_u34_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Quelles formules utilise-t-on pour demander une réponse ?",
+      "instructionVi": "Những công thức nào được sử dụng để yêu cầu phản hồi?",
+      "sourcePage": 81,
+      "grammarTag": "asking_for_reply",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u34_ex02_i01",
+            "template": "1 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Réponds-moi vite !"
+                ]
+              }
+            ],
+            "explanationVi": "Cụm từ yêu cầu trả lời nhanh trong bài."
+          },
+          {
+            "id": "a1_u34_ex02_i02",
+            "template": "2 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "J’attends une réponse !"
+                ]
+              }
+            ],
+            "explanationVi": "Cụm từ thể hiện sự mong chờ câu trả lời."
+          }
+        ]
+      },
+      "points": 2
+    },
+    {
+      "id": "a1_u34_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Quels sont les éléments que tu retrouves dans les quatre mails ?",
+      "instructionVi": "Những yếu tố nào bạn tìm thấy trong bốn bức thư điện tử?",
+      "sourcePage": 81,
+      "grammarTag": "email_structure",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u34_ex03_i01",
+            "template": "1 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Chère Chloé"
+                ]
+              }
+            ],
+            "explanationVi": "Phần mở đầu thư (lời chào)."
+          },
+          {
+            "id": "a1_u34_ex03_i02",
+            "template": "2 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "texte"
+                ]
+              }
+            ],
+            "explanationVi": "Nội dung chính của bức thư."
+          },
+          {
+            "id": "a1_u34_ex03_i03",
+            "template": "3 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "salutations"
+                ]
+              }
+            ],
+            "explanationVi": "Lời chào tạm biệt cuối thư."
+          },
+          {
+            "id": "a1_u34_ex03_i04",
+            "template": "4 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "signature"
+                ]
+              }
+            ],
+            "explanationVi": "Chữ ký của người gửi."
+          }
+        ]
+      },
+      "points": 4
+    },
+    {
+      "id": "a1_u34_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Que fait Chloé dans le mail n. 4 ? Choisis la bonne réponse et explique pourquoi.",
+      "instructionVi": "Chloé làm gì trong email số 4? Chọn câu trả lời đúng và giải thích tại sao.",
+      "sourcePage": 81,
+      "grammarTag": "refusing_invitation",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u34_ex04_i01",
+            "template": "2 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "elle refuse l’invitation de Luc parce qu’elle doit étudier"
+                ]
+              }
+            ],
+            "explanationVi": "Chloé từ chối lời mời của Luc vì cô ấy phải học bài."
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "a1_u34_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète le mail avec les mots suivants.",
+      "instructionVi": "Hoàn thành bức thư với các từ sau đây.",
+      "sourcePage": 81,
+      "grammarTag": "completing_invitation_email",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u34_ex05_i01",
+            "template": "Salut Pierre,\nComment vas-tu ? Moi, très bien. J’ai ___ : Je t’invite ___ pour les vacances d’été. Tu pourras revoir les amis de l’été passé : tu te souviens de Claire, Martine et ___ ? Est-ce que tes parents peuvent t’accompagner ? Ils peuvent ___ chez nous et repartir le lendemain. Tu peux ___ toutes les vacances ! Réponds___, j’attends ___\nÀ ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "une belle nouvelle"
+                ]
+              },
+              {
+                "accepted": [
+                  "chez nous"
+                ]
+              },
+              {
+                "accepted": [
+                  "les autres"
+                ]
+              },
+              {
+                "accepted": [
+                  "passer la nuit"
+                ]
+              },
+              {
+                "accepted": [
+                  "rester"
+                ]
+              },
+              {
+                "accepted": [
+                  "-moi vite"
+                ]
+              },
+              {
+                "accepted": [
+                  "de tes nouvelles"
+                ]
+              },
+              {
+                "accepted": [
+                  "bientôt"
+                ]
+              }
+            ],
+            "explanationVi": "Điền các từ vựng và cụm từ thích hợp để hoàn chỉnh bức thư mời đi nghỉ hè."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a1_u34_ex06",
+      "exerciseNumber": 6,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète le mail avec les mots suivants.",
+      "instructionVi": "Hoàn thành bức thư với các từ sau đây.",
+      "sourcePage": 81,
+      "grammarTag": "completing_acceptance_email",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u34_ex06_i01",
+            "template": "Cher Marc,\n___ . C’est super ! Mes parents sont d’accord et ___ de dormir ___. Nous ___ ___ et ils repartent le lendemain. Je ne sais pas encore ___ je peux rester mais je suis très content de te voir et ___ .\nÀ bientôt,\nPierre.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Merci pour ton invitation"
+                ]
+              },
+              {
+                "accepted": [
+                  "acceptent"
+                ]
+              },
+              {
+                "accepted": [
+                  "chez toi"
+                ]
+              },
+              {
+                "accepted": [
+                  "venons"
+                ]
+              },
+              {
+                "accepted": [
+                  "en voiture"
+                ]
+              },
+              {
+                "accepted": [
+                  "combien de temps"
+                ]
+              },
+              {
+                "accepted": [
+                  "de revoir tous nos amis"
+                ]
+              }
+            ],
+            "explanationVi": "Điền các cụm từ phản hồi (chấp nhận lời mời) vào email của Pierre."
+          }
+        ]
+      },
+      "points": 6
+    }
+  ]
+}

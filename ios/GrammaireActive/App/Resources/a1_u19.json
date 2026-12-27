@@ -1,0 +1,979 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u19",
+  "unitNumber": 19,
+  "moduleId": "a1_m03",
+  "titleFr": "Les verbes irréguliers faire, venir, dire",
+  "titleVi": "Động từ bất quy tắc faire, venir, dire",
+  "subtitleVi": "Học cách chia và sử dụng các động từ bất quy tắc faire, venir, dire trong tiếng Pháp.",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    46,
+    47,
+    94
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_verbs_aux"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u08"
+  ],
+  "nextInSpiralUnitIds": [
+    "a1_u31"
+  ],
+  "autoEvaluationIds": [
+    "a1_ae_12",
+    "a1_ae_20"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Unit này giới thiệu cách chia ở thì hiện tại (présent de l'indicatif) của ba động từ bất quy tắc rất phổ biến trong tiếng Pháp: faire (làm), venir (đến) và dire (nói).",
+    "tables": [
+      {
+        "id": "a1_u19_tbl_01",
+        "titleFr": "Conjugaison au présent",
+        "titleVi": "Chia động từ ở thì hiện tại",
+        "headers": [
+          "FAIRE",
+          "VENIR",
+          "DIRE"
+        ],
+        "rows": [
+          [
+            "je fais",
+            "Je viens",
+            "Je dis"
+          ],
+          [
+            "Tu fais",
+            "Tu viens",
+            "Tu dis"
+          ],
+          [
+            "Il/Elle/On fait",
+            "Il/Elle/On vient",
+            "Il / Elle /On dit"
+          ],
+          [
+            "Nous faisons",
+            "Nous venons",
+            "Nous disons"
+          ],
+          [
+            "Vous faites",
+            "Vous venez",
+            "Vous dites"
+          ],
+          [
+            "Ils/Elles font",
+            "Ils/Elles viennent",
+            "Ils / elles disent"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a1_u19_rule_01",
+        "kind": "rule",
+        "bodyFr": "Les verbes faire, venir et dire sont très courants. Ils ont des conjugaisons irrégulières qu'il faut mémoriser.",
+        "bodyVi": "Các động từ faire, venir và dire rất thông dụng. Chúng có các dạng chia bất quy tắc cần được ghi nhớ.",
+        "titleFr": "Les verbes faire, venir, dire",
+        "titleVi": "Các động từ faire, venir, dire",
+        "examples": [
+          {
+            "fr": "Je fais mes devoirs.",
+            "vi": "Tôi làm bài tập về nhà.",
+            "highlight": "fais"
+          },
+          {
+            "fr": "Tu viens avec nous ?",
+            "vi": "Bạn có đến cùng chúng tôi không?",
+            "highlight": "viens"
+          },
+          {
+            "fr": "Il dit la vérité.",
+            "vi": "Anh ấy nói sự thật.",
+            "highlight": "dit"
+          }
+        ]
+      },
+      {
+        "id": "a1_u19_rule_02",
+        "kind": "tip_vi",
+        "bodyFr": "Attention à la prononciation et aux terminaisons muettes (comme le 's' ou 't' final au singulier) qui ne se prononcent pas, sauf en liaison.",
+        "bodyVi": "Hãy chú ý đến các âm câm cuối từ (như chữ 's' hoặc 't' ở ngôi số ít) không được phát âm, trừ khi có hiện tượng nối âm (liaison).",
+        "titleFr": "Conseil pour les Vietnamiens",
+        "titleVi": "Mẹo cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u19_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète le tableau en plaçant les expressions données sous le verbe qui convient.",
+      "instructionVi": "Hoàn thành bảng bằng cách đặt các biểu thức cho sẵn dưới động từ phù hợp.",
+      "sourcePage": 46,
+      "grammarTag": "faire_venir_dire_collocation",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u19_ex01_i01",
+            "template": "FAIRE : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "des courses pour le diner",
+                  "ses devoirs pour le lendemain",
+                  "du shopping le samedi après-midi"
+                ]
+              }
+            ],
+            "explanationVi": "Phân loại các cụm từ đi với động từ faire."
+          }
+        ]
+      },
+      "points": 9
+    },
+    {
+      "id": "a1_u19_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Conjugue avec le verbe faire.",
+      "instructionVi": "Chia động từ faire.",
+      "sourcePage": 46,
+      "grammarTag": "conjugaison_faire",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u19_ex02_i01",
+            "template": "1. Martine ___ ses devoirs pour demain.",
+            "blanks": [
+              {
+                "accepted": [
+                  "fait"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Martine' tương đương với ngôi Elle, dùng dạng 'fait'."
+          },
+          {
+            "id": "a1_u19_ex02_i02",
+            "template": "2. Nous ___ attention de ne pas tomber.",
+            "blanks": [
+              {
+                "accepted": [
+                  "faisons"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Nous' dùng dạng 'faisons'."
+          },
+          {
+            "id": "a1_u19_ex02_i03",
+            "template": "3. Tous les ans, ces classes ___ des voyages magnifiques.",
+            "blanks": [
+              {
+                "accepted": [
+                  "font"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ số nhiều 'ces classes' tương đương Ils/Elles, dùng dạng 'font'."
+          },
+          {
+            "id": "a1_u19_ex02_i04",
+            "template": "4. Aujourd'hui, les garçons ___ du shopping.",
+            "blanks": [
+              {
+                "accepted": [
+                  "font"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'les garçons' dùng dạng 'font'."
+          },
+          {
+            "id": "a1_u19_ex02_i05",
+            "template": "5. Je ne ___ pas de cuisine car nous mangeons au restaurant.",
+            "blanks": [
+              {
+                "accepted": [
+                  "fais"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Je' dùng dạng 'fais'."
+          },
+          {
+            "id": "a1_u19_ex02_i06",
+            "template": "6. Tu ___ des courses au supermarché.",
+            "blanks": [
+              {
+                "accepted": [
+                  "fais"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Tu' dùng dạng 'fais'."
+          },
+          {
+            "id": "a1_u19_ex02_i07",
+            "template": "7. On ___ de la danse tous les samedis.",
+            "blanks": [
+              {
+                "accepted": [
+                  "fait"
+                ]
+              }
+            ],
+            "explanationVi": "Đại từ 'On' chia giống ngôi il/elle, dùng dạng 'fait'."
+          },
+          {
+            "id": "a1_u19_ex02_i08",
+            "template": "8. Mes grands-parents ___ une fête pour leur anniversaire de mariage.",
+            "blanks": [
+              {
+                "accepted": [
+                  "font"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ số nhiều 'Mes grands-parents' dùng dạng 'font'."
+          },
+          {
+            "id": "a1_u19_ex02_i09",
+            "template": "9. Vous ___ du bruit avec votre voiture !",
+            "blanks": [
+              {
+                "accepted": [
+                  "faites"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Vous' dùng dạng 'faites'."
+          },
+          {
+            "id": "a1_u19_ex02_i10",
+            "template": "10. Nous ___ un spectacle de fin d'année.",
+            "blanks": [
+              {
+                "accepted": [
+                  "faisons"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Nous' dùng dạng 'faisons'."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a1_u19_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Conjugue avec le verbe venir.",
+      "instructionVi": "Chia động từ venir.",
+      "sourcePage": 46,
+      "grammarTag": "conjugaison_venir",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u19_ex03_i01",
+            "template": "1. Les Mercier ___ dîner à la maison ce soir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "viennent"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ số nhiều 'Les Mercier' dùng dạng 'viennent'."
+          },
+          {
+            "id": "a1_u19_ex03_i02",
+            "template": "2. Tu ___ avec moi à la piscine ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "viens"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Tu' dùng dạng 'viens'."
+          },
+          {
+            "id": "a1_u19_ex03_i03",
+            "template": "3. Nous ___ par le train de 14h30.",
+            "blanks": [
+              {
+                "accepted": [
+                  "venons"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Nous' dùng dạng 'venons'."
+          },
+          {
+            "id": "a1_u19_ex03_i04",
+            "template": "4. Mon professeur ___ à l'école en vélo.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vient"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ số ít 'Mon professeur' dùng dạng 'vient'."
+          },
+          {
+            "id": "a1_u19_ex03_i05",
+            "template": "5. Je ___ faire mes devoirs avec toi.",
+            "blanks": [
+              {
+                "accepted": [
+                  "viens"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Je' dùng dạng 'viens'."
+          },
+          {
+            "id": "a1_u19_ex03_i06",
+            "template": "6. Vous ___ à pied ou en voiture ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "venez"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Vous' dùng dạng 'venez'."
+          },
+          {
+            "id": "a1_u19_ex03_i07",
+            "template": "7. On ___ avec des cadeaux à ta fête.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vient"
+                ]
+              }
+            ],
+            "explanationVi": "Đại từ 'On' chia giống ngôi il/elle, dùng dạng 'vient'."
+          },
+          {
+            "id": "a1_u19_ex03_i08",
+            "template": "8. Pourquoi ne ___ -vous pas nous rendre visite ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "venez"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ đảo ngữ 'vous' dùng dạng 'venez'."
+          },
+          {
+            "id": "a1_u19_ex03_i09",
+            "template": "9. Nous ___ de voir Paul.",
+            "blanks": [
+              {
+                "accepted": [
+                  "venons"
+                ]
+              }
+            ],
+            "explanationVi": "Cấu trúc 'venir de + inf' diễn tả hành động vừa mới xảy ra với 'Nous' -> 'venons'."
+          },
+          {
+            "id": "a1_u19_ex03_i10",
+            "template": "10. Est-ce que tu ___ avec nous à la bibliothèque ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "viens"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Tu' dùng dạng 'viens'."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a1_u19_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Conjugue avec le verbe dire.",
+      "instructionVi": "Chia động từ dire.",
+      "sourcePage": 47,
+      "grammarTag": "conjugaison_dire",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u19_ex04_i01",
+            "template": "1. Nous ___ souvent oui.",
+            "blanks": [
+              {
+                "accepted": [
+                  "disons"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Nous' dùng dạng 'disons'."
+          },
+          {
+            "id": "a1_u19_ex04_i02",
+            "template": "2. Le professeur ___ toujours qu'il faut travailler.",
+            "blanks": [
+              {
+                "accepted": [
+                  "dit"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ số ít 'Le professeur' dùng dạng 'dit'."
+          },
+          {
+            "id": "a1_u19_ex04_i03",
+            "template": "3. Tu ne ___ rien, d'accord ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "dis"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Tu' dùng dạng 'dis'."
+          },
+          {
+            "id": "a1_u19_ex04_i04",
+            "template": "4. Ils ___ que leur maison est grande.",
+            "blanks": [
+              {
+                "accepted": [
+                  "disent"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ số nhiều 'Ils' dùng dạng 'disent'."
+          },
+          {
+            "id": "a1_u19_ex04_i05",
+            "template": "5. Vous ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "dites"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Vous' dùng dạng 'dites'."
+          },
+          {
+            "id": "a1_u19_ex04_i06",
+            "template": "6. Est-ce qu'on ___ du mal de moi ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "dit"
+                ]
+              }
+            ],
+            "explanationVi": "Đại từ 'On' dùng dạng 'dit'."
+          },
+          {
+            "id": "a1_u19_ex04_i07",
+            "template": "7. Mes amis ___ rentrer plus tard.",
+            "blanks": [
+              {
+                "accepted": [
+                  "disent"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ số nhiều 'Mes amis' dùng dạng 'disent'."
+          },
+          {
+            "id": "a1_u19_ex04_i08",
+            "template": "8. Pourquoi ne ___ tu pas la vérité ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "dis"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'tu' dùng dạng 'dis'."
+          },
+          {
+            "id": "a1_u19_ex04_i09",
+            "template": "9. je ne comprends pas : elles l'écrivent ou elles le ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "disent"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'elles' dùng dạng 'disent'."
+          },
+          {
+            "id": "a1_u19_ex04_i10",
+            "template": "10. Vous ne ___ pas pourquoi vous venez.",
+            "blanks": [
+              {
+                "accepted": [
+                  "dites"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Vous' dùng dạng 'dites'."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a1_u19_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Conjugue les verbes.",
+      "instructionVi": "Chia các động từ trong ngoặc.",
+      "sourcePage": 47,
+      "grammarTag": "conjugaison_mixte",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u19_ex05_i01",
+            "template": "1. Marie ___ (venir) avec nous.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vient"
+                ]
+              }
+            ],
+            "explanationVi": "Marie (elle) + venir -> vient."
+          },
+          {
+            "id": "a1_u19_ex05_i02",
+            "template": "2. Son frère ___ (faire) peu de sport.",
+            "blanks": [
+              {
+                "accepted": [
+                  "fait"
+                ]
+              }
+            ],
+            "explanationVi": "Son frère (il) + faire -> fait."
+          },
+          {
+            "id": "a1_u19_ex05_i03",
+            "template": "3. Tu ___ (venir) au cinéma ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "viens"
+                ]
+              }
+            ],
+            "explanationVi": "Tu + venir -> viens."
+          },
+          {
+            "id": "a1_u19_ex05_i04",
+            "template": "4. Est-ce que vous ___ (faire) du sport ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "faites"
+                ]
+              }
+            ],
+            "explanationVi": "Vous + faire -> faites."
+          },
+          {
+            "id": "a1_u19_ex05_i05",
+            "template": "5. Nous ne ___ (faire) pas l'examen.",
+            "blanks": [
+              {
+                "accepted": [
+                  "faisons"
+                ]
+              }
+            ],
+            "explanationVi": "Nous + faire -> faisons."
+          },
+          {
+            "id": "a1_u19_ex05_i06",
+            "template": "6. Je ___ (faire) un cadeau à Jean.",
+            "blanks": [
+              {
+                "accepted": [
+                  "fais"
+                ]
+              }
+            ],
+            "explanationVi": "Je + faire -> fais."
+          },
+          {
+            "id": "a1_u19_ex05_i07",
+            "template": "7. Je ___ (venir) avec vous au cinéma.",
+            "blanks": [
+              {
+                "accepted": [
+                  "viens"
+                ]
+              }
+            ],
+            "explanationVi": "Je + venir -> viens."
+          },
+          {
+            "id": "a1_u19_ex05_i08",
+            "template": "8. Vous ___ (venir) en France tous les ans.",
+            "blanks": [
+              {
+                "accepted": [
+                  "venez"
+                ]
+              }
+            ],
+            "explanationVi": "Vous + venir -> venez."
+          }
+        ]
+      },
+      "points": 8
+    },
+    {
+      "id": "a1_u19_ex06",
+      "exerciseNumber": 6,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec les sujets.",
+      "instructionVi": "Điền các chủ ngữ thích hợp.",
+      "sourcePage": 47,
+      "grammarTag": "sujets_pronoms_noms",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u19_ex06_i01",
+            "template": "1. ___ fait peur aux enfants.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ce film"
+                ]
+              }
+            ],
+            "explanationVi": "Dựa vào dạng động từ 'fait' (ngôi số ít) và nghĩa, chọn 'Ce film'."
+          },
+          {
+            "id": "a1_u19_ex06_i02",
+            "template": "2. ___ faisons nos valises pour le départ.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ma sœur et moi"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'faisons' đi với chủ ngữ 'ma sœur et moi' (tương đương nous)."
+          },
+          {
+            "id": "a1_u19_ex06_i03",
+            "template": "3. ___ viens de quel pays ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "tu"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'viens' đi với chủ ngữ 'tu'."
+          },
+          {
+            "id": "a1_u19_ex06_i04",
+            "template": "4. ___ vient avec son fils.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Luc"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'vient' đi với chủ ngữ số ít 'Luc'."
+          },
+          {
+            "id": "a1_u19_ex06_i05",
+            "template": "5. ___ venez quand vous voulez.",
+            "blanks": [
+              {
+                "accepted": [
+                  "tes parents et toi"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'venez' đi với chủ ngữ 'tes parents et toi' (tương đương vous)."
+          },
+          {
+            "id": "a1_u19_ex06_i06",
+            "template": "6. ___ viennent souvent ici pour jouer au foot.",
+            "blanks": [
+              {
+                "accepted": [
+                  "les garçons de ma classe"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'viennent' đi với chủ ngữ số nhiều 'les garçons de ma classe'."
+          },
+          {
+            "id": "a1_u19_ex06_i07",
+            "template": "7. ___ dit toujours la même chose.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Aude"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'dit' đi với chủ ngữ 'Aude'."
+          },
+          {
+            "id": "a1_u19_ex06_i08",
+            "template": "8. ___ dis que je suis d'accord.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Je"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'dis' đi với chủ ngữ 'Je'."
+          }
+        ]
+      },
+      "points": 8
+    },
+    {
+      "id": "a1_u19_ex07",
+      "exerciseNumber": 7,
+      "type": "fill_in_blank",
+      "instructionFr": "Écris les pronoms sujets et invente la fin des phrases.",
+      "instructionVi": "Viết đại từ chủ ngữ và tự sáng tạo phần cuối câu.",
+      "sourcePage": 47,
+      "grammarTag": "production_libre_sujet",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u19_ex07_i01",
+            "template": "1. ___ venons",
+            "blanks": [
+              {
+                "accepted": [
+                  "nous"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'venons' đi với đại từ 'nous'."
+          },
+          {
+            "id": "a1_u19_ex07_i02",
+            "template": "2. ___ fait",
+            "blanks": [
+              {
+                "accepted": [
+                  "il",
+                  "elle",
+                  "on"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'fait' đi với il, elle hoặc on."
+          },
+          {
+            "id": "a1_u19_ex07_i03",
+            "template": "3. ___ faisons",
+            "blanks": [
+              {
+                "accepted": [
+                  "nous"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'faisons' đi với 'nous'."
+          },
+          {
+            "id": "a1_u19_ex07_i04",
+            "template": "4. ___ venez",
+            "blanks": [
+              {
+                "accepted": [
+                  "vous"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'venez' đi với 'vous'."
+          },
+          {
+            "id": "a1_u19_ex07_i05",
+            "template": "5. ___ viennent",
+            "blanks": [
+              {
+                "accepted": [
+                  "ils",
+                  "elles"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'viennent' đi với ils hoặc elles."
+          },
+          {
+            "id": "a1_u19_ex07_i06",
+            "template": "6. ___ faites",
+            "blanks": [
+              {
+                "accepted": [
+                  "vous"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'faites' đi với 'vous'."
+          },
+          {
+            "id": "a1_u19_ex07_i07",
+            "template": "7. ___ font",
+            "blanks": [
+              {
+                "accepted": [
+                  "ils",
+                  "elles"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'font' đi với ils hoặc elles."
+          },
+          {
+            "id": "a1_u19_ex07_i08",
+            "template": "8. ___ viens",
+            "blanks": [
+              {
+                "accepted": [
+                  "tu"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'viens' đi với 'tu'."
+          }
+        ]
+      },
+      "points": 8
+    },
+    {
+      "id": "a1_u19_ex08",
+      "exerciseNumber": 8,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète le texte avec les verbes suivants, puis écoute le CD pour vérifier.",
+      "instructionVi": "Điền vào đoạn văn các động từ cho sẵn, sau đó nghe CD để kiểm tra.",
+      "sourcePage": 47,
+      "grammarTag": "texte_conjugaison_contexte",
+      "difficulty": 3,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u19_ex08_i01",
+            "template": "Ce soir les Durand (1) ___ à la maison pour dîner. Quand maman (2) ___ des amis, elle (3) ___ des bonnes choses ! J' (4) ___ à préparer la table et, avec ma sœur, nous (5) ___ aussi des gâteaux. On (6) ___ recevoir des invités le vendredi soir parce qu'on (7) ___ la fête et on (8) ___ dormir tard ! Souvent, après le dîner, nous (9) ___ , car Monsieur Durand (10) ___ toujours avec des jeux de société ou des cartes. Monsieur et Madame Durand (11) ___ aussi des tours de magie avec les cartes. Vous aussi vous (12) ___ des soirées avec vos amis ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "viennent"
+                ]
+              },
+              {
+                "accepted": [
+                  "invite"
+                ]
+              },
+              {
+                "accepted": [
+                  "prépare"
+                ]
+              },
+              {
+                "accepted": [
+                  "aide"
+                ]
+              },
+              {
+                "accepted": [
+                  "faisons"
+                ]
+              },
+              {
+                "accepted": [
+                  "adore"
+                ]
+              },
+              {
+                "accepted": [
+                  "fait"
+                ]
+              },
+              {
+                "accepted": [
+                  "va"
+                ]
+              },
+              {
+                "accepted": [
+                  "jouons"
+                ]
+              },
+              {
+                "accepted": [
+                  "vient"
+                ]
+              },
+              {
+                "accepted": [
+                  "font"
+                ]
+              },
+              {
+                "accepted": [
+                  "faites"
+                ]
+              }
+            ],
+            "explanationVi": "Điền các động từ thích hợp dựa theo ngữ cảnh và chủ ngữ trong bài đọc hiểu.",
+            "audioTranscriptFr": "Ce soir les Durand viennent à la maison pour dîner. Quand maman invite des amis, elle prépare des bonnes choses! J'aide à préparer la table et, avec ma sœur, nous faisons aussi des gâteaux. On adore recevoir des invités le vendredi soir parce qu'on fait la fête et on va dormir tard! Souvent, après le dîner, nous jouons, car Monsieur Durand vient toujours avec des jeux de société ou des cartes. Monsieur et Madame Durand font aussi des tours de magie avec les cartes. Vous aussi vous faites des soirées avec vos amis ?",
+            "audioStartSec": 6.94,
+            "audioEndSec": 24.98
+          }
+        ]
+      },
+      "points": 12,
+      "cdTrackNumber": 29,
+      "audioFile": "a1_cd_29.mp3"
+    }
+  ]
+}

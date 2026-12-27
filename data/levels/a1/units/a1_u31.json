@@ -1,0 +1,816 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u31",
+  "unitNumber": 31,
+  "moduleId": "a1_m05",
+  "titleFr": "Les gallicismes",
+  "titleVi": "Tương lai gần, quá khứ gần & đang diễn ra",
+  "subtitleVi": "Học cách sử dụng thì tương lai gần (futur proche), thì hiện tại tiếp diễn (présent progressif) và quá khứ gần (passé récent).",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    74,
+    75,
+    95
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_tenses"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u09",
+    "a1_u19"
+  ],
+  "nextInSpiralUnitIds": [
+    "a2_u01",
+    "a2_u03"
+  ],
+  "autoEvaluationIds": [
+    "a1_ae_19",
+    "a1_ae_20"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Bài này hướng dẫn cách cấu tạo và sử dụng 3 cấu trúc thời gian đặc biệt trong tiếng Pháp (les gallicismes): Futur proche (aller + V-nguyên thể), Présent progressif (être en train de + V-nguyên thể), và Passé récent (venir de + V-nguyên thể).",
+    "tables": [
+      {
+        "id": "a1_u31_tbl_01",
+        "titleFr": "Les gallicismes : Synthèse des structures",
+        "titleVi": "Tóm tắt các cấu trúc Gallicisme",
+        "headers": [
+          "Temps / Cấu trúc",
+          "Formule / Công thức",
+          "Exemple / Ví dụ"
+        ],
+        "rows": [
+          [
+            "Le futur proche (Tương lai gần)",
+            "aller (présent) + infinitif",
+            "Marc va manger."
+          ],
+          [
+            "Le présent progressif (Đang diễn ra)",
+            "être (présent) + en train de + infinitif",
+            "Marc est en train de manger."
+          ],
+          [
+            "Le passé récent (Quá khứ gần)",
+            "venir (présent) + de + infinitif",
+            "Marc vient de manger."
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a1_u31_rule_01",
+        "kind": "rule",
+        "bodyFr": "On utilise le futur proche pour parler d'une action dans un futur très proche.",
+        "bodyVi": "Dùng tương lai gần để nói về một hành động sắp sửa diễn ra trong tương lai rất gần.",
+        "titleFr": "Le futur proche : aller + infinitif",
+        "titleVi": "Thì tương lai gần: aller + động词 nguyên thể",
+        "examples": [
+          {
+            "fr": "« Que fais-tu cet après-midi ? » « Je vais sortir avec des amis. »",
+            "vi": "“Chiều nay bạn làm gì?” “Tớ sắp đi chơi với bạn bè.”",
+            "highlight": "vais sortir"
+          }
+        ]
+      },
+      {
+        "id": "a1_u31_rule_02",
+        "kind": "rule",
+        "bodyFr": "On utilise le présent progressif pour décrire une chose que l'on fait au moment où l'on parle.",
+        "bodyVi": "Dùng hiện tại tiếp diễn để mô tả một việc đang làm ngay tại thời điểm nói.",
+        "titleFr": "Le présent progressif : être en train de + infinitif",
+        "titleVi": "Thì hiện tại tiếp diễn: être en train de + động từ nguyên thể",
+        "examples": [
+          {
+            "fr": "« Marie, qu'est-ce que tu fais ? » « Je suis en train de faire mes devoirs. »",
+            "vi": "“Marie, cầu đang làm gì đấy?” “Tớ đang làm bài tập về nhà.”",
+            "highlight": "suis en train de faire"
+          }
+        ]
+      },
+      {
+        "id": "a1_u31_rule_03",
+        "kind": "rule",
+        "bodyFr": "On utilise le passé récent pour raconter une action qui s'est produite peu de temps avant le moment où l'on parle.",
+        "bodyVi": "Dùng quá khứ gần để kể lại một hành động vừa mới xảy ra ít lâu trước thời điểm nói.",
+        "titleFr": "Le passé récent : venir de + infinitif",
+        "titleVi": "Thì quá khứ gần: venir de + động từ nguyên thể",
+        "examples": [
+          {
+            "fr": "Je viens de voir Luc.",
+            "vi": "Tôi vừa mới gặp Luc xong.",
+            "highlight": "viens de voir"
+          }
+        ]
+      },
+      {
+        "id": "a1_u31_rule_04",
+        "kind": "attention",
+        "bodyFr": "N'oubliez pas que « de » devient « d' » devant une voyelle ou un h muet.",
+        "bodyVi": "Lưu ý: Giới từ « de » đổi thành « d' » khi đứng trước một từ bắt đầu bằng nguyên âm hoặc h câm (ví dụ: en train d'écrire, vient d'arriver).",
+        "titleFr": "Élision devant une voyelle",
+        "titleVi": "Lược âm trước nguyên âm",
+        "examples": [
+          {
+            "fr": "Elle vient d'arriver.",
+            "vi": "Cô ấy vừa mới đến.",
+            "highlight": "d'arriver"
+          },
+          {
+            "fr": "Je suis en train d'écrire.",
+            "vi": "Tôi đang viết.",
+            "highlight": "d'écrire"
+          }
+        ]
+      },
+      {
+        "id": "a1_u31_rule_05",
+        "kind": "tip_vi",
+        "bodyFr": "N'oubliez pas de conjuguer les verbes auxiliaires (aller, être, venir) selon le sujet !",
+        "bodyVi": "Người Việt thường quên chia trợ động từ (aller, être, venir) mà giữ nguyên thể. Hãy nhớ luôn chia aller/être/venir theo đúng chủ ngữ, còn động từ chính phía sau mới giữ nguyên thể!",
+        "titleFr": "Lưu ý cho người Việt",
+        "titleVi": "Mẹo tránh lỗi cho người Việt",
+        "examples": [
+          {
+            "fr": "Nous allons faire (KHÔNG NÓI: Nous aller faire)",
+            "vi": "Chúng tôi sắp làm",
+            "highlight": "allons"
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u31_ex01",
+      "exerciseNumber": 1,
+      "type": "sentence_transform",
+      "instructionFr": "Transforme les phrases au présent progressif selon le modèle.",
+      "instructionVi": "Chuyển các câu sang thì hiện tại tiếp diễn (être en train de + V) theo mẫu.",
+      "sourcePage": 74,
+      "grammarTag": "present_progressif",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u31_ex01_i01",
+            "template": "J'écris à nos amis de Provence.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Je suis en train d'écrire à nos amis de Provence.",
+                  "Je suis en train d’écrire à nos amis de Provence."
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ « J' » -> « Je suis en train d'écrire... » (lược âm de -> d' trước écris)."
+          },
+          {
+            "id": "a1_u31_ex01_i02",
+            "template": "Les enfants dorment.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les enfants sont en train de dormir."
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ « Les enfants » (số nhiều) -> « sont en train de dormir »."
+          },
+          {
+            "id": "a1_u31_ex01_i03",
+            "template": "elles font du café.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle sont en train de faire du café.",
+                  "Elles sont en train de faire du café."
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ « elles » -> « sont en train de faire du café »."
+          },
+          {
+            "id": "a1_u31_ex01_i04",
+            "template": "ils prennent l'apéritif.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils sont en train de prendre l'apéritif.",
+                  "Ils sont en train de prendre l’apéritif."
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ « ils » -> « sont en train de prendre l'apéritif »."
+          },
+          {
+            "id": "a1_u31_ex01_i05",
+            "template": "Marthe et Julie parlent de vacances.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elles sont en train de parler de vacances.",
+                  "Marthe et Julie sont en train de parler de vacances."
+                ]
+              }
+            ],
+            "explanationVi": "Marthe et Julie = Elles -> « Elles sont en train de parler de vacances »."
+          },
+          {
+            "id": "a1_u31_ex01_i06",
+            "template": "Ta maman prépare une tarte aux pommes.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ta maman est en train de préparer une tarte aux pommes."
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ « Ta maman » (ngôi elle) -> « est en train de préparer... »."
+          },
+          {
+            "id": "a1_u31_ex01_i07",
+            "template": "Luc lit un bon livre.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Luc est en train de lire un bon livre."
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ « Luc » (ngôi il) -> « est en train de lire... »."
+          },
+          {
+            "id": "a1_u31_ex01_i08",
+            "template": "Nous prenons des photos.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous sommes en train de prendre des photos."
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ « Nous » -> « sommes en train de prendre des photos »."
+          },
+          {
+            "id": "a1_u31_ex01_i09",
+            "template": "Vous écoutez les explications.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous êtes en train d'écouter les explications.",
+                  "Vous êtes en train d’écouter les explications."
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ « Vous » -> « êtes en train d'écouter... » (lược âm de -> d' trước écouter)."
+          },
+          {
+            "id": "a1_u31_ex01_i10",
+            "template": "Tu fais tes valises.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu es en train de faire tes valises."
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ « Tu » -> « es en train de faire tes valises »."
+          }
+        ]
+      },
+      "points": 10,
+      "example": {
+        "promptFr": "Je réponds au professeur.",
+        "answerFr": "Je suis en train de répondre au professeur.",
+        "noteVi": "Sử dụng « être en train de + V-infinitif »"
+      }
+    },
+    {
+      "id": "a1_u31_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec le verbe venir.",
+      "instructionVi": "Hoàn thành câu chia động từ venir ở hiện tại.",
+      "sourcePage": 74,
+      "grammarTag": "passe_recent_venir",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u31_ex02_i01",
+            "template": "1 Elle ___ d'arriver.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vient"
+                ]
+              }
+            ],
+            "explanationVi": "Chia venir theo ngôi « Elle » -> vient."
+          },
+          {
+            "id": "a1_u31_ex02_i02",
+            "template": "2 Marie et Quentin ___ de prendre le métro.",
+            "blanks": [
+              {
+                "accepted": [
+                  "viennent"
+                ]
+              }
+            ],
+            "explanationVi": "Marie et Quentin (ils) -> viennent."
+          },
+          {
+            "id": "a1_u31_ex02_i03",
+            "template": "3 Je ___ de voir la concierge.",
+            "blanks": [
+              {
+                "accepted": [
+                  "viens"
+                ]
+              }
+            ],
+            "explanationVi": "Chia venir theo ngôi « Je » -> viens."
+          },
+          {
+            "id": "a1_u31_ex02_i04",
+            "template": "4 Ses amies ___ de l'inviter au cinéma.",
+            "blanks": [
+              {
+                "accepted": [
+                  "viennent"
+                ]
+              }
+            ],
+            "explanationVi": "Ses amies (elles) -> viennent."
+          },
+          {
+            "id": "a1_u31_ex02_i05",
+            "template": "5 L'avion pour Paris ___ de partir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vient"
+                ]
+              }
+            ],
+            "explanationVi": "L'avion (il) -> vient."
+          },
+          {
+            "id": "a1_u31_ex02_i06",
+            "template": "6 Nous ___ de manger mais il y a encore de la viande pour toi.",
+            "blanks": [
+              {
+                "accepted": [
+                  "venons"
+                ]
+              }
+            ],
+            "explanationVi": "Chia venir theo ngôi « Nous » -> venons."
+          },
+          {
+            "id": "a1_u31_ex02_i07",
+            "template": "7 Tu dois encore parler à Paul mais tu ___ de lui téléphoner.",
+            "blanks": [
+              {
+                "accepted": [
+                  "viens"
+                ]
+              }
+            ],
+            "explanationVi": "Chia venir theo ngôi « tu » -> viens."
+          },
+          {
+            "id": "a1_u31_ex02_i08",
+            "template": "8 Mme Lautrec n'est pas là, elle ___ de sortir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vient"
+                ]
+              }
+            ],
+            "explanationVi": "Chia venir theo ngôi « elle » -> vient."
+          }
+        ]
+      },
+      "points": 8
+    },
+    {
+      "id": "a1_u31_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Réponds en utilisant le futur proche, selon le modèle.",
+      "instructionVi": "Trả lời bằng cách sử dụng thì tương lai gần (futur proche), theo mẫu.",
+      "sourcePage": 75,
+      "grammarTag": "futur_proche",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u31_ex03_i01",
+            "template": "1 « Vous téléphonez à grand-mère quand vous arrivez ? »\n« Oui, ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous allons téléphoner à grand-mère quand nous arrivons.",
+                  "nous allons téléphoner à grand-mère quand nous arrivons",
+                  "nous allons téléphoner à grand-mère quand nous arrivons."
+                ]
+              }
+            ],
+            "explanationVi": "Hỏi « Vous », trả lời « Nous » + allons téléphoner..."
+          },
+          {
+            "id": "a1_u31_ex03_i02",
+            "template": "2 « Tu invites tes amis à ta fête ? »\n« Oui, ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Je vais inviter mes amis à la fête.",
+                  "je vais inviter mes amis à la fête",
+                  "je vais inviter mes amis à la fête.",
+                  "Je vais inviter mes amis à ma fête."
+                ]
+              }
+            ],
+            "explanationVi": "Hỏi « Tu », trả lời « Je » + vais inviter mes amis..."
+          },
+          {
+            "id": "a1_u31_ex03_i03",
+            "template": "3 « Le directeur convoque ses parents ? »\n« Non, ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il ne va pas convoquer ses parents.",
+                  "il ne va pas convoquer ses parents",
+                  "il ne va pas convoquer ses parents."
+                ]
+              }
+            ],
+            "explanationVi": "Thể phủ định của tương lai gần: ne + va + pas + convoquer..."
+          },
+          {
+            "id": "a1_u31_ex03_i04",
+            "template": "4 « Tu accompagnes ton copain au bus ? »\n« Oui, ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Je vais accompagner mon copain au bus.",
+                  "je vais accompagner mon copain au bus",
+                  "je vais accompagner mon copain au bus."
+                ]
+              }
+            ],
+            "explanationVi": "Trả lời « Je » + vais accompagner..."
+          },
+          {
+            "id": "a1_u31_ex03_i05",
+            "template": "5 « Tu fais tes devoirs ? »\n« Oui, ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Je vais faire mes devoirs.",
+                  "je vais faire mes devoirs",
+                  "je vais faire mes devoirs."
+                ]
+              }
+            ],
+            "explanationVi": "Trả lời « Je » + vais faire..."
+          },
+          {
+            "id": "a1_u31_ex03_i06",
+            "template": "6 « Vous écoutez cette cassette aujourd'hui ? »\n« Non, ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous n'allons pas écouter cette cassette aujourd'hui.",
+                  "nous n'allons pas écouter cette cassette aujourd'hui",
+                  "nous n'allons pas écouter cette cassette aujourd'hui.",
+                  "Nous n’allons pas écouter cette cassette aujourd’hui."
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định ngôi Nous: Nous n'allons pas écouter..."
+          },
+          {
+            "id": "a1_u31_ex03_i07",
+            "template": "7 « Ils louent une maison cet été ? »\n« Non, ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils ne vont pas louer une maison en été.",
+                  "ils ne vont pas louer une maison en été",
+                  "Ils ne vont pas louer une maison cet été.",
+                  "ils ne vont pas louer une maison cet été."
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định ngôi Ils: Ils ne vont pas louer..."
+          },
+          {
+            "id": "a1_u31_ex03_i08",
+            "template": "8 « Elle lit ce roman après le déjeuner ? »\n« Oui, ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle va lire ce roman après le déjeuner.",
+                  "elle va lire ce roman après le déjeuner",
+                  "elle va lire ce roman après le déjeuner."
+                ]
+              }
+            ],
+            "explanationVi": "Ngôi Elle: Elle va lire..."
+          },
+          {
+            "id": "a1_u31_ex03_i09",
+            "template": "9 « Ils prennent le métro pour venir ? »\n« Non, ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils ne vont pas prendre le métro pour venir.",
+                  "ils ne vont pas prendre le métro pour venir",
+                  "ils ne vont pas prendre le métro pour venir."
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định ngôi Ils: Ils ne vont pas prendre..."
+          },
+          {
+            "id": "a1_u31_ex03_i10",
+            "template": "10 « Les filles rangent avant de partir ? »\n« Non, ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elles ne vont pas ranger avant de partir.",
+                  "elles ne vont pas ranger avant de partir",
+                  "elles ne vont pas ranger avant de partir."
+                ]
+              }
+            ],
+            "explanationVi": "Les filles = Elles -> Elles ne vont pas ranger..."
+          }
+        ]
+      },
+      "points": 10,
+      "example": {
+        "promptFr": "« Tu pars en Bretagne ? »",
+        "answerFr": "« Oui, je vais partir en Bretagne. »",
+        "noteVi": "Dùng aller + V-infinitif để trả lời."
+      }
+    },
+    {
+      "id": "a1_u31_ex04",
+      "exerciseNumber": 4,
+      "type": "listening_fill_blank",
+      "instructionFr": "Écoute le CD et écris ce que chaque personne va faire demain.",
+      "instructionVi": "Nghe đĩa CD và viết những việc mỗi người sẽ làm vào ngày mai.",
+      "sourcePage": 75,
+      "grammarTag": "futur_proche_listening",
+      "difficulty": 3,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u31_ex04_i01",
+            "template": "CHRISTINE : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Demain, je vais aller chez le coiffeur parce que je dois voir Marc. Nous pensons aller au cinéma pour voir le dernier James Bond.",
+                  "Demain, je vais aller chez le coiffeur parce que je dois voir Marc. Nous pensons aller au cinéma pour voir le dernier James Bond"
+                ]
+              }
+            ],
+            "explanationVi": "Christine nói về kế hoạch đi làm tóc và đi xem phim James Bond với Marc.",
+            "audioTranscriptFr": "CHRISTINE: Demain, je vais aller chez le coiffeur parce que je dois voir Marc. Nous pensons aller au cinéma pour voir le dernier James Bond.",
+            "audioStartSec": 9.02,
+            "audioEndSec": 16.5
+          },
+          {
+            "id": "a1_u31_ex04_i02",
+            "template": "MARION : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Demain, je vais téléphoner à Julie pour aller faire les magasins. Nous allons faire un tour à la FNAC. Après, nous allons retrouver Luc pour aller manger une pizza.",
+                  "Demain, je vais téléphoner à Julie pour aller faire les magasins. Nous allons faire un tour à la FNAC. Après, nous allons retrouver Luc pour aller manger une pizza"
+                ]
+              }
+            ],
+            "explanationVi": "Marion nói về kế hoạch gọi điện cho Julie đi mua sắm, dạo FNAC và ăn pizza với Luc.",
+            "audioTranscriptFr": "MARION: Demain, je vais téléphoner à Julie pour aller faire les magasins. Nous allons faire un tour à la FNAC. Après, nous allons retrouver Luc pour aller manger une pizza.",
+            "audioStartSec": 21.92,
+            "audioEndSec": 31.68
+          },
+          {
+            "id": "a1_u31_ex04_i03",
+            "template": "VINCENT : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Moi, demain je vais faire du tennis avec un copain. Après je vais voir Julie et Luc et nous allons manger une pizza ensemble.",
+                  "Moi, demain je vais faire du tennis avec un copain. Après je vais voir Julie et Luc et nous allons manger une pizza ensemble"
+                ]
+              }
+            ],
+            "explanationVi": "Vincent nói về việc đánh tennis với bạn, sau đó gặp Julie và Luc ăn pizza.",
+            "audioTranscriptFr": "VINCENT: Moi, demain je vais faire du tennis avec un copain. Après je vais voir Julie et Luc et nous allons manger une pizza ensemble.",
+            "audioStartSec": 37.62,
+            "audioEndSec": 44.88
+          },
+          {
+            "id": "a1_u31_ex04_i04",
+            "template": "PASCAL : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Moi, je dois aller acheter un billet de train. Je vais faire un tour à la FNAC. Je vais écrire à Coralie et téléphoner à Vincent.",
+                  "Moi, je dois aller acheter un billet de train. Je vais faire un tour à la FNAC. Je vais écrire à Coralie et téléphoner à Vincent"
+                ]
+              }
+            ],
+            "explanationVi": "Pascal nói về việc đi mua vé tàu, dạo FNAC, viết thư cho Coralie và gọi điện cho Vincent.",
+            "audioTranscriptFr": "PASCAL: Moi, je dois aller acheter un billet de train. Je vais faire un tour à la FNAC. Je vais écrire à Coralie et téléphoner à Vincent.",
+            "audioStartSec": 50.56,
+            "audioEndSec": 57.34
+          }
+        ]
+      },
+      "points": 4,
+      "cdTrackNumber": 38,
+      "audioFile": "a1_cd_38.mp3"
+    },
+    {
+      "id": "a1_u31_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Fais des phrases, selon le modèle.",
+      "instructionVi": "Viết câu theo 3 mốc thời gian (futur proche, présent progressif, passé récent) dựa trên các từ gợi ý.",
+      "sourcePage": 75,
+      "grammarTag": "gallicismes_all_forms",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u31_ex05_i01",
+            "template": "(Marc / rentrer)\n15h30: ___\n16h30: ___\n17h30: ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Marc va rentrer"
+                ]
+              },
+              {
+                "accepted": [
+                  "Marc est en train de rentrer"
+                ]
+              },
+              {
+                "accepted": [
+                  "Marc vient de rentrer"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Marc: va rentrer (futur proche) / est en train de rentrer (présent progressif) / vient de rentrer (passé récent)."
+          },
+          {
+            "id": "a1_u31_ex05_i02",
+            "template": "(Laura / jouer)\n15h30: ___\n16h30: ___\n17h30: ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Laura va jouer"
+                ]
+              },
+              {
+                "accepted": [
+                  "Laura est en train de jouer"
+                ]
+              },
+              {
+                "accepted": [
+                  "Laura vient de jouer"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Laura: va jouer / est en train de jouer / vient de jouer."
+          },
+          {
+            "id": "a1_u31_ex05_i03",
+            "template": "(tu / goûter)\n15h30: ___\n16h30: ___\n17h30: ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu vas goûter",
+                  "tu vas goûter"
+                ]
+              },
+              {
+                "accepted": [
+                  "tu es en train de goûter",
+                  "Tu es en train de goûter"
+                ]
+              },
+              {
+                "accepted": [
+                  "tu viens de goûter",
+                  "Tu viens de goûter"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ tu: tu vas goûter / tu es en train de goûter / tu viens de goûter."
+          },
+          {
+            "id": "a1_u31_ex05_i04",
+            "template": "(les enfants / ranger la chambre)\n15h30: ___\n16h30: ___\n17h30: ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les enfants vont ranger la chambre",
+                  "les enfants vont ranger la chambre"
+                ]
+              },
+              {
+                "accepted": [
+                  "les enfants sont en train de ranger la chambre",
+                  "Les enfants sont en train de ranger la chambre"
+                ]
+              },
+              {
+                "accepted": [
+                  "les enfants viennent de ranger la chambre",
+                  "Les enfants viennent de ranger la chambre"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ les enfants (ils): vont ranger... / sont en train de ranger... / viennent de ranger..."
+          },
+          {
+            "id": "a1_u31_ex05_i05",
+            "template": "(nous / faire de la gym)\n15h30: ___\n16h30: ___\n17h30: ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous allons faire de la gym",
+                  "nous allons faire de la gym"
+                ]
+              },
+              {
+                "accepted": [
+                  "nous sommes en train de faire de la gym",
+                  "Nous sommes en train de faire de la gym"
+                ]
+              },
+              {
+                "accepted": [
+                  "nous venons de faire de la gym",
+                  "Nous venons de faire de la gym"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ nous: nous allons faire... / nous sommes en train de faire... / nous venons de faire..."
+          },
+          {
+            "id": "a1_u31_ex05_i06",
+            "template": "(vous / faire un dessin)\n15h30: ___\n16h30: ___\n17h30: ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous allez faire un dessin",
+                  "vous allez faire un dessin"
+                ]
+              },
+              {
+                "accepted": [
+                  "vous êtes en train de faire un dessin",
+                  "Vous êtes en train de faire un dessin"
+                ]
+              },
+              {
+                "accepted": [
+                  "vous venez de faire un dessin",
+                  "Vous venez de faire un dessin"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ vous: vous allez faire... / vous êtes en train de faire... / vous venez de faire..."
+          }
+        ]
+      },
+      "points": 18,
+      "example": {
+        "promptFr": "15h30 / 16h30 / 17h30 (Je / faire mes devoirs)",
+        "answerFr": "Je vais faire mes devoirs. — Je suis en train de faire mes devoirs. — Je viens de faire mes devoirs.",
+        "noteVi": "Viết lần lượt 3 cấu trúc cho 3 mốc thời gian."
+      }
+    }
+  ]
+}

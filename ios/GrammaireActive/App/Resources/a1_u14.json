@@ -1,0 +1,1384 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u14",
+  "unitNumber": 14,
+  "moduleId": "a1_m03",
+  "titleFr": "Adjectifs démonstratifs et adjectifs possessifs",
+  "titleVi": "Tính từ chỉ định và tính từ sở hữu",
+  "subtitleVi": "Học cách sử dụng tính từ chỉ định (ce, cet, cette, ces) và tính từ sở hữu (mon, ton, son, v.v.) trong tiếng Pháp.",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    35,
+    36,
+    37,
+    93
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_articles"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u02",
+    "a1_u03"
+  ],
+  "nextInSpiralUnitIds": [
+    "a2_u05"
+  ],
+  "autoEvaluationIds": [
+    "a1_ae_09"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Bài học này hướng dẫn cách sử dụng tính từ chỉ định để xác định đối tượng cụ thể và tính từ sở hữu để thể hiện mối quan hệ sở hữu.",
+    "tables": [
+      {
+        "id": "a1_u14_tbl_01",
+        "titleFr": "Les adjectifs démonstratifs",
+        "titleVi": "Tính từ chỉ định",
+        "headers": [
+          "Giống / Số",
+          "SINGULIER (Số ít)",
+          "PLURIEL (Số nhiều)"
+        ],
+        "rows": [
+          [
+            "MASCULIN (Giống đực)",
+            "ce, cet",
+            "ces"
+          ],
+          [
+            "FÉMININ (Giống cái)",
+            "cette",
+            "ces"
+          ]
+        ]
+      },
+      {
+        "id": "a1_u14_tbl_02",
+        "titleFr": "Les adjectifs possessifs",
+        "titleVi": "Tính từ sở hữu",
+        "headers": [
+          "FÉMININ S.",
+          "MASCULIN S.",
+          "FÉMININ P.",
+          "MASCULIN P."
+        ],
+        "rows": [
+          [
+            "ma, mon",
+            "mon",
+            "mes",
+            "mes"
+          ],
+          [
+            "ta, ton",
+            "ton",
+            "tes",
+            "tes"
+          ],
+          [
+            "sa, son",
+            "son",
+            "ses",
+            "ses"
+          ],
+          [
+            "notre",
+            "notre",
+            "nos",
+            "nos"
+          ],
+          [
+            "votre",
+            "votre",
+            "vos",
+            "vos"
+          ],
+          [
+            "leur",
+            "leur",
+            "leurs",
+            "leurs"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a1_u14_rule_01",
+        "kind": "rule",
+        "bodyFr": "Les adjectifs démonstratifs permettent de faire référence à quelqu'un ou quelque chose.",
+        "bodyVi": "Tính từ chỉ định dùng để chỉ định một người hoặc một vật cụ thể (tương đương 'này, kia' trong tiếng Việt).",
+        "titleFr": "Adjectifs démonstratifs",
+        "titleVi": "Tính từ chỉ định",
+        "examples": [
+          {
+            "fr": "ce livre",
+            "vi": "quyển sách này",
+            "highlight": "ce"
+          }
+        ]
+      },
+      {
+        "id": "a1_u14_rule_02",
+        "kind": "attention",
+        "bodyFr": "Devant un nom masculin qui commence par une voyelle ou un h muet, on écrit cet.",
+        "bodyVi": "Trước một danh từ giống đực số ít bắt đầu bằng một nguyên âm hoặc âm h câm, ta dùng cet thay cho ce.",
+        "titleFr": "Attention (Démonstratifs)",
+        "titleVi": "Lưu ý tính từ chỉ định",
+        "examples": [
+          {
+            "fr": "Cet immeuble",
+            "vi": "Tòa nhà này",
+            "highlight": "Cet"
+          },
+          {
+            "fr": "Cet hôtel",
+            "vi": "Khách sạn này",
+            "highlight": "Cet"
+          }
+        ]
+      },
+      {
+        "id": "a1_u14_rule_03",
+        "kind": "rule",
+        "bodyFr": "Les adjectifs possessifs indiquent un lien d'appartenance.",
+        "bodyVi": "Tính từ sở hữu chỉ mối quan hệ sở hữu (của tôi, của bạn, của anh ấy/cô ấy...).",
+        "titleFr": "Adjectifs possessifs",
+        "titleVi": "Tính từ sở hữu",
+        "examples": [
+          {
+            "fr": "mon livre",
+            "vi": "quyển sách của tôi",
+            "highlight": "mon"
+          }
+        ]
+      },
+      {
+        "id": "a1_u14_rule_04",
+        "kind": "attention",
+        "bodyFr": "Devant un mot féminin qui commence par une voyelle ou un h muet, on écrit mon, ton, son.",
+        "bodyVi": "Trước danh từ giống cái số ít bắt đầu bằng một nguyên âm hoặc h câm, ta dùng mon, ton, son thay vì ma, ta, sa để tránh hai nguyên âm đi liền nhau.",
+        "titleFr": "Attention (Possessifs)",
+        "titleVi": "Lưu ý tính từ sở hữu",
+        "examples": [
+          {
+            "fr": "Mon école",
+            "vi": "Trường học của tôi",
+            "highlight": "Mon"
+          },
+          {
+            "fr": "Ton amie",
+            "vi": "Bạn nữ của bạn",
+            "highlight": "Ton"
+          },
+          {
+            "fr": "Son histoire",
+            "vi": "Câu chuyện của cô ấy",
+            "highlight": "Son"
+          }
+        ]
+      },
+      {
+        "id": "a1_u14_rule_05",
+        "kind": "tip_vi",
+        "bodyFr": "En français, l'adjectif possessif s'accorde en genre et en nombre avec le nom de l'objet possédé, non avec le possesseur.",
+        "bodyVi": "Khác với tiếng Việt, tính từ sở hữu tiếng Pháp đứng trước danh từ và hòa hợp theo giống và số của danh từ bị sở hữu chứ không phụ thuộc vào giới tính của chủ sở hữu.",
+        "titleFr": "Mẹo cho người Việt",
+        "titleVi": "Mẹo ghi nhớ hợp giống số",
+        "examples": [
+          {
+            "fr": "Paul regarde sa voiture.",
+            "vi": "Paul (nam) nhìn xe hơi của anh ấy (dùng sa vì voiture là danh từ giống cái).",
+            "highlight": "sa"
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u14_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec un adjectif démonstratif : ce, cet, cette ou ces.",
+      "instructionVi": "Điền tính từ chỉ định thích hợp: ce, cet, cette hoặc ces.",
+      "sourcePage": 35,
+      "grammarTag": "adjectifs_demonstratifs",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u14_ex01_i01",
+            "template": "1 ___ livre",
+            "blanks": [
+              {
+                "accepted": [
+                  "ce"
+                ]
+              }
+            ],
+            "explanationVi": "Livre là danh từ giống đực số ít bắt đầu bằng phụ âm -> dùng 'ce'."
+          },
+          {
+            "id": "a1_u14_ex01_i02",
+            "template": "2 ___ aéroport",
+            "blanks": [
+              {
+                "accepted": [
+                  "cet"
+                ]
+              }
+            ],
+            "explanationVi": "Aéroport là danh từ giống đực bắt đầu bằng nguyên âm 'a' -> dùng 'cet'."
+          },
+          {
+            "id": "a1_u14_ex01_i03",
+            "template": "3 ___ voiture",
+            "blanks": [
+              {
+                "accepted": [
+                  "cette"
+                ]
+              }
+            ],
+            "explanationVi": "Voiture là danh từ giống cái số ít -> dùng 'cette'."
+          },
+          {
+            "id": "a1_u14_ex01_i04",
+            "template": "4 ___ femme",
+            "blanks": [
+              {
+                "accepted": [
+                  "cette"
+                ]
+              }
+            ],
+            "explanationVi": "Femme là danh từ giống cái số ít -> dùng 'cette'."
+          },
+          {
+            "id": "a1_u14_ex01_i05",
+            "template": "5 ___ homme",
+            "blanks": [
+              {
+                "accepted": [
+                  "cet"
+                ]
+              }
+            ],
+            "explanationVi": "Homme là danh từ giống đực số ít bắt đầu bằng h câm -> dùng 'cet'."
+          },
+          {
+            "id": "a1_u14_ex01_i06",
+            "template": "6 ___ clés",
+            "blanks": [
+              {
+                "accepted": [
+                  "ces"
+                ]
+              }
+            ],
+            "explanationVi": "Clés là danh từ số nhiều -> dùng 'ces'."
+          },
+          {
+            "id": "a1_u14_ex01_i07",
+            "template": "7 ___ stylos",
+            "blanks": [
+              {
+                "accepted": [
+                  "ces"
+                ]
+              }
+            ],
+            "explanationVi": "Stylos là danh từ số nhiều -> dùng 'ces'."
+          },
+          {
+            "id": "a1_u14_ex01_i08",
+            "template": "8 ___ cassette",
+            "blanks": [
+              {
+                "accepted": [
+                  "cette"
+                ]
+              }
+            ],
+            "explanationVi": "Cassette là danh từ giống cái số ít -> dùng 'cette'."
+          },
+          {
+            "id": "a1_u14_ex01_i09",
+            "template": "9 ___ gomme",
+            "blanks": [
+              {
+                "accepted": [
+                  "cette"
+                ]
+              }
+            ],
+            "explanationVi": "Gomme là danh từ giống cái số ít -> dùng 'cette'."
+          },
+          {
+            "id": "a1_u14_ex01_i10",
+            "template": "10 ___ chaussures",
+            "blanks": [
+              {
+                "accepted": [
+                  "ces"
+                ]
+              }
+            ],
+            "explanationVi": "Chaussures là danh từ số nhiều -> dùng 'ces'."
+          },
+          {
+            "id": "a1_u14_ex01_i11",
+            "template": "11 ___ histoire",
+            "blanks": [
+              {
+                "accepted": [
+                  "cette"
+                ]
+              }
+            ],
+            "explanationVi": "Histoire là danh từ giống cái số ít -> dùng 'cette'."
+          },
+          {
+            "id": "a1_u14_ex01_i12",
+            "template": "12 ___ agenda",
+            "blanks": [
+              {
+                "accepted": [
+                  "cet"
+                ]
+              }
+            ],
+            "explanationVi": "Agenda là danh từ giống đực bắt đầu bằng nguyên âm 'a' -> dùng 'cet'."
+          },
+          {
+            "id": "a1_u14_ex01_i13",
+            "template": "13 ___ lettre",
+            "blanks": [
+              {
+                "accepted": [
+                  "cette"
+                ]
+              }
+            ],
+            "explanationVi": "Lettre là danh từ giống cái số ít -> dùng 'cette'."
+          },
+          {
+            "id": "a1_u14_ex01_i14",
+            "template": "14 ___ fille",
+            "blanks": [
+              {
+                "accepted": [
+                  "cette"
+                ]
+              }
+            ],
+            "explanationVi": "Fille là danh từ giống cái số ít -> dùng 'cette'."
+          },
+          {
+            "id": "a1_u14_ex01_i15",
+            "template": "15 ___ vestes",
+            "blanks": [
+              {
+                "accepted": [
+                  "ces"
+                ]
+              }
+            ],
+            "explanationVi": "Vestes là danh từ số nhiều -> dùng 'ces'."
+          }
+        ]
+      },
+      "points": 15
+    },
+    {
+      "id": "a1_u14_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec l'adjectif possessif sa, son, ses.",
+      "instructionVi": "Điền tính từ sở hữu sa, son hoặc ses.",
+      "sourcePage": 35,
+      "grammarTag": "adjectifs_possessifs",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u14_ex02_i01",
+            "template": "1 ___ livre",
+            "blanks": [
+              {
+                "accepted": [
+                  "son"
+                ]
+              }
+            ],
+            "explanationVi": "Livre là danh từ giống đực số ít -> dùng 'son'."
+          },
+          {
+            "id": "a1_u14_ex02_i02",
+            "template": "2 ___ aéroport",
+            "blanks": [
+              {
+                "accepted": [
+                  "son"
+                ]
+              }
+            ],
+            "explanationVi": "Aéroport là danh từ giống đực số ít -> dùng 'son'."
+          },
+          {
+            "id": "a1_u14_ex02_i03",
+            "template": "3 ___ voiture",
+            "blanks": [
+              {
+                "accepted": [
+                  "sa"
+                ]
+              }
+            ],
+            "explanationVi": "Voiture là danh từ giống cái số ít -> dùng 'sa'."
+          },
+          {
+            "id": "a1_u14_ex02_i04",
+            "template": "4 ___ femme",
+            "blanks": [
+              {
+                "accepted": [
+                  "sa"
+                ]
+              }
+            ],
+            "explanationVi": "Femme là danh từ giống cái số ít -> dùng 'sa'."
+          },
+          {
+            "id": "a1_u14_ex02_i05",
+            "template": "5 ___ homme",
+            "blanks": [
+              {
+                "accepted": [
+                  "son"
+                ]
+              }
+            ],
+            "explanationVi": "Homme là danh từ giống đực số ít -> dùng 'son'."
+          },
+          {
+            "id": "a1_u14_ex02_i06",
+            "template": "6 ___ clés",
+            "blanks": [
+              {
+                "accepted": [
+                  "ses"
+                ]
+              }
+            ],
+            "explanationVi": "Clés là danh từ số nhiều -> dùng 'ses'."
+          },
+          {
+            "id": "a1_u14_ex02_i07",
+            "template": "7 ___ stylos",
+            "blanks": [
+              {
+                "accepted": [
+                  "ses"
+                ]
+              }
+            ],
+            "explanationVi": "Stylos là danh từ số nhiều -> dùng 'ses'."
+          },
+          {
+            "id": "a1_u14_ex02_i08",
+            "template": "8 ___ cassette",
+            "blanks": [
+              {
+                "accepted": [
+                  "sa"
+                ]
+              }
+            ],
+            "explanationVi": "Cassette là danh từ giống cái số ít -> dùng 'sa'."
+          },
+          {
+            "id": "a1_u14_ex02_i09",
+            "template": "9 ___ gomme",
+            "blanks": [
+              {
+                "accepted": [
+                  "sa"
+                ]
+              }
+            ],
+            "explanationVi": "Gomme là danh từ giống cái số ít -> dùng 'sa'."
+          },
+          {
+            "id": "a1_u14_ex02_i10",
+            "template": "10 ___ chaussures",
+            "blanks": [
+              {
+                "accepted": [
+                  "ses"
+                ]
+              }
+            ],
+            "explanationVi": "Chaussures là danh từ số nhiều -> dùng 'ses'."
+          },
+          {
+            "id": "a1_u14_ex02_i11",
+            "template": "11 ___ histoire",
+            "blanks": [
+              {
+                "accepted": [
+                  "son"
+                ]
+              }
+            ],
+            "explanationVi": "Histoire là danh từ giống cái bắt đầu bằng h câm -> dùng 'son' thay vì 'sa'."
+          },
+          {
+            "id": "a1_u14_ex02_i12",
+            "template": "12 ___ agenda",
+            "blanks": [
+              {
+                "accepted": [
+                  "son"
+                ]
+              }
+            ],
+            "explanationVi": "Agenda là danh từ giống đực số ít -> dùng 'son'."
+          },
+          {
+            "id": "a1_u14_ex02_i13",
+            "template": "13 ___ lettre",
+            "blanks": [
+              {
+                "accepted": [
+                  "sa"
+                ]
+              }
+            ],
+            "explanationVi": "Lettre là danh từ giống cái số ít -> dùng 'sa'."
+          },
+          {
+            "id": "a1_u14_ex02_i14",
+            "template": "14 ___ fille",
+            "blanks": [
+              {
+                "accepted": [
+                  "sa"
+                ]
+              }
+            ],
+            "explanationVi": "Fille là danh từ giống cái số ít -> dùng 'sa'."
+          },
+          {
+            "id": "a1_u14_ex02_i15",
+            "template": "15 ___ parents",
+            "blanks": [
+              {
+                "accepted": [
+                  "ses"
+                ]
+              }
+            ],
+            "explanationVi": "Parents là danh từ số nhiều -> dùng 'ses'."
+          }
+        ]
+      },
+      "points": 15
+    },
+    {
+      "id": "a1_u14_ex03",
+      "exerciseNumber": 3,
+      "type": "inline_choice",
+      "instructionFr": "Souligne la forme correcte.",
+      "instructionVi": "Chọn dạng đúng của tính từ sở hữu.",
+      "sourcePage": 35,
+      "grammarTag": "adjectifs_possessifs",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u14_ex03_i01",
+            "beforeBlank": "1 Ce sont",
+            "options": [
+              "leurs",
+              "leur"
+            ],
+            "correctOption": "leurs",
+            "afterBlank": "affaires ?",
+            "explanationVi": "Affaires là danh từ số nhiều nên dùng 'leurs'."
+          },
+          {
+            "id": "a1_u14_ex03_i02",
+            "beforeBlank": "2",
+            "options": [
+              "Ta",
+              "Ton"
+            ],
+            "correctOption": "Ton",
+            "afterBlank": "blouson est sale.",
+            "explanationVi": "Blouson là danh từ giống đực số ít nên dùng 'ton'."
+          },
+          {
+            "id": "a1_u14_ex03_i03",
+            "beforeBlank": "3",
+            "options": [
+              "Vos",
+              "Votre"
+            ],
+            "correctOption": "Vos",
+            "afterBlank": "livres sont sur la table.",
+            "explanationVi": "Livres là danh từ số nhiều nên dùng 'vos'."
+          },
+          {
+            "id": "a1_u14_ex03_i04",
+            "beforeBlank": "4",
+            "options": [
+              "Sa",
+              "Son"
+            ],
+            "correctOption": "Son",
+            "afterBlank": "vélo est dans le garage.",
+            "explanationVi": "Vélo là danh từ giống đực số ít nên dùng 'son'."
+          },
+          {
+            "id": "a1_u14_ex03_i05",
+            "beforeBlank": "5",
+            "options": [
+              "Leur",
+              "Leurs"
+            ],
+            "correctOption": "Leur",
+            "afterBlank": "chien est dans sa niche.",
+            "explanationVi": "Chien là danh từ số ít nên dùng 'leur'."
+          },
+          {
+            "id": "a1_u14_ex03_i06",
+            "beforeBlank": "6",
+            "options": [
+              "Son",
+              "Sa"
+            ],
+            "correctOption": "Son",
+            "afterBlank": "ami habite à Angoulême.",
+            "explanationVi": "Ami bắt đầu bằng nguyên âm nên dùng 'son'."
+          },
+          {
+            "id": "a1_u14_ex03_i07",
+            "beforeBlank": "7",
+            "options": [
+              "Tes",
+              "Ton"
+            ],
+            "correctOption": "Tes",
+            "afterBlank": "skis sont trop longs.",
+            "explanationVi": "Skis là danh từ số nhiều nên dùng 'tes'."
+          },
+          {
+            "id": "a1_u14_ex03_i08",
+            "beforeBlank": "8",
+            "options": [
+              "Notre",
+              "Nos"
+            ],
+            "correctOption": "Notre",
+            "afterBlank": "chambre est lumineuse.",
+            "explanationVi": "Chambre là danh từ số ít nên dùng 'notre'."
+          }
+        ]
+      },
+      "points": 8,
+      "example": {
+        "promptFr": "« C'est ton / ta voiture ? »",
+        "answerFr": "ta",
+        "noteVi": "Voiture là danh từ giống cái nên dùng 'ta'."
+      }
+    },
+    {
+      "id": "a1_u14_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Forme des phrases selon le modèle.",
+      "instructionVi": "Viết lại câu theo mẫu.",
+      "sourcePage": 36,
+      "grammarTag": "adjectifs_possessifs",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u14_ex04_i01",
+            "template": "1 Ce stylo est à toi.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "C’est ton stylo.",
+                  "C'est ton stylo."
+                ]
+              }
+            ],
+            "explanationVi": "Stylo là giống đực số ít thuộc về 'toi' -> 'C'est ton stylo.'"
+          },
+          {
+            "id": "a1_u14_ex04_i02",
+            "template": "2 Cette voiture est à mon père.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "C’est sa voiture.",
+                  "C'est sa voiture."
+                ]
+              }
+            ],
+            "explanationVi": "Voiture là giống cái số ít thuộc về 'mon père' (il) -> 'C'est sa voiture.'"
+          },
+          {
+            "id": "a1_u14_ex04_i03",
+            "template": "3 Ces clés sont à Pierre et Michèle.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ce sont leurs clés.",
+                  "Ce sont leurs cles."
+                ]
+              }
+            ],
+            "explanationVi": "Clés là số nhiều thuộc về 'Pierre et Michèle' (ils) -> 'Ce sont leurs clés.'"
+          },
+          {
+            "id": "a1_u14_ex04_i04",
+            "template": "4 Ce jardin est aux Duval.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "C’est leur jardin.",
+                  "C'est leur jardin."
+                ]
+              }
+            ],
+            "explanationVi": "Jardin là giống đực số ít thuộc về gia đình Duval (ils) -> 'C'est leur jardin.'"
+          },
+          {
+            "id": "a1_u14_ex04_i05",
+            "template": "5 Ce livre est à Sophie.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "C’est son livre.",
+                  "C'est son livre."
+                ]
+              }
+            ],
+            "explanationVi": "Livre là giống đực số ít thuộc về Sophie (elle) -> 'C'est son livre.'"
+          },
+          {
+            "id": "a1_u14_ex04_i06",
+            "template": "6 Ces lunettes sont à moi.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ce sont mes lunettes."
+                ]
+              }
+            ],
+            "explanationVi": "Lunettes là số nhiều thuộc về 'moi' -> 'Ce sont mes lunettes.'"
+          },
+          {
+            "id": "a1_u14_ex04_i07",
+            "template": "7 Ce disque est à Pauline et Marc.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "C’est leur disque.",
+                  "C'est leur disque."
+                ]
+              }
+            ],
+            "explanationVi": "Disque là giống đực số ít thuộc về Pauline và Marc (ils) -> 'C'est leur disque.'"
+          },
+          {
+            "id": "a1_u14_ex04_i08",
+            "template": "8 Cette auto est à M. Michard.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "C’est son auto.",
+                  "C'est son auto."
+                ]
+              }
+            ],
+            "explanationVi": "Auto bắt đầu bằng nguyên âm thuộc về M. Michard -> 'C'est son auto.'"
+          },
+          {
+            "id": "a1_u14_ex04_i09",
+            "template": "9 Ces ballons sont aux enfants.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ce sont leurs ballons."
+                ]
+              }
+            ],
+            "explanationVi": "Ballons là số nhiều thuộc về bọn trẻ (ils) -> 'Ce sont leurs ballons.'"
+          },
+          {
+            "id": "a1_u14_ex04_i10",
+            "template": "10 Cette classe est à nous.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "C’est notre classe.",
+                  "C'est notre classe."
+                ]
+              }
+            ],
+            "explanationVi": "Classe là số ít thuộc về 'nous' -> 'C'est notre classe.'"
+          }
+        ]
+      },
+      "points": 10,
+      "example": {
+        "promptFr": "Cette gomme est à moi.\nCes affaires sont à Marie.",
+        "answerFr": "C'est ma gomme.\nCe sont ses affaires.",
+        "noteVi": "Chuyển cấu trúc 'être à + đại từ/tên' sang dạng dùng tính từ sở hữu."
+      }
+    },
+    {
+      "id": "a1_u14_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Regarde les dessins et complète les phrases, en utilisant les adjectifs possessifs.",
+      "instructionVi": "Quan sát tranh và hoàn thành câu sử dụng tính từ sở hữu.",
+      "sourcePage": 36,
+      "grammarTag": "adjectifs_possessifs",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u14_ex05_i01",
+            "template": "Sur le lit de Paul, il y a : 1 ___ livres, 2 ___ chien, 3 ___ t-shirt.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ses"
+                ]
+              },
+              {
+                "accepted": [
+                  "son"
+                ]
+              },
+              {
+                "accepted": [
+                  "son"
+                ]
+              }
+            ],
+            "explanationVi": "Livres (số nhiều -> ses), chien (giống đực -> son), t-shirt (giống đực -> son).",
+            "visualCue": "🛏️🐶",
+            "visualCaptionVi": "Giường của Paul"
+          },
+          {
+            "id": "a1_u14_ex05_i02",
+            "template": "Sur le bureau de Sophie, il y a : 1 ___ chat, 2 ___ chaussures, 3 ___ CD.",
+            "blanks": [
+              {
+                "accepted": [
+                  "son"
+                ]
+              },
+              {
+                "accepted": [
+                  "ses"
+                ]
+              },
+              {
+                "accepted": [
+                  "son"
+                ]
+              }
+            ],
+            "explanationVi": "Chat (giống đực -> son), chaussures (số nhiều -> ses), CD (giống đực -> son).",
+            "visualCue": "🖥️🐈",
+            "visualCaptionVi": "Bàn học của Sophie"
+          },
+          {
+            "id": "a1_u14_ex05_i03",
+            "template": "Sur la chaise de Clara, il y a : 1 ___ portable, 2 ___ montre, 3 ___ pull.",
+            "blanks": [
+              {
+                "accepted": [
+                  "son"
+                ]
+              },
+              {
+                "accepted": [
+                  "sa"
+                ]
+              },
+              {
+                "accepted": [
+                  "son"
+                ]
+              }
+            ],
+            "explanationVi": "Portable (giống đực -> son), montre (giống cái -> sa), pull (giống đực -> son).",
+            "visualCue": "🪑📱",
+            "visualCaptionVi": "Ghế của Clara"
+          },
+          {
+            "id": "a1_u14_ex05_i04",
+            "template": "Dans le garage de Justine, il y a : 1 ___ voiture, 2 ___ sac-à-dos, 3 ___ vélo.",
+            "blanks": [
+              {
+                "accepted": [
+                  "sa"
+                ]
+              },
+              {
+                "accepted": [
+                  "son"
+                ]
+              },
+              {
+                "accepted": [
+                  "son"
+                ]
+              }
+            ],
+            "explanationVi": "Voiture (giống cái -> sa), sac-à-dos (giống đực -> son), vélo (giống đực -> son).",
+            "visualCue": "🚗🚲",
+            "visualCaptionVi": "Gara của Justine"
+          }
+        ]
+      },
+      "points": 12
+    },
+    {
+      "id": "a1_u14_ex06",
+      "exerciseNumber": 6,
+      "type": "inline_choice",
+      "instructionFr": "Écoute le CD et souligne l'expression que tu entends.",
+      "instructionVi": "Nghe CD và gạch chân / chọn cụm từ bạn nghe được.",
+      "sourcePage": 37,
+      "grammarTag": "adjectifs_demonstratifs",
+      "difficulty": 1,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u14_ex06_i01",
+            "beforeBlank": "1",
+            "options": [
+              "cette maison",
+              "ces maisons"
+            ],
+            "correctOption": "ces maisons",
+            "afterBlank": "",
+            "explanationVi": "Nghe rõ 'Ces maisons sont neuves.' (Maisons ở dạng số nhiều).",
+            "audioStartSec": 8.74,
+            "audioEndSec": 10.52,
+            "audioTranscriptFr": "Ces maisons sont neuves."
+          },
+          {
+            "id": "a1_u14_ex06_i02",
+            "beforeBlank": "2",
+            "options": [
+              "cet homme",
+              "ces hommes"
+            ],
+            "correctOption": "cet homme",
+            "afterBlank": "",
+            "explanationVi": "Nghe rõ 'Cet homme marche lentement.' (Homme ở dạng số ít).",
+            "audioStartSec": 13.68,
+            "audioEndSec": 16.28,
+            "audioTranscriptFr": "Cet homme marche lentement."
+          },
+          {
+            "id": "a1_u14_ex06_i03",
+            "beforeBlank": "3",
+            "options": [
+              "ce garage",
+              "ces garages"
+            ],
+            "correctOption": "ces garages",
+            "afterBlank": "",
+            "explanationVi": "Nghe rõ 'Ces garages sont trop petits.' (Garages ở dạng số nhiều).",
+            "audioStartSec": 20.58,
+            "audioEndSec": 22.88,
+            "audioTranscriptFr": "Ces garages sont trop petits."
+          },
+          {
+            "id": "a1_u14_ex06_i04",
+            "beforeBlank": "4",
+            "options": [
+              "ces enfants",
+              "cet enfant"
+            ],
+            "correctOption": "cet enfant",
+            "afterBlank": "",
+            "explanationVi": "Nghe rõ 'Cet enfant est bruyant.' (Enfant ở dạng số ít).",
+            "audioStartSec": 26.2,
+            "audioEndSec": 28.36,
+            "audioTranscriptFr": "Cet enfant est bruyant."
+          },
+          {
+            "id": "a1_u14_ex06_i05",
+            "beforeBlank": "5",
+            "options": [
+              "ces amis",
+              "cette amie"
+            ],
+            "correctOption": "cette amie",
+            "afterBlank": "",
+            "explanationVi": "Nghe rõ 'Cette amie est serviable.' (Amie ở dạng số ít giống cái).",
+            "audioStartSec": 32.86,
+            "audioEndSec": 34.94,
+            "audioTranscriptFr": "Cette amie est serviable."
+          },
+          {
+            "id": "a1_u14_ex06_i06",
+            "beforeBlank": "6",
+            "options": [
+              "ce montre",
+              "ces montres"
+            ],
+            "correctOption": "ces montres",
+            "afterBlank": "",
+            "explanationVi": "Nghe rõ 'Ces montres sont larges.' (Montres ở dạng số nhiều).",
+            "audioStartSec": 38.4,
+            "audioEndSec": 40.32,
+            "audioTranscriptFr": "Ces montres sont larges."
+          },
+          {
+            "id": "a1_u14_ex06_i07",
+            "beforeBlank": "7",
+            "options": [
+              "cet ordinateur",
+              "cette ordinateur"
+            ],
+            "correctOption": "cet ordinateur",
+            "afterBlank": "",
+            "explanationVi": "Nghe rõ 'Cet ordinateur est trop cher.' (Ordinateur là giống đực số ít).",
+            "audioStartSec": 44.36,
+            "audioEndSec": 46.78,
+            "audioTranscriptFr": "Cet ordinateur est trop cher."
+          },
+          {
+            "id": "a1_u14_ex06_i08",
+            "beforeBlank": "8",
+            "options": [
+              "ces pantalons",
+              "ce pantalon"
+            ],
+            "correctOption": "ce pantalon",
+            "afterBlank": "",
+            "explanationVi": "Nghe rõ 'Ce pantalon est trop long.' (Pantalon ở dạng số ít).",
+            "audioStartSec": 50.48,
+            "audioEndSec": 52.64,
+            "audioTranscriptFr": "Ce pantalon est trop long."
+          },
+          {
+            "id": "a1_u14_ex06_i09",
+            "beforeBlank": "9",
+            "options": [
+              "cette émission",
+              "cet émission"
+            ],
+            "correctOption": "cette émission",
+            "afterBlank": "",
+            "explanationVi": "Nghe rõ 'Cette émission est bien.' (Émission là giống cái số ít).",
+            "audioStartSec": 57.96,
+            "audioEndSec": 59.88,
+            "audioTranscriptFr": "Cette émission est bien."
+          },
+          {
+            "id": "a1_u14_ex06_i10",
+            "beforeBlank": "10",
+            "options": [
+              "ce animal",
+              "cet animal"
+            ],
+            "correctOption": "cet animal",
+            "afterBlank": "",
+            "explanationVi": "Nghe rõ 'Cet animal est effrayant.' (Animal là giống đực bắt đầu bằng nguyên âm).",
+            "audioStartSec": 63.38,
+            "audioEndSec": 65.68,
+            "audioTranscriptFr": "Cet animal est effrayant."
+          }
+        ]
+      },
+      "points": 10,
+      "cdTrackNumber": 20,
+      "audioFile": "a1_cd_20.mp3"
+    },
+    {
+      "id": "a1_u14_ex07",
+      "exerciseNumber": 7,
+      "type": "fill_in_blank",
+      "instructionFr": "La famille Mercier part en vacances ! Lis le dialogue et complète avec les adjectifs possessifs ou démonstratifs corrects.",
+      "instructionVi": "Gia đình Mercier đi nghỉ mát! Đọc đoạn hội thoại và điền tính từ sở hữu hoặc chỉ định thích hợp.",
+      "sourcePage": 37,
+      "grammarTag": "mixte_possessifs_demonstratifs",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u14_ex07_i01",
+            "template": "Mme Tissier : Christelle, c’est (1) ___ valise ? — Christelle : Oui maman, c’est (2) ___ valise !",
+            "blanks": [
+              {
+                "accepted": [
+                  "ta"
+                ]
+              },
+              {
+                "accepted": [
+                  "ma"
+                ]
+              }
+            ],
+            "explanationVi": "(1) Hỏi đối phương 'va-li của con' -> ta; (2) Trả lời 'va-li của con' -> ma."
+          },
+          {
+            "id": "a1_u14_ex07_i02",
+            "template": "Mme Tissier : Et (3) ___ sac, il est à (4) ___ frère ? — Paul : Mais non, (5) ___ sac est là...",
+            "blanks": [
+              {
+                "accepted": [
+                  "ce"
+                ]
+              },
+              {
+                "accepted": [
+                  "ton"
+                ]
+              },
+              {
+                "accepted": [
+                  "mon"
+                ]
+              }
+            ],
+            "explanationVi": "(3) Chỉ cái túi đó -> ce; (4) Anh của em -> ton; (5) Túi của con -> mon."
+          },
+          {
+            "id": "a1_u14_ex07_i03",
+            "template": "... dans l’entrée, à côté de (6) ___ blouson et de (7) ___ chaussures.",
+            "blanks": [
+              {
+                "accepted": [
+                  "mon",
+                  "ma",
+                  "ton",
+                  "ta"
+                ]
+              },
+              {
+                "accepted": [
+                  "mes",
+                  "tes"
+                ]
+              }
+            ],
+            "explanationVi": "(6) Áo khoác blouson (giống đực số ít) -> mon / ton; (7) Đôi giày chaussures (số nhiều) -> mes / tes."
+          },
+          {
+            "id": "a1_u14_ex07_i04",
+            "template": "Christelle : Je ne trouve pas (8) ___ carte d’identité ! — Mme Tissier : Chérie, (9) ___ papiers sont sur la table, là, avec (10) ___ Mp3 !",
+            "blanks": [
+              {
+                "accepted": [
+                  "ma"
+                ]
+              },
+              {
+                "accepted": [
+                  "tes"
+                ]
+              },
+              {
+                "accepted": [
+                  "ton",
+                  "mon"
+                ]
+              }
+            ],
+            "explanationVi": "(8) Thẻ của con -> ma; (9) Giấy tờ số nhiều của con -> tes; (10) Đồ chơi Mp3 của con -> ton (theo đáp án chính thức là ton Mp3)."
+          },
+          {
+            "id": "a1_u14_ex07_i05",
+            "template": "M. Tissier : Qui a (11) ___ billets ? — Mme Tissier : Tous (12) ___ billets sont dans (13) ___ enveloppe.",
+            "blanks": [
+              {
+                "accepted": [
+                  "mes"
+                ]
+              },
+              {
+                "accepted": [
+                  "tes"
+                ]
+              },
+              {
+                "accepted": [
+                  "cette",
+                  "mon"
+                ]
+              }
+            ],
+            "explanationVi": "(11) Vé của anh -> mes; (12) Vé của anh -> tes; (13) Phong bì này -> cette / mon."
+          },
+          {
+            "id": "a1_u14_ex07_i06",
+            "template": "M. Tissier : Les enfants, (14) ___ affaires sont prêtes ? — Paul : Maman ! je prends (15) ___ écharpe ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "vos"
+                ]
+              },
+              {
+                "accepted": [
+                  "cette",
+                  "mon"
+                ]
+              }
+            ],
+            "explanationVi": "(14) Đồ đạc số nhiều của các con -> vos; (15) Khăn quàng cổ này -> cette / mon."
+          },
+          {
+            "id": "a1_u14_ex07_i07",
+            "template": "Christelle : Maman ! Où est (16) ___ blouson ? — Mme Tissier : Demandez à (17) ___ père. Moi aussi, je dois préparer (18) ___ affaires.",
+            "blanks": [
+              {
+                "accepted": [
+                  "mon"
+                ]
+              },
+              {
+                "accepted": [
+                  "votre"
+                ]
+              },
+              {
+                "accepted": [
+                  "mes"
+                ]
+              }
+            ],
+            "explanationVi": "(16) Áo khoác của con -> mon; (17) Bố của các con -> votre; (18) Đồ đạc của mẹ -> mes."
+          },
+          {
+            "id": "a1_u14_ex07_i08",
+            "template": "M. Tissier : Christelle, cherche (19) ___ blouson, vite. Paul, aide-moi à porter (20) ___ valises.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ton"
+                ]
+              },
+              {
+                "accepted": [
+                  "ces"
+                ]
+              }
+            ],
+            "explanationVi": "(19) Áo khoác của con -> ton; (20) Những va-li này -> ces."
+          },
+          {
+            "id": "a1_u14_ex07_i09",
+            "template": "Paul : Une minute, je change (21) ___ chaussures. — Christelle : Finalement, je préfère prendre (22) ___ anorak-là.",
+            "blanks": [
+              {
+                "accepted": [
+                  "mes"
+                ]
+              },
+              {
+                "accepted": [
+                  "cet",
+                  "cette"
+                ]
+              }
+            ],
+            "explanationVi": "(21) Giày của con -> mes; (22) Anorak là danh từ giống đực bắt đầu bằng nguyên âm -> cet (đáp án chính thức cho phép cet / cette)."
+          },
+          {
+            "id": "a1_u14_ex07_i10",
+            "template": "M. Tissier : Bon... Est-ce que (23) ___ mère est prête ? — Mme Tissier : Presque ! Et les enfants alors, ils ont fini avec (24) ___ chaussures et (25) ___ blousons et sont prêts à partir ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "votre"
+                ]
+              },
+              {
+                "accepted": [
+                  "leurs"
+                ]
+              },
+              {
+                "accepted": [
+                  "leurs"
+                ]
+              }
+            ],
+            "explanationVi": "(23) Mẹ của các con -> votre; (24) Giày của họ (các con) -> leurs; (25) Áo khoác của họ -> leurs."
+          },
+          {
+            "id": "a1_u14_ex07_i11",
+            "template": "Les enfants : Presque ! — Mme Tissier : Bon, où est (26) ___ appareil photo ? vous avez (27) ___ appareil photo ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "mon"
+                ]
+              },
+              {
+                "accepted": [
+                  "l’",
+                  "l'",
+                  "mon"
+                ]
+              }
+            ],
+            "explanationVi": "(26) Máy ảnh của mẹ -> mon; (27) Máy ảnh đó / của mẹ -> l' / mon."
+          },
+          {
+            "id": "a1_u14_ex07_i12",
+            "template": "Paul : Non maman ! — Christelle : Moi, je ne l'ai pas... — M. Tissier : Il n'est pas dans (28) ___ valise ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "ta"
+                ]
+              }
+            ],
+            "explanationVi": "(28) Va-li của em -> ta."
+          },
+          {
+            "id": "a1_u14_ex07_i13",
+            "template": "Mme Tissier : (29) ___ vacances commencent mal !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nos",
+                  "Ces",
+                  "Mes"
+                ]
+              }
+            ],
+            "explanationVi": "(29) Kỳ nghỉ của chúng ta / này -> Nos / Ces / Mes."
+          }
+        ]
+      },
+      "points": 29
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0.0",
-  "defaultModel": "gemini-3.8-flash",
+  "defaultModel": "gemini-3.5-flash-lite",
   "verifyModel": "gemini-3.6-flash",
-  "fallbackModels": ["gemini-3.8-flash", "gemini-3.5-flash-lite"],
+  "fallbackModels": ["gemini-3.6-flash", "gemini-3.5-flash-lite"],
   "complexModel": "gemini-4-argon",
   "defaultDpi": 200,
   "books": {

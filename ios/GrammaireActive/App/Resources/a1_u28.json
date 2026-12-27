@@ -1,0 +1,1099 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u28",
+  "unitNumber": 28,
+  "moduleId": "a1_m05",
+  "titleFr": "Exprimer une quantité",
+  "titleVi": "Diễn đạt số lượng (mạo từ bộ phận)",
+  "subtitleVi": "Học cách diễn đạt số lượng xác định và không xác định bằng mạo từ bộ phận (du, de la, de l', des) và các cụm từ chỉ lượng.",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    67,
+    68,
+    69,
+    95
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_articles"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u02"
+  ],
+  "nextInSpiralUnitIds": [
+    "a2_u04"
+  ],
+  "autoEvaluationIds": [
+    "a1_ae_14"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Bài học hướng dẫn cách diễn đạt số lượng xác định (un kg de, un peu de, beaucoup de...) và số lượng không xác định bằng mạo từ bộ phận (du, de la, de l', des), cùng sự biến đổi thành 'de/d'' trong câu phủ định.",
+    "tables": [
+      {
+        "id": "a1_u28_tbl_01",
+        "titleFr": "Les articles partitifs",
+        "titleVi": "Mạo từ bộ phận",
+        "headers": [
+          "",
+          "SINGULIER",
+          "PLURIEL"
+        ],
+        "rows": [
+          [
+            "MASCULIN",
+            "du / de l'",
+            "des"
+          ],
+          [
+            "FÉMININ",
+            "de la / de l'",
+            "des"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a1_u28_rule_01",
+        "kind": "rule",
+        "bodyFr": "On peut exprimer une quantité déterminée avec des noms de mesure (un kg de sucre, un quartier de pomme, une part de gâteau) ou avec des adverbes de quantité : un peu de, beaucoup de, assez de, pas de.",
+        "bodyVi": "Diễn đạt số lượng xác định bằng danh từ đo lường (un kg de sucre, un quartier de pomme...) hoặc trạng từ chỉ lượng (un peu de, beaucoup de, assez de, pas de).",
+        "titleFr": "Quantité déterminée",
+        "titleVi": "Số lượng xác định",
+        "examples": [
+          {
+            "fr": "Un peu de pain",
+            "vi": "Một ít bánh mì",
+            "highlight": "Un peu de"
+          },
+          {
+            "fr": "Assez de lait",
+            "vi": "Đủ sữa",
+            "highlight": "Assez de"
+          },
+          {
+            "fr": "Beaucoup de pâtes",
+            "vi": "Rất nhiều mì ý",
+            "highlight": "Beaucoup de"
+          },
+          {
+            "fr": "Pas de beurre",
+            "vi": "Không có bơ",
+            "highlight": "Pas de"
+          }
+        ]
+      },
+      {
+        "id": "a1_u28_rule_02",
+        "kind": "attention",
+        "bodyFr": "Devant une voyelle ou un h muet, de devenant d' (ex: Il y a un litre d'eau dans la bouteille / Il y a beaucoup d'écoles dans ta ville).",
+        "bodyVi": "Trước nguyên âm hoặc h câm, de chuyển thành d' (ví dụ: un litre d'eau, beaucoup d'écoles).",
+        "titleFr": "Attention !",
+        "titleVi": "Chú ý !",
+        "examples": [
+          {
+            "fr": "Il y a un litre d'eau dans la bouteille.",
+            "vi": "Có một lít nước trong chai."
+          },
+          {
+            "fr": "Il y a beaucoup d'écoles dans ta ville.",
+            "vi": "Có rất nhiều trường học trong thành phố của bạn."
+          }
+        ]
+      },
+      {
+        "id": "a1_u28_rule_03",
+        "kind": "rule",
+        "bodyFr": "On utilise du (masculin singulier), de la (féminin singulier), de l' (devant voyelle/h muet) et des (pluriel) pour indiquer une quantité indéterminée d'une chose qu'on ne peut pas compter.",
+        "bodyVi": "Sử dụng du (giống đực số ít), de la (giống cái số ít), de l' (trước nguyên âm/h câm) và des (số nhiều) để chỉ một lượng không xác định của vật không đếm được.",
+        "titleFr": "Quantité indéterminée : du, de la, des",
+        "titleVi": "Số lượng không xác định: mạo từ bộ phận",
+        "examples": [
+          {
+            "fr": "Il y a du sucre dans le gâteau.",
+            "vi": "Có đường trong bánh ngọt."
+          },
+          {
+            "fr": "Il y a de la tarte pour le dessert.",
+            "vi": "Có bánh tart cho món tráng miệng."
+          },
+          {
+            "fr": "Il y a de l'herbe dans le jardin.",
+            "vi": "Có cỏ trong vườn."
+          },
+          {
+            "fr": "Il y a des jeux dans le parc.",
+            "vi": "Có các trò chơi trong công viên."
+          }
+        ]
+      },
+      {
+        "id": "a1_u28_rule_04",
+        "kind": "tip_vi",
+        "bodyFr": "En vietnamien, les articles partitifs n'existent pas. En français, ils sont obligatoires devant les noms indénombrables (du riz, de l'eau). N'oubliez jamais qu'après la négation (ne... pas) ou une expression de quantité (beaucoup, un peu...), 'du/de la/des' se réduisent toujours à 'de' ou 'd'' !",
+        "bodyVi": "Tiếng Việt không có mạo từ bộ phận, nhưng trong tiếng Pháp mạo từ bộ phận (du, de la, de l', des) là bắt buộc với danh từ không đếm được. Nhớ quy tắc vàng: Sau câu phủ định (ne... pas) hoặc từ chỉ lượng (beaucoup, un peu...), du/de la/des LUÔN ĐỔI THÀNH 'de' hoặc 'd''!",
+        "titleFr": "Mẹo cho người Việt",
+        "titleVi": "Lưu ý quan trọng cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u28_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Fais des phrases selon le modèle.",
+      "instructionVi": "Viết câu theo mẫu.",
+      "sourcePage": 67,
+      "grammarTag": "articles_partitifs",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u28_ex01_i01",
+            "template": "1 Les Anglais : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils aiment la sauce à la menthe. Ils mangent de la sauce à la menthe."
+                ]
+              }
+            ],
+            "explanationVi": "'sauce à la menthe' là danh từ giống cái số ít nên dùng 'de la'."
+          },
+          {
+            "id": "a1_u28_ex01_i02",
+            "template": "2 Les Chinois : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils aiment le riz. Ils mangent du riz."
+                ]
+              }
+            ],
+            "explanationVi": "'riz' là danh từ giống đực số ít nên dùng 'du'."
+          },
+          {
+            "id": "a1_u28_ex01_i03",
+            "template": "3 Les Grecs : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils aiment la feta. Ils mangent de la feta."
+                ]
+              }
+            ],
+            "explanationVi": "'feta' là danh từ giống cái số ít nên dùng 'de la'."
+          },
+          {
+            "id": "a1_u28_ex01_i04",
+            "template": "4 Les Suisses : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils aiment le chocolat. Ils mangent du chocolat."
+                ]
+              }
+            ],
+            "explanationVi": "'chocolat' là danh từ giống đực số ít nên dùng 'du'."
+          },
+          {
+            "id": "a1_u28_ex01_i05",
+            "template": "5 Les Arabes : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils aiment le couscous. Ils mangent du couscous."
+                ]
+              }
+            ],
+            "explanationVi": "'couscous' là danh từ giống đực số ít nên dùng 'du'."
+          },
+          {
+            "id": "a1_u28_ex01_i06",
+            "template": "6 Les Américains : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils aiment les hamburgers. Ils mangent des hamburgers."
+                ]
+              }
+            ],
+            "explanationVi": "'hamburgers' là danh từ số nhiều nên dùng 'des'."
+          },
+          {
+            "id": "a1_u28_ex01_i07",
+            "template": "7 Les Indiens : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils aiment le curry. Ils mangent du curry."
+                ]
+              }
+            ],
+            "explanationVi": "'curry' là danh từ giống đực số ít nên dùng 'du'."
+          },
+          {
+            "id": "a1_u28_ex01_i08",
+            "template": "8 Les enfants : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils aiment les bonbons. Ils mangent des bonbons."
+                ]
+              }
+            ],
+            "explanationVi": "'bonbons' là danh từ số nhiều nên dùng 'des'."
+          }
+        ]
+      },
+      "points": 8,
+      "example": {
+        "promptFr": "Les Italiens : les pâtes -> Ils aiment les pâtes. Ils mangent des pâtes.",
+        "noteVi": "Sử dụng 'aiment' + mạo từ xác định và 'mangent' + mạo từ bộ phận."
+      }
+    },
+    {
+      "id": "a1_u28_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète comme dans l'exemple.",
+      "instructionVi": "Điền vào chỗ trống theo mẫu hình ảnh.",
+      "sourcePage": 68,
+      "grammarTag": "quantite_expressions",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u28_ex02_i01",
+            "template": "1 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "De l'eau",
+                  "De l’eau"
+                ]
+              }
+            ],
+            "explanationVi": "Mạo từ bộ phận đứng trước danh từ giống cái số ít bắt đầu bằng nguyên âm: 'De l'eau'."
+          },
+          {
+            "id": "a1_u28_ex02_i02",
+            "template": "2 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Un peu d'eau",
+                  "Un peu d’eau"
+                ]
+              }
+            ],
+            "explanationVi": "Cụm từ chỉ lượng 'un peu de' + nguyên âm biến đổi thành 'un peu d''."
+          },
+          {
+            "id": "a1_u28_ex02_i03",
+            "template": "3 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Du sucre"
+                ]
+              }
+            ],
+            "explanationVi": "Danh từ giống đực số ít không đếm được dùng mạo từ bộ phận 'du'."
+          },
+          {
+            "id": "a1_u28_ex02_i04",
+            "template": "4 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "1 kg de sucre",
+                  "1kg de sucre"
+                ]
+              }
+            ],
+            "explanationVi": "Sau đơn vị đo khối lượng '1 kg', dùng 'de'."
+          },
+          {
+            "id": "a1_u28_ex02_i05",
+            "template": "5 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Du café"
+                ]
+              }
+            ],
+            "explanationVi": "Cà phê là danh từ giống đực số ít không đếm được, dùng 'du'."
+          },
+          {
+            "id": "a1_u28_ex02_i06",
+            "template": "6 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Un peu de café"
+                ]
+              }
+            ],
+            "explanationVi": "Cụm từ chỉ lượng ít: 'un peu de'."
+          },
+          {
+            "id": "a1_u28_ex02_i07",
+            "template": "7 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Du poisson"
+                ]
+              }
+            ],
+            "explanationVi": "Cá là danh từ giống đực số ít không đếm được, dùng 'du'."
+          },
+          {
+            "id": "a1_u28_ex02_i08",
+            "template": "8 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Beaucoup de poisson"
+                ]
+              }
+            ],
+            "explanationVi": "Cụm từ chỉ lượng nhiều: 'beaucoup de'."
+          },
+          {
+            "id": "a1_u28_ex02_i09",
+            "template": "9 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Un peu de lait"
+                ]
+              }
+            ],
+            "explanationVi": "Cụm từ chỉ lượng ít: 'un peu de'."
+          },
+          {
+            "id": "a1_u28_ex02_i10",
+            "template": "10 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "1 litre de lait",
+                  "1 l de lait",
+                  "1L de lait"
+                ]
+              }
+            ],
+            "explanationVi": "Sau đơn vị thể tích '1 litre', dùng 'de'."
+          },
+          {
+            "id": "a1_u28_ex02_i11",
+            "template": "11 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Du riz"
+                ]
+              }
+            ],
+            "explanationVi": "Cơm/gạo là danh từ giống đực số ít không đếm được, dùng 'du'."
+          },
+          {
+            "id": "a1_u28_ex02_i12",
+            "template": "12 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "100 g de riz",
+                  "100g de riz"
+                ]
+              }
+            ],
+            "explanationVi": "Sau đơn vị khối lượng '100 g', dùng 'de'."
+          },
+          {
+            "id": "a1_u28_ex02_i13",
+            "template": "13 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Du gâteau"
+                ]
+              }
+            ],
+            "explanationVi": "Bánh ngọt là danh từ giống đực số ít, dùng 'du'."
+          },
+          {
+            "id": "a1_u28_ex02_i14",
+            "template": "14 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Pas de gâteau"
+                ]
+              }
+            ],
+            "explanationVi": "Hình minh họa đĩa trống chỉ sự phủ định: 'pas de'."
+          }
+        ]
+      },
+      "points": 14
+    },
+    {
+      "id": "a1_u28_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Explique ce que Martin mange et boit pendant la journée.",
+      "instructionVi": "Giải thích những gì Martin ăn và uống trong ngày dựa vào từ gợi ý.",
+      "sourcePage": 68,
+      "grammarTag": "repas_quantites",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u28_ex03_i01",
+            "template": "Au petit déjeuner, il ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "boit du lait, mange des céréales et boit un peu de jus d'orange.",
+                  "boit du lait avec des céréales et boit un peu de jus d'orange.",
+                  "boit du lait avec des céréales avec un peu de jus d'orange.",
+                  "boit du lait, mange des céréales et du jus d'orange."
+                ]
+              }
+            ],
+            "explanationVi": "Bữa sáng dùng mạo từ bộ phận 'du lait', 'des céréales' và cụm chỉ lượng 'un peu de / du jus d'orange'."
+          },
+          {
+            "id": "a1_u28_ex03_i02",
+            "template": "Au déjeuner, il ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "mange des pâtes, de la salade, des fruits et boit de l'eau minérale.",
+                  "boit de l'eau minérale et il mange des pâtes, de la salade et des fruits.",
+                  "boit de l'eau et il mange des pâtes, après de la salade et des fruits.",
+                  "mange des pâtes, de la salade, des fruits et de l'eau minérale."
+                ]
+              }
+            ],
+            "explanationVi": "Bữa trưa dùng mạo từ bộ phận 'des pâtes', 'de la salade', 'des fruits' và 'de l'eau minérale'."
+          },
+          {
+            "id": "a1_u28_ex03_i03",
+            "template": "Au goûter, il ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "boit du lait et mange une tartine.",
+                  "boit du lait et il mange une tartine."
+                ]
+              }
+            ],
+            "explanationVi": "Bữa xế dùng 'du lait' (mạo từ bộ phận) và 'une tartine' (mạo từ không xác định)."
+          },
+          {
+            "id": "a1_u28_ex03_i04",
+            "template": "Au dîner, il ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "mange de la viande, des légumes et un yaourt.",
+                  "mange de la viande avec des légumes et un yaourt."
+                ]
+              }
+            ],
+            "explanationVi": "Bữa tối dùng 'de la viande', 'des légumes' và 'un yaourt'."
+          }
+        ]
+      },
+      "points": 4
+    },
+    {
+      "id": "a1_u28_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les questions et réponds à la forme négative.",
+      "instructionVi": "Hoàn thành các câu hỏi và trả lời ở thể phủ định.",
+      "sourcePage": 68,
+      "grammarTag": "negation_partitif",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u28_ex04_i01",
+            "template": "1 Tu bois ___ vin ? — Non, je ne bois pas ___ vin.",
+            "blanks": [
+              {
+                "accepted": [
+                  "du"
+                ]
+              },
+              {
+                "accepted": [
+                  "de"
+                ]
+              }
+            ],
+            "explanationVi": "Trong câu khẳng định dùng 'du vin', sang câu phủ định sau 'pas' chuyển thành 'de vin'."
+          },
+          {
+            "id": "a1_u28_ex04_i02",
+            "template": "2 Tu manges ___ fromage ? — Non, je ne mange pas ___ fromage.",
+            "blanks": [
+              {
+                "accepted": [
+                  "du"
+                ]
+              },
+              {
+                "accepted": [
+                  "de"
+                ]
+              }
+            ],
+            "explanationVi": "Trong câu khẳng định dùng 'du fromage', sang câu phủ định sau 'pas' chuyển thành 'de fromage'."
+          },
+          {
+            "id": "a1_u28_ex04_i03",
+            "template": "3 Tu manges ___ légumes ? — Non, je ne mange pas ___ légumes.",
+            "blanks": [
+              {
+                "accepted": [
+                  "des"
+                ]
+              },
+              {
+                "accepted": [
+                  "de"
+                ]
+              }
+            ],
+            "explanationVi": "Trong câu khẳng định dùng 'des légumes', sang câu phủ định sau 'pas' chuyển thành 'de légumes'."
+          },
+          {
+            "id": "a1_u28_ex04_i04",
+            "template": "4 Tu manges ___ poisson ? — Non, je ne mange pas ___ poisson.",
+            "blanks": [
+              {
+                "accepted": [
+                  "du"
+                ]
+              },
+              {
+                "accepted": [
+                  "de"
+                ]
+              }
+            ],
+            "explanationVi": "Trong câu khẳng định dùng 'du poisson', sang câu phủ định sau 'pas' chuyển thành 'de poisson'."
+          },
+          {
+            "id": "a1_u28_ex04_i05",
+            "template": "5 Tu manges ___ œufs ? — Non, je ne mange pas ___ œufs.",
+            "blanks": [
+              {
+                "accepted": [
+                  "des"
+                ]
+              },
+              {
+                "accepted": [
+                  "d'",
+                  "d’"
+                ]
+              }
+            ],
+            "explanationVi": "Trong câu khẳng định dùng 'des œufs', sang câu phủ định trước nguyên âm œ đổi thành 'd' œufs'."
+          },
+          {
+            "id": "a1_u28_ex04_i06",
+            "template": "6 Tu bois ___ eau ? — Non, je ne bois pas ___ eau.",
+            "blanks": [
+              {
+                "accepted": [
+                  "de l'",
+                  "de l’"
+                ]
+              },
+              {
+                "accepted": [
+                  "d'",
+                  "d’"
+                ]
+              }
+            ],
+            "explanationVi": "Trong câu khẳng định dùng 'de l'eau', sang câu phủ định trước nguyên âm e đổi thành 'd' eau'."
+          },
+          {
+            "id": "a1_u28_ex04_i07",
+            "template": "7 Tu manges ___ ananas ? — Non, je ne mange pas ___ ananas.",
+            "blanks": [
+              {
+                "accepted": [
+                  "de l'",
+                  "de l’"
+                ]
+              },
+              {
+                "accepted": [
+                  "d'",
+                  "d’"
+                ]
+              }
+            ],
+            "explanationVi": "Trong câu khẳng định dùng 'de l'ananas', sang câu phủ định trước nguyên âm a đổi thành 'd' ananas'."
+          },
+          {
+            "id": "a1_u28_ex04_i08",
+            "template": "8 Tu manges ___ moutarde ? — Non, je ne mange pas ___ moutarde.",
+            "blanks": [
+              {
+                "accepted": [
+                  "de la"
+                ]
+              },
+              {
+                "accepted": [
+                  "de"
+                ]
+              }
+            ],
+            "explanationVi": "Trong câu khẳng định dùng 'de la moutarde', sang câu phủ định sau 'pas' chuyển thành 'de moutarde'."
+          }
+        ]
+      },
+      "points": 16,
+      "example": {
+        "promptFr": "« Tu manges du poisson ? » — « Non, je ne mange pas de poisson. »",
+        "noteVi": "Trong câu phủ định ne... pas, du/de la/des chuyển thành de (hoặc d')."
+      }
+    },
+    {
+      "id": "a1_u28_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Écoute le CD et complète le texte suivant.",
+      "instructionVi": "Nghe CD và điền vào đoạn văn sau.",
+      "sourcePage": 69,
+      "grammarTag": "listening_quantite",
+      "difficulty": 2,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u28_ex05_i01",
+            "template": "Le matin, je mange ___ céréales avec ___ lait et je bois ___ jus d'orange. À midi, je mange ___ viande ou de poisson et ___ salade. Je bois ___ eau pendant la journée, au moins ___ litres. Vers quatre heures, je mange ___ fruit et le soir je mange ___ grande assiette de pâtes avec ___ jambon.",
+            "blanks": [
+              {
+                "accepted": [
+                  "un bol de"
+                ]
+              },
+              {
+                "accepted": [
+                  "un peu de"
+                ]
+              },
+              {
+                "accepted": [
+                  "beaucoup de"
+                ]
+              },
+              {
+                "accepted": [
+                  "un peu de"
+                ]
+              },
+              {
+                "accepted": [
+                  "beaucoup de"
+                ]
+              },
+              {
+                "accepted": [
+                  "beaucoup d'",
+                  "beaucoup d’"
+                ]
+              },
+              {
+                "accepted": [
+                  "deux"
+                ]
+              },
+              {
+                "accepted": [
+                  "un"
+                ]
+              },
+              {
+                "accepted": [
+                  "une"
+                ]
+              },
+              {
+                "accepted": [
+                  "un peu de"
+                ]
+              }
+            ],
+            "explanationVi": "Điền các cụm từ chỉ định lượng theo đúng bài nghe CD 35.",
+            "audioTranscriptFr": "Le matin, je mange un bol de céréales avec un peu de lait et je bois beaucoup de jus d'orange. À midi, je mange un peu de viande ou de poisson et beaucoup de salade. Je bois beaucoup d'eau pendant la journée, au moins deux litres. Vers quatre heures, je mange un fruit et le soir je mange une grande assiette de pâtes avec un peu de jambon.",
+            "audioStartSec": 7.76,
+            "audioEndSec": 44.6
+          }
+        ]
+      },
+      "points": 10,
+      "cdTrackNumber": 35,
+      "audioFile": "a1_cd_35.mp3"
+    },
+    {
+      "id": "a1_u28_ex06",
+      "exerciseNumber": 6,
+      "type": "fill_in_blank",
+      "instructionFr": "Écoute le CD et complète la recette.",
+      "instructionVi": "Nghe CD và điền vào công thức làm bánh.",
+      "sourcePage": 69,
+      "grammarTag": "listening_recette",
+      "difficulty": 2,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u28_ex06_i01",
+            "template": "Pour faire de bonnes crêpes, il faut ___ farine, ___ sel, ___ sucre et ___ lait. Tu mélanges le tout et tu ajoutes ___ œuf et ___ jaunes d'œufs. Tu mélanges bien et tu ajoutes ___ beurre et ___ crème.",
+            "blanks": [
+              {
+                "accepted": [
+                  "150 grammes de",
+                  "150g de",
+                  "150 g de"
+                ]
+              },
+              {
+                "accepted": [
+                  "un peu de"
+                ]
+              },
+              {
+                "accepted": [
+                  "25 grammes de",
+                  "25g de",
+                  "25 g de"
+                ]
+              },
+              {
+                "accepted": [
+                  "un grand verre de"
+                ]
+              },
+              {
+                "accepted": [
+                  "1",
+                  "un"
+                ]
+              },
+              {
+                "accepted": [
+                  "2",
+                  "deux"
+                ]
+              },
+              {
+                "accepted": [
+                  "un peu de"
+                ]
+              },
+              {
+                "accepted": [
+                  "un peu de"
+                ]
+              }
+            ],
+            "explanationVi": "Điền các từ chỉ định lượng nguyên liệu theo bài nghe CD 36.",
+            "audioTranscriptFr": "Pour faire de bonnes crêpes, il faut 150 grammes de farine, un peu de sel, 25 grammes de sucre et un grand verre de lait. Tu mélanges le tout et tu ajoutes 1 œuf et 2 jaunes d'œufs. Tu mélanges bien et tu ajoutes un peu de beurre et un peu de crème.",
+            "audioStartSec": 7.32,
+            "audioEndSec": 39.9
+          }
+        ]
+      },
+      "points": 8,
+      "cdTrackNumber": 36,
+      "audioFile": "a1_cd_36.mp3"
+    },
+    {
+      "id": "a1_u28_ex07",
+      "exerciseNumber": 7,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète en utilisant du (de l'), de la (de l'), des ou de (d').",
+      "instructionVi": "Hoàn thành bằng cách dùng du (de l'), de la (de l'), des hoặc de (d').",
+      "sourcePage": 69,
+      "grammarTag": "articles_partitifs_exercice",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u28_ex07_i01",
+            "template": "1 Vous avez invité beaucoup ___ amis.",
+            "blanks": [
+              {
+                "accepted": [
+                  "d'",
+                  "d’"
+                ]
+              }
+            ],
+            "explanationVi": "Sau trạng từ chỉ lượng 'beaucoup', dùng 'd'' trước nguyên âm 'amis'."
+          },
+          {
+            "id": "a1_u28_ex07_i02",
+            "template": "2 Je bois toujours ___ coca ou ___ eau.",
+            "blanks": [
+              {
+                "accepted": [
+                  "du"
+                ]
+              },
+              {
+                "accepted": [
+                  "de l'",
+                  "de l’"
+                ]
+              }
+            ],
+            "explanationVi": "'coca' là danh từ giống đực số ít (du), 'eau' bắt đầu bằng nguyên âm (de l')."
+          },
+          {
+            "id": "a1_u28_ex07_i03",
+            "template": "3 Elle fait ___ jolis dessins.",
+            "blanks": [
+              {
+                "accepted": [
+                  "de",
+                  "des"
+                ]
+              }
+            ],
+            "explanationVi": "Trước tính từ đứng trước danh từ số nhiều ('jolis dessins'), 'des' đổi thành 'de'."
+          },
+          {
+            "id": "a1_u28_ex07_i04",
+            "template": "4 On a moins ___ devoirs à faire.",
+            "blanks": [
+              {
+                "accepted": [
+                  "de"
+                ]
+              }
+            ],
+            "explanationVi": "Sau trạng từ so sánh/chỉ lượng 'moins', dùng 'de'."
+          },
+          {
+            "id": "a1_u28_ex07_i05",
+            "template": "5 Tu n'achètes pas ___ journaux.",
+            "blanks": [
+              {
+                "accepted": [
+                  "de"
+                ]
+              }
+            ],
+            "explanationVi": "Trong câu phủ định ne... pas, mạo từ chuyển thành 'de'."
+          },
+          {
+            "id": "a1_u28_ex07_i06",
+            "template": "6 Vous commandez ___ bière et ___ vin.",
+            "blanks": [
+              {
+                "accepted": [
+                  "de la"
+                ]
+              },
+              {
+                "accepted": [
+                  "du"
+                ]
+              }
+            ],
+            "explanationVi": "'bière' là danh từ giống cái (de la), 'vin' là danh từ giống đực (du)."
+          },
+          {
+            "id": "a1_u28_ex07_i07",
+            "template": "7 Elles portent ___ robes légères.",
+            "blanks": [
+              {
+                "accepted": [
+                  "des"
+                ]
+              }
+            ],
+            "explanationVi": "Danh từ số nhiều 'robes' đứng trước tính từ 'légères' dùng mạo từ bộ phận/không xác định 'des'."
+          },
+          {
+            "id": "a1_u28_ex07_i08",
+            "template": "8 Ils pratiquent ___ sports difficiles.",
+            "blanks": [
+              {
+                "accepted": [
+                  "des"
+                ]
+              }
+            ],
+            "explanationVi": "Danh từ số nhiều 'sports' dùng 'des'."
+          },
+          {
+            "id": "a1_u28_ex07_i09",
+            "template": "9 Nous mangeons ___ poulet et ___ frites.",
+            "blanks": [
+              {
+                "accepted": [
+                  "du"
+                ]
+              },
+              {
+                "accepted": [
+                  "des"
+                ]
+              }
+            ],
+            "explanationVi": "'poulet' là danh từ giống đực số ít (du), 'frites' là danh từ số nhiều (des)."
+          },
+          {
+            "id": "a1_u28_ex07_i10",
+            "template": "10 Tu dois écrire trop ___ lettres.",
+            "blanks": [
+              {
+                "accepted": [
+                  "de"
+                ]
+              }
+            ],
+            "explanationVi": "Sau trạng từ chỉ lượng 'trop', dùng 'de'."
+          },
+          {
+            "id": "a1_u28_ex07_i11",
+            "template": "11 Nous n'avons pas ___ sœurs.",
+            "blanks": [
+              {
+                "accepted": [
+                  "de"
+                ]
+              }
+            ],
+            "explanationVi": "Trong câu phủ định ne... pas, dùng 'de'."
+          },
+          {
+            "id": "a1_u28_ex07_i12",
+            "template": "12 On va voir ___ films intéressants.",
+            "blanks": [
+              {
+                "accepted": [
+                  "des"
+                ]
+              }
+            ],
+            "explanationVi": "Danh từ số nhiều 'films' dùng 'des'."
+          },
+          {
+            "id": "a1_u28_ex07_i13",
+            "template": "13 J'achète un litre ___ lait et une bouteille ___ eau.",
+            "blanks": [
+              {
+                "accepted": [
+                  "de"
+                ]
+              },
+              {
+                "accepted": [
+                  "d'",
+                  "d’"
+                ]
+              }
+            ],
+            "explanationVi": "Sau đơn vị đo lượng 'un litre' dùng 'de', sau 'une bouteille' trước nguyên âm dùng 'd''."
+          },
+          {
+            "id": "a1_u28_ex07_i14",
+            "template": "14 Il prend ___ belles chaussures.",
+            "blanks": [
+              {
+                "accepted": [
+                  "de",
+                  "des"
+                ]
+              }
+            ],
+            "explanationVi": "Trước tính từ số nhiều 'belles', chuẩn ngữ pháp dùng 'de'."
+          }
+        ]
+      },
+      "points": 17
+    },
+    {
+      "id": "a1_u28_ex08",
+      "exerciseNumber": 8,
+      "type": "matching_pairs",
+      "instructionFr": "Associe comme dans l'exemple.",
+      "instructionVi": "Nối cụm từ chỉ số lượng với hình tương ứng.",
+      "sourcePage": 69,
+      "grammarTag": "quantite_images",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "pairs": [
+          {
+            "id": "a1_u28_ex08_p1",
+            "left": "1 un quartier",
+            "right": "b (une tranche / quartier de pomme)",
+            "explanationVi": "Hình b là một góc/miếng quả táo (un quartier de pomme)."
+          },
+          {
+            "id": "a1_u28_ex08_p2",
+            "left": "2 deux",
+            "right": "a (deux citrons / fruits)",
+            "explanationVi": "Hình a ghi số 2 hai nửa quả (deux)."
+          },
+          {
+            "id": "a1_u28_ex08_p3",
+            "left": "3 un morceau",
+            "right": "d (un morceau de gâteau)",
+            "explanationVi": "Hình d là một miếng bánh ngọt (un morceau de gâteau)."
+          },
+          {
+            "id": "a1_u28_ex08_p4",
+            "left": "4 une portion",
+            "right": "c (une portion de fromage)",
+            "explanationVi": "Hình c là một phần phô mai (une portion de fromage)."
+          },
+          {
+            "id": "a1_u28_ex08_p5",
+            "left": "5 un demi-litre",
+            "right": "e (un demi-litre de lait - 0,5)",
+            "explanationVi": "Hình e có nhãn số 0,5 (un demi-litre)."
+          },
+          {
+            "id": "a1_u28_ex08_p6",
+            "left": "6 un kilo",
+            "right": "f (un kilo de tomates - 1 KILO)",
+            "explanationVi": "Hình f có ghi túi nhãn 1 KILO (un kilo)."
+          }
+        ]
+      },
+      "points": 6,
+      "example": {
+        "promptFr": "2 deux -> a (2)",
+        "noteVi": "Hình a hiển thị số 2 (hai nửa quả)."
+      }
+    }
+  ]
+}

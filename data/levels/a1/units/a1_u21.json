@@ -1,0 +1,715 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u21",
+  "unitNumber": 21,
+  "moduleId": "a1_m03",
+  "titleFr": "Écrire une lettre amicale, une carte postale",
+  "titleVi": "Viết thư thân mật và bưu thiếp",
+  "subtitleVi": "Học cách viết thư thân mật và bưu thiếp bằng tiếng Pháp.",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    50,
+    51,
+    52
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_communication"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u13"
+  ],
+  "nextInSpiralUnitIds": [],
+  "autoEvaluationIds": [
+    "a1_ae_15"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Unit này hướng dẫn cách trình bày, từ ngữ chào hỏi và ký tên khi viết thư hoặc bưu thiếp thân mật.",
+    "tables": [
+      {
+        "id": "a1_u21_tbl_01",
+        "titleFr": "Pour écrire une lettre amicale / une carte postale",
+        "titleVi": "Cách viết thư thân mật / bưu thiếp",
+        "headers": [
+          "Éléments",
+          "Exemples"
+        ],
+        "rows": [
+          [
+            "Le lieu et la date",
+            "Dijon, le 22 octobre 20...."
+          ],
+          [
+            "Le destinataire",
+            "Cher Pierre; Chère Marie; Chers amis; Chères Delphine et Julie..."
+          ],
+          [
+            "Les salutations",
+            "Grosses bises ; À bientôt..."
+          ],
+          [
+            "La signature",
+            "Signature manuscrite"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a1_u21_rule_01",
+        "kind": "rule",
+        "bodyFr": "Les adjectifs comme 'cher' s'accordent en genre et en nombre avec le destinataire (cher, chère, chers, chères).",
+        "bodyVi": "Các từ như 'cher' phải chia theo giống và số của người nhận thư (giống đực số ít, giống cái số ít, giống đực số nhiều, giống cái số nhiều).",
+        "titleFr": "L'accord des adjectifs de salutation",
+        "titleVi": "Sự hòa hợp tính từ trong lời chào",
+        "examples": [
+          {
+            "fr": "Cher Pierre",
+            "vi": "Thân gửi Pierre (nam)"
+          },
+          {
+            "fr": "Chère Marie",
+            "vi": "Thân gửi Marie (nữ)"
+          }
+        ]
+      },
+      {
+        "id": "a1_u21_rule_02",
+        "kind": "tip_vi",
+        "bodyFr": "Attention à bien accorder 'cher' selon que le destinataire est un homme, une femme ou un groupe.",
+        "bodyVi": "Người Việt Nam học tiếng Pháp cần chú ý phân biệt rõ giống đực/cái và số ít/số nhiều khi viết lời chào đầu thư (cher/chère/chers/chères).",
+        "titleFr": "Conseil pour les Vietnamiens",
+        "titleVi": "Mẹo cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u21_ex01",
+      "exerciseNumber": 1,
+      "type": "matching_pairs",
+      "instructionFr": "Recopie les mots suivants à leur place sur la carte postale.",
+      "instructionVi": "Điền các từ sau vào đúng vị trí trên bưu thiếp.",
+      "sourcePage": 50,
+      "grammarTag": "postcard_structure",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "pairs": [
+          {
+            "id": "a1_u21_ex01_p1",
+            "left": "timbre",
+            "right": "Emplacement du timbre en haut à droite",
+            "explanationVi": "Timbre nằm ở góc trên bên phải bưu thiếp."
+          },
+          {
+            "id": "a1_u21_ex01_p2",
+            "left": "message",
+            "right": "Partie gauche pour écrire le texte",
+            "explanationVi": "Phần bên trái dùng để viết nội dung thông điệp."
+          },
+          {
+            "id": "a1_u21_ex01_p3",
+            "left": "Nom / Adresse / Code postal",
+            "right": "Partie droite pour les coordonnées du destinataire",
+            "explanationVi": "Phần bên phải dành cho họ tên và địa chỉ người nhận."
+          },
+          {
+            "id": "a1_u21_ex01_p4",
+            "left": "signature",
+            "right": "À la fin du message",
+            "explanationVi": "Chữ ký nằm ở cuối phần nội dung thư."
+          }
+        ]
+      },
+      "points": 5
+    },
+    {
+      "id": "a1_u21_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète la carte postale avec les éléments suivants.",
+      "instructionVi": "Hoàn thành bưu thiếp với các thành phần cho sẵn.",
+      "sourcePage": 51,
+      "grammarTag": "postcard_completion",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u21_ex02_i01",
+            "template": "___, ___ \n___ \n___ \n___ \n___ \n___ \n___ \n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Marseille"
+                ]
+              },
+              {
+                "accepted": [
+                  "15 juillet"
+                ]
+              },
+              {
+                "accepted": [
+                  "Famille Lucas"
+                ]
+              },
+              {
+                "accepted": [
+                  "9, Rue Flaubert"
+                ]
+              },
+              {
+                "accepted": [
+                  "91 000 Evry"
+                ]
+              },
+              {
+                "accepted": [
+                  "Venez me chercher"
+                ]
+              },
+              {
+                "accepted": [
+                  "à la gare lundi"
+                ]
+              },
+              {
+                "accepted": [
+                  "prochain à 18h15."
+                ]
+              },
+              {
+                "accepted": [
+                  "Bisous à tous,",
+                  "Simon"
+                ]
+              }
+            ],
+            "explanationVi": "Sắp xếp các thông tin địa điểm, ngày tháng, địa chỉ người nhận, nội dung và lời chào kết thư theo đúng chuẩn."
+          }
+        ]
+      },
+      "points": 9
+    },
+    {
+      "id": "a1_u21_ex03",
+      "exerciseNumber": 3,
+      "type": "free_writing",
+      "instructionFr": "Tu es en vacances, écris une carte postale à un copain ou une copine.",
+      "instructionVi": "Bạn đang đi nghỉ mát, hãy viết một tấm bưu thiếp cho một người bạn.",
+      "sourcePage": 51,
+      "grammarTag": "free_writing_postcard",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "promptsFr": [
+          "Écris une carte postale à un copain ou une copine pendant les vacances."
+        ],
+        "referenceAnswersFr": [
+          "Production libre."
+        ],
+        "rubricVi": "Viết bưu thiếp ngắn gồm địa điểm, ngày tháng, lời chào thân mật, nội dung ngắn gọn và chữ ký."
+      }
+    },
+    {
+      "id": "a1_u21_ex04",
+      "exerciseNumber": 4,
+      "type": "inline_choice",
+      "instructionFr": "Lis la lettre et réponds par vrai ou faux.",
+      "instructionVi": "Đọc bức thư và trả lời đúng hay sai.",
+      "sourcePage": 51,
+      "grammarTag": "reading_comprehension",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u21_ex04_i01",
+            "beforeBlank": "1. Cette lettre est adressée à Pascal.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctOption": "Faux",
+            "afterBlank": "",
+            "explanationVi": "Thư gửi cho Yann chứ không phải Pascal."
+          },
+          {
+            "id": "a1_u21_ex04_i02",
+            "beforeBlank": "2. Elle est datée du 13 mai.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctOption": "Faux",
+            "afterBlank": "",
+            "explanationVi": "Thư đề ngày 13 tháng 3 (Dijon, le 13 mars 2015)."
+          },
+          {
+            "id": "a1_u21_ex04_i03",
+            "beforeBlank": "3. Yann habite à Paris.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctOption": "Vrai",
+            "afterBlank": "",
+            "explanationVi": "Thư viết 'Maintenant que tu habites à Paris'."
+          },
+          {
+            "id": "a1_u21_ex04_i04",
+            "beforeBlank": "4. Pascal habite à Paris.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctOption": "Faux",
+            "afterBlank": "",
+            "explanationVi": "Pascal là người viết thư (hoặc không phải Yann)."
+          },
+          {
+            "id": "a1_u21_ex04_i05",
+            "beforeBlank": "5. Dans la lettre, il y a 5 questions.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctOption": "Faux",
+            "afterBlank": "",
+            "explanationVi": "Đếm số câu hỏi trong thư (có 3 câu hỏi)."
+          },
+          {
+            "id": "a1_u21_ex04_i06",
+            "beforeBlank": "6. Ils doivent se voir à Pâques.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctOption": "Vrai",
+            "afterBlank": "",
+            "explanationVi": "Thư có câu 'Je t'attends à Pâques !'."
+          },
+          {
+            "id": "a1_u21_ex04_i07",
+            "beforeBlank": "7. Yann va chez Pascal à Pâques.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctOption": "Vrai",
+            "afterBlank": "",
+            "explanationVi": "Yann đến thăm Pascal vào dịp lễ Phục Sinh."
+          },
+          {
+            "id": "a1_u21_ex04_i08",
+            "beforeBlank": "8. Yann et Pascal sont copains.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctOption": "Vrai",
+            "afterBlank": "",
+            "explanationVi": "Họ là bạn bè của nhau."
+          }
+        ]
+      },
+      "points": 8
+    },
+    {
+      "id": "a1_u21_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec cher, chère, chers, chères.",
+      "instructionVi": "Điền cher, chère, chers hoặc chères vào chỗ trống.",
+      "sourcePage": 52,
+      "grammarTag": "adjective_agreement_cher",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u21_ex05_i01",
+            "template": "1. ___ papa",
+            "blanks": [
+              {
+                "accepted": [
+                  "cher"
+                ]
+              }
+            ],
+            "explanationVi": "Papa là danh từ giống đực số ít -> dùng 'cher'."
+          },
+          {
+            "id": "a1_u21_ex05_i02",
+            "template": "2. ___ maman",
+            "blanks": [
+              {
+                "accepted": [
+                  "chère"
+                ]
+              }
+            ],
+            "explanationVi": "Maman là danh từ giống cái số ít -> dùng 'chère'."
+          },
+          {
+            "id": "a1_u21_ex05_i03",
+            "template": "3. ___ enfants",
+            "blanks": [
+              {
+                "accepted": [
+                  "chers"
+                ]
+              }
+            ],
+            "explanationVi": "Enfants là danh từ giống đực số nhiều -> dùng 'chers'."
+          },
+          {
+            "id": "a1_u21_ex05_i04",
+            "template": "4. ___ amies",
+            "blanks": [
+              {
+                "accepted": [
+                  "chères"
+                ]
+              }
+            ],
+            "explanationVi": "Amies là danh từ giống cái số nhiều -> dùng 'chères'."
+          },
+          {
+            "id": "a1_u21_ex05_i05",
+            "template": "5. ___ grands-parents",
+            "blanks": [
+              {
+                "accepted": [
+                  "chers"
+                ]
+              }
+            ],
+            "explanationVi": "Grands-parents là danh từ giống đực số nhiều -> dùng 'chers'."
+          },
+          {
+            "id": "a1_u21_ex05_i06",
+            "template": "6. ___ cousine",
+            "blanks": [
+              {
+                "accepted": [
+                  "chère"
+                ]
+              }
+            ],
+            "explanationVi": "Cousine là danh từ giống cái số ít -> dùng 'chère'."
+          },
+          {
+            "id": "a1_u21_ex05_i07",
+            "template": "7. ___ madame",
+            "blanks": [
+              {
+                "accepted": [
+                  "chère"
+                ]
+              }
+            ],
+            "explanationVi": "Madame là danh từ giống cái số ít -> dùng 'chère'."
+          },
+          {
+            "id": "a1_u21_ex05_i08",
+            "template": "8. ___ monsieur",
+            "blanks": [
+              {
+                "accepted": [
+                  "cher"
+                ]
+              }
+            ],
+            "explanationVi": "Monsieur là danh từ giống đực số ít -> dùng 'cher'."
+          },
+          {
+            "id": "a1_u21_ex05_i09",
+            "template": "9. ___ Hélène et Mathieu",
+            "blanks": [
+              {
+                "accepted": [
+                  "chers"
+                ]
+              }
+            ],
+            "explanationVi": "Hélène et Mathieu là nhóm có nam -> dùng 'chers'."
+          },
+          {
+            "id": "a1_u21_ex05_i10",
+            "template": "10. ___ Martine",
+            "blanks": [
+              {
+                "accepted": [
+                  "chère"
+                ]
+              }
+            ],
+            "explanationVi": "Martine là tên nữ, số ít -> dùng 'chère'."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a1_u21_ex06",
+      "exerciseNumber": 6,
+      "type": "free_writing",
+      "instructionFr": "Écris une lettre à une personne de ta famille, puis note son nom et son adresse sur l'enveloppe.",
+      "instructionVi": "Viết một bức thư cho một người trong gia đình, sau đó ghi tên và địa chỉ lên phong bì.",
+      "sourcePage": 52,
+      "grammarTag": "free_writing_letter",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "promptsFr": [
+          "Écris une lettre à un membre de ta famille et remplis l'enveloppe."
+        ],
+        "referenceAnswersFr": [
+          "Production libre."
+        ],
+        "rubricVi": "Viết thư cho người thân, kiểm tra cách xưng hô và điền đúng địa chỉ người nhận trên phong bì."
+      }
+    },
+    {
+      "id": "a1_u21_ex07",
+      "exerciseNumber": 7,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète la lettre en utilisant les verbes indiqués opportunément conjugués.",
+      "instructionVi": "Hoàn thành bức thư bằng cách sử dụng các động từ cho sẵn được chia phù hợp.",
+      "sourcePage": 52,
+      "grammarTag": "verb_conjugation_letter",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u21_ex07_i01",
+            "template": "Merci pour ton invitation ! Je suis heureuse de ___ chez toi pour une semaine.",
+            "blanks": [
+              {
+                "accepted": [
+                  "venir"
+                ]
+              }
+            ],
+            "explanationVi": "Sau giới từ 'de' dùng động từ nguyên thể 'venir'."
+          },
+          {
+            "id": "a1_u21_ex07_i02",
+            "template": "Je ___ lundi 7 avec le train de 9 heures...",
+            "blanks": [
+              {
+                "accepted": [
+                  "voyage"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Je' chia động từ voyager ở hiện tại -> 'voyage'."
+          },
+          {
+            "id": "a1_u21_ex07_i03",
+            "template": "...et j'___ à Paris gare de Monparnasse à 11 heures.",
+            "blanks": [
+              {
+                "accepted": [
+                  "arrive"
+                ]
+              }
+            ],
+            "explanationVi": "Chia động từ arriver với ngôi 'je' -> 'arrive'."
+          },
+          {
+            "id": "a1_u21_ex07_i04",
+            "template": "Ne ___ pas me chercher !",
+            "blanks": [
+              {
+                "accepted": [
+                  "viens"
+                ]
+              }
+            ],
+            "explanationVi": "Thể mệnh lệnh với 'tu' của động từ venir -> 'viens'."
+          },
+          {
+            "id": "a1_u21_ex07_i05",
+            "template": "Je préfère ___ à pied.",
+            "blanks": [
+              {
+                "accepted": [
+                  "marcher"
+                ]
+              }
+            ],
+            "explanationVi": "Sau động từ 'préférer' dùng động từ nguyên thể 'marcher'."
+          },
+          {
+            "id": "a1_u21_ex07_i06",
+            "template": "D'ici là je ___ le programme touristique !",
+            "blanks": [
+              {
+                "accepted": [
+                  "prépare"
+                ]
+              }
+            ],
+            "explanationVi": "Chia động từ préparer với ngôi 'je' -> 'prépare'."
+          }
+        ]
+      },
+      "points": 6
+    },
+    {
+      "id": "a1_u21_ex08",
+      "exerciseNumber": 8,
+      "type": "fill_in_blank",
+      "instructionFr": "Relis la lettre de l'exercice 7 et réponds aux questions.",
+      "instructionVi": "Đọc lại bức thư ở bài tập 7 và trả lời các câu hỏi.",
+      "sourcePage": 52,
+      "grammarTag": "reading_comprehension_qa",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u21_ex08_i01",
+            "template": "1. Qui écrit ? ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "C’est Jade qui écrit.",
+                  "Jade"
+                ]
+              }
+            ],
+            "explanationVi": "Người ký tên cuối thư là Jade."
+          },
+          {
+            "id": "a1_u21_ex08_i02",
+            "template": "2. À qui ? ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle écrit à Marc.",
+                  "Marc"
+                ]
+              }
+            ],
+            "explanationVi": "Thư đề gửi 'Cher Marc'."
+          },
+          {
+            "id": "a1_u21_ex08_i03",
+            "template": "3. D'où ? ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle écrit de Lyon.",
+                  "Lyon"
+                ]
+              }
+            ],
+            "explanationVi": "Đầu thư ghi địa điểm 'Lyon, le 18 avril 20...'."
+          },
+          {
+            "id": "a1_u21_ex08_i04",
+            "template": "4. Quand ? ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle écrit le 18 avril.",
+                  "Le 18 avril"
+                ]
+              }
+            ],
+            "explanationVi": "Ngày viết thư là 18 tháng 4."
+          }
+        ]
+      },
+      "points": 4
+    },
+    {
+      "id": "a1_u21_ex09",
+      "exerciseNumber": 9,
+      "type": "inline_choice",
+      "instructionFr": "Dis si les affirmations sur la lettre de Jade sont vraies ou fausses.",
+      "instructionVi": "Cho biết các nhận định về bức thư của Jade là đúng hay sai.",
+      "sourcePage": 52,
+      "grammarTag": "reading_comprehension_true_false",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u21_ex09_i01",
+            "beforeBlank": "1. Jade habite Paris.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctOption": "Faux",
+            "afterBlank": "",
+            "explanationVi": "Jade viết thư từ Lyon và đến Paris thăm Marc."
+          },
+          {
+            "id": "a1_u21_ex09_i02",
+            "beforeBlank": "2. Elle part lundi.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctOption": "Vrai",
+            "afterBlank": "",
+            "explanationVi": "Thư viết 'Je voyage lundi 7'."
+          },
+          {
+            "id": "a1_u21_ex09_i03",
+            "beforeBlank": "3. Elle arrive à 9 heures.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctOption": "Faux",
+            "afterBlank": "",
+            "explanationVi": "Cô ấy đi chuyến tàu 9 giờ nhưng đến Paris lúc 11 giờ."
+          },
+          {
+            "id": "a1_u21_ex09_i04",
+            "beforeBlank": "4. Marc attend Jade à la gare.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctOption": "Faux",
+            "afterBlank": "",
+            "explanationVi": "Jade dặn Marc 'Ne viens pas me chercher !'."
+          },
+          {
+            "id": "a1_u21_ex09_i05",
+            "beforeBlank": "5. Jade va à l'hôtel.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctOption": "Vrai",
+            "afterBlank": "",
+            "explanationVi": "Cô ấy đến ở nhà Marc ('chez toi pour une semaine')."
+          },
+          {
+            "id": "a1_u21_ex09_i06",
+            "beforeBlank": "6. Marc choisit le programme.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctOption": "Faux",
+            "afterBlank": "",
+            "explanationVi": "Jade nói 'je prépare le programme touristique'."
+          }
+        ]
+      },
+      "points": 6
+    }
+  ]
+}

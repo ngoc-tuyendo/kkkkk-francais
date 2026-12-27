@@ -1,0 +1,1109 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u32",
+  "unitNumber": 32,
+  "moduleId": "a1_m05",
+  "titleFr": "Les verbes en -cer et -ger",
+  "titleVi": "Động từ đuôi -cer và -ger",
+  "subtitleVi": "Quy tắc chia động từ kết thúc bằng -cer, -ger và các biến đổi chính tả liên quan đến phát âm [s], [k], [ʒ], [g].",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    76,
+    77,
+    95
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_tenses"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u08"
+  ],
+  "nextInSpiralUnitIds": [
+    "a1_u33"
+  ],
+  "autoEvaluationIds": [],
+  "grammarLesson": {
+    "summaryVi": "Các động từ tận cùng bằng -cer và -ger thay đổi chính tả ở ngôi nous (viết thành -çons và -geons) để giữ nguyên âm mềm [s] và [ʒ]. Quy tắc chính tả này cũng áp dụng cho danh từ và tính từ chứa các chữ c/ç và g/ge/gu.",
+    "tables": [
+      {
+        "id": "a1_u32_tbl_01",
+        "titleFr": "COMMENCER",
+        "titleVi": "Bắt đầu",
+        "headers": [
+          "Pronom",
+          "Forme"
+        ],
+        "rows": [
+          [
+            "Je",
+            "commence"
+          ],
+          [
+            "Tu",
+            "commences"
+          ],
+          [
+            "Il/Elle/On",
+            "commence"
+          ],
+          [
+            "Vous",
+            "commencez"
+          ],
+          [
+            "Nous",
+            "commençons"
+          ],
+          [
+            "Ils/Elles",
+            "commencent"
+          ]
+        ]
+      },
+      {
+        "id": "a1_u32_tbl_02",
+        "titleFr": "NAGER",
+        "titleVi": "Bơi",
+        "headers": [
+          "Pronom",
+          "Forme"
+        ],
+        "rows": [
+          [
+            "Je",
+            "nage"
+          ],
+          [
+            "Tu",
+            "nages"
+          ],
+          [
+            "Il/Elle/On",
+            "nage"
+          ],
+          [
+            "Nous",
+            "nageons"
+          ],
+          [
+            "Vous",
+            "nagez"
+          ],
+          [
+            "Ils/Elles",
+            "nagent"
+          ]
+        ]
+      },
+      {
+        "id": "a1_u32_tbl_03",
+        "titleFr": "SON DUR [K] / SON DOUX [S]",
+        "titleVi": "Quy tắc âm cứng và âm mềm với C và G",
+        "headers": [
+          "SON DUR [K] / [G]",
+          "SON DOUX [S] / [ʒ]"
+        ],
+        "rows": [
+          [
+            "C + a-o-u",
+            "Ç + a-o-u"
+          ],
+          [
+            "G + a-o-u",
+            "Ge + a-o-u"
+          ],
+          [
+            "Cu + e-i-y",
+            "C + e-i-y"
+          ],
+          [
+            "Gu + e-i-y",
+            "G + e-i-y"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a1_u32_rule_01",
+        "kind": "rule",
+        "bodyFr": "Les verbes en -cer s'écrivent avec un « ç » devant a, o, u pour garder un son doux [s].\nD'autres verbes qui se conjuguent comme Commencer : Percer, Bercer, Devancer, Avancer...",
+        "bodyVi": "Các động từ kết thúc bằng -cer viết thêm dấu cédille thành « ç » đứng trước các nguyên âm a, o, u để duy trì âm nhẹ [s].\nMột số động từ tương tự: Percer (khoan/đục), Bercer (ru), Devancer (đẫn trước), Avancer (tiến lên)...",
+        "titleFr": "Les verbes en -cer",
+        "titleVi": "Động từ kết thúc bằng -cer",
+        "examples": [
+          {
+            "fr": "Nous commençons",
+            "vi": "Chúng tôi bắt đầu",
+            "highlight": "ç"
+          }
+        ]
+      },
+      {
+        "id": "a1_u32_rule_02",
+        "kind": "rule",
+        "bodyFr": "Les verbes en -ger s'écrivent avec « -ge » devant a, o, u, pour garder un son doux [ʒ].\nD'autres verbes qui se conjuguent comme Nager : Bouger, Manger, Partager...",
+        "bodyVi": "Các động từ kết thúc bằng -ger viết thêm « e » thành « -ge » đứng trước các nguyên âm a, o, u để duy trì âm nhẹ [ʒ].\nMột số động từ tương tự: Bouger (cử động), Manger (ăn), Partager (chia sẻ)...",
+        "titleFr": "Les verbes en -ger",
+        "titleVi": "Động từ kết thúc bằng -ger",
+        "examples": [
+          {
+            "fr": "Nous nageons",
+            "vi": "Chúng tôi bơi",
+            "highlight": "ge"
+          }
+        ]
+      },
+      {
+        "id": "a1_u32_rule_03",
+        "kind": "attention",
+        "bodyFr": "Ces particularités se retrouvent aussi dans l'orthographe de certains noms. En règle générale : C/Ç et G/GE/GU suivent la même logique phonétique.",
+        "bodyVi": "Các đặc điểm chính tả này cũng xuất hiện trong danh từ. Quy tắc chung: C/Ç và G/GE/GU biến đổi chính tả phụ thuộc vào nguyên âm đứng sau để tạo ra âm cứng hay âm mềm.",
+        "titleFr": "Attention !",
+        "titleVi": "Chú ý !"
+      },
+      {
+        "id": "a1_u32_rule_04",
+        "kind": "tip_vi",
+        "bodyFr": "N'oubliez pas la cédille (ç) devant O et A pour le son [s], et le « e » intercalé (ge) devant O et A pour le son [ʒ]. Sans eux, 'commencons' se prononcerait avec [k] et 'nagons' avec [g].",
+        "bodyVi": "Người học Việt Nam dễ quên dấu cédille (ç) hoặc chữ 'e' ở ngôi nous. Nếu viết là 'nous commencons', từ này sẽ bị đọc sai thành [k]. Nếu viết 'nous nagons', từ này sẽ bị đọc sai thành [g].",
+        "titleFr": "Mẹo cho người Việt",
+        "titleVi": "Mẹo tránh lỗi phát âm và chính tả"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u32_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Mets les verbes à la 1ère personne pluriel de l'indicatif présent.",
+      "instructionVi": "Chia các động từ sau ở ngôi thứ nhất số nhiều (nous) thì hiện tại.",
+      "sourcePage": 76,
+      "grammarTag": "cer_ger_present",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u32_ex01_i01",
+            "template": "1 tu nages : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous nageons",
+                  "nous nageons"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ nager ở ngôi nous đổi thành nous nageons (thêm 'e' trước -ons)."
+          },
+          {
+            "id": "a1_u32_ex01_i02",
+            "template": "2 tu bouges : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous bougeons",
+                  "nous bougeons"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ bouger ở ngôi nous đổi thành nous bougeons."
+          },
+          {
+            "id": "a1_u32_ex01_i03",
+            "template": "3 tu manges : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous mangeons",
+                  "nous mangeons"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ manger ở ngôi nous đổi thành nous mangeons."
+          },
+          {
+            "id": "a1_u32_ex01_i04",
+            "template": "4 tu perces : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous perçons",
+                  "nous perçons"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ percer ở ngôi nous đổi thành nous perçons (thêm dấu cédille ç)."
+          },
+          {
+            "id": "a1_u32_ex01_i05",
+            "template": "5 tu berces : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous berçons",
+                  "nous berçons"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ bercer ở ngôi nous đổi thành nous berçons."
+          },
+          {
+            "id": "a1_u32_ex01_i06",
+            "template": "6 tu éponges : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous épongeons",
+                  "nous épongeons"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ éponger ở ngôi nous đổi thành nous épongeons."
+          },
+          {
+            "id": "a1_u32_ex01_i07",
+            "template": "7 tu places : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous plaçons",
+                  "nous plaçons"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ placer ở ngôi nous đổi thành nous plaçons."
+          },
+          {
+            "id": "a1_u32_ex01_i08",
+            "template": "8 tu partages : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous partageons",
+                  "nous partageons"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ partager ở ngôi nous đổi thành nous partageons."
+          },
+          {
+            "id": "a1_u32_ex01_i09",
+            "template": "9 tu juges : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous jugeons",
+                  "nous jugeons"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ juger ở ngôi nous đổi thành nous jugeons."
+          }
+        ]
+      },
+      "points": 9,
+      "example": {
+        "promptFr": "tu commences :",
+        "answerFr": "nous commençons",
+        "noteVi": "Mẫu trong sách"
+      }
+    },
+    {
+      "id": "a1_u32_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Écoute le CD et complète les phrases.",
+      "instructionVi": "Nghe CD và điền từ thích hợp vào chỗ trống.",
+      "sourcePage": 76,
+      "grammarTag": "cer_ger_listening",
+      "difficulty": 2,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u32_ex02_i01",
+            "template": "1 Nous ___ les cours à 8h15.",
+            "blanks": [
+              {
+                "accepted": [
+                  "commençons"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ commencer ở ngôi nous có dạng commençons.",
+            "audioTranscriptFr": "Nous commençons les cours à 8h15.",
+            "audioStartSec": 30.76,
+            "audioEndSec": 33.04
+          },
+          {
+            "id": "a1_u32_ex02_i02",
+            "template": "2 Nous avons un moniteur pour nous quatre parce que nous ne ___ pas assez bien.",
+            "blanks": [
+              {
+                "accepted": [
+                  "nageons"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ nager ở ngôi nous dạng phủ định là ne nageons pas.",
+            "audioTranscriptFr": "Nous avons un moniteur pour nous quatre parce que nous ne nageons pas assez bien.",
+            "audioStartSec": 33.28,
+            "audioEndSec": 37.62
+          },
+          {
+            "id": "a1_u32_ex02_i03",
+            "template": "3 Nous ___ le tableau ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "effaçons"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ effacer ở ngôi nous là effaçons.",
+            "audioTranscriptFr": "Nous effaçons le tableau ?",
+            "audioStartSec": 49.4,
+            "audioEndSec": 51.22
+          },
+          {
+            "id": "a1_u32_ex02_i04",
+            "template": "4 Nous ___ un appel par radio.",
+            "blanks": [
+              {
+                "accepted": [
+                  "lançons"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ lancer ở ngôi nous là lançons.",
+            "audioTranscriptFr": "Nous lançons un appel par radio.",
+            "audioStartSec": 64.66,
+            "audioEndSec": 66.78
+          },
+          {
+            "id": "a1_u32_ex02_i05",
+            "template": "5 Nous ne ___ jamais en première classe.",
+            "blanks": [
+              {
+                "accepted": [
+                  "voyageons"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ voyager ở ngôi nous là voyageons.",
+            "audioTranscriptFr": "Nous ne voyageons jamais en première classe.",
+            "audioStartSec": 74.22,
+            "audioEndSec": 76.18
+          }
+        ]
+      },
+      "points": 5,
+      "cdTrackNumber": 39,
+      "audioFile": "a1_cd_39.mp3"
+    },
+    {
+      "id": "a1_u32_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec -c ou -ç pour avoir un son doux.",
+      "instructionVi": "Hoàn thành từ bằng -c hoặc -ç để giữ âm mềm [s].",
+      "sourcePage": 77,
+      "grammarTag": "ortho_c_cedille",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u32_ex03_i01",
+            "template": "1 Nous partirons en vacan___es",
+            "blanks": [
+              {
+                "accepted": [
+                  "c"
+                ]
+              }
+            ],
+            "explanationVi": "Trước nguyên âm 'e', chữ 'c' đã phát âm là [s] nên không cần dấu cédille: vacances."
+          },
+          {
+            "id": "a1_u32_ex03_i02",
+            "template": "2 Tu joues au cer___eau ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "c"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'e', dùng 'c': cerceau."
+          },
+          {
+            "id": "a1_u32_ex03_i03",
+            "template": "3 Les commer___ants décorent leurs vitrines.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ç"
+                ]
+              }
+            ],
+            "explanationVi": "Trước nguyên âm 'a', cần dùng 'ç' để giữ âm [s]: commerçants."
+          },
+          {
+            "id": "a1_u32_ex03_i04",
+            "template": "4 En hiver, je mets des gants pour éviter des ger___ures.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ç"
+                ]
+              }
+            ],
+            "explanationVi": "Trước nguyên âm 'u', cần dùng 'ç': gerçures."
+          },
+          {
+            "id": "a1_u32_ex03_i05",
+            "template": "5 Elle aime faire de la balan___oire.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ç"
+                ]
+              }
+            ],
+            "explanationVi": "Trước nguyên âm 'o', cần dùng 'ç': balançoire."
+          },
+          {
+            "id": "a1_u32_ex03_i06",
+            "template": "6 La maman chante une ber___euse.",
+            "blanks": [
+              {
+                "accepted": [
+                  "c"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'e', dùng 'c': berceuse."
+          },
+          {
+            "id": "a1_u32_ex03_i07",
+            "template": "7 Ta pla___e est ici.",
+            "blanks": [
+              {
+                "accepted": [
+                  "c"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'e', dùng 'c': place."
+          },
+          {
+            "id": "a1_u32_ex03_i08",
+            "template": "8 Nous pla___ons le plat sur la table.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ç"
+                ]
+              }
+            ],
+            "explanationVi": "Trước nguyên âm 'o', dùng 'ç': plaçons."
+          },
+          {
+            "id": "a1_u32_ex03_i09",
+            "template": "9 Tu as une bonne pronon___iation !",
+            "blanks": [
+              {
+                "accepted": [
+                  "c"
+                ]
+              }
+            ],
+            "explanationVi": "Trước nguyên âm 'i', chữ 'c' phát âm là [s] nên viết 'c': prononciation."
+          },
+          {
+            "id": "a1_u32_ex03_i10",
+            "template": "10 Il est Fran___ais, il vient de Grenoble.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ç"
+                ]
+              }
+            ],
+            "explanationVi": "Trước nguyên âm 'a', dùng 'ç': Français."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a1_u32_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec -g ou -ge pour avoir un son doux.",
+      "instructionVi": "Hoàn thành từ bằng -g hoặc -ge để giữ âm mềm [ʒ].",
+      "sourcePage": 77,
+      "grammarTag": "ortho_g_ge",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u32_ex04_i01",
+            "template": "1 Martine fait un ré___ime.",
+            "blanks": [
+              {
+                "accepted": [
+                  "g"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'i', chữ 'g' tự động phát âm là [ʒ]: régime."
+          },
+          {
+            "id": "a1_u32_ex04_i02",
+            "template": "2 Il y a beaucoup de pi___ons sur la place de Notre-Dame.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ge"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'o', phải thêm 'e' thành 'ge' để giữ âm [ʒ]: pigeons."
+          },
+          {
+            "id": "a1_u32_ex04_i03",
+            "template": "3 Au zoo, j'ai vu des ___irafes.",
+            "blanks": [
+              {
+                "accepted": [
+                  "g"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'i', dùng 'g': girafes."
+          },
+          {
+            "id": "a1_u32_ex04_i04",
+            "template": "4 Nous ne man___ons pas beaucoup le soir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ge"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'o', thêm 'e' thành 'ge': mangeons."
+          },
+          {
+            "id": "a1_u32_ex04_i05",
+            "template": "5 Auriez-vous l'obli___ance de me répondre ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "ge"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'a', thêm 'e' thành 'ge': me répondre obligeance."
+          },
+          {
+            "id": "a1_u32_ex04_i06",
+            "template": "6 C'est une néglig___ence.",
+            "blanks": [
+              {
+                "accepted": [
+                  "e"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'e', dùng 'g': négligence."
+          },
+          {
+            "id": "a1_u32_ex04_i07",
+            "template": "7 Nous na___ons dans la mer.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ge"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'o', dùng 'ge': nageons."
+          },
+          {
+            "id": "a1_u32_ex04_i08",
+            "template": "8 Obélix aime le ___ibier !",
+            "blanks": [
+              {
+                "accepted": [
+                  "g"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'i', dùng 'g': gibier."
+          },
+          {
+            "id": "a1_u32_ex04_i09",
+            "template": "9 En hiver, elle a des ___erçures.",
+            "blanks": [
+              {
+                "accepted": [
+                  "g"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'e', dùng 'g': gerçures."
+          },
+          {
+            "id": "a1_u32_ex04_i10",
+            "template": "10 Nous parta___ons avec nos amis.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ge"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'o', dùng 'ge': partageons."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a1_u32_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Écoute le CD et complète avec -g, -gu ou -ge.",
+      "instructionVi": "Nghe CD và điền -g, -gu hoặc -ge vào chỗ trống.",
+      "sourcePage": 77,
+      "grammarTag": "listening_g_gu_ge",
+      "difficulty": 2,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u32_ex05_i01",
+            "template": "1 Les ___ondoliers sont vraiment habiles.",
+            "blanks": [
+              {
+                "accepted": [
+                  "G",
+                  "g"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'o', 'g' tạo thành âm cứng [g]: Gondoliers.",
+            "audioTranscriptFr": "Les gondoliers sont vraiment habiles.",
+            "audioStartSec": 7.4,
+            "audioEndSec": 10.72
+          },
+          {
+            "id": "a1_u32_ex05_i02",
+            "template": "2 Nous avons mis des ___irlandes sur le sapin.",
+            "blanks": [
+              {
+                "accepted": [
+                  "gu"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'i', cần thêm 'u' thành 'gu' để tạo âm cứng [g]: guirlandes.",
+            "audioTranscriptFr": "Nous avons mis des guirlandes sur le sapin.",
+            "audioStartSec": 14.7,
+            "audioEndSec": 18.22
+          },
+          {
+            "id": "a1_u32_ex05_i03",
+            "template": "3 J'aime cette ___arniture.",
+            "blanks": [
+              {
+                "accepted": [
+                  "g"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'a', chữ 'g' tạo âm cứng [g]: garniture.",
+            "audioTranscriptFr": "J'aime cette garniture.",
+            "audioStartSec": 23.52,
+            "audioEndSec": 25.44
+          },
+          {
+            "id": "a1_u32_ex05_i04",
+            "template": "4 Elle a acheté un cake au ___ingembre.",
+            "blanks": [
+              {
+                "accepted": [
+                  "g"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'i', chữ 'g' tạo âm mềm [ʒ]: gingembre.",
+            "audioTranscriptFr": "Elle a acheté un cake au gingembre.",
+            "audioStartSec": 29.72,
+            "audioEndSec": 33.3
+          },
+          {
+            "id": "a1_u32_ex05_i05",
+            "template": "5 Ces enfants dansent la gi___e",
+            "blanks": [
+              {
+                "accepted": [
+                  "gu"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'e', dùng 'gu' để tạo âm cứng [g]: gigue.",
+            "audioTranscriptFr": "Ces enfants dansent la gigue.",
+            "audioStartSec": 39.22,
+            "audioEndSec": 40.56
+          },
+          {
+            "id": "a1_u32_ex05_i06",
+            "template": "6 Ce genre de place est pleine de pi___ons.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ge"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'o', thêm 'e' thành 'ge' để giữ âm mềm [ʒ]: pigeons.",
+            "audioTranscriptFr": "Ce genre de place est pleine de pigeons.",
+            "audioStartSec": 45.28,
+            "audioEndSec": 48.36
+          },
+          {
+            "id": "a1_u32_ex05_i07",
+            "template": "7 Ces ___arçons jouent bien au foot.",
+            "blanks": [
+              {
+                "accepted": [
+                  "g"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'a', dùng 'g': garçons.",
+            "audioTranscriptFr": "Ces garçons jouent bien au foot.",
+            "audioStartSec": 54.84,
+            "audioEndSec": 56.38
+          },
+          {
+            "id": "a1_u32_ex05_i08",
+            "template": "8 Cette tour est gi___antesque.",
+            "blanks": [
+              {
+                "accepted": [
+                  "g"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'a', dùng 'g': gigantesque.",
+            "audioTranscriptFr": "Cette tour est gigantesque.",
+            "audioStartSec": 62.26,
+            "audioEndSec": 63.7
+          },
+          {
+            "id": "a1_u32_ex05_i09",
+            "template": "9 Ces navi___ateurs ont navi___é sur un trimaran.",
+            "blanks": [
+              {
+                "accepted": [
+                  "g"
+                ]
+              },
+              {
+                "accepted": [
+                  "gu"
+                ]
+              }
+            ],
+            "explanationVi": "Tạo âm cứng [g]: trước 'a' dùng 'g' (navigateurs), trước 'é' thêm 'u' thành 'gu' (navigué).",
+            "audioTranscriptFr": "Ces navigateurs ont navigué sur un trimaran.",
+            "audioStartSec": 70,
+            "audioEndSec": 72.72
+          },
+          {
+            "id": "a1_u32_ex05_i10",
+            "template": "10 Ce groupe est en vo___e !",
+            "blanks": [
+              {
+                "accepted": [
+                  "gu"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'e', dùng 'gu' để tạo âm [g]: vogue.",
+            "audioTranscriptFr": "Ce groupe est en vogue.",
+            "audioStartSec": 76.74,
+            "audioEndSec": 79.2
+          }
+        ]
+      },
+      "points": 11,
+      "cdTrackNumber": 40,
+      "audioFile": "a1_cd_40.mp3"
+    },
+    {
+      "id": "a1_u32_ex06",
+      "exerciseNumber": 6,
+      "type": "fill_in_blank",
+      "instructionFr": "Écoute le CD et complète avec -c, -ç, -g, -ge ou -gu.",
+      "instructionVi": "Nghe CD và điền -c, -ç, -g, -ge hoặc -gu.",
+      "sourcePage": 77,
+      "grammarTag": "listening_complet_c_g",
+      "difficulty": 3,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u32_ex06_i01",
+            "template": "1 C'est un ron___eur.",
+            "blanks": [
+              {
+                "accepted": [
+                  "g"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'e', chữ 'g' tạo âm mềm [ʒ]: rongeur.",
+            "audioTranscriptFr": "C'est un rongeur.",
+            "audioStartSec": 7.58,
+            "audioEndSec": 8.94
+          },
+          {
+            "id": "a1_u32_ex06_i02",
+            "template": "2 Ça me ___êne beaucoup.",
+            "blanks": [
+              {
+                "accepted": [
+                  "g"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'ê', dùng 'g': gêne.",
+            "audioTranscriptFr": "Ça me gêne beaucoup.",
+            "audioStartSec": 12.4,
+            "audioEndSec": 14.38
+          },
+          {
+            "id": "a1_u32_ex06_i03",
+            "template": "3 Il fait tous les matins sa ___ymnastique.",
+            "blanks": [
+              {
+                "accepted": [
+                  "g"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'y', dùng 'g': gymnastique.",
+            "audioTranscriptFr": "Il fait tous les matins sa gymnastique.",
+            "audioStartSec": 19.18,
+            "audioEndSec": 22.6
+          },
+          {
+            "id": "a1_u32_ex06_i04",
+            "template": "4 ___a va ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ç",
+                  "ç"
+                ]
+              }
+            ],
+            "explanationVi": "Viết 'Ç' viết hoa trước 'a': Ça va ?",
+            "audioTranscriptFr": "Ça va ?",
+            "audioStartSec": 26.32,
+            "audioEndSec": 27.06
+          },
+          {
+            "id": "a1_u32_ex06_i05",
+            "template": "5 Nous ber___ons notre petite sœur.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ç"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'o', dùng 'ç' cho động từ bercer: berçons.",
+            "audioTranscriptFr": "Nous berçons notre petite sœur.",
+            "audioStartSec": 32.06,
+            "audioEndSec": 34.74
+          },
+          {
+            "id": "a1_u32_ex06_i06",
+            "template": "6 La ___igale chante et la fourmi travaille.",
+            "blanks": [
+              {
+                "accepted": [
+                  "c"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'i', chữ 'c' phát âm là [s]: cigale.",
+            "audioTranscriptFr": "La cigale chante et la fourmi travaille.",
+            "audioStartSec": 39.14,
+            "audioEndSec": 43.46
+          },
+          {
+            "id": "a1_u32_ex06_i07",
+            "template": "7 Il fume le ___igare mais pas la ___igarette.",
+            "blanks": [
+              {
+                "accepted": [
+                  "c"
+                ]
+              },
+              {
+                "accepted": [
+                  "c"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'i', dùng 'c': cigare và cigarette.",
+            "audioTranscriptFr": "Il fume le cigare mais pas la cigarette.",
+            "audioStartSec": 48.44,
+            "audioEndSec": 52.12
+          },
+          {
+            "id": "a1_u32_ex06_i08",
+            "template": "8 Il se dépla___ait en se balan___ant d'une liane à l'autre.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ç"
+                ]
+              },
+              {
+                "accepted": [
+                  "ç"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'a', dùng 'ç': déplaçait và balançant.",
+            "audioTranscriptFr": "Il se déplaçait en se balançant d'une liane à l'autre.",
+            "audioStartSec": 56,
+            "audioEndSec": 62.3
+          },
+          {
+            "id": "a1_u32_ex06_i09",
+            "template": "9 Elle met du ___itron sur ses ___arottes.",
+            "blanks": [
+              {
+                "accepted": [
+                  "c"
+                ]
+              },
+              {
+                "accepted": [
+                  "c"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'i' dùng 'c' (citron), trước 'a' dùng 'c' cho âm [k] (carottes).",
+            "audioTranscriptFr": "Elle met du citron sur ses carottes.",
+            "audioStartSec": 68.02,
+            "audioEndSec": 70.52
+          },
+          {
+            "id": "a1_u32_ex06_i10",
+            "template": "10 Ce ma___on a refait notre fa___ade.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ç"
+                ]
+              },
+              {
+                "accepted": [
+                  "ç"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'o' và 'a', dùng 'ç': maçon, façade.",
+            "audioTranscriptFr": "Ce maçon a refait notre façade.",
+            "audioStartSec": 75.26,
+            "audioEndSec": 79.2
+          },
+          {
+            "id": "a1_u32_ex06_i11",
+            "template": "11 Nous effa___ons le tableau.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ç"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'o', dùng 'ç': effaçons.",
+            "audioTranscriptFr": "Nous effaçons le tableau.",
+            "audioStartSec": 84.6,
+            "audioEndSec": 86.9
+          },
+          {
+            "id": "a1_u32_ex06_i12",
+            "template": "12 Nous commen___ons à travailler.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ç"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'o', dùng 'ç': commençons.",
+            "audioTranscriptFr": "Nous commençons à travailler avec la perceuse de Julien.",
+            "audioStartSec": 93.02,
+            "audioEndSec": 97.92
+          },
+          {
+            "id": "a1_u32_ex06_i13",
+            "template": "13 Nous pla___ons le poulet far___i dans le four.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ç"
+                ]
+              },
+              {
+                "accepted": [
+                  "c"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'o' dùng 'ç' (plaçons), trước 'i' dùng 'c' (farci).",
+            "audioTranscriptFr": "Nous plaçons le poulet farci dans le four.",
+            "audioStartSec": 102.2,
+            "audioEndSec": 103.96
+          },
+          {
+            "id": "a1_u32_ex06_i14",
+            "template": "14 Ce tron___on d'autoroute est dangereux.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ç"
+                ]
+              }
+            ],
+            "explanationVi": "Trước 'o', dùng 'ç': tronçon.",
+            "audioTranscriptFr": "Ce tronçon d'autoroute est dangereux.",
+            "audioStartSec": 105.48,
+            "audioEndSec": 113.82
+          }
+        ]
+      },
+      "points": 18,
+      "cdTrackNumber": 41,
+      "audioFile": "a1_cd_41.mp3"
+    }
+  ]
+}

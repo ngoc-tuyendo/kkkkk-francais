@@ -1,0 +1,842 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u30",
+  "unitNumber": 30,
+  "moduleId": "a1_m05",
+  "titleFr": "C'est, Ce sont – Il / Elle est, Ils / Elles sont",
+  "titleVi": "Phân biệt C'est và Il/Elle est",
+  "subtitleVi": "Phân biệt cách dùng C'est, Ce sont và Il/Elle est, Ils/Elles sont trong tiếng Pháp.",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    72,
+    73
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_sentences",
+    "concept_verbs_aux"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u01",
+    "a1_u05"
+  ],
+  "nextInSpiralUnitIds": [],
+  "autoEvaluationIds": [],
+  "grammarLesson": {
+    "summaryVi": "Unit này hướng dẫn cách sử dụng 'c'est / ce sont' để giới thiệu, định danh người hoặc vật, và 'il / elle est / ils / elles sont' để mô tả đặc điểm, nghề nghiệp, quốc tịch.",
+    "tables": [],
+    "rules": [
+      {
+        "id": "a1_u30_rule_01",
+        "kind": "rule",
+        "bodyFr": "C'est et ce sont s'utilisent pour identifier une chose ou une personne déterminée.",
+        "bodyVi": "Dùng 'c'est' (số ít) và 'ce sont' (số nhiều) để định danh hoặc giới thiệu một người/vật cụ thể.",
+        "titleFr": "C'est / Ce sont",
+        "titleVi": "Cách dùng C'est và Ce sont",
+        "examples": [
+          {
+            "fr": "C'est une belle voiture.",
+            "vi": "Đây là một chiếc xe hơi đẹp."
+          },
+          {
+            "fr": "Ce sont mes amis anglais.",
+            "vi": "Đây là những người bạn Anh của tôi."
+          }
+        ]
+      },
+      {
+        "id": "a1_u30_rule_02",
+        "kind": "rule",
+        "bodyFr": "Il / elle est, ils / elles sont s'utilisent avec un adjectif, une nationalité ou un nom de profession.",
+        "bodyVi": "Dùng các đại từ ngôi kết hợp với tính từ, quốc tịch hoặc nghề nghiệp để mô tả.",
+        "titleFr": "Il / Elle est / Ils / Elles sont",
+        "titleVi": "Cách dùng Il/Elle est và Ils/Elles sont",
+        "examples": [
+          {
+            "fr": "Elle est française.",
+            "vi": "Cô ấy là người Pháp."
+          },
+          {
+            "fr": "Il est architecte.",
+            "vi": "Anh ấy là kiến trúc sư."
+          }
+        ]
+      },
+      {
+        "id": "a1_u30_rule_03",
+        "kind": "tip_vi",
+        "bodyFr": "Ne pas confondre 'c'est + nom' (définit/présente) et 'il/elle est + profession' (sans article).",
+        "bodyVi": "Lưu ý: Sau 'C'est' thường có mạo từ (un/une/le/la) khi chỉ nghề nghiệp, còn sau 'Il/Elle est' chỉ nghề nghiệp thì không có mạo từ (vd: Il est médecin).",
+        "titleFr": "Conseil pour les Vietnamiens",
+        "titleVi": "Mẹo cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u30_ex01",
+      "exerciseNumber": 1,
+      "type": "sentence_transform",
+      "instructionFr": "Transforme les phrases suivantes selon le modèle.",
+      "instructionVi": "Biến đổi các câu sau theo mẫu.",
+      "sourcePage": 72,
+      "grammarTag": "cest_vs_il_est",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u30_ex01_i01",
+            "template": "Il est professeur, il est très gentil.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "C'est un professeur très gentil.",
+                  "C'est un professeur très gentil"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'C'est un' trước danh từ chỉ nghề nghiệp kèm tính từ."
+          },
+          {
+            "id": "a1_u30_ex01_i02",
+            "template": "Elle est chanteuse, elle est canadienne.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "C'est une chanteuse canadienne.",
+                  "C'est une chanteuse canadienne"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'C'est une' trước danh từ giống cái chỉ nghề nghiệp/quốc tịch."
+          },
+          {
+            "id": "a1_u30_ex01_i03",
+            "template": "Il est avocat, il est actif.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "C'est un avocat actif.",
+                  "C'est un avocat actif"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'C'est un' trước danh từ nam."
+          },
+          {
+            "id": "a1_u30_ex01_i04",
+            "template": "Il est commerçant, il est sympathique.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "C'est un commerçant sympathique.",
+                  "C'est un commerçant sympathique"
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển đổi với danh từ chỉ nghề nghiệp."
+          },
+          {
+            "id": "a1_u30_ex01_i05",
+            "template": "Ils sont stagiaires, ils sont jeunes.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ce sont stagiaires jeunes.",
+                  "Ce sont des stagiaires jeunes.",
+                  "Ce sont des stagiaires jeunes"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'Ce sont' cho danh từ số nhiều."
+          },
+          {
+            "id": "a1_u30_ex01_i06",
+            "template": "Elle est patineuse, elle est russe.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "C'est une patineuse russe.",
+                  "C'est une patineuse russe"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'C'est une' với danh từ giống cái số ít."
+          },
+          {
+            "id": "a1_u30_ex01_i07",
+            "template": "Ils sont artistes, ils sont célèbres.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ce sont artistes célèbres.",
+                  "Ce sont des artistes célèbres.",
+                  "Ce sont des artistes célèbres"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'Ce sont' cho danh từ số nhiều."
+          },
+          {
+            "id": "a1_u30_ex01_i08",
+            "template": "Il est journaliste, il est très intelligent.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "C'est un journaliste très intelligent.",
+                  "C'est un journaliste très intelligent"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'C'est un' với danh từ số ít."
+          },
+          {
+            "id": "a1_u30_ex01_i09",
+            "template": "Elles sont infirmières, elles sont disponibles.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ce sont infirmières disponibles.",
+                  "Ce sont des infirmières disponibles.",
+                  "Ce sont des infirmières disponibles"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'Ce sont' với danh từ số nhiều."
+          },
+          {
+            "id": "a1_u30_ex01_i10",
+            "template": "Il est médecin, il est très beau.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "C'est un médecin très beau.",
+                  "C'est un médecin très beau"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'C'est un' trước danh từ chỉ nghề nghiệp."
+          }
+        ]
+      },
+      "points": 10,
+      "example": {
+        "promptFr": "Il est dessinateur, il est très calme.",
+        "answerFr": "C'est un dessinateur très calme.",
+        "noteVi": "Chuyển từ tính từ/nghề nghiệp sang danh từ có mạo từ với c'est."
+      }
+    },
+    {
+      "id": "a1_u30_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec c'est ou il / elle est.",
+      "instructionVi": "Điền c'est hoặc il / elle est vào chỗ trống.",
+      "sourcePage": 73,
+      "grammarTag": "cest_vs_il_est",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u30_ex02_i01",
+            "template": "1 « La fille, là-bas, ___ italienne ? »\n« Non, ___ anglaise. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "elle est"
+                ]
+              },
+              {
+                "accepted": [
+                  "elle est"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'elle est' trước tính từ chỉ quốc tịch."
+          },
+          {
+            "id": "a1_u30_ex02_i02",
+            "template": "2 « Elle travaille ici ? »\n« Oui, ___ professeur d'anglais. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "c'est"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'c'est' trước danh từ nghề nghiệp có mạo từ."
+          },
+          {
+            "id": "a1_u30_ex02_i03",
+            "template": "3 « ___ un livre intéressant ? »\n« ___ moins passionnant que l'autre, mais ___ un bon livre malgré tout. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "C'est",
+                  "c'est"
+                ]
+              },
+              {
+                "accepted": [
+                  "il est"
+                ]
+              },
+              {
+                "accepted": [
+                  "c'est"
+                ]
+              }
+            ],
+            "explanationVi": "Câu hỏi định danh dùng 'C'est', miêu tả dùng 'il est', giới thiệu vật cụ thể dùng 'c'est'."
+          },
+          {
+            "id": "a1_u30_ex02_i04",
+            "template": "4 « Et elle, ___ la nouvelle secrétaire ? »\n« Non, ___ la bibliothécaire. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "c'est"
+                ]
+              },
+              {
+                "accepted": [
+                  "c'est"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'c'est' khi giới thiệu người với mạo từ xác định."
+          },
+          {
+            "id": "a1_u30_ex02_i05",
+            "template": "5 ___ très généreuse.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle est",
+                  "elle est"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'elle est' trước tính từ chỉ phẩm chất."
+          },
+          {
+            "id": "a1_u30_ex02_i06",
+            "template": "6 « Sa sœur aussi, ___ sympa ! »",
+            "blanks": [
+              {
+                "accepted": [
+                  "elle est"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'elle est' với tính từ đứng độc lập."
+          },
+          {
+            "id": "a1_u30_ex02_i07",
+            "template": "7 « ___ Marie ? »\n« Oui, ___ elle. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "C'est",
+                  "c'est"
+                ]
+              },
+              {
+                "accepted": [
+                  "c'est"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'c'est' trong câu hỏi xác nhận danh tính và câu trả lời với đại từ nhấn mạnh."
+          },
+          {
+            "id": "a1_u30_ex02_i08",
+            "template": "8 « J'espère qu'il pourra venir, ___ un garçon que j'aime beaucoup. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "c'est"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'c'est' để giới thiệu một người."
+          },
+          {
+            "id": "a1_u30_ex02_i09",
+            "template": "9 « Et Pierre, ___ libre ce soir ? »\n« Je ne sais pas, parce que ___ absent. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "il est"
+                ]
+              },
+              {
+                "accepted": [
+                  "il est"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'il est' trước tính từ trạng thái (libre, absent)."
+          }
+        ]
+      },
+      "points": 14
+    },
+    {
+      "id": "a1_u30_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases suivantes. Attention : il s'agit chaque fois de faire un commentaire. Tu peux utiliser les adjectifs suivants : intéressant, inutile, important, amusant, utile.",
+      "instructionVi": "Hoàn thành các câu sau bằng cách đưa ra nhận xét, sử dụng các tính từ gợi ý.",
+      "sourcePage": 73,
+      "grammarTag": "cest_adjective",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u30_ex03_i01",
+            "template": "1 La musique, ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "c'est intéressant.",
+                  "c'est important.",
+                  "c'est utile."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'c'est + tính từ' để đưa ra nhận xét chung."
+          },
+          {
+            "id": "a1_u30_ex03_i02",
+            "template": "2 Les voyages, ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "c'est intéressant.",
+                  "c'est amusant."
+                ]
+              }
+            ],
+            "explanationVi": "Nhận xét chung về du lịch."
+          },
+          {
+            "id": "a1_u30_ex03_i03",
+            "template": "3 Les exercices, ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "c'est utile.",
+                  "c'est important."
+                ]
+              }
+            ],
+            "explanationVi": "Nhận xét về bài tập."
+          },
+          {
+            "id": "a1_u30_ex03_i04",
+            "template": "4 Les études, ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "c'est important."
+                ]
+              }
+            ],
+            "explanationVi": "Nhận xét về việc học."
+          },
+          {
+            "id": "a1_u30_ex03_i05",
+            "template": "5 L'école, ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "c'est important.",
+                  "c'est utile."
+                ]
+              }
+            ],
+            "explanationVi": "Nhận xét về trường học."
+          },
+          {
+            "id": "a1_u30_ex03_i06",
+            "template": "6 Les amis, ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "c'est important.",
+                  "c'est amusant."
+                ]
+              }
+            ],
+            "explanationVi": "Nhận xét về bạn bè."
+          },
+          {
+            "id": "a1_u30_ex03_i07",
+            "template": "7 L'argent, ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "c'est important.",
+                  "c'est utile."
+                ]
+              }
+            ],
+            "explanationVi": "Nhận xét về tiền bạc."
+          },
+          {
+            "id": "a1_u30_ex03_i08",
+            "template": "8 L'amitié, ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "c'est important."
+                ]
+              }
+            ],
+            "explanationVi": "Nhận xét về tình bạn."
+          },
+          {
+            "id": "a1_u30_ex03_i09",
+            "template": "9 La famille, ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "c'est important."
+                ]
+              }
+            ],
+            "explanationVi": "Nhận xét về gia đình."
+          },
+          {
+            "id": "a1_u30_ex03_i10",
+            "template": "10 La lecture, ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "c'est intéressant.",
+                  "c'est utile."
+                ]
+              }
+            ],
+            "explanationVi": "Nhận xét về việc đọc sách."
+          },
+          {
+            "id": "a1_u30_ex03_i11",
+            "template": "11 Le sport, ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "c'est utile.",
+                  "c'est amusant."
+                ]
+              }
+            ],
+            "explanationVi": "Nhận xét về thể thao."
+          },
+          {
+            "id": "a1_u30_ex03_i12",
+            "template": "12 La mode, ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "c'est intéressant.",
+                  "c'est inutile."
+                ]
+              }
+            ],
+            "explanationVi": "Nhận xét về thời trang."
+          }
+        ]
+      },
+      "points": 12,
+      "example": {
+        "promptFr": "Les jeux",
+        "answerFr": "c'est amusant.",
+        "noteVi": "Dùng cấu trúc c'est + tính từ giống đực số ít để nhận xét chung."
+      }
+    },
+    {
+      "id": "a1_u30_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases avec c'est / ce sont, il / elle est ou ils / elles sont.",
+      "instructionVi": "Điền c'est / ce sont, il / elle est hoặc ils / elles sont vào các câu sau.",
+      "sourcePage": 73,
+      "grammarTag": "cest_vs_il_est_complet",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u30_ex04_i01",
+            "template": "1 ___ important.",
+            "blanks": [
+              {
+                "accepted": [
+                  "C'est",
+                  "c'est"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'c'est' với tính từ chung."
+          },
+          {
+            "id": "a1_u30_ex04_i02",
+            "template": "2 ___ tard.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il est",
+                  "il est"
+                ]
+              }
+            ],
+            "explanationVi": "Biểu thức thời gian dùng 'il est' (il est tard)."
+          },
+          {
+            "id": "a1_u30_ex04_i03",
+            "template": "3 ___ juste.",
+            "blanks": [
+              {
+                "accepted": [
+                  "C'est",
+                  "c'est"
+                ]
+              }
+            ],
+            "explanationVi": "Đánh giá sự việc dùng 'c'est'."
+          },
+          {
+            "id": "a1_u30_ex04_i04",
+            "template": "4 ___, tes copains ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ce sont",
+                  "ce sont"
+                ]
+              }
+            ],
+            "explanationVi": "Danh từ số nhiều chỉ người dùng 'ce sont'."
+          },
+          {
+            "id": "a1_u30_ex04_i05",
+            "template": "5 ___ président.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il est",
+                  "il est"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ nghề nghiệp không có mạo từ dùng 'il est'."
+          },
+          {
+            "id": "a1_u30_ex04_i06",
+            "template": "6 ___ un bon président.",
+            "blanks": [
+              {
+                "accepted": [
+                  "C'est",
+                  "c'est"
+                ]
+              }
+            ],
+            "explanationVi": "Có mạo từ 'un' đi kèm danh từ nghề nghiệp dùng 'c'est'."
+          },
+          {
+            "id": "a1_u30_ex04_i07",
+            "template": "7 ___ catholique.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il est",
+                  "elle est",
+                  "il est / elle est"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ tôn giáo dùng 'il/elle est'."
+          },
+          {
+            "id": "a1_u30_ex04_i08",
+            "template": "8 ___ un protestant.",
+            "blanks": [
+              {
+                "accepted": [
+                  "C'est",
+                  "c'est"
+                ]
+              }
+            ],
+            "explanationVi": "Có mạo từ 'un' dùng 'c'est'."
+          },
+          {
+            "id": "a1_u30_ex04_i09",
+            "template": "9 ___ turbulents !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils sont",
+                  "elles sont",
+                  "ils sont / elles sont"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ số nhiều mô tả người dùng 'ils/elles sont'."
+          },
+          {
+            "id": "a1_u30_ex04_i10",
+            "template": "10 ___ lui qui organise le concours.",
+            "blanks": [
+              {
+                "accepted": [
+                  "C'est",
+                  "c'est"
+                ]
+              }
+            ],
+            "explanationVi": "Đại từ nhấn mạnh đi với 'c'est'."
+          },
+          {
+            "id": "a1_u30_ex04_i11",
+            "template": "11 ___ toi ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "C'est",
+                  "c'est"
+                ]
+              }
+            ],
+            "explanationVi": "Câu hỏi xác định danh tính dùng 'c'est'."
+          },
+          {
+            "id": "a1_u30_ex04_i12",
+            "template": "12 ___ midi.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il est",
+                  "il est"
+                ]
+              }
+            ],
+            "explanationVi": "Biểu thức giờ giấc dùng 'il est'."
+          },
+          {
+            "id": "a1_u30_ex04_i13",
+            "template": "13 ___ le 25 avril.",
+            "blanks": [
+              {
+                "accepted": [
+                  "C'est",
+                  "c'est"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ ngày tháng dùng 'c'est'."
+          },
+          {
+            "id": "a1_u30_ex04_i14",
+            "template": "14 ___ Bretonnes.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ce sont",
+                  "ce sont"
+                ]
+              }
+            ],
+            "explanationVi": "Danh từ/tính từ quốc tịch/vùng miền số nhiều dùng 'ce sont'."
+          },
+          {
+            "id": "a1_u30_ex04_i15",
+            "template": "15 ___ françaises.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elles sont",
+                  "elles sont"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ quốc tịch số nhiều dùng 'elles sont'."
+          },
+          {
+            "id": "a1_u30_ex04_i16",
+            "template": "16 ___ un Français.",
+            "blanks": [
+              {
+                "accepted": [
+                  "C'est",
+                  "c'est"
+                ]
+              }
+            ],
+            "explanationVi": "Có mạo từ đi với danh từ quốc tịch dùng 'c'est'."
+          },
+          {
+            "id": "a1_u30_ex04_i17",
+            "template": "17 ___ 13 heures.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il est",
+                  "il est"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ giờ giấc dùng 'il est'."
+          },
+          {
+            "id": "a1_u30_ex04_i18",
+            "template": "18 ___ professeur d'anglais.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il est",
+                  "elle est",
+                  "il est / elle est"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ nghề nghiệp không có mạo từ dùng 'il/elle est'."
+          },
+          {
+            "id": "a1_u30_ex04_i19",
+            "template": "19 ___ un bon professeur.",
+            "blanks": [
+              {
+                "accepted": [
+                  "C'est",
+                  "c'est"
+                ]
+              }
+            ],
+            "explanationVi": "Có mạo từ 'un' trước danh từ nghề nghiệp dùng 'c'est'."
+          },
+          {
+            "id": "a1_u30_ex04_i20",
+            "template": "20 Les voyages, ___ intéressant !",
+            "blanks": [
+              {
+                "accepted": [
+                  "c'est",
+                  "C'est"
+                ]
+              }
+            ],
+            "explanationVi": "Nhận xét chung sự việc dùng 'c'est'."
+          }
+        ]
+      },
+      "points": 20
+    }
+  ]
+}

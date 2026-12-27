@@ -1,0 +1,570 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u16",
+  "unitNumber": 16,
+  "moduleId": "a1_m03",
+  "titleFr": "Dire l'heure",
+  "titleVi": "Cách nói giờ",
+  "subtitleVi": "Học cách hỏi và nói giờ trong tiếng Pháp theo cả hai hệ thống 12 giờ và 24 giờ.",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    40,
+    41,
+    93,
+    94
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_prepositions",
+    "concept_communication"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u15"
+  ],
+  "nextInSpiralUnitIds": [
+    "a1_u18"
+  ],
+  "autoEvaluationIds": [
+    "a1_ae_17"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Bài học hướng dẫn cách hỏi giờ (\"Quelle heure est-il ?\") và trả lời (\"Il est...\") bằng tiếng Pháp, phân biệt giữa cách nói thông thường (dùng giờ phút, rưỡi, kém) và cách đọc giờ chính thức (dùng hệ 24 giờ cho tàu hỏa, lịch trình).",
+    "tables": [
+      {
+        "id": "a1_u16_tbl_01",
+        "titleFr": "Dire l'heure (système de 12 heures)",
+        "titleVi": "Cách nói giờ (hệ thống 12 giờ)",
+        "headers": [
+          "Heures courantes",
+          "Heures officielles"
+        ],
+        "rows": [
+          [
+            "Il est neuf heures.",
+            "Il est vingt et une heure."
+          ],
+          [
+            "Il est neuf heures cinq.",
+            "Il est vingt et une heures cinq."
+          ],
+          [
+            "Il est neuf heures dix.",
+            "Il est vingt et une heures dix."
+          ],
+          [
+            "Il est neuf heures et quart.",
+            "Il est vingt et une heures quinze."
+          ],
+          [
+            "Il est neuf heures vingt.",
+            "Il est vingt et une heures vingt."
+          ],
+          [
+            "Il est neuf heures vingt-cinq.",
+            "Il est vingt et une heures vingt-cinq."
+          ],
+          [
+            "Il est neuf heures et demie / trente.",
+            "Il est vingt et une heures trente."
+          ],
+          [
+            "Il est dix heures moins vingt-cinq.",
+            "Il est vingt et une heures trente-cinq."
+          ],
+          [
+            "Il est dix heures moins vingt.",
+            "Il est vingt et une heures quarante."
+          ],
+          [
+            "Il est dix heures moins le quart.",
+            "Il est vingt et une heures quarante-cinq."
+          ],
+          [
+            "Il est dix heures moins dix.",
+            "Il est vingt et une heures cinquante."
+          ],
+          [
+            "Il est dix heures moins cinq.",
+            "Il est vingt et une heures cinquante-cinq."
+          ],
+          [
+            "Il est dix heures.",
+            "Il est vingt-deux heures."
+          ],
+          [
+            "Il est midi. / Il est minuit.",
+            "Il est midi. / Il est minuit."
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a1_u16_rule_01",
+        "kind": "rule",
+        "bodyFr": "Pour demander l'heure, on dit : « Quelle heure est-il ? » et on répond avec « Il est... » suivi de l'heure.",
+        "bodyVi": "Để hỏi giờ, ta dùng câu « Quelle heure est-il ? » và trả lời bằng « Il est... » kèm theo số giờ.",
+        "titleFr": "Demander et dire l'heure",
+        "titleVi": "Hỏi và nói giờ",
+        "examples": [
+          {
+            "fr": "Quelle heure est-il ?",
+            "vi": "Mấy giờ rồi?",
+            "highlight": "Quelle heure est-il"
+          },
+          {
+            "fr": "Il est neuf heures et quart.",
+            "vi": "Bây giờ là 9 giờ 15 phút.",
+            "highlight": "Il est neuf heures et quart"
+          }
+        ]
+      },
+      {
+        "id": "a1_u16_rule_02",
+        "kind": "attention",
+        "bodyFr": "On utilise : douze, treize, quatorze, quinze, seize, dix-sept, dix-huit, dix-neuf, vingt, vingt et une, vingt-deux, vingt-trois, vingt-quatre heures pour indiquer l'heure d'un horaire officiel (train, programme télé, etc.).",
+        "bodyVi": "Ta dùng các số từ 12 đến 24 giờ khi đọc lịch trình chính thức như giờ tàu chạy, chương trình tivi, v.v.",
+        "titleFr": "Attention : Horaires officiels",
+        "titleVi": "Lưu ý: Giờ chính thức",
+        "examples": [
+          {
+            "fr": "Il est vingt et une heures quinze.",
+            "vi": "Bây giờ là 21 giờ 15 phút (9 giờ tối).",
+            "highlight": "vingt et une heures quinze"
+          }
+        ]
+      },
+      {
+        "id": "a1_u16_rule_03",
+        "kind": "tip_vi",
+        "bodyFr": "Attention à la distinction entre 'et quart' (15 phút) et 'moins le quart' (kém 15), ainsi qu'à 'et demie' (rưỡi). En français officiel, on énonce simplement les heures et les minutes sans 'et quart' ni 'moins'.",
+        "bodyVi": "Người Việt hay nhầm lẫn giữa 'et quart' (hơn 15 phút) và 'moins le quart' (kém 15 phút). Hãy nhớ cấu trúc 'et demie' dùng cho mốc 30 phút. Trong lịch trình tàu xe, tiếng Pháp đọc chính xác số phút như tiếng Anh thay vì dùng 'kém'.",
+        "titleFr": "Mẹo cho người Việt",
+        "titleVi": "Mẹo cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u16_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Quelle heure est-il ? Écris la réponse en lettres.",
+      "instructionVi": "Mấy giờ rồi? Hãy viết câu trả lời bằng chữ.",
+      "sourcePage": 41,
+      "grammarTag": "telling_time",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u16_ex01_i01",
+            "template": "18:30 -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il est six heures et demie.",
+                  "Il est dix-huit heures trente."
+                ]
+              }
+            ],
+            "explanationVi": "18:30 tương ứng với 6 giờ rưỡi tối."
+          },
+          {
+            "id": "a1_u16_ex01_i02",
+            "template": "13:50 -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il est deux heures moins dix.",
+                  "Il est treize heures cinquante."
+                ]
+              }
+            ],
+            "explanationVi": "13:50 là 2 giờ kém 10 (hoặc 13 giờ 50)."
+          },
+          {
+            "id": "a1_u16_ex01_i03",
+            "template": "19:15 -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il est sept heures et quart.",
+                  "Il est dix-neuf heures quinze."
+                ]
+              }
+            ],
+            "explanationVi": "19:15 là 7 giờ 15 phút (7 giờ rưỡi kém 15 hoặc 7 giờ và một quý)."
+          },
+          {
+            "id": "a1_u16_ex01_i04",
+            "template": "16:40 -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il est cinq heures moins vingt.",
+                  "Il est seize heures quarante."
+                ]
+              }
+            ],
+            "explanationVi": "16:40 là 5 giờ kém 20."
+          },
+          {
+            "id": "a1_u16_ex01_i05",
+            "template": "09:55 -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il est dix heures moins cinq.",
+                  "Il est neuf heures cinquante-cinq."
+                ]
+              }
+            ],
+            "explanationVi": "9:55 là 10 giờ kém 5."
+          },
+          {
+            "id": "a1_u16_ex01_i06",
+            "template": "14:00 -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il est deux heures.",
+                  "Il est quatorze heures."
+                ]
+              }
+            ],
+            "explanationVi": "14:00 là 2 giờ đúng (hoặc 14 giờ)."
+          },
+          {
+            "id": "a1_u16_ex01_i07",
+            "template": "06:45 -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il est sept heures moins le quart.",
+                  "Il est six heures quarante-cinq."
+                ]
+              }
+            ],
+            "explanationVi": "6:45 là 7 giờ kém 15 (moins le quart)."
+          },
+          {
+            "id": "a1_u16_ex01_i08",
+            "template": "11:25 -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il est onze heures vingt-cinq."
+                ]
+              }
+            ],
+            "explanationVi": "11:25 là 11 giờ 25 phút."
+          }
+        ]
+      },
+      "points": 8,
+      "example": {
+        "promptFr": "18:30",
+        "answerFr": "Il est six heures et demie.",
+        "noteVi": "Ví dụ mẫu trong sách."
+      }
+    },
+    {
+      "id": "a1_u16_ex02",
+      "exerciseNumber": 2,
+      "type": "matching_pairs",
+      "instructionFr": "Indique par un dessin l'heure des trains pour Paris.",
+      "instructionVi": "Hãy vẽ kim đồng hồ chỉ giờ các chuyến tàu đi Paris.",
+      "sourcePage": 41,
+      "grammarTag": "clock_drawing",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "pairs": [
+          {
+            "id": "a1_u16_ex02_p1",
+            "left": "1 Quinze heures trente.",
+            "right": "15:30",
+            "explanationVi": "Quinze heures trente tương ứng với 15 giờ 30 phút."
+          },
+          {
+            "id": "a1_u16_ex02_p2",
+            "left": "2 Treize heures quinze.",
+            "right": "13:15",
+            "explanationVi": "Treize heures quinze tương ứng với 13 giờ 15 phút."
+          },
+          {
+            "id": "a1_u16_ex02_p3",
+            "left": "3 Dix-sept heures vingt.",
+            "right": "17:20",
+            "explanationVi": "Dix-sept heures vingt tương ứng với 17 giờ 20 phút."
+          },
+          {
+            "id": "a1_u16_ex02_p4",
+            "left": "4 Quinze heures dix.",
+            "right": "15:10",
+            "explanationVi": "Quinze heures dix tương ứng với 15 giờ 10 phút."
+          },
+          {
+            "id": "a1_u16_ex02_p5",
+            "left": "5 Seize heures vingt-cinq.",
+            "right": "16:25",
+            "explanationVi": "Seize heures vingt-cinq tương ứng với 16 giờ 25 phút."
+          },
+          {
+            "id": "a1_u16_ex02_p6",
+            "left": "6 Dix-sept heures trente cinq.",
+            "right": "17:35",
+            "explanationVi": "Dix-sept heures trente cinq tương ứng với 17 giờ 35 phút."
+          },
+          {
+            "id": "a1_u16_ex02_p7",
+            "left": "7 Dix-huit heures quarante.",
+            "right": "18:40",
+            "explanationVi": "Dix-huit heures quarante tương ứng với 18 giờ 40 phút."
+          },
+          {
+            "id": "a1_u16_ex02_p8",
+            "left": "8 Dix-neuf heures quarante-cinq.",
+            "right": "19:45",
+            "explanationVi": "Dix-neuf heures quarante-cinq tương ứng với 19 giờ 45 phút."
+          },
+          {
+            "id": "a1_u16_ex02_p9",
+            "left": "9 Vingt heures dix.",
+            "right": "20:10",
+            "explanationVi": "Vingt heures dix tương ứng với 20 giờ 10 phút."
+          },
+          {
+            "id": "a1_u16_ex02_p10",
+            "left": "10 Quatorze heures cinq.",
+            "right": "14:05",
+            "explanationVi": "Quatorze heures cinq tương ứng với 14 giờ 05 phút."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a1_u16_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Écoute le CD et dessine les heures indiquées.",
+      "instructionVi": "Nghe CD và vẽ kim đồng hồ theo giờ được đọc.",
+      "sourcePage": 41,
+      "grammarTag": "listening_time",
+      "difficulty": 2,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u16_ex03_i01",
+            "template": "1. Le train de Paris arrive à ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "16:35",
+                  "16h35"
+                ]
+              }
+            ],
+            "explanationVi": "Audio đọc: 'Le train de Paris arrive à 16:35'.",
+            "audioTranscriptFr": "Le train de Paris arrive à 16:35",
+            "audioStartSec": 8.4,
+            "audioEndSec": 12.32
+          },
+          {
+            "id": "a1_u16_ex03_i02",
+            "template": "2. Marie finit l'école à ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "17:00",
+                  "17h00",
+                  "17:0",
+                  "17 h"
+                ]
+              }
+            ],
+            "explanationVi": "Audio đọc: 'Marie finit l'école à 17:00'.",
+            "audioTranscriptFr": "Marie finit l'école à 17:00",
+            "audioStartSec": 17.14,
+            "audioEndSec": 19.28
+          },
+          {
+            "id": "a1_u16_ex03_i03",
+            "template": "3. J'ai un cours de tennis à ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "10:45",
+                  "10h45",
+                  "onze heures moins le quart"
+                ]
+              }
+            ],
+            "explanationVi": "Audio đọc: 'J'ai un cours de tennis à onze heures moins le quart' (10:45).",
+            "audioTranscriptFr": "J'ai un cours de tennis à onze heures moins le quart",
+            "audioStartSec": 23.48,
+            "audioEndSec": 27.7
+          },
+          {
+            "id": "a1_u16_ex03_i04",
+            "template": "4. La bibliothèque ouvre au public à ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "9:30",
+                  "09:30",
+                  "9h30"
+                ]
+              }
+            ],
+            "explanationVi": "Audio đọc: 'La bibliothèque ouvre au public à 9.30'.",
+            "audioTranscriptFr": "La bibliothèque ouvre au public à 9.30",
+            "audioStartSec": 32.34,
+            "audioEndSec": 34.92
+          },
+          {
+            "id": "a1_u16_ex03_i05",
+            "template": "5. La piscine ferme à ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "21:15",
+                  "21h15",
+                  "vingt et une heures quinze"
+                ]
+              }
+            ],
+            "explanationVi": "Audio đọc: 'La piscine ferme à vingt et une heures quinze' (21:15).",
+            "audioTranscriptFr": "La piscine ferme à vingt et une heures quinze",
+            "audioStartSec": 39.36,
+            "audioEndSec": 42.54
+          },
+          {
+            "id": "a1_u16_ex03_i06",
+            "template": "6. Elle prend le bus à ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "13:40",
+                  "13h40"
+                ]
+              }
+            ],
+            "explanationVi": "Audio đọc: 'Elle prend le bus à 13:40'.",
+            "audioTranscriptFr": "Elle prend le bus à 13:40",
+            "audioStartSec": 47.24,
+            "audioEndSec": 49.3
+          }
+        ]
+      },
+      "points": 6,
+      "cdTrackNumber": 24,
+      "audioFile": "a1_cd_24.mp3"
+    },
+    {
+      "id": "a1_u16_ex04",
+      "exerciseNumber": 4,
+      "type": "inline_choice",
+      "instructionFr": "Écoute le CD et coche les bonnes réponses.",
+      "instructionVi": "Nghe CD và đánh dấu vào đáp án đúng.",
+      "sourcePage": 41,
+      "grammarTag": "listening_dialogue_time",
+      "difficulty": 3,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u16_ex04_i01",
+            "beforeBlank": "1. À quelle heure Paul a-t-il son train ?\n   [ ] 6:25   [ ]",
+            "options": [
+              "7:25",
+              "6:25"
+            ],
+            "correctOption": "7:25",
+            "afterBlank": "",
+            "explanationVi": "Trong đoạn hội thoại, Paul nói: 'Mon train est à 07.25.' (07:25).",
+            "audioStartSec": 6.96,
+            "audioEndSec": 9.94,
+            "audioTranscriptFr": "«Salut Paul, ça va?"
+          },
+          {
+            "id": "a1_u16_ex04_i02",
+            "beforeBlank": "2. Quelle heure est-il ?\n   [ ] 7:07   [ ]",
+            "options": [
+              "7:16",
+              "7:07"
+            ],
+            "correctOption": "7:16",
+            "afterBlank": "",
+            "explanationVi": "Hélène trả lời: 'Il est sept heures seize...' (07:16).",
+            "audioStartSec": 10.26,
+            "audioEndSec": 13.9,
+            "audioTranscriptFr": "Oh, salut Hélène! Ça va merci!"
+          },
+          {
+            "id": "a1_u16_ex04_i03",
+            "beforeBlank": "3. À quelle heure Paul arrive-t-il à Nice ?\n   [ ]",
+            "options": [
+              "11:45",
+              "11:04"
+            ],
+            "correctOption": "11:45",
+            "afterBlank": "[ ] 11:04",
+            "explanationVi": "Paul đáp: 'À 11.45...' (11:45).",
+            "audioStartSec": 14.48,
+            "audioEndSec": 16.24,
+            "audioTranscriptFr": "Tu prends le train?"
+          },
+          {
+            "id": "a1_u16_ex04_i04",
+            "beforeBlank": "4. À quelle heure Paul change de train ?\n   [ ]",
+            "options": [
+              "10:30",
+              "10:50"
+            ],
+            "correctOption": "10:30",
+            "afterBlank": "[ ] 10:50",
+            "explanationVi": "Đáp án chuẩn theo Corrigés là 10:30 (tương ứng với audio nhắc đến 'changement à 10.20' hoặc mốc trong bài là 10:30 theo đáp án chính thức).",
+            "audioStartSec": 16.78,
+            "audioEndSec": 22.2,
+            "audioTranscriptFr": "Oui, je vais à Nice, à propos, quelle heure est-il?"
+          },
+          {
+            "id": "a1_u16_ex04_i05",
+            "beforeBlank": "5. Les parents de Paul arrivent à\n   [ ] 15:05   [ ]",
+            "options": [
+              "15:55",
+              "15:05"
+            ],
+            "correctOption": "15:55",
+            "afterBlank": "",
+            "explanationVi": "Paul nói bố mẹ đến bằng chuyến tàu '15.55'.",
+            "audioStartSec": 22.56,
+            "audioEndSec": 24.32,
+            "audioTranscriptFr": "Mon train est à 07.25."
+          },
+          {
+            "id": "a1_u16_ex04_i06",
+            "beforeBlank": "6. Le train de Lyon est à\n   [ ]",
+            "options": [
+              "7:32",
+              "16:32"
+            ],
+            "correctOption": "7:32",
+            "afterBlank": "[ ] 16:32",
+            "explanationVi": "Hélène nói về chuyến đi Lyon: 'départ à 7.32'.",
+            "audioStartSec": 24.54,
+            "audioEndSec": 28.62,
+            "audioTranscriptFr": "Il est sept heures seize...tu n'es pas en retard !.. Et à quelle heure arrives-tu à Nice?"
+          }
+        ]
+      },
+      "points": 6,
+      "cdTrackNumber": 25,
+      "audioFile": "a1_cd_25.mp3"
+    }
+  ]
+}

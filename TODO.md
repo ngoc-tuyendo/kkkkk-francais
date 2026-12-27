@@ -38,16 +38,16 @@ Lộ trình hoàn thiện ứng dụng học ngữ pháp tiếng Pháp **Grammai
 - [x] **Nâng cấp Audio Chunking đa cấp độ (`scripts/align_audio.py`)**:
   - Hỗ trợ nhiều định dạng tên file MP3 (`01 Traccia 1`, `Track 01`, `Piste 01`...), bỏ `temperature` đã deprecate cho Gemini 3.5+/4.x, thêm `--align-heuristic` (cắt chunk bằng khoảng lặng AVFoundation không tốn token khi mẫu ngắt câu sạch) và `--verify-timings` (kiểm tra mốc thời gian 0-token).
 
-### 1.2 Hoàn thiện trọn bộ 34 Unités & 43 Track Audio CD của sách A1 *(chạy khi có Gemini token)*
+### 1.2 Hoàn thiện trọn bộ 34 Unités & 43 Track Audio CD của sách A1 (HOÀN THÀNH 34/34 BÀI + 42/42 TRACK AUDIO)
 - [x] *Transcription du CD* A1 (`data/levels/a1/cd_transcripts.json`, 42 bài nghe + Track 43 IPA) & đồng bộ 43 MP3 vào bundle.
+- [x] Đã sửa toàn bộ 5 điểm phát hiện từ Pass-2 QA trong `data/levels/a1/cd_transcripts.json` (U19 Ex 8 ghép câu tách cột, U15 Ex 3 số đếm, U17 Ex 4 `St-Louis`, U7 Ex 3 & U33 Ex 1 đánh số).
 - [x] Module 1 (`a1_u01`–`a1_u06`, 6/6 bài) + align 7 track CD (`Track 1–7`, 62 câu).
 - [x] Module 2 (`a1_u07`–`a1_u13`, 7/7 bài) + align 12 track CD (`Track 8–19`, 98 câu).
-- [ ] **Sửa 3 lỗi major vừa phát hiện trong `data/levels/a1/cd_transcripts.json`** (xem `build/qa/a1/cd_transcripts_qa.json`: U19 Ex 8 ghép câu tách cột, U15 Ex 3 số đếm, U17 Ex 4 `St-Louis`) và rà soát chênh lệch từ `--verify-offline` trên `a1_u01`–`a1_u13`.
-- [ ] **Module 3 (`a1_u14` → `a1_u21`, 8 bài):** chạy `./scripts/digitize_level.sh a1 --module a1_m03 --register` (đã có sẵn `answer_key.json` + mặc định Pass-2 QA).
-- [ ] **Module 4 (`a1_u22` → `a1_u27`, 6 bài):** chạy `./scripts/digitize_level.sh a1 --module a1_m04 --register`.
-- [ ] **Module 5 (`a1_u28` → `a1_u34`, 7 bài):** chạy `./scripts/digitize_level.sh a1 --module a1_m05 --register`.
-- [ ] **Hoàn tất chunk audio `Track 20–42` của A1:** chạy `./scripts/digitize_level.sh a1 --align-audio --align-heuristic --tracks 20-42` (0 token cho các track sạch), sau đó chạy `--align-items` cho các track còn lại + `--inject-units --verify-timings`.
-- [ ] **Cắt ảnh minh họa trực tiếp từ PDF A1** cho các bài `image_prompt_fill` (thay emoji tạm).
+- [x] Module 3 (`a1_u14`–`a1_u21`, 8/8 bài) — đã số hóa kèm `answer_key.json`, gắn mốc audio CD, đăng ký `level.json`/`catalog.json`/Xcode & PASS `GrammaireValidator`.
+- [x] Module 4 (`a1_u22`–`a1_u27`, 6/6 bài, gồm 2 ô chữ `U24 Ex 5` & `U25 Ex 6` khớp 100% tọa độ sách gốc) — đã đăng ký & PASS `GrammaireValidator`.
+- [x] Module 5 (`a1_u28`–`a1_u34`, 7/7 bài) — đã đăng ký & PASS `GrammaireValidator`.
+- [x] Hoàn tất chunk audio **42/42 track (`Track 1–42`, 344 câu có mốc `[startSec, endSec]` chính xác, 0 lỗi timing)** + nhúng vào toàn bộ 27 bài có audio & đồng bộ vào App Bundle.
+- [ ] *(Tùy chọn bổ sung)* Cắt ảnh minh họa trực tiếp từ PDF A1 cho các bài `image_prompt_fill` (thay emoji tạm).
 
 ---
 
@@ -89,7 +89,7 @@ Lộ trình hoàn thiện ứng dụng học ngữ pháp tiếng Pháp **Grammai
 ## Phase 6 — Cài đặt & Kiểm thử trên iPhone cá nhân (Xcode 16+)
 
 - [x] Lưu bền vững `LocalProgressStore` + `VocabularyStore` + `tts_cache` trên macOS Preview (`~/Library/Application Support/GrammaireActive/`) và tách biệt hoàn toàn theo sandbox trên iPhone.
-- [x] Đăng ký đầy đủ các file Swift & tài nguyên mới (`a1_u07..13`, `cd_transcripts_a1.json`, `a1_cd_01..43.mp3`, `AppBackground.imageset`) vào `ios/GrammaireActive/GrammaireActive.xcodeproj/project.pbxproj`.
+- [x] Đăng ký đầy đủ các file Swift & tài nguyên mới (`a1_u07..34`, `cd_transcripts_a1.json`, `a1_cd_01..43.mp3`, `AppBackground.imageset`) vào `ios/GrammaireActive/GrammaireActive.xcodeproj/project.pbxproj`.
 - [ ] **Build & Cài trực tiếp lên iPhone thật bằng Xcode 16+:**
   - Cấu hình Signing (Personal Team), chạy `⌘U` (`GrammaireCoreTests`).
   - Kiểm tra thực tế trên iPhone (iOS 17/18+): SwiftData lưu tiến độ/SRS, bàn phím dấu Pháp, phát audio CD nền & Lock Screen / AirPods (kể cả khi gạt im lặng), double-tap/bôi đen → `Speak`.

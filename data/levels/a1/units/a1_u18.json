@@ -1,0 +1,664 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u18",
+  "unitNumber": 18,
+  "moduleId": "a1_m03",
+  "titleFr": "Exprimer le moment et se situer dans le temps",
+  "titleVi": "Diễn đạt thời điểm và thời gian",
+  "subtitleVi": "Học cách diễn đạt thời điểm, tháng, mùa và định vị thời gian trong tiếng Pháp.",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    44,
+    45,
+    94
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_prepositions"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u16"
+  ],
+  "nextInSpiralUnitIds": [
+    "a2_u07"
+  ],
+  "autoEvaluationIds": [
+    "a1_ae_13"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Unit này hướng dẫn cách gọi tên các tháng trong năm, các mùa và các giới từ đi kèm (en, le, au), cũng như cách dùng avant, pendant, après để định vị thời gian.",
+    "tables": [
+      {
+        "id": "a1_u18_tbl_01",
+        "titleFr": "LES MOIS",
+        "titleVi": "Các tháng trong năm",
+        "headers": [
+          "Janvier",
+          "Avril",
+          "Juillet",
+          "Octobre"
+        ],
+        "rows": [
+          [
+            "Février",
+            "Mai",
+            "Août",
+            "Novembre"
+          ],
+          [
+            "Mars",
+            "Juin",
+            "Septembre",
+            "Décembre"
+          ]
+        ]
+      },
+      {
+        "id": "a1_u18_tbl_02",
+        "titleFr": "LES SAISONS",
+        "titleVi": "Các mùa trong năm",
+        "headers": [
+          "Printemps",
+          "Été",
+          "Automne",
+          "Hiver"
+        ],
+        "rows": []
+      }
+    ],
+    "rules": [
+      {
+        "id": "a1_u18_rule_01",
+        "kind": "rule",
+        "bodyFr": "On utilise avant pour l'antériorité, pendant pour la simultanéité et après pour la postériorité.",
+        "bodyVi": "Dùng avant (trước) để chỉ thời gian trước, pendant (trong khi) để chỉ sự đồng thời, và après (sau) để chỉ thời gian sau.",
+        "titleFr": "Se situer dans le temps",
+        "titleVi": "Định vị trong thời gian",
+        "examples": [
+          {
+            "fr": "Il fait ses devoirs avant de diner.",
+            "vi": "Cậu ấy làm bài tập trước khi ăn tối.",
+            "highlight": "avant"
+          },
+          {
+            "fr": "On ne doit pas parler pendant les cours.",
+            "vi": "Chúng ta không được nói chuyện trong giờ học.",
+            "highlight": "pendant"
+          },
+          {
+            "fr": "Après les vacances, il faut reprendre le travail.",
+            "vi": "Sau kỳ nghỉ, phải bắt đầu lại công việc.",
+            "highlight": "après"
+          }
+        ]
+      },
+      {
+        "id": "a1_u18_rule_02",
+        "kind": "tip_vi",
+        "bodyFr": "Attention à l'emploi des prépositions avec les mois et les saisons : on dit 'en' janvier mais 'le' 15 janvier. Avec les saisons, on utilise 'en' (en été, en hiver) sauf pour le printemps (au printemps).",
+        "bodyVi": "Hãy chú ý giới từ chỉ thời gian: dùng 'en' trước các tháng (en janvier) nhưng dùng 'le' trước ngày cụ thể (le 15 janvier). Với các mùa, dùng 'en' (en automne, en hiver) nhưng riêng mùa xuân dùng 'au printemps'.",
+        "titleFr": "Conseil pour les Vietnamiens",
+        "titleVi": "Mẹo học cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u18_ex01",
+      "exerciseNumber": 1,
+      "type": "crossword_grid",
+      "instructionFr": "Cherche dans la grille les 12 mois de l'année et les 4 saisons.",
+      "instructionVi": "Tìm trong bảng các từ chỉ 12 tháng trong năm và 4 mùa.",
+      "sourcePage": 44,
+      "grammarTag": "months_seasons_vocab",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "rows": 12,
+        "cols": 13,
+        "words": [
+          {
+            "id": "w1",
+            "direction": "across",
+            "row": 0,
+            "col": 0,
+            "answer": "SEPTEMBRE",
+            "clueVi": "Tháng Chín"
+          },
+          {
+            "id": "w2",
+            "direction": "across",
+            "row": 1,
+            "col": 0,
+            "answer": "AUTOMNE",
+            "clueVi": "Mùa thu"
+          },
+          {
+            "id": "w3",
+            "direction": "across",
+            "row": 2,
+            "col": 0,
+            "answer": "CACA",
+            "clueVi": "Từ bổ trợ"
+          },
+          {
+            "id": "w4",
+            "direction": "across",
+            "row": 3,
+            "col": 2,
+            "answer": "JANVIER",
+            "clueVi": "Tháng Giêng"
+          },
+          {
+            "id": "w5",
+            "direction": "across",
+            "row": 4,
+            "col": 2,
+            "answer": "EU",
+            "clueVi": "Từ bổ trợ"
+          },
+          {
+            "id": "w6",
+            "direction": "across",
+            "row": 5,
+            "col": 1,
+            "answer": "ASIN",
+            "clueVi": "Từ bổ trợ"
+          },
+          {
+            "id": "w7",
+            "direction": "across",
+            "row": 6,
+            "col": 3,
+            "answer": "DECEMBRE",
+            "clueVi": "Tháng Mười Hai"
+          },
+          {
+            "id": "w8",
+            "direction": "across",
+            "row": 7,
+            "col": 1,
+            "answer": "AVRIL",
+            "clueVi": "Tháng Tư"
+          },
+          {
+            "id": "w9",
+            "direction": "across",
+            "row": 8,
+            "col": 9,
+            "answer": "LETE",
+            "clueVi": "Mùa hè (l'été)"
+          },
+          {
+            "id": "w10",
+            "direction": "across",
+            "row": 9,
+            "col": 6,
+            "answer": "AOUT",
+            "clueVi": "Tháng Tám"
+          },
+          {
+            "id": "w11",
+            "direction": "across",
+            "row": 10,
+            "col": 1,
+            "answer": "FEVRIER",
+            "clueVi": "Tháng Hai"
+          },
+          {
+            "id": "w12",
+            "direction": "across",
+            "row": 11,
+            "col": 6,
+            "answer": "AUTOMNE",
+            "clueVi": "Mùa thu"
+          }
+        ],
+        "prefilledCells": []
+      },
+      "points": 16
+    },
+    {
+      "id": "a1_u18_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Pour chaque photo, écris le nom de la saison qui correspond.",
+      "instructionVi": "Ứng với mỗi bức ảnh, hãy viết tên mùa tương ứng.",
+      "sourcePage": 44,
+      "grammarTag": "seasons",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u18_ex02_i01",
+            "template": "1. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "printemps",
+                  "Le printemps"
+                ]
+              }
+            ],
+            "explanationVi": "Ảnh 1 là cây hoa anh đào nở rực rỡ tượng trưng cho mùa xuân (printemps).",
+            "visualCue": "🌸",
+            "visualCaptionVi": "Cây hoa nở rộ mùa xuân"
+          },
+          {
+            "id": "a1_u18_ex02_i02",
+            "template": "2. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "été",
+                  "l'été"
+                ]
+              }
+            ],
+            "explanationVi": "Ảnh 2 là cây xanh tốt rợp bóng mát tượng trưng cho mùa hè (été).",
+            "visualCue": "🌳",
+            "visualCaptionVi": "Cây xanh mùa hè"
+          },
+          {
+            "id": "a1_u18_ex02_i03",
+            "template": "3. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "automne",
+                  "l'automne"
+                ]
+              }
+            ],
+            "explanationVi": "Ảnh 3 là lá cây chuyển màu vàng đỏ rụng đầy đất tượng trưng cho mùa thu (automne).",
+            "visualCue": "🍂",
+            "visualCaptionVi": "Lá vàng rơi mùa thu"
+          },
+          {
+            "id": "a1_u18_ex02_i04",
+            "template": "4. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "hiver",
+                  "l'hiver"
+                ]
+              }
+            ],
+            "explanationVi": "Ảnh 4 là cành cây phủ đầy tuyết trắng tượng trưng cho mùa đông (hiver).",
+            "visualCue": "❄️",
+            "visualCaptionVi": "Cảnh tuyết phủ mùa đông"
+          }
+        ]
+      },
+      "points": 4
+    },
+    {
+      "id": "a1_u18_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète le texte avec les bonnes prépositions.",
+      "instructionVi": "Hoàn thành đoạn văn với các giới từ đúng.",
+      "sourcePage": 45,
+      "grammarTag": "prepositions_time",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u18_ex03_i01",
+            "template": "(1)___ juillet c'est mon anniversaire et j'organise une fête avec mes amis ! Nous faisons un pique-nique dans mon jardin et ensuite nous allons à la piscine. Je suis né (2)___ 15 juillet mais la fête est (3)___ 4 parce qu'après, tout le monde va en vacances ! Avec mes parents nous allons à la mer, nous partons (4)___ 6 juillet. Je préfère partir (5)___ août et je préfère la montagne, mais mon père dit que nous pouvons profiter de la montagne (6)___ hiver quand il y a de la neige. Moi, je trouve la montagne plus belle (7)___ été ou (8)___ printemps !",
+            "blanks": [
+              {
+                "accepted": [
+                  "En",
+                  "en"
+                ]
+              },
+              {
+                "accepted": [
+                  "le"
+                ]
+              },
+              {
+                "accepted": [
+                  "le"
+                ]
+              },
+              {
+                "accepted": [
+                  "le"
+                ]
+              },
+              {
+                "accepted": [
+                  "en"
+                ]
+              },
+              {
+                "accepted": [
+                  "en"
+                ]
+              },
+              {
+                "accepted": [
+                  "en"
+                ]
+              },
+              {
+                "accepted": [
+                  "au"
+                ]
+              }
+            ],
+            "explanationVi": "1. 'en' đi với tháng juillet. 2. 'le' đi với ngày cụ thể (15 juillet). 3. 'le' chỉ ngày mùng 4. 4. 'le' đi với ngày 6. 5. 'en' đi với tháng août. 6. 'en' đi với mùa hiver (en hiver). 7. 'en' đi với mùa été (en été). 8. 'au' đi với mùa printemps (au printemps)."
+          }
+        ]
+      },
+      "points": 8
+    },
+    {
+      "id": "a1_u18_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Écute le CD et complète les phrases.",
+      "instructionVi": "Nghe băng đĩa và hoàn thành các câu.",
+      "sourcePage": 45,
+      "grammarTag": "listening_months",
+      "difficulty": 2,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u18_ex04_i01",
+            "template": "1. Marine est née ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "en janvier",
+                  "janvier"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được: 'Marine est née en janvier.'",
+            "audioTranscriptFr": "Marine est née en janvier.",
+            "audioStartSec": 8.04,
+            "audioEndSec": 10.68
+          },
+          {
+            "id": "a1_u18_ex04_i02",
+            "template": "2. Mon mois préféré est le mois de ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "juin"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được: 'Mon mois préféré est le mois de juin.'",
+            "audioTranscriptFr": "Mon mois préféré est le mois de juin.",
+            "audioStartSec": 15.2,
+            "audioEndSec": 17.68
+          },
+          {
+            "id": "a1_u18_ex04_i03",
+            "template": "3. ___ on change d'heure.",
+            "blanks": [
+              {
+                "accepted": [
+                  "En automne",
+                  "en automne"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được: 'En automne on change d’heure.'",
+            "audioTranscriptFr": "En automne on change d'heure.",
+            "audioStartSec": 22.28,
+            "audioEndSec": 24.88
+          },
+          {
+            "id": "a1_u18_ex04_i04",
+            "template": "4. ___ , les journées sont courtes.",
+            "blanks": [
+              {
+                "accepted": [
+                  "En hiver",
+                  "en hiver"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được: 'En hiver, les journées sont courtes.'",
+            "audioTranscriptFr": "En hiver, les journées sont courtes.",
+            "audioStartSec": 29.76,
+            "audioEndSec": 32.22
+          },
+          {
+            "id": "a1_u18_ex04_i05",
+            "template": "5. Le printemps commence le ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "21 mars"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được: 'Le printemps commence le 21 mars.'",
+            "audioTranscriptFr": "Le printemps commence le 21 mars.",
+            "audioStartSec": 37.42,
+            "audioEndSec": 40.82
+          },
+          {
+            "id": "a1_u18_ex04_i06",
+            "template": "6. ___ est le dernier mois de l'année.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Décembre",
+                  "décembre"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được: 'Décembre est le dernier mois de l'année.'",
+            "audioTranscriptFr": "Décembre est le dernier mois de l'année.",
+            "audioStartSec": 46.4,
+            "audioEndSec": 48.94
+          },
+          {
+            "id": "a1_u18_ex04_i07",
+            "template": "7. ___ il y a 28 jours.",
+            "blanks": [
+              {
+                "accepted": [
+                  "En février",
+                  "en février",
+                  "En Février",
+                  "en Février"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được: 'En février il y a 28 jours.'",
+            "audioTranscriptFr": "En février il y a 28 jours.",
+            "audioStartSec": 53.7,
+            "audioEndSec": 56.6
+          },
+          {
+            "id": "a1_u18_ex04_i08",
+            "template": "8. Il y a un proverbe qui dit : « ___ , fais ce qu'il te plaît ! »",
+            "blanks": [
+              {
+                "accepted": [
+                  "En mai",
+                  "en mai"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được: 'Il y a un proverbe qui dit: « En mai, fais ce qu'il te plaît!»'",
+            "audioTranscriptFr": "Il y a un proverbe qui dit: « En mai, fais ce qu'il te plaît!»",
+            "audioStartSec": 61.7,
+            "audioEndSec": 65.66
+          }
+        ]
+      },
+      "points": 8,
+      "cdTrackNumber": 28,
+      "audioFile": "a1_cd_28.mp3"
+    },
+    {
+      "id": "a1_u18_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases en t'aidant des dessins.",
+      "instructionVi": "Hoàn thành các câu dựa vào hình minh họa.",
+      "sourcePage": 45,
+      "grammarTag": "dates_visual",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u18_ex05_i01",
+            "template": "1. Marine va chez le médecin ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "le 15 février",
+                  "le 15 Février"
+                ]
+              }
+            ],
+            "explanationVi": "Lịch hiển thị ngày 15 tháng 2 (Février).",
+            "visualCue": "📅",
+            "visualCaptionVi": "Lịch tháng 2 ngày 15"
+          },
+          {
+            "id": "a1_u18_ex05_i02",
+            "template": "2. Ils travaillent depuis ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "le 2 mars",
+                  "le 2 Mars"
+                ]
+              }
+            ],
+            "explanationVi": "Lịch tháng 3 đánh dấu ngày số 2.",
+            "visualCue": "📅",
+            "visualCaptionVi": "Lịch tháng 3 ngày 2"
+          },
+          {
+            "id": "a1_u18_ex05_i03",
+            "template": "3. La fête de la musique c'est ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "le 21 juin"
+                ]
+              }
+            ],
+            "explanationVi": "Logo ghi rõ 'Fête de la musique 21 juin'.",
+            "visualCue": "🎵",
+            "visualCaptionVi": "Logo Fête de la musique 21 juin"
+          },
+          {
+            "id": "a1_u18_ex05_i04",
+            "template": "4. ___ c'est la fête de la citoyenneté européenne.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Le 9 mai",
+                  "le 9 mai"
+                ]
+              }
+            ],
+            "explanationVi": "Logo ghi rõ 'Fête de l'Europe 9 mai'.",
+            "visualCue": "🇪🇺",
+            "visualCaptionVi": "Logo Fête de l'Europe 9 mai"
+          }
+        ]
+      },
+      "points": 4
+    },
+    {
+      "id": "a1_u18_ex06",
+      "exerciseNumber": 6,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases avec avant, pendant et après.",
+      "instructionVi": "Hoàn thành các câu với avant, pendant và après.",
+      "sourcePage": 45,
+      "grammarTag": "time_relations",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u18_ex06_i01",
+            "template": "1. Je suis plus âgée que toi.\nJe suis né ___ toi.",
+            "blanks": [
+              {
+                "accepted": [
+                  "avant"
+                ]
+              }
+            ],
+            "explanationVi": "Lớn tuổi hơn nghĩa là sinh ra trước (avant)."
+          },
+          {
+            "id": "a1_u18_ex06_i02",
+            "template": "2. Mireille travaille beaucoup et n'a pas le temps d'aller au cinéma.\nElle va au cinéma ___ les vacances.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pendant"
+                ]
+              }
+            ],
+            "explanationVi": "Cô ấy đi xem phim trong thời gian kỳ nghỉ (pendant)."
+          },
+          {
+            "id": "a1_u18_ex06_i03",
+            "template": "3. Ma cousine de Bretagne vient en juillet.\nMa cousine de Bretagne vient ___ l'été.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pendant"
+                ]
+              }
+            ],
+            "explanationVi": "Tháng 7 nằm trong khoảng thời gian mùa hè (pendant)."
+          },
+          {
+            "id": "a1_u18_ex06_i04",
+            "template": "4. Il déjeune et va travailler.\nIl déjeune ___ d'aller travailler.",
+            "blanks": [
+              {
+                "accepted": [
+                  "avant"
+                ]
+              }
+            ],
+            "explanationVi": "Ăn trưa xong rồi mới đi làm, nghĩa là ăn trưa trước khi đi làm (avant)."
+          },
+          {
+            "id": "a1_u18_ex06_i05",
+            "template": "5. Nous visitons le parc lundi et les musées mardi.\nNous visitons les musées ___ le parc.",
+            "blanks": [
+              {
+                "accepted": [
+                  "après"
+                ]
+              }
+            ],
+            "explanationVi": "Thứ Ba đến sau Thứ Hai, nên thăm bảo tàng sau khi thăm công viên (après)."
+          }
+        ]
+      },
+      "points": 6,
+      "example": {
+        "promptFr": "Marc finit l'école à 17h00. Il joue au foot à 17h30.\nMarc joue au foot ___ les cours.",
+        "answerFr": "après",
+        "noteVi": "Chơi bóng đá lúc 17h30, sau khi tan học lúc 17h00."
+      }
+    }
+  ]
+}

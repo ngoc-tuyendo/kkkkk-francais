@@ -1,0 +1,708 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a1_u24",
+  "unitNumber": 24,
+  "moduleId": "a1_m04",
+  "titleFr": "Les verbes vouloir, pouvoir, devoir",
+  "titleVi": "Động từ vouloir, pouvoir, devoir",
+  "subtitleVi": "Học cách chia và sử dụng ba động từ khuyết thiếu quan trọng: vouloir, pouvoir, devoir.",
+  "cefrLevel": "A1",
+  "sourcePages": [
+    58,
+    59,
+    94
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_verbs_aux"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u19"
+  ],
+  "nextInSpiralUnitIds": [
+    "b1_u02"
+  ],
+  "autoEvaluationIds": [],
+  "grammarLesson": {
+    "summaryVi": "Unit này giới thiệu cách chia ở hiện tại và cách sử dụng của 3 động từ bất quy tắc thiết yếu: vouloir (muốn), pouvoir (có thể), và devoir (phải).",
+    "tables": [
+      {
+        "id": "a1_u24_tbl_01",
+        "titleFr": "VOULOIR",
+        "titleVi": "Động từ Vouloir (Muốn)",
+        "headers": [
+          "Pronom",
+          "Forme"
+        ],
+        "rows": [
+          [
+            "Je",
+            "veux"
+          ],
+          [
+            "Tu",
+            "veux"
+          ],
+          [
+            "Il / Elle / On",
+            "veut"
+          ],
+          [
+            "Nous",
+            "voulons"
+          ],
+          [
+            "Vous",
+            "voulez"
+          ],
+          [
+            "Ils / Elles",
+            "veulent"
+          ]
+        ]
+      },
+      {
+        "id": "a1_u24_tbl_02",
+        "titleFr": "POUVOIR",
+        "titleVi": "Động từ Pouvoir (Có thể)",
+        "headers": [
+          "Pronom",
+          "Forme"
+        ],
+        "rows": [
+          [
+            "Je",
+            "peux"
+          ],
+          [
+            "Tu",
+            "peux"
+          ],
+          [
+            "Il / Elle / On",
+            "peut"
+          ],
+          [
+            "Nous",
+            "pouvons"
+          ],
+          [
+            "Vous",
+            "pouvez"
+          ],
+          [
+            "Ils / Elles",
+            "peuvent"
+          ]
+        ]
+      },
+      {
+        "id": "a1_u24_tbl_03",
+        "titleFr": "DEVOIR",
+        "titleVi": "Động từ Devoir (Phải)",
+        "headers": [
+          "Pronom",
+          "Forme"
+        ],
+        "rows": [
+          [
+            "Je",
+            "dois"
+          ],
+          [
+            "Tu",
+            "dois"
+          ],
+          [
+            "Il / Elle / On",
+            "doit"
+          ],
+          [
+            "Nous",
+            "devons"
+          ],
+          [
+            "Vous",
+            "devez"
+          ],
+          [
+            "Ils / Elles",
+            "doivent"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a1_u24_rule_01",
+        "kind": "rule",
+        "bodyFr": "Vouloir, pouvoir et devoir sont suivis d'un verbe à l'infinitif.",
+        "bodyVi": "Các động từ vouloir, pouvoir và devoir thường đi kèm với một động từ nguyên mẫu ở phía sau.",
+        "titleFr": "Les verbes modaux",
+        "titleVi": "Động từ khuyết thiếu",
+        "examples": [
+          {
+            "fr": "Je veux venir.",
+            "vi": "Tôi muốn đến.",
+            "highlight": "veux venir"
+          },
+          {
+            "fr": "Tu peux sortir.",
+            "vi": "Bạn có thể đi ra ngoài.",
+            "highlight": "peux sortir"
+          },
+          {
+            "fr": "Il doit travailler.",
+            "vi": "Anh ấy phải làm việc.",
+            "highlight": "doit travailler"
+          }
+        ]
+      },
+      {
+        "id": "a1_u24_rule_02",
+        "kind": "tip_vi",
+        "bodyFr": "Attention aux terminaisons muettes au singulier (je/tu/il) et aux changements de radical comme 'peuvent' ou 'veulent'.",
+        "bodyVi": "Hãy chú ý các âm cuối câm ở ngôi số ít (je/tu/il) và sự thay đổi thân từ ở ngôi số nhiều như 'veulent' (từ muốn) hay 'peuvent' (từ có thể).",
+        "titleFr": "Conseil pour les Vietnamiens",
+        "titleVi": "Mẹo ghi nhớ cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1_u24_ex01",
+      "exerciseNumber": 1,
+      "type": "matching_pairs",
+      "instructionFr": "Relie par une flèche les sujets à leur forme verbale.",
+      "instructionVi": "Nối các chủ ngữ với dạng chia động từ tương ứng của chúng.",
+      "sourcePage": 58,
+      "grammarTag": "conjugation_matching",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "pairs": [
+          {
+            "id": "a1_u24_ex01_p1",
+            "left": "Je",
+            "right": "veux",
+            "explanationVi": "Je đi với veux (động từ vouloir)."
+          },
+          {
+            "id": "a1_u24_ex01_p2",
+            "left": "Tu",
+            "right": "peux",
+            "explanationVi": "Tu đi với peux (động từ pouvoir)."
+          },
+          {
+            "id": "a1_u24_ex01_p3",
+            "left": "Oliver",
+            "right": "doit",
+            "explanationVi": "Oliver (ngôi thứ 3 số ít) đi với doit."
+          },
+          {
+            "id": "a1_u24_ex01_p4",
+            "left": "Sa sœur",
+            "right": "veut",
+            "explanationVi": "Sa sœur (ngôi thứ 3 số ít) đi với veut."
+          },
+          {
+            "id": "a1_u24_ex01_p5",
+            "left": "Nous",
+            "right": "voulons",
+            "explanationVi": "Nous đi với voulons."
+          },
+          {
+            "id": "a1_u24_ex01_p6",
+            "left": "Vous",
+            "right": "voulez",
+            "explanationVi": "Vous đi với voulez."
+          },
+          {
+            "id": "a1_u24_ex01_p7",
+            "left": "Vous",
+            "right": "devez",
+            "explanationVi": "Vous cũng có thể đi với devez."
+          },
+          {
+            "id": "a1_u24_ex01_p8",
+            "left": "Luc et Pierre",
+            "right": "peuvent",
+            "explanationVi": "Chủ ngữ số nhiều đi với peuvent."
+          },
+          {
+            "id": "a1_u24_ex01_p9",
+            "left": "Les amies de Nicole",
+            "right": "doivent",
+            "explanationVi": "Chủ ngữ số nhiều đi với doivent."
+          }
+        ]
+      },
+      "points": 9
+    },
+    {
+      "id": "a1_u24_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Écris les pronoms sujet et invente une fin aux phrases.",
+      "instructionVi": "Viết các đại từ chủ ngữ và tự đặt phần kết thúc cho câu.",
+      "sourcePage": 58,
+      "grammarTag": "sentence_creation",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u24_ex02_i01",
+            "template": "1 ___ dois ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Je",
+                  "Tu"
+                ]
+              },
+              {
+                "accepted": [
+                  "travailler",
+                  "étudier",
+                  "partir"
+                ]
+              }
+            ],
+            "explanationVi": "Điền đại từ chủ ngữ phù hợp với 'dois' và thêm một động từ nguyên mẫu."
+          },
+          {
+            "id": "a1_u24_ex02_i02",
+            "template": "2 ___ peuvent ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils",
+                  "Elles"
+                ]
+              },
+              {
+                "accepted": [
+                  "manger",
+                  "venir",
+                  "sortir"
+                ]
+              }
+            ],
+            "explanationVi": "Điền chủ ngữ số nhiều phù hợp với 'peuvent'."
+          },
+          {
+            "id": "a1_u24_ex02_i03",
+            "template": "3 ___ voulons ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous"
+                ]
+              },
+              {
+                "accepted": [
+                  "chanter",
+                  "voyager",
+                  "manger"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ voulons đi với chủ ngữ Nous."
+          },
+          {
+            "id": "a1_u24_ex02_i04",
+            "template": "4 ___ veux ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Je",
+                  "Tu"
+                ]
+              },
+              {
+                "accepted": [
+                  "jouer",
+                  "dormir",
+                  "partir"
+                ]
+              }
+            ],
+            "explanationVi": "Veux đi với Je hoặc Tu."
+          },
+          {
+            "id": "a1_u24_ex02_i05",
+            "template": "5 ___ peut ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il",
+                  "Elle",
+                  "On"
+                ]
+              },
+              {
+                "accepted": [
+                  "dormir",
+                  "venir",
+                  "aider"
+                ]
+              }
+            ],
+            "explanationVi": "Peut đi với các ngôi số ít Il, Elle, hoặc On."
+          },
+          {
+            "id": "a1_u24_ex02_i06",
+            "template": "6 ___ doivent ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils",
+                  "Elles"
+                ]
+              },
+              {
+                "accepted": [
+                  "faire les devoirs",
+                  "partir",
+                  "travailler"
+                ]
+              }
+            ],
+            "explanationVi": "Doivent đi với chủ ngữ số nhiều Ils hoặc Elles."
+          }
+        ]
+      },
+      "points": 6,
+      "example": {
+        "promptFr": "Ex. : Je – (étudier)",
+        "answerFr": "Je veux étudier.",
+        "noteVi": "Ví dụ mẫu cách làm bài."
+      }
+    },
+    {
+      "id": "a1_u24_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Conjugue les verbes.",
+      "instructionVi": "Chia động từ trong ngoặc cho đúng dạng.",
+      "sourcePage": 58,
+      "grammarTag": "conjugation_practice",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u24_ex03_i01",
+            "template": "1 Nous ___ (devoir) aller à l'école.",
+            "blanks": [
+              {
+                "accepted": [
+                  "devons"
+                ]
+              }
+            ],
+            "explanationVi": "Nous đi với form 'devons' của động từ devoir."
+          },
+          {
+            "id": "a1_u24_ex03_i02",
+            "template": "2 Elle ___ (vouloir) venir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "veut"
+                ]
+              }
+            ],
+            "explanationVi": "Elle đi với form 'veut' của động từ vouloir."
+          },
+          {
+            "id": "a1_u24_ex03_i03",
+            "template": "3 Paul et Jules ___ (vouloir) une glace.",
+            "blanks": [
+              {
+                "accepted": [
+                  "veulent"
+                ]
+              }
+            ],
+            "explanationVi": "Paul et Jules tương đương Ils (số nhiều) nên dùng 'veulent'."
+          },
+          {
+            "id": "a1_u24_ex03_i04",
+            "template": "4 Nous ___ (pouvoir) sortir ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "pouvons"
+                ]
+              }
+            ],
+            "explanationVi": "Nous đi với 'pouvons'."
+          },
+          {
+            "id": "a1_u24_ex03_i05",
+            "template": "5 Je ___ (pouvoir) faire ce travail.",
+            "blanks": [
+              {
+                "accepted": [
+                  "peux"
+                ]
+              }
+            ],
+            "explanationVi": "Je đi với 'peux'."
+          },
+          {
+            "id": "a1_u24_ex03_i06",
+            "template": "6 Vous ___ (vouloir) un thé froid ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "voulez"
+                ]
+              }
+            ],
+            "explanationVi": "Vous đi với 'voulez'."
+          },
+          {
+            "id": "a1_u24_ex03_i07",
+            "template": "7 Elles ___ (devoir) rentrer.",
+            "blanks": [
+              {
+                "accepted": [
+                  "doivent"
+                ]
+              }
+            ],
+            "explanationVi": "Elles số nhiều nên dùng 'doivent'."
+          },
+          {
+            "id": "a1_u24_ex03_i08",
+            "template": "8 Ils ___ (pouvoir) venir en train.",
+            "blanks": [
+              {
+                "accepted": [
+                  "peuvent"
+                ]
+              }
+            ],
+            "explanationVi": "Ils số nhiều nên dùng 'peuvent'."
+          },
+          {
+            "id": "a1_u24_ex03_i09",
+            "template": "9 Tu ___ (devoir) manger un peu.",
+            "blanks": [
+              {
+                "accepted": [
+                  "dois"
+                ]
+              }
+            ],
+            "explanationVi": "Tu đi với 'dois'."
+          },
+          {
+            "id": "a1_u24_ex03_i10",
+            "template": "10 Marc ___ (vouloir) être ingénieur.",
+            "blanks": [
+              {
+                "accepted": [
+                  "veut"
+                ]
+              }
+            ],
+            "explanationVi": "Marc là ngôi thứ 3 số ít, dùng 'veut'."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a1_u24_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Écoute et complète le dialogue.",
+      "instructionVi": "Nghe và hoàn thành đoạn hội thoại.",
+      "sourcePage": 58,
+      "grammarTag": "listening_dialogue",
+      "difficulty": 3,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a1_u24_ex04_i01",
+            "template": "Anaïs : Je vais à la piscine, tu (1) ___ venir ?\nChloé : Oui, pourquoi pas, je n'ai rien à faire.. Mais je (2) ___ aller chercher mes affaires de piscine chez moi.\nAnaïs : Si tu (3) ___ ma sœur ne (4) ___ pas venir, elle (5) ___ te passer ses affaires !\nChloé : Comme vous (6) ___ .\nAnaïs : Nous (7) ___ marcher un peu pour arriver à la piscine..\nChloé : C'est plus simple si j'appelle mes parents, ils (8) ___ nous emmener en voiture !\nAnaïs : Non, je ne (9) ___ pas déranger !",
+            "blanks": [
+              {
+                "accepted": [
+                  "veux"
+                ]
+              },
+              {
+                "accepted": [
+                  "dois"
+                ]
+              },
+              {
+                "accepted": [
+                  "veux"
+                ]
+              },
+              {
+                "accepted": [
+                  "veut"
+                ]
+              },
+              {
+                "accepted": [
+                  "peut"
+                ]
+              },
+              {
+                "accepted": [
+                  "voulez"
+                ]
+              },
+              {
+                "accepted": [
+                  "devons"
+                ]
+              },
+              {
+                "accepted": [
+                  "peuvent"
+                ]
+              },
+              {
+                "accepted": [
+                  "veux"
+                ]
+              }
+            ],
+            "explanationVi": "Điền các dạng đúng của vouloir, pouvoir, devoir theo ngữ cảnh đoạn hội thoại trong băng nghe.",
+            "audioTranscriptFr": "Salut Anaïs ! Salut Chloé ! Qu'est-ce que tu fais cet après-midi ? Je vais à la piscine, tu veux venir ? Oui, pourquoi pas, je n'ai rien à faire.. Mais je dois aller chercher mes affaires de piscine chez moi. Si tu veux ma sœur ne veut pas venir, elle peut te passer ses affaires ! Comme vous voulez. Nous devons marcher un peu pour arriver à la piscine.. C'est plus simple si j'appelle mes parents, ils peuvent nous emmener en voiture ! Non, je ne veux pas déranger ! Mais non, ça ne déranger pas.. comme ça, ils emmènent aussi mon sac de piscine !",
+            "audioStartSec": 6.88,
+            "audioEndSec": 8.1
+          }
+        ]
+      },
+      "points": 9,
+      "cdTrackNumber": 33,
+      "audioFile": "a1_cd_33.mp3"
+    },
+    {
+      "id": "a1_u24_ex05",
+      "exerciseNumber": 5,
+      "type": "crossword_grid",
+      "instructionFr": "Complète la grille.",
+      "instructionVi": "Hoàn thành ô chữ.",
+      "sourcePage": 59,
+      "grammarTag": "crossword",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "rows": 14,
+        "cols": 15,
+        "words": [
+          {
+            "id": "w1",
+            "direction": "across",
+            "row": 1,
+            "col": 8,
+            "answer": "FAISONS",
+            "clueVi": "H1: Verbe faire, 1ère pers. plur. prés."
+          },
+          {
+            "id": "w2",
+            "direction": "across",
+            "row": 5,
+            "col": 4,
+            "answer": "DOIVENT",
+            "clueVi": "H2: Verbe devoir, 3ème pers. plur. prés."
+          },
+          {
+            "id": "w3",
+            "direction": "across",
+            "row": 8,
+            "col": 0,
+            "answer": "VIENS",
+            "clueVi": "H3: Verbe venir, 2ème pers. sing. prés."
+          },
+          {
+            "id": "w4",
+            "direction": "across",
+            "row": 11,
+            "col": 1,
+            "answer": "VEULENT",
+            "clueVi": "H4: Verbe vouloir, 3ème pers. plur. prés."
+          },
+          {
+            "id": "w5",
+            "direction": "down",
+            "row": 1,
+            "col": 8,
+            "answer": "FAITES",
+            "clueVi": "V1: Verbe faire, 2ème pers. plur. prés."
+          },
+          {
+            "id": "w6",
+            "direction": "down",
+            "row": 5,
+            "col": 4,
+            "answer": "DOIS",
+            "clueVi": "V2: Verbe devoir, 2ème pers. sing. prés."
+          },
+          {
+            "id": "w7",
+            "direction": "down",
+            "row": 7,
+            "col": 2,
+            "answer": "PEUVENT",
+            "clueVi": "V3: Verbe pouvoir, 3ème pers. plur. prés."
+          },
+          {
+            "id": "w8",
+            "direction": "down",
+            "row": 0,
+            "col": 12,
+            "answer": "DOIT",
+            "clueVi": "V4: Verbe devoir, 3ème pers. sing. prés."
+          },
+          {
+            "id": "w9",
+            "direction": "down",
+            "row": 10,
+            "col": 5,
+            "answer": "PEUT",
+            "clueVi": "V5: Verbe pouvoir, 3ème pers. sing. prés."
+          }
+        ],
+        "prefilledCells": []
+      },
+      "points": 9
+    },
+    {
+      "id": "a1_u24_ex06",
+      "exerciseNumber": 6,
+      "type": "free_writing",
+      "instructionFr": "Fais une liste de ce que tu veux faire, peux faire et dois faire la semaine prochaine.",
+      "instructionVi": "Hãy liệt kê những việc bạn muốn làm, có thể làm và phải làm vào tuần tới.",
+      "sourcePage": 59,
+      "grammarTag": "free_production",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "promptsFr": [
+          "Je veux...",
+          "Je peux...",
+          "Je dois..."
+        ],
+        "referenceAnswersFr": [
+          "Je veux voyager.",
+          "Je peux venir.",
+          "Je dois étudier."
+        ],
+        "rubricVi": "Tự viết câu sử dụng các động từ vouloir, pouvoir, và devoir với chủ ngữ 'je'."
+      }
+    }
+  ]
+}

@@ -454,7 +454,7 @@
             ],
             "audioTranscriptFr": "« Salut, Yvan ! — Salut, Charles ! Ça va ? — Bien merci. On se voit au lycée ? — Oui, à tout à l'heure. »",
             "audioStartSec": 9.12,
-            "audioEndSec": 16.6,
+            "audioEndSec": 9.98,
             "explanationVi": "Hai bạn học sinh cấp 3 ('au lycée', 'Ça va ?') chào nhau thân mật nên dùng 'Salut' cho cả (1) và (2)."
           },
           {
@@ -483,8 +483,8 @@
               }
             ],
             "audioTranscriptFr": "« Monsieur Grassin, bonjour ! — Bonjour, Monsieur Duval ! — Comment allez-vous ? — Bien merci et vous ? — Très bien. »",
-            "audioStartSec": 24.96,
-            "audioEndSec": 36.78,
+            "audioStartSec": 10.72,
+            "audioEndSec": 11.7,
             "explanationVi": "Hai quý ông xưng hô lịch sự (Monsieur, vous, Comment allez-vous ?) nên chào nhau bằng 'bonjour' / 'Bonjour'."
           },
           {
@@ -539,8 +539,8 @@
               }
             ],
             "audioTranscriptFr": "« Bonjour ! — Bonjour, Madame Dufour. Que voulez-vous ce matin ? — Une baguette et deux croissants s'il vous plaît. — Voilà, merci, bonne journée ! — Merci, au revoir. »",
-            "audioStartSec": 39.8,
-            "audioEndSec": 52.46,
+            "audioStartSec": 12.26,
+            "audioEndSec": 14.44,
             "explanationVi": "Cuộc trò chuyện buổi sáng ('ce matin') ở tiệm bánh mang tính lịch sự: chào bằng 'Bonjour' (5, 6), người bán chúc 'bonne journée' (7) và khách tạm biệt 'au revoir' (8)."
           }
         ]
@@ -575,7 +575,7 @@
             ],
             "audioTranscriptFr": "B : Salut ! — M : Salut ! — B : Tu t'appelles comment ? — M : Marc, et toi ? — B : Moi, Bernard.",
             "audioStartSec": 7.08,
-            "audioEndSec": 16.32,
+            "audioEndSec": 7.72,
             "explanationVi": "Phần 1 (câu 1–5): Hai bạn chào nhau ('Salut !' — 'Salut !'), Bernard hỏi tên ('Tu t'appelles comment ?'), Marc trả lời và hỏi lại ('Marc, et toi ?'), Bernard giới thiệu tên ('Moi, Bernard.')."
           },
           {
@@ -592,8 +592,8 @@
               "Tu es français ? Non, je suis belge mais j'habite à Paris. Moi aussi, j'habite à Paris ! Tu habites où ? 17, rue de Rennes. Et toi ? 15, rue du Bac."
             ],
             "audioTranscriptFr": "M : Tu es français ? — B : Non, je suis belge mais j'habite à Paris. — M : Moi aussi, j'habite à Paris ! — B : Tu habites où ? — M : 17, rue de Rennes. Et toi ? — B : 15, rue du Bac.",
-            "audioStartSec": 17.86,
-            "audioEndSec": 34.64,
+            "audioStartSec": 8.46,
+            "audioEndSec": 9.14,
             "explanationVi": "Phần 2 (câu 6–11): Hỏi quốc tịch ('Tu es français ?' → 'Non, je suis belge mais j'habite à Paris.'), nối tiếp bằng 'Moi aussi, j'habite à Paris !', rồi hỏi địa chỉ ('Tu habites où ?' → '17, rue de Rennes. Et toi ?' → '15, rue du Bac.')."
           },
           {
@@ -607,8 +607,8 @@
               "Quel âge as-tu ? Quatorze ans, et toi ? Moi, j'ai quinze ans..."
             ],
             "audioTranscriptFr": "M : Quel âge as-tu ? — B : Quatorze ans, et toi ? — M : Moi, j'ai quinze ans.",
-            "audioStartSec": 36.02,
-            "audioEndSec": 42.66,
+            "audioStartSec": 10.26,
+            "audioEndSec": 11.28,
             "explanationVi": "Phần 3 (câu 12–14): Hỏi tuổi ('Quel âge as-tu ?') → Bernard trả lời và hỏi lại ('Quatorze ans, et toi ?') → Marc đáp ('Moi, j'ai quinze ans...')."
           }
         ]
