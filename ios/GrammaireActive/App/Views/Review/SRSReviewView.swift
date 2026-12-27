@@ -396,8 +396,65 @@ struct SRSReviewView: View {
                 fullCorrectSentenceFr: wordsLine
             )
 
-        case .unsupportedPlaceholder:
-            break
+        case .listeningLiaison(let payload):
+            let parsed = payload.parsedItems(exerciseId: exercise.id)
+            if let item = parsed.first(where: { $0.id == card.itemId }) {
+                let timings = unit.flatMap { store.cdCatalog(for: $0.cefr) }?
+                    .tracks.first(where: { $0.trackNumber == exercise.cdTrackNumber || $0.audioFile == exercise.audioFile })?
+                    .itemTimings
+                let cdTiming = (timings != nil && item.index < timings!.count) ? timings![item.index] : nil
+                return ResolvedReviewContext(
+                    unit: unit,
+                    exercise: exercise,
+                    kind: .generic,
+                    audioFile: exercise.audioFile,
+                    audioStartSec: cdTiming?.startSec,
+                    audioEndSec: cdTiming?.endSec,
+                    fullCorrectSentenceFr: item.displayPromptFr
+                )
+            }
+
+        case .listeningClozePassage(let payload):
+            let parsed = payload.parsedPassages(exerciseId: exercise.id)
+            if let passage = parsed.first(where: { $0.id == card.itemId }) {
+                let timings = unit.flatMap { store.cdCatalog(for: $0.cefr) }?
+                    .tracks.first(where: { $0.trackNumber == exercise.cdTrackNumber || $0.audioFile == exercise.audioFile })?
+                    .itemTimings
+                let cdTiming = (timings != nil && passage.index < timings!.count) ? timings![passage.index] : nil
+                return ResolvedReviewContext(
+                    unit: unit,
+                    exercise: exercise,
+                    kind: .generic,
+                    audioFile: exercise.audioFile,
+                    audioStartSec: cdTiming?.startSec,
+                    audioEndSec: cdTiming?.endSec,
+                    fullCorrectSentenceFr: passage.cleanReferenceFr
+                )
+            }
+
+        case .freeWriting(let payload):
+            return ResolvedReviewContext(
+                unit: unit,
+                exercise: exercise,
+                kind: .generic,
+                audioFile: nil,
+                audioStartSec: nil,
+                audioEndSec: nil,
+                fullCorrectSentenceFr: payload.referenceAnswersFr.first ?? card.expectedAnswer
+            )
+
+        case .labelDiagram(let payload):
+            if let clockItem = payload.clockItems?.first(where: { $0.id == card.itemId }) {
+                return ResolvedReviewContext(
+                    unit: unit,
+                    exercise: exercise,
+                    kind: .generic,
+                    audioFile: exercise.audioFile,
+                    audioStartSec: clockItem.audioStartSec,
+                    audioEndSec: clockItem.audioEndSec,
+                    fullCorrectSentenceFr: clockItem.audioTranscriptFr ?? clockItem.promptFr
+                )
+            }
         }
 
         return ResolvedReviewContext(

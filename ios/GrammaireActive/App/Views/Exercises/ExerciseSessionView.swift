@@ -49,7 +49,7 @@ struct ExerciseSessionView: View {
                                 .foregroundStyle(AppTheme.textPrimary)
                                 .monospacedDigit()
                                 .lineLimit(1)
-                            Text(exercise.type.badgeTitle)
+                            Text(sessionBadgeSubtitle)
                                 .font(AppTheme.FontStyle.micro)
                                 .foregroundStyle(AppTheme.textMuted)
                                 .lineLimit(1)
@@ -89,63 +89,110 @@ struct ExerciseSessionView: View {
         }
     }
 
+    private var sessionBadgeSubtitle: String {
+        if let diagram = exercise.resolvedLabelDiagramPayload {
+            switch diagram.diagramKind {
+            case .clock: return "Interactive Clock"
+            case .postcard: return "Postcard Diagram"
+            }
+        }
+        return exercise.type.badgeTitle
+    }
+
     @ViewBuilder
     private var exerciseBody: some View {
-        switch exercise.payload {
-        case .matchingPairs(let payload):
-            MatchingPairsView(
+        if let diagramPayload = exercise.resolvedLabelDiagramPayload {
+            LabelDiagramView(
                 exercise: exercise,
-                payload: payload,
+                payload: diagramPayload,
                 onItemEvaluated: recordAttempt,
                 onFinished: finishSession
             )
-        case .inlineChoice(let payload):
-            InlineChoiceView(
-                exercise: exercise,
-                payload: payload,
-                onItemEvaluated: recordAttempt,
-                onFinished: finishSession
-            )
-        case .fillInBlank(let payload):
-            FillInBlankView(
-                exercise: exercise,
-                payload: payload,
-                onItemEvaluated: recordAttempt,
-                onFinished: finishSession
-            )
-        case .wordOrder(let payload):
-            WordOrderView(
-                exercise: exercise,
-                payload: payload,
-                onItemEvaluated: recordAttempt,
-                onFinished: finishSession
-            )
-        case .crosswordGrid(let payload):
-            CrosswordGridView(
-                exercise: exercise,
-                payload: payload,
-                onItemEvaluated: recordAttempt,
-                onFinished: finishSession
-            )
-        case .categorize(let payload):
-            CategorizeView(
-                exercise: exercise,
-                payload: payload,
-                onItemEvaluated: recordAttempt,
-                onFinished: finishSession
-            )
-        case .unsupportedPlaceholder:
-            VStack {
-                EmptyDashedState(
-                    icon: "wrench.and.screwdriver",
-                    title: "Coming Soon",
-                    subtitle: exercise.type.badgeTitle,
-                    ctaTitle: "Close",
-                    onCTA: { dismiss() }
+        } else {
+            switch exercise.payload {
+            case .matchingPairs(let payload):
+                MatchingPairsView(
+                    exercise: exercise,
+                    payload: payload,
+                    onItemEvaluated: recordAttempt,
+                    onFinished: finishSession
                 )
-                .padding(20)
+            case .inlineChoice(let payload):
+                InlineChoiceView(
+                    exercise: exercise,
+                    payload: payload,
+                    onItemEvaluated: recordAttempt,
+                    onFinished: finishSession
+                )
+            case .fillInBlank(let payload):
+                if exercise.type == .sentenceTransform {
+                    SentenceTransformView(
+                        exercise: exercise,
+                        payload: payload,
+                        onItemEvaluated: recordAttempt,
+                        onFinished: finishSession
+                    )
+                } else {
+                    FillInBlankView(
+                        exercise: exercise,
+                        payload: payload,
+                        onItemEvaluated: recordAttempt,
+                        onFinished: finishSession
+                    )
+                }
+            case .wordOrder(let payload):
+                WordOrderView(
+                    exercise: exercise,
+                    payload: payload,
+                    onItemEvaluated: recordAttempt,
+                    onFinished: finishSession
+                )
+            case .crosswordGrid(let payload):
+                CrosswordGridView(
+                    exercise: exercise,
+                    payload: payload,
+                    onItemEvaluated: recordAttempt,
+                    onFinished: finishSession
+                )
+            case .categorize(let payload):
+                CategorizeView(
+                    exercise: exercise,
+                    payload: payload,
+                    onItemEvaluated: recordAttempt,
+                    onFinished: finishSession
+                )
+            case .listeningLiaison(let payload):
+                ListeningLiaisonView(
+                    unit: unit,
+                    exercise: exercise,
+                    payload: payload,
+                    onItemEvaluated: recordAttempt,
+                    onFinished: finishSession
+                )
+            case .listeningClozePassage(let payload):
+                ListeningClozePassageView(
+                    unit: unit,
+                    exercise: exercise,
+                    payload: payload,
+                    onItemEvaluated: recordAttempt,
+                    onFinished: finishSession
+                )
+            case .freeWriting(let payload):
+                FreeWritingView(
+                    unit: unit,
+                    exercise: exercise,
+                    payload: payload,
+                    onItemEvaluated: recordAttempt,
+                    onFinished: finishSession
+                )
+            case .labelDiagram(let payload):
+                LabelDiagramView(
+                    exercise: exercise,
+                    payload: payload,
+                    onItemEvaluated: recordAttempt,
+                    onFinished: finishSession
+                )
             }
-            .frame(maxWidth: .infinity, maxHeight: .infinity)
         }
     }
 

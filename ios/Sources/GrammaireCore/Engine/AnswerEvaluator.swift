@@ -199,6 +199,72 @@ public enum AnswerEvaluator {
             )
         }
     }
+
+    /// Evaluates a listening liaison item by comparing tapped gap indices against expected liaison positions.
+    public static func evaluateLiaison(
+        selectedGaps: Set<Int>,
+        item: ListeningLiaisonPayload.ParsedItem,
+        rubricVi: String
+    ) -> EvaluationResult {
+        let isCorrect = selectedGaps == item.expectedLiaisonGaps
+        let noteSuffix = item.noteFr.map { " (\($0))" } ?? ""
+
+        if isCorrect {
+            let msg: String
+            if item.expectedLiaisonGaps.isEmpty {
+                msg = "Chính xác! Câu này KHÔNG có nối âm chủ ngữ–động từ\(noteSuffix)."
+            } else {
+                msg = "Chính xác! Có nối âm tại « \(item.referenceWithMarksFr) »\(noteSuffix)."
+            }
+            return EvaluationResult(
+                status: .correct,
+                canonicalAnswer: item.referenceWithMarksFr,
+                feedbackVi: msg
+            )
+        } else {
+            let msg: String
+            if item.expectedLiaisonGaps.isEmpty {
+                msg = "Câu này KHÔNG có nối âm (liaison)\(noteSuffix). Đáp án: « \(item.displayPromptFr) »."
+            } else {
+                msg = "Chưa chính xác. Nối âm đúng là « \(item.referenceWithMarksFr) »\(noteSuffix)."
+            }
+            return EvaluationResult(
+                status: .incorrect,
+                canonicalAnswer: item.referenceWithMarksFr,
+                feedbackVi: msg
+            )
+        }
+    }
+
+    /// Evaluates an interactive analog clock setting against target hour/minute (12-hour analog dial).
+    public static func evaluateAnalogClock(
+        selectedHour12: Int,
+        selectedMinute: Int,
+        item: LabelDiagramPayload.ClockItem
+    ) -> EvaluationResult {
+        let normalizedUserH = ((selectedHour12 % 12) + 12) % 12
+        let normalizedTargetH = item.targetHour24 % 12
+        let normalizedUserM = ((selectedMinute % 60) + 60) % 60
+        let isCorrect = (normalizedUserH == normalizedTargetH) && (normalizedUserM == item.targetMinute)
+
+        let display12h = "\(normalizedTargetH == 0 ? 12 : normalizedTargetH):\(String(format: "%02d", item.targetMinute))"
+        let canonical = "\(item.formatted24h) (\(display12h))"
+        if isCorrect {
+            return EvaluationResult(
+                status: .correct,
+                canonicalAnswer: canonical,
+                feedbackVi: "Chính xác! \(item.formatted24h) — \(item.explanationVi)"
+            )
+        } else {
+            let userHDisp = normalizedUserH == 0 ? 12 : normalizedUserH
+            let userDisp = "\(userHDisp):\(String(format: "%02d", normalizedUserM))"
+            return EvaluationResult(
+                status: .incorrect,
+                canonicalAnswer: canonical,
+                feedbackVi: "Bạn đặt \(userDisp), đáp án đúng là \(item.formatted24h) (kim đồng hồ chỉ \(display12h)). \(item.explanationVi)"
+            )
+        }
+    }
 }
 
 public struct CrosswordCoord: Hashable, Sendable {

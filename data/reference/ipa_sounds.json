@@ -33,14 +33,288 @@
     {
       "id": "consonnes",
       "titleFr": "Les consonnes",
-      "titleVi": "Phụ âm tiêu biểu",
+      "titleVi": "Phụ âm (trọn bộ trang 89)",
       "sounds": [
-        { "id": "c_r", "ipa": "[ʀ]", "examples": ["rendre", "arriver", "Paris"], "tipVi": "Âm 'r' rung nhẹ ở cuống họng (lưỡi gà), không cong lưỡi như tiếng Việt." },
-        { "id": "c_ch", "ipa": "[ʃ]", "examples": ["chat", "chaise", "chanteur"], "tipVi": "Chu môi thổi hơi như 'sh' trong tiếng Anh." },
-        { "id": "c_j", "ipa": "[ʒ]", "examples": ["gendre", "bonjour", "je"], "tipVi": "Giống [ʃ] nhưng có rung dây thanh quản." },
-        { "id": "c_gn", "ipa": "[ɲ]", "examples": ["montagne", "espagnol"], "tipVi": "Đọc gần giống phụ âm 'nh' tiếng Việt." },
-        { "id": "c_s", "ipa": "[s]", "examples": ["sœur", "croissant", "cent", "français"], "tipVi": "Âm 'x' nhẹ, không rung." },
-        { "id": "c_z", "ipa": "[z]", "examples": ["onze", "musique", "les amis"], "tipVi": "Âm 'z' rung (hay gặp khi nối âm liaison 'les amis')." }
+        { "id": "c_p", "ipa": "[p]", "examples": ["parc", "papa", "pain"], "tipVi": "Âm môi vô thanh không bật hơi mạnh như tiếng Anh (giống 'p' trong 'pin' nhưng nhẹ hơn)." },
+        { "id": "c_t", "ipa": "[t]", "examples": ["tu", "table", "train"], "tipVi": "Đầu lưỡi chạm răng trên, không bật hơi (giống 't' tiếng Việt)." },
+        { "id": "c_k", "ipa": "[k]", "examples": ["classe", "klaxon", "quatre", "cinq"], "tipVi": "Âm 'c/k' vô thanh không bật hơi (gặp ở c, k, qu, q)." },
+        { "id": "c_b", "ipa": "[b]", "examples": ["bien", "bonjour", "beau"], "tipVi": "Âm môi hữu thanh (rung dây thanh quản), giống 'b' tiếng Việt." },
+        { "id": "c_d", "ipa": "[d]", "examples": ["dans", "deux", "demain"], "tipVi": "Đầu lưỡi chạm răng trên, hữu thanh (giống 'đ' tiếng Việt nhưng nhẹ hơn)." },
+        { "id": "c_g", "ipa": "[g]", "examples": ["grand", "gare", "guitare"], "tipVi": "Âm 'g' cứng hữu thanh trước a/o/u hoặc gu+e/i." },
+        { "id": "c_m", "ipa": "[m]", "examples": ["moi", "merci", "maison"], "tipVi": "Âm mũi môi giống chữ 'm' tiếng Việt." },
+        { "id": "c_n", "ipa": "[n]", "examples": ["nous", "non", "neuf"], "tipVi": "Âm mũi răng giống chữ 'n' tiếng Việt." },
+        { "id": "c_gn", "ipa": "[ɲ]", "examples": ["montagne", "espagnol", "campagne"], "tipVi": "Đọc gần giống phụ âm 'nh' tiếng Việt (chữ viết 'gn')." },
+        { "id": "c_f", "ipa": "[f]", "examples": ["fête", "français", "photo"], "tipVi": "Răng trên chạm môi dưới, thổi hơi vô thanh như 'ph' (f, ph)." },
+        { "id": "c_s", "ipa": "[s]", "examples": ["sœur", "croissant", "cent", "français"], "tipVi": "Âm 'x' nhẹ, không rung (s đầu từ, ss, c+e/i, ç)." },
+        { "id": "c_ch", "ipa": "[ʃ]", "examples": ["chat", "chaise", "chanteur"], "tipVi": "Chu môi thổi hơi như 'sh' trong tiếng Anh (chữ viết 'ch')." },
+        { "id": "c_v", "ipa": "[v]", "examples": ["veuf", "vous", "voiture"], "tipVi": "Răng trên chạm môi dưới, có rung dây thanh quản giống 'v'." },
+        { "id": "c_z", "ipa": "[z]", "examples": ["onze", "musique", "les amis"], "tipVi": "Âm 'z' rung (chữ z, s giữa 2 nguyên âm, hoặc khi nối âm liaison 'les amis')." },
+        { "id": "c_j", "ipa": "[ʒ]", "examples": ["gendre", "bonjour", "je"], "tipVi": "Giống [ʃ] nhưng có rung dây thanh quản (j, g+e/i)." },
+        { "id": "c_l", "ipa": "[l]", "examples": ["la", "belle", "livre"], "tipVi": "Đầu lưỡi chạm lợi trên như chữ 'l' tiếng Việt." },
+        { "id": "c_r", "ipa": "[ʀ]", "examples": ["rendre", "arriver", "Paris"], "tipVi": "Âm 'r' rung nhẹ ở cuống họng (lưỡi gà), không cong lưỡi như tiếng Việt." }
+      ]
+    }
+  ],
+  "minimalPairs": [
+    {
+      "id": "mp_y_u",
+      "label": "[y] / [u]",
+      "titleFr": "Opposition [y] vs [u]",
+      "titleVi": "Phân biệt u tròn môi [y] và ou [u]",
+      "tipVi": "Với [y] (chữ 'u'), chu môi tròn như nói 'u' nhưng đẩy đầu lưỡi ra trước sát răng dưới như nói 'i'. Với [u] (chữ 'ou'), lùi lưỡi sâu về sau như chữ 'u' tiếng Việt.",
+      "items": [
+        {
+          "id": "mp_y_u_1",
+          "options": [
+            { "word": "tu", "ipa": "[ty]", "targetSound": "[y]", "meaningVi": "bạn (ngôi 2 số ít)" },
+            { "word": "tout", "ipa": "[tu]", "targetSound": "[u]", "meaningVi": "tất cả, mọi thứ" }
+          ]
+        },
+        {
+          "id": "mp_y_u_2",
+          "options": [
+            { "word": "rue", "ipa": "[ʀy]", "targetSound": "[y]", "meaningVi": "con phố, đường phố" },
+            { "word": "roue", "ipa": "[ʀu]", "targetSound": "[u]", "meaningVi": "bánh xe" }
+          ]
+        },
+        {
+          "id": "mp_y_u_3",
+          "options": [
+            { "word": "vu", "ipa": "[vy]", "targetSound": "[y]", "meaningVi": "đã thấy (voir)" },
+            { "word": "vous", "ipa": "[vu]", "targetSound": "[u]", "meaningVi": "các bạn / ngài" }
+          ]
+        },
+        {
+          "id": "mp_y_u_4",
+          "options": [
+            { "word": "du", "ipa": "[dy]", "targetSound": "[y]", "meaningVi": "của / một ít (mạo từ)" },
+            { "word": "doux", "ipa": "[du]", "targetSound": "[u]", "meaningVi": "êm dịu, ngọt ngào" }
+          ]
+        },
+        {
+          "id": "mp_y_u_5",
+          "options": [
+            { "word": "dessus", "ipa": "[dəsy]", "targetSound": "[y]", "meaningVi": "ở bên trên" },
+            { "word": "dessous", "ipa": "[dəsu]", "targetSound": "[u]", "meaningVi": "ở bên dưới" }
+          ]
+        },
+        {
+          "id": "mp_y_u_6",
+          "options": [
+            { "word": "bulle", "ipa": "[byl]", "targetSound": "[y]", "meaningVi": "bong bóng" },
+            { "word": "boule", "ipa": "[bul]", "targetSound": "[u]", "meaningVi": "quả cầu, viên tròn" }
+          ]
+        },
+        {
+          "id": "mp_y_u_7",
+          "options": [
+            { "word": "su", "ipa": "[sy]", "targetSound": "[y]", "meaningVi": "đã biết (savoir)" },
+            { "word": "sous", "ipa": "[su]", "targetSound": "[u]", "meaningVi": "ở dưới (giới từ)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mp_e_eh",
+      "label": "[e] / [ɛ]",
+      "titleFr": "Opposition [e] vs [ɛ]",
+      "titleVi": "Phân biệt é khép [e] và è mở [ɛ]",
+      "tipVi": "[e] khép miệng, kéo khóe môi giống 'ê' (é, -er, -ez); [ɛ] hạ hàm mở miệng rộng hơn giống 'e' (è, ê, ai, ei, e trước 2 phụ âm).",
+      "items": [
+        {
+          "id": "mp_e_eh_1",
+          "options": [
+            { "word": "pré", "ipa": "[pʀe]", "targetSound": "[e]", "meaningVi": "đồng cỏ" },
+            { "word": "prêt", "ipa": "[pʀɛ]", "targetSound": "[ɛ]", "meaningVi": "sẵn sàng" }
+          ]
+        },
+        {
+          "id": "mp_e_eh_2",
+          "options": [
+            { "word": "fée", "ipa": "[fe]", "targetSound": "[e]", "meaningVi": "nàng tiên" },
+            { "word": "fait", "ipa": "[fɛ]", "targetSound": "[ɛ]", "meaningVi": "làm (il fait) / sự thật" }
+          ]
+        },
+        {
+          "id": "mp_e_eh_3",
+          "options": [
+            { "word": "clé", "ipa": "[kle]", "targetSound": "[e]", "meaningVi": "chìa khóa" },
+            { "word": "clair", "ipa": "[klɛʀ]", "targetSound": "[ɛ]", "meaningVi": "sáng, rõ ràng" }
+          ]
+        },
+        {
+          "id": "mp_e_eh_4",
+          "options": [
+            { "word": "été", "ipa": "[ete]", "targetSound": "[e]", "meaningVi": "mùa hè" },
+            { "word": "était", "ipa": "[etɛ]", "targetSound": "[ɛ]", "meaningVi": "đã từng là (imparfait)" }
+          ]
+        },
+        {
+          "id": "mp_e_eh_5",
+          "options": [
+            { "word": "les", "ipa": "[le]", "targetSound": "[e]", "meaningVi": "những, các (mạo từ)" },
+            { "word": "lait", "ipa": "[lɛ]", "targetSound": "[ɛ]", "meaningVi": "sữa" }
+          ]
+        },
+        {
+          "id": "mp_e_eh_6",
+          "options": [
+            { "word": "dé", "ipa": "[de]", "targetSound": "[e]", "meaningVi": "xúc xắc" },
+            { "word": "dès", "ipa": "[dɛ]", "targetSound": "[ɛ]", "meaningVi": "ngay từ khi" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mp_nasales",
+      "label": "[ɑ̃] / [ɔ̃] / [ɛ̃]",
+      "titleFr": "Voyelles nasales [ɑ̃] / [ɔ̃] / [ɛ̃]",
+      "titleVi": "Phân biệt 3 nguyên âm mũi tiếng Pháp",
+      "tipVi": "[ɑ̃] mở rộng hàm như 'a' mũi (an/en); [ɔ̃] chu môi tròn gọn như 'ô' mũi (on/om); [ɛ̃] kéo ngang khóe miệng như 'e' mũi (in/ain/ein/un).",
+      "items": [
+        {
+          "id": "mp_nas_1",
+          "options": [
+            { "word": "vent", "ipa": "[vɑ̃]", "targetSound": "[ɑ̃]", "meaningVi": "gió" },
+            { "word": "vont", "ipa": "[vɔ̃]", "targetSound": "[ɔ̃]", "meaningVi": "họ đi (ils vont)" },
+            { "word": "vin", "ipa": "[vɛ̃]", "targetSound": "[ɛ̃]", "meaningVi": "rượu vang" }
+          ]
+        },
+        {
+          "id": "mp_nas_2",
+          "options": [
+            { "word": "banc", "ipa": "[bɑ̃]", "targetSound": "[ɑ̃]", "meaningVi": "ghế dài công viên" },
+            { "word": "bon", "ipa": "[bɔ̃]", "targetSound": "[ɔ̃]", "meaningVi": "ngon, tốt" },
+            { "word": "bain", "ipa": "[bɛ̃]", "targetSound": "[ɛ̃]", "meaningVi": "bồn tắm, việc tắm" }
+          ]
+        },
+        {
+          "id": "mp_nas_3",
+          "options": [
+            { "word": "sans", "ipa": "[sɑ̃]", "targetSound": "[ɑ̃]", "meaningVi": "không có" },
+            { "word": "son", "ipa": "[sɔ̃]", "targetSound": "[ɔ̃]", "meaningVi": "của anh ấy / âm thanh" },
+            { "word": "saint", "ipa": "[sɛ̃]", "targetSound": "[ɛ̃]", "meaningVi": "thánh" }
+          ]
+        },
+        {
+          "id": "mp_nas_4",
+          "options": [
+            { "word": "temps", "ipa": "[tɑ̃]", "targetSound": "[ɑ̃]", "meaningVi": "thời gian, thời tiết" },
+            { "word": "ton", "ipa": "[tɔ̃]", "targetSound": "[ɔ̃]", "meaningVi": "của bạn" },
+            { "word": "teint", "ipa": "[tɛ̃]", "targetSound": "[ɛ̃]", "meaningVi": "nước da" }
+          ]
+        },
+        {
+          "id": "mp_nas_5",
+          "options": [
+            { "word": "lent", "ipa": "[lɑ̃]", "targetSound": "[ɑ̃]", "meaningVi": "chậm" },
+            { "word": "long", "ipa": "[lɔ̃]", "targetSound": "[ɔ̃]", "meaningVi": "dài" },
+            { "word": "lin", "ipa": "[lɛ̃]", "targetSound": "[ɛ̃]", "meaningVi": "vải lanh" }
+          ]
+        },
+        {
+          "id": "mp_nas_6",
+          "options": [
+            { "word": "trente", "ipa": "[tʀɑ̃t]", "targetSound": "[ɑ̃]", "meaningVi": "số 30" },
+            { "word": "onze", "ipa": "[ɔ̃z]", "targetSound": "[ɔ̃]", "meaningVi": "số 11" },
+            { "word": "vingt", "ipa": "[vɛ̃]", "targetSound": "[ɛ̃]", "meaningVi": "số 20" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mp_s_z",
+      "label": "[s] / [z]",
+      "titleFr": "Opposition [s] vs [z]",
+      "titleVi": "Phân biệt âm xì vô thanh [s] và âm rung [z]",
+      "tipVi": "Đặt tay lên cổ họng: [s] (ss, c+e/i, ç) chỉ có luồng hơi nhẹ, cổ KHÔNG rung; [z] (z, 1 chữ s giữa 2 nguyên âm, nối âm 'ils ont') làm cổ RUNG rõ.",
+      "items": [
+        {
+          "id": "mp_s_z_1",
+          "options": [
+            { "word": "poisson", "ipa": "[pwasɔ̃]", "targetSound": "[s]", "meaningVi": "con cá" },
+            { "word": "poison", "ipa": "[pwazɔ̃]", "targetSound": "[z]", "meaningVi": "thuốc độc" }
+          ]
+        },
+        {
+          "id": "mp_s_z_2",
+          "options": [
+            { "word": "dessert", "ipa": "[desɛʀ]", "targetSound": "[s]", "meaningVi": "món tráng miệng" },
+            { "word": "désert", "ipa": "[dezɛʀ]", "targetSound": "[z]", "meaningVi": "sa mạc" }
+          ]
+        },
+        {
+          "id": "mp_s_z_3",
+          "options": [
+            { "word": "coussin", "ipa": "[kusɛ̃]", "targetSound": "[s]", "meaningVi": "cái gối tựa" },
+            { "word": "cousin", "ipa": "[kuzɛ̃]", "targetSound": "[z]", "meaningVi": "anh/em họ (nam)" }
+          ]
+        },
+        {
+          "id": "mp_s_z_4",
+          "options": [
+            { "word": "ils sont", "ipa": "[ilsɔ̃]", "targetSound": "[s]", "meaningVi": "họ là / ở (être)" },
+            { "word": "ils ont", "ipa": "[ilzɔ̃]", "targetSound": "[z]", "meaningVi": "họ có (avoir — nối âm [z])" }
+          ]
+        },
+        {
+          "id": "mp_s_z_5",
+          "options": [
+            { "word": "douce", "ipa": "[dus]", "targetSound": "[s]", "meaningVi": "dịu dàng (giống cái)" },
+            { "word": "douze", "ipa": "[duz]", "targetSound": "[z]", "meaningVi": "số 12" }
+          ]
+        },
+        {
+          "id": "mp_s_z_6",
+          "options": [
+            { "word": "russe", "ipa": "[ʀys]", "targetSound": "[s]", "meaningVi": "người/tiếng Nga" },
+            { "word": "ruse", "ipa": "[ʀyz]", "targetSound": "[z]", "meaningVi": "mưu mẹo" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mp_sh_zh",
+      "label": "[ʃ] / [ʒ]",
+      "titleFr": "Opposition [ʃ] vs [ʒ]",
+      "titleVi": "Phân biệt âm ch [ʃ] và j/g [ʒ]",
+      "tipVi": "Cùng khẩu hình chu môi: [ʃ] (ch) vô thanh không rung cổ họng; [ʒ] (j, g+e/i) hữu thanh rung rõ ở cổ họng.",
+      "items": [
+        {
+          "id": "mp_sh_zh_1",
+          "options": [
+            { "word": "chou", "ipa": "[ʃu]", "targetSound": "[ʃ]", "meaningVi": "bắp cải" },
+            { "word": "joue", "ipa": "[ʒu]", "targetSound": "[ʒ]", "meaningVi": "má (khuôn mặt) / chơi" }
+          ]
+        },
+        {
+          "id": "mp_sh_zh_2",
+          "options": [
+            { "word": "chez", "ipa": "[ʃe]", "targetSound": "[ʃ]", "meaningVi": "tại nhà của" },
+            { "word": "j'ai", "ipa": "[ʒe]", "targetSound": "[ʒ]", "meaningVi": "tôi có (avoir)" }
+          ]
+        },
+        {
+          "id": "mp_sh_zh_3",
+          "options": [
+            { "word": "bouche", "ipa": "[buʃ]", "targetSound": "[ʃ]", "meaningVi": "cái miệng" },
+            { "word": "bouge", "ipa": "[buʒ]", "targetSound": "[ʒ]", "meaningVi": "di chuyển (bouger)" }
+          ]
+        },
+        {
+          "id": "mp_sh_zh_4",
+          "options": [
+            { "word": "cache", "ipa": "[kaʃ]", "targetSound": "[ʃ]", "meaningVi": "giấu (cacher)" },
+            { "word": "cage", "ipa": "[kaʒ]", "targetSound": "[ʒ]", "meaningVi": "cái lồng" }
+          ]
+        },
+        {
+          "id": "mp_sh_zh_5",
+          "options": [
+            { "word": "marche", "ipa": "[maʀʃ]", "targetSound": "[ʃ]", "meaningVi": "đi bộ / bậc thang" },
+            { "word": "marge", "ipa": "[maʀʒ]", "targetSound": "[ʒ]", "meaningVi": "lề trang giấy" }
+          ]
+        }
       ]
     }
   ]

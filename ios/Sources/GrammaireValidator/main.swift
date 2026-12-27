@@ -91,7 +91,13 @@ struct GrammaireValidator {
 
         // 4. Shared Reference Packs
         let ipa = try ContentLoader.load(IPASoundsCatalog.self, from: dataRoot.appendingPathComponent("reference/ipa_sounds.json"))
-        check(ipa.categories.count == 3, "IPA catalog has 3 categories")
+        let ipaSoundCount = ipa.categories.reduce(0) { $0 + $1.sounds.count }
+        check(ipa.categories.count == 3 && ipaSoundCount == 30,
+              "IPA catalog has 3 categories and all \(ipaSoundCount) Page 89 sounds")
+        let minimalPairGroups = ipa.minimalPairs ?? []
+        let minimalPairItems = minimalPairGroups.reduce(0) { $0 + $1.items.count }
+        check(minimalPairGroups.count >= 5 && minimalPairItems >= 25,
+              "IPA minimal pairs catalog has \(minimalPairGroups.count) contrast groups (\(minimalPairItems) pairs/triples)")
         let verbs = try ContentLoader.load(ConjugationCatalog.self, from: dataRoot.appendingPathComponent("reference/conjugations.json"))
         check(verbs.verbs.count == 21, "Conjugation table has all \(verbs.verbs.count) A1 Tableau des conjugaisons verbs")
         if let pleuvoir = verbs.verbs.first(where: { $0.infinitive == "pleuvoir" }) {
@@ -100,6 +106,27 @@ struct GrammaireValidator {
         } else {
             check(false, "Missing impersonal verb 'pleuvoir' from Tableau des conjugaisons")
         }
+
+        // Phase 4: Conjugation Drill Engine checks
+        let drillPool = ConjugationDrillEngine.buildQuestionPool(verbs: verbs.verbs, tense: .mixed, scope: .all)
+        let presentQs = drillPool.filter { $0.tense == .present }
+        let impQs = drillPool.filter { $0.tense == .imperatif }
+        check(presentQs.count == 121 && impQs.count == 51,
+              "ConjugationDrillEngine builds \(presentQs.count) Présent + \(impQs.count) Impératif prompts across 21 A1 verbs")
+        check(drillPool.allSatisfy { $0.choices.count == 4 && Set($0.choices.map { $0.lowercased() }).count == 4 },
+              "Every ConjugationDrillEngine question has 4 unique choices")
+        if let faireVous = presentQs.first(where: { $0.verbInfinitive == "faire" && $0.pronounLabel == "vous" }) {
+            check(faireVous.expectedForm == "faites"
+                  && ConjugationDrillEngine.evaluate(userAnswer: "faites", question: faireVous).status == .correct
+                  && ConjugationDrillEngine.evaluate(userAnswer: "vous faites", question: faireVous).status == .correct,
+                  "ConjugationDrillEngine accepts both bare ('faites') and full ('vous faites') forms")
+        } else {
+            check(false, "Missing 'faire' + 'vous' drill question")
+        }
+        let combo3 = ConjugationDrillEngine.score(status: .correct, currentCombo: 2, inputMode: .multipleChoice)
+        let combo10 = ConjugationDrillEngine.score(status: .correct, currentCombo: 9, inputMode: .typing)
+        check(combo3.pointsAwarded == 15 && combo3.newCombo == 3 && combo10.pointsAwarded == 45 && combo10.newCombo == 10,
+              "ConjugationDrillEngine combo streak multipliers verified (1.5× / 3×)")
         let dict = try ContentLoader.load(DictionaryCatalog.self, from: dataRoot.appendingPathComponent("reference/dictionary_a1.json"))
         check(dict.entries.count >= 200, "Offline A1 dictionary loaded cleanly (\(dict.entries.count) entries)")
         check(DictionaryMatcher.search(query: "la voiture", in: dict.entries).first?.headword == "voiture",
@@ -160,6 +187,50 @@ struct GrammaireValidator {
         let sFail = SRSEngine.nextState(from: s2, quality: .again, now: now)
         check(s1.intervalDays == 1 && s2.intervalDays == 6 && sFail.intervalDays == 1 && sFail.lapses == 1,
               "SM-2 SRS engine intervals verified")
+
+        // 7. Phase 2 Exercise Engine Checks (SentenceDiff, Liaison, Cloze Passage, Clock/Postcard Diagrams)
+        let hyphenDiff = SentenceDiffEngine.evaluate(
+            userInput: "Voyagez vous en train ?",
+            acceptedAnswers: ["Voyagez-vous en train ?"],
+            explanationVi: ""
+        )
+        check(hyphenDiff.result.status == .incorrect && hyphenDiff.userTokens.contains(where: { $0.kind == .hyphenMismatch }),
+              "SentenceDiffEngine detects missing hyphen in inversion ('Voyagez vous' -> 'Voyagez-vous')")
+
+        let orderDiff = SentenceDiffEngine.evaluate(
+            userInput: "Il joue ne pas au tennis.",
+            acceptedAnswers: ["Il ne joue pas au tennis."],
+            explanationVi: ""
+        )
+        check(orderDiff.result.status == .incorrect && orderDiff.userTokens.contains(where: { $0.kind == .reordered }),
+              "SentenceDiffEngine detects word-order swap ('Il joue ne pas' -> 'Il ne joue pas')")
+
+        let u8 = try ContentLoader.load(GrammarUnit.self, from: dataRoot.appendingPathComponent("levels/a1/units/a1_u08.json"))
+        if let ex9 = u8.exercises.first(where: { $0.exerciseNumber == 9 }),
+           case .listeningLiaison(let liaison) = ex9.payload {
+            let parsed = liaison.parsedItems(exerciseId: ex9.id)
+            check(parsed.count == 8 && parsed[0].expectedLiaisonGaps == [0] && parsed[5].expectedLiaisonGaps.isEmpty,
+                  "U8 Ex 9 listening_liaison parsed 8 items with exact liaison gap indices")
+        } else {
+            check(false, "U8 Ex 9 failed to decode as listeningLiaison")
+        }
+        if let ex10 = u8.exercises.first(where: { $0.exerciseNumber == 10 }),
+           case .listeningClozePassage(let cloze) = ex10.payload {
+            let passages = cloze.parsedPassages(exerciseId: ex10.id)
+            let totalBlanks = passages.reduce(0) { $0 + $1.expectedBlanks.count }
+            check(passages.count == 3 && totalBlanks == 14,
+                  "U8 Ex 10 listening_cloze_passage parsed 3 passages with 14 exact blanks")
+        } else {
+            check(false, "U8 Ex 10 failed to decode as listeningClozePassage")
+        }
+
+        let u16 = try ContentLoader.load(GrammarUnit.self, from: dataRoot.appendingPathComponent("levels/a1/units/a1_u16.json"))
+        let u16ClockCount = u16.exercises.compactMap(\.resolvedLabelDiagramPayload).filter { $0.diagramKind == .clock }.count
+        check(u16ClockCount == 2, "U16 resolves 2 interactive analog clock exercises (Ex 2 & Ex 3)")
+
+        let u21 = try ContentLoader.load(GrammarUnit.self, from: dataRoot.appendingPathComponent("levels/a1/units/a1_u21.json"))
+        let u21PostcardCount = u21.exercises.compactMap(\.resolvedLabelDiagramPayload).filter { $0.diagramKind == .postcard }.count
+        check(u21PostcardCount == 2, "U21 resolves 2 interactive postcard diagram exercises (Ex 1 & Ex 2)")
 
         print("\nALL MULTI-LEVEL (A1–B2) VALIDATIONS PASSED!")
     }
@@ -340,8 +411,50 @@ struct GrammaireValidator {
                     }
                 }
 
-            case .unsupportedPlaceholder:
-                break
+            case .listeningLiaison(let p):
+                let parsed = p.parsedItems(exerciseId: ex.id)
+                if parsed.isEmpty {
+                    issues.append("\(ex.id): listening_liaison has 0 prompts")
+                }
+                for item in parsed {
+                    if item.words.count < 2 {
+                        issues.append("\(ex.id)/\(item.id): listening_liaison item has < 2 words")
+                    }
+                }
+
+            case .listeningClozePassage(let p):
+                let parsed = p.parsedPassages(exerciseId: ex.id)
+                if parsed.isEmpty {
+                    issues.append("\(ex.id): listening_cloze_passage has 0 passages")
+                }
+                for passage in parsed {
+                    let expectedBlankCount = max(0, passage.segments.count - 1)
+                    if expectedBlankCount == 0 {
+                        issues.append("\(ex.id)/\(passage.id): passage has 0 '___' blanks")
+                    } else if passage.expectedBlanks.count != expectedBlankCount {
+                        issues.append("\(ex.id)/\(passage.id): extracted \(passage.expectedBlanks.count) answers for \(expectedBlankCount) blanks")
+                    }
+                }
+
+            case .freeWriting(let p):
+                if p.promptsFr.isEmpty {
+                    issues.append("\(ex.id): free_writing has 0 prompts")
+                }
+                if p.rubricVi.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
+                    issues.append("\(ex.id): free_writing has empty rubricVi")
+                }
+
+            case .labelDiagram(let p):
+                switch p.diagramKind {
+                case .clock:
+                    if (p.clockItems ?? []).isEmpty {
+                        issues.append("\(ex.id): label_diagram(clock) has 0 clockItems")
+                    }
+                case .postcard:
+                    if (p.postcardSlots ?? []).isEmpty {
+                        issues.append("\(ex.id): label_diagram(postcard) has 0 postcardSlots")
+                    }
+                }
             }
         }
 

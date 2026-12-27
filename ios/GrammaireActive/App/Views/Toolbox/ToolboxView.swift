@@ -22,12 +22,19 @@ struct ToolboxView: View {
         }
     }
 
+    private struct MinimalPairsLaunchTarget: Identifiable {
+        let id = UUID()
+        let initialGroupId: String?
+    }
+
     @State private var showSearch: Bool = false
     @State private var searchQuery: String = ""
 
     @State private var openIPACategoryId: String?
     @State private var openVerbId: String?
     @State private var selectedVerbGroup: VerbGroupFilter = .all
+    @State private var minimalPairsTarget: MinimalPairsLaunchTarget? = nil
+    @State private var showConjugationDrill: Bool = false
 
     private var searchPlaceholder: String {
         switch settings.selectedToolboxTab {
@@ -116,6 +123,18 @@ struct ToolboxView: View {
                 openVerbId = store.conjugationCatalog?.verbs.first?.id
             }
         }
+        .presentExercise(item: $minimalPairsTarget) { target in
+            IPAMinimalPairsView(
+                groups: store.ipaCatalog?.minimalPairs ?? [],
+                initialGroupId: target.initialGroupId
+            )
+        }
+        .sheet(isPresented: $showConjugationDrill) {
+            ConjugationDrillView(verbs: store.conjugationCatalog?.verbs ?? [])
+                #if os(macOS)
+                .frame(minWidth: 420, idealWidth: 460, minHeight: 680, idealHeight: 780)
+                #endif
+        }
     }
 
     // MARK: - IPA View (Single-Focus AccordionCards)
@@ -143,6 +162,19 @@ struct ToolboxView: View {
                 )
             } else {
                 VStack(spacing: 12) {
+                    if !isSearching {
+                        if let ipaAudio = store.cdCatalog(for: .a1)?.ipaAudio {
+                            IPATrack43PlayerCard(
+                                audioFile: ipaAudio.audioFile,
+                                trackNumber: ipaAudio.trackNumber
+                            )
+                        }
+
+                        if let pairs = catalog.minimalPairs, !pairs.isEmpty {
+                            ipaMinimalPairsLauncherCard(pairs)
+                        }
+                    }
+
                     ForEach(Array(filteredCategories.enumerated()), id: \.element.0.id) { idx, pair in
                         let category = pair.0
                         let sounds = pair.1
@@ -187,6 +219,89 @@ struct ToolboxView: View {
         } else {
             EmptyDashedState(icon: "waveform", title: "No IPA data")
         }
+    }
+
+    private func ipaMinimalPairsLauncherCard(_ groups: [IPAMinimalPairGroup]) -> some View {
+        let bestAcc = UserDefaults.standard.integer(forKey: "ipa_minimal_pairs_best_accuracy")
+        return VStack(alignment: .leading, spacing: 10) {
+            HStack(spacing: 10) {
+                ZStack {
+                    RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                        .fill(DomainPalette.violet.softBg)
+                        .frame(width: 40, height: 40)
+                    Image(systemName: "ear.and.waveform")
+                        .font(.system(size: 17, weight: .bold))
+                        .foregroundStyle(DomainPalette.violet.solid)
+                }
+
+                VStack(alignment: .leading, spacing: 2) {
+                    HStack(spacing: 6) {
+                        Text("Minimal Pairs Drill")
+                            .font(AppTheme.FontStyle.cardTitle)
+                            .foregroundStyle(AppTheme.textPrimary)
+                        if bestAcc > 0 {
+                            Text("Best \(bestAcc)%")
+                                .font(.system(size: 10, weight: .bold).monospacedDigit())
+                                .foregroundStyle(DomainPalette.emerald.text)
+                                .padding(.horizontal, 6)
+                                .padding(.vertical, 2)
+                                .background(Capsule().fill(DomainPalette.emerald.softBg))
+                        }
+                    }
+                    Text("Nghe & phân biệt cặp âm dễ nhầm với người Việt")
+                        .font(AppTheme.FontStyle.caption)
+                        .foregroundStyle(AppTheme.textMuted)
+                }
+
+                Spacer()
+
+                Button {
+                    minimalPairsTarget = MinimalPairsLaunchTarget(initialGroupId: nil)
+                } label: {
+                    Text("Practice")
+                        .font(.system(size: 12, weight: .bold))
+                        .foregroundStyle(.white)
+                        .padding(.horizontal, 12)
+                        .frame(height: 32)
+                        .background(Capsule().fill(DomainPalette.violet.solid))
+                }
+                .buttonStyle(.plain)
+            }
+
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 6) {
+                    ForEach(groups) { group in
+                        Button {
+                            minimalPairsTarget = MinimalPairsLaunchTarget(initialGroupId: group.id)
+                        } label: {
+                            Text(group.label)
+                                .font(.system(size: 11.5, weight: .bold).monospaced())
+                                .foregroundStyle(DomainPalette.violet.text)
+                                .padding(.horizontal, 10)
+                                .frame(height: 28)
+                                .background(
+                                    RoundedRectangle(cornerRadius: AppTheme.Radius.sm, style: .continuous)
+                                        .fill(DomainPalette.violet.softBg)
+                                )
+                                .overlay(
+                                    RoundedRectangle(cornerRadius: AppTheme.Radius.sm, style: .continuous)
+                                        .stroke(DomainPalette.violet.border, lineWidth: 1)
+                                )
+                        }
+                        .buttonStyle(.plain)
+                    }
+                }
+            }
+        }
+        .padding(14)
+        .background(
+            RoundedRectangle(cornerRadius: AppTheme.Radius.lg, style: .continuous)
+                .fill(AppTheme.cardBg)
+        )
+        .overlay(
+            RoundedRectangle(cornerRadius: AppTheme.Radius.lg, style: .continuous)
+                .stroke(DomainPalette.violet.border, lineWidth: 1)
+        )
     }
 
     private func ipaSoundCard(_ sound: IPASound, palette: DomainPalette) -> some View {
@@ -283,6 +398,10 @@ struct ToolboxView: View {
         }
 
         return VStack(alignment: .leading, spacing: 12) {
+            if !isSearching && !allVerbs.isEmpty {
+                conjugationDrillLauncherCard(verbCount: allVerbs.count)
+            }
+
             FilterPillStrip(selection: $selectedVerbGroup, items: filterItems)
                 .onChange(of: selectedVerbGroup) { _, newValue in
                     let filtered = allVerbs.filter { verb in
@@ -414,19 +533,37 @@ struct ToolboxView: View {
             )
 
             if !verb.imperatif.isEmpty {
-                HStack(spacing: 6) {
-                    Text("IMPÉRATIF")
+                VStack(alignment: .leading, spacing: 6) {
+                    Text("IMPÉRATIF (TAP TO LISTEN)")
                         .font(.system(size: 10, weight: .bold))
                         .foregroundStyle(DomainPalette.violet.text)
-                        .padding(.horizontal, 6)
-                        .padding(.vertical, 3)
-                        .background(
-                            RoundedRectangle(cornerRadius: AppTheme.Radius.xs, style: .continuous)
-                                .fill(DomainPalette.violet.softBg)
-                        )
-                    Text(verb.imperatif.joined(separator: " · "))
-                        .font(AppTheme.FontStyle.control)
-                        .foregroundStyle(AppTheme.textBody)
+                    FlowChipLayout(spacing: 6) {
+                        ForEach(verb.imperatif, id: \.self) { form in
+                            Button {
+                                speech.speakFrench(form, slow: settings.slowSpeechDefault)
+                            } label: {
+                                HStack(spacing: 4) {
+                                    Text(form)
+                                        .font(AppTheme.FontStyle.control)
+                                        .foregroundStyle(DomainPalette.violet.text)
+                                    Image(systemName: "speaker.wave.1")
+                                        .font(.system(size: 9.5))
+                                        .foregroundStyle(DomainPalette.violet.solid)
+                                }
+                                .padding(.horizontal, 9)
+                                .padding(.vertical, 5)
+                                .background(
+                                    RoundedRectangle(cornerRadius: AppTheme.Radius.xs, style: .continuous)
+                                        .fill(DomainPalette.violet.softBg)
+                                )
+                                .overlay(
+                                    RoundedRectangle(cornerRadius: AppTheme.Radius.xs, style: .continuous)
+                                        .stroke(DomainPalette.violet.border, lineWidth: 1)
+                                )
+                            }
+                            .buttonStyle(.plain)
+                        }
+                    }
                 }
             }
 
@@ -434,5 +571,68 @@ struct ToolboxView: View {
                 .font(AppTheme.FontStyle.caption)
                 .foregroundStyle(AppTheme.textMuted)
         }
+    }
+
+    private func conjugationDrillLauncherCard(verbCount: Int) -> some View {
+        let highScore = ConjugationDrillStorage.highScore
+        let bestCombo = ConjugationDrillStorage.bestCombo
+
+        return HStack(spacing: 12) {
+            ZStack {
+                RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                    .fill(DomainPalette.indigo.softBg)
+                    .frame(width: 44, height: 44)
+                Image(systemName: "bolt.fill")
+                    .font(.system(size: 19, weight: .bold))
+                    .foregroundStyle(DomainPalette.indigo.solid)
+            }
+
+            VStack(alignment: .leading, spacing: 3) {
+                HStack(spacing: 6) {
+                    Text("60s Conjugation Drill")
+                        .font(AppTheme.FontStyle.cardTitle)
+                        .foregroundStyle(AppTheme.textPrimary)
+                    Text("A1 · \(verbCount) verbs")
+                        .font(.system(size: 10, weight: .bold).monospacedDigit())
+                        .foregroundStyle(DomainPalette.indigo.text)
+                        .padding(.horizontal, 6)
+                        .padding(.vertical, 2)
+                        .background(Capsule().fill(DomainPalette.indigo.softBg))
+                }
+                Text(highScore > 0
+                     ? "High Score: \(highScore) pts · Best Combo: \(bestCombo)×"
+                     : "Luyện phản xạ Présent & Impératif trong 60 giây")
+                    .font(AppTheme.FontStyle.caption)
+                    .foregroundStyle(AppTheme.textMuted)
+                    .lineLimit(2)
+            }
+
+            Spacer()
+
+            Button {
+                showConjugationDrill = true
+            } label: {
+                HStack(spacing: 4) {
+                    Image(systemName: "play.fill")
+                        .font(.system(size: 10, weight: .bold))
+                    Text("Play")
+                        .font(.system(size: 12, weight: .bold))
+                }
+                .foregroundStyle(.white)
+                .padding(.horizontal, 13)
+                .frame(height: 34)
+                .background(Capsule().fill(DomainPalette.indigo.solid))
+            }
+            .buttonStyle(.plain)
+        }
+        .padding(14)
+        .background(
+            RoundedRectangle(cornerRadius: AppTheme.Radius.lg, style: .continuous)
+                .fill(AppTheme.cardBg)
+        )
+        .overlay(
+            RoundedRectangle(cornerRadius: AppTheme.Radius.lg, style: .continuous)
+                .stroke(DomainPalette.indigo.border, lineWidth: 1)
+        )
     }
 }

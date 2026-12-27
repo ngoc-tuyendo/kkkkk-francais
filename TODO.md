@@ -19,7 +19,7 @@ Lộ trình hoàn thiện ứng dụng học ngữ pháp tiếng Pháp **Grammai
 >   - **Vocab Studio (`VocabularyStore`):** tự lưu mọi từ tra cứu kèm ngữ cảnh bài học, bộ lọc `All · Due · Frequent · Pinned · Mastered · Nouns · Verbs · Adj · Phrases`, 3 chế độ luyện (Quick Quiz, Active Recall, Audio Loop), lịch nhắc SM-2 chi tiết (`Due now` / `Tomorrow` / `In Xd`), ôn sớm từng từ & xoá có Undo.
 >   - **Grammar Review (`SRSReviewView`):** hiển thị đầy đủ ngữ cảnh bài tập tương tác gốc, chế độ `Due` & `All Cards` (kể cả thẻ chưa đến hạn), tìm kiếm, ôn sớm từng thẻ, thanh tiến độ 3 trạng thái & xoá có Undo.
 > - **Từ điển nổi Fr·Vi (`FloatingDictionaryOverlay`):** Hybrid SQLite FTS5 offline (50.207 mục từ + 76.835 dạng biến thể, `<3ms`) + Gemini AI + cache bền vững.
-> - **Exercise Engine hiện tại:** 6 widget tương tác + `FrenchAccentBar` + chấm 3 mức (`correct` / `accentWarning` / `incorrect`) + làm lại ngay (`Retry`) hoặc sang câu tiếp (`Next`).
+> - **Exercise Engine hoàn chỉnh (A1 100%):** 11 widget tương tác (`FillInBlank`, `InlineChoice`, `MatchingPairs`, `WordOrder`, `CrosswordGrid`, `Categorize` vuốt/kéo-thả, `SentenceTransform` word-level diff, `ListeningLiaison`, `ListeningClozePassage`, `LabelDiagram` đồng hồ & bưu thiếp, `FreeWriting` kèm AI Tutor) + `FrenchAccentBar` + chấm 3 mức (`correct` / `accentWarning` / `incorrect`) + làm lại ngay (`Retry`) hoặc sang câu tiếp (`Next`).
 
 ---
 
@@ -51,14 +51,14 @@ Lộ trình hoàn thiện ứng dụng học ngữ pháp tiếng Pháp **Grammai
 
 ---
 
-## Phase 2 — Hoàn thiện Exercise Engine cho A1 (Các dạng bài còn thiếu)
+## Phase 2 — Hoàn thiện Exercise Engine cho A1 (HOÀN THÀNH 6/6 DẠNG BÀI)
 
-- [ ] **`SentenceTransformView` (`sentence_transform`)** với word-level diff highlight (chỉ rõ thiếu dấu gạch nối, sai trật tự hoặc sai chia động từ — U10, U11, Bilan Ex 9).
-- [ ] **Nâng cấp `CategorizeView`** với thao tác vuốt trái/phải kiểu flashcard hoặc kéo-thả.
-- [ ] **`ListeningLiaisonView` (`listening_liaison` — U8 Ex 9):** chạm trực tiếp khoảng trống giữa các từ để đánh dấu nối âm nghe được từ CD.
-- [ ] **`ListeningClozePassageView` (`listening_cloze_passage` — U8 Ex 10):** đoạn văn nhiều ô điền inline kèm phát từng đoạn / toàn track CD.
-- [ ] **`LabelDiagramView` (U16 *Dire l'heure*, U21 *Carte postale*):** mặt đồng hồ tương tác & kéo-thả nhãn bưu thiếp.
-- [ ] **`FreeWritingView` (`free_writing` — U4 Ex 5, U13, U21, U26, U34):** khung gợi ý viết + tích hợp AI Tutor chấm và giải thích tiếng Việt.
+- [x] **`SentenceTransformView` (`sentence_transform`)** với `SentenceDiffEngine` word-level diff highlight (chỉ rõ thiếu/sai dấu gạch nối `-`, sai trật tự từ, sai dấu tiếng Pháp hoặc sai chia động từ + nút *Copy prompt* — U8, U10, U11, U12, U26, U30, U31).
+- [x] **Nâng cấp `CategorizeView`** với thao tác vuốt trái/phải kiểu flashcard (xoay thẻ + tem chỉ hướng + xem trước thẻ kế tiếp), kéo-thả trực tiếp vào nhóm mục tiêu, chạm fallback & nút nghe phát âm.
+- [x] **`ListeningLiaisonView` (`listening_liaison` — U8 Ex 9):** chạm trực tiếp khoảng trống giữa các từ để đánh dấu nối âm `‿` (hoặc *Pas de liaison*), đồng bộ mốc `[startSec, endSec]` từ CD Track 11.
+- [x] **`ListeningClozePassageView` (`listening_cloze_passage` — U8 Ex 10):** đoạn văn nhiều ô điền inline kèm thanh nhập đồng bộ + `FrenchAccentBar` + phát từng đoạn `[startSec, endSec]` / toàn track CD Track 12.
+- [x] **`LabelDiagramView` (U16 *Dire l'heure*, U21 *Carte postale*):** mặt đồng hồ analog tương tác kéo kim giờ/phút + stepper + kim đáp án mẫu (U16 Ex 2 & Ex 3 kèm CD Track 24) & bưu thiếp kéo-thả / chạm nhãn (U21 Ex 1 & Ex 2).
+- [x] **`FreeWritingView` (`free_writing` — 13 bài A1: U4, U7, U9, U13, U17, U20, U21, U22, U24):** khung viết đơn & đa gợi ý kèm hướng dẫn rubric + tích hợp `WritingTutorService` (Gemini AI Tutor chấm điểm 0–100, sửa câu chuẩn có phát âm và giải thích từng lỗi bằng tiếng Việt) + đối chiếu bài mẫu offline.
 
 ---
 
@@ -69,11 +69,11 @@ Lộ trình hoàn thiện ứng dụng học ngữ pháp tiếng Pháp **Grammai
 
 ---
 
-## Phase 4 — Nâng cấp Tools (IPA, Conjugaison & Audio Drill)
+## Phase 4 — Nâng cấp Tools (IPA, Conjugaison & Audio Drill) (HOÀN THÀNH 3/3)
 
-- [ ] **Luyện phân biệt cặp âm IPA (Minimal Pairs) + Audio CD Track 43 (`a1_cd_43.mp3`):** tích hợp phát trực tiếp Track 43 trong tab IPA + bài tập phân biệt `[y]/[u]`, `[e]/[ɛ]`, nguyên âm mũi `[ɑ̃]/[ɔ̃]/[ɛ̃]`, `[s]/[z]`.
-- [ ] **Hoàn thiện *Tableau des conjugaisons* A1 (tr. 90–91):** nạp đủ 100% động từ gốc (*Présent* & *Impératif*).
-- [ ] **Mini-game "60 giây chia động từ" (`ConjugationDrillView`):** hỏi nhanh `đại từ + động từ + thì` có combo streak và điểm cao nhất.
+- [x] **Luyện phân biệt cặp âm IPA (Minimal Pairs) + Audio CD Track 43 (`a1_cd_43.mp3`):** bổ sung trọn bộ 30 âm trang 89 vào `ipa_sounds.json`, nhúng trình phát CD Track 43 (`IPATrack43PlayerCard`: Play/Pause, thanh tua, `-10s/+10s`, `0.75×/1.0×`) ngay đầu tab IPA, cùng `IPAMinimalPairsView` (chế độ *Listen & Quiz* + *Compare Pairs*) luyện phân biệt `[y]/[u]`, `[e]/[ɛ]`, nguyên âm mũi `[ɑ̃]/[ɔ̃]/[ɛ̃]`, `[s]/[z]` và `[ʃ]/[ʒ]`.
+- [x] **Hoàn thiện *Tableau des conjugaisons* A1 (tr. 90–91):** xác nhận & đối soát 100% đủ 21 động từ gốc (*Présent* & *Impératif*, kể cả động từ vô nhân xưng `pleuvoir`) + nâng cấp thẻ **Impératif** bấm nghe phát âm từng dạng ngay trong tab `Verbe`.
+- [x] **Mini-game "60 giây chia động từ" (`ConjugationDrillView` + `ConjugationDrillEngine`):** hỏi nhanh `đại từ + động từ + thì` (*Présent*, *Impératif*, *Mix*) với 2 chế độ (*Fast Choice* 4 lựa chọn & *Type Form* kèm `FrenchAccentBar`), nhân điểm combo `1.5×/2×/3×`, lưu điểm cao nhất & chuỗi combo dài nhất, và bảng ôn lại ngay các động từ làm sai cuối lượt.
 
 ---
 

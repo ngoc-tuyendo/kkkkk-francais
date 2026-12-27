@@ -2,7 +2,7 @@ import SwiftUI
 
 struct FrenchAccentBar: View {
     let onInsert: (String) -> Void
-    private let accents = ["é", "è", "ê", "ë", "à", "â", "ç", "ù", "û", "ô", "î", "œ", "'"]
+    private let accents = ["é", "è", "ê", "ë", "à", "â", "ç", "ù", "û", "ô", "î", "œ", "'", "-"]
 
     var body: some View {
         ScrollView(.horizontal, showsIndicators: false) {

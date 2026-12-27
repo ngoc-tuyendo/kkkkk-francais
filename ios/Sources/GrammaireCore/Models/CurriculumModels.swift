@@ -160,6 +160,29 @@ public struct IPASoundsCatalog: Codable, Sendable {
     public let titleFr: String
     public let titleVi: String
     public let categories: [IPACategory]
+    public let minimalPairs: [IPAMinimalPairGroup]?
+}
+
+public struct IPAMinimalPairGroup: Codable, Identifiable, Sendable, Hashable {
+    public let id: String
+    public let label: String
+    public let titleFr: String
+    public let titleVi: String
+    public let tipVi: String
+    public let items: [IPAMinimalPairItem]
+}
+
+public struct IPAMinimalPairItem: Codable, Identifiable, Sendable, Hashable {
+    public let id: String
+    public let options: [IPAMinimalPairOption]
+}
+
+public struct IPAMinimalPairOption: Codable, Identifiable, Sendable, Hashable {
+    public var id: String { "\(word)_\(ipa)" }
+    public let word: String
+    public let ipa: String
+    public let targetSound: String
+    public let meaningVi: String
 }
 
 public struct IPACategory: Codable, Identifiable, Sendable {

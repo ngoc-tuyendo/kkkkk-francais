@@ -124,6 +124,14 @@
 		B00000010000000000000026 /* VocabularyStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000026 /* VocabularyStore.swift */; };
 		B00000010000000000000027 /* VocabStudioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000027 /* VocabStudioView.swift */; };
 		B00000010000000000000028 /* VocabPracticeViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000028 /* VocabPracticeViews.swift */; };
+		B00000010000000000000029 /* SentenceTransformView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000029 /* SentenceTransformView.swift */; };
+		B00000010000000000000030 /* ListeningLiaisonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000030 /* ListeningLiaisonView.swift */; };
+		B00000010000000000000031 /* ListeningClozePassageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000031 /* ListeningClozePassageView.swift */; };
+		B00000010000000000000032 /* LabelDiagramView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000032 /* LabelDiagramView.swift */; };
+		B00000010000000000000033 /* FreeWritingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000033 /* FreeWritingView.swift */; };
+		B00000010000000000000034 /* WritingTutorService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000034 /* WritingTutorService.swift */; };
+		B00000010000000000000035 /* IPAMinimalPairsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000035 /* IPAMinimalPairsView.swift */; };
+		B00000010000000000000036 /* ConjugationDrillView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000036 /* ConjugationDrillView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -245,6 +253,14 @@
 		F00000010000000000000026 /* VocabularyStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Services/VocabularyStore.swift; sourceTree = "<group>"; };
 		F00000010000000000000027 /* VocabStudioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Views/Review/VocabStudioView.swift; sourceTree = "<group>"; };
 		F00000010000000000000028 /* VocabPracticeViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Views/Review/VocabPracticeViews.swift; sourceTree = "<group>"; };
+		F00000010000000000000029 /* SentenceTransformView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Views/Exercises/SentenceTransformView.swift; sourceTree = "<group>"; };
+		F00000010000000000000030 /* ListeningLiaisonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Views/Exercises/ListeningLiaisonView.swift; sourceTree = "<group>"; };
+		F00000010000000000000031 /* ListeningClozePassageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Views/Exercises/ListeningClozePassageView.swift; sourceTree = "<group>"; };
+		F00000010000000000000032 /* LabelDiagramView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Views/Exercises/LabelDiagramView.swift; sourceTree = "<group>"; };
+		F00000010000000000000033 /* FreeWritingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Views/Exercises/FreeWritingView.swift; sourceTree = "<group>"; };
+		F00000010000000000000034 /* WritingTutorService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Services/WritingTutorService.swift; sourceTree = "<group>"; };
+		F00000010000000000000035 /* IPAMinimalPairsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Views/Toolbox/IPAMinimalPairsView.swift; sourceTree = "<group>"; };
+		F00000010000000000000036 /* ConjugationDrillView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Views/Toolbox/ConjugationDrillView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -300,6 +316,14 @@
 				F00000010000000000000026 /* VocabularyStore.swift */,
 				F00000010000000000000027 /* VocabStudioView.swift */,
 				F00000010000000000000028 /* VocabPracticeViews.swift */,
+				F00000010000000000000029 /* SentenceTransformView.swift */,
+				F00000010000000000000030 /* ListeningLiaisonView.swift */,
+				F00000010000000000000031 /* ListeningClozePassageView.swift */,
+				F00000010000000000000032 /* LabelDiagramView.swift */,
+				F00000010000000000000033 /* FreeWritingView.swift */,
+				F00000010000000000000034 /* WritingTutorService.swift */,
+				F00000010000000000000035 /* IPAMinimalPairsView.swift */,
+				F00000010000000000000036 /* ConjugationDrillView.swift */,
 				G00000010000000000000002 /* Resources */,
 			);
 			name = App;
@@ -593,6 +617,14 @@
 				B00000010000000000000026 /* VocabularyStore.swift in Sources */,
 				B00000010000000000000027 /* VocabStudioView.swift in Sources */,
 				B00000010000000000000028 /* VocabPracticeViews.swift in Sources */,
+				B00000010000000000000029 /* SentenceTransformView.swift in Sources */,
+				B00000010000000000000030 /* ListeningLiaisonView.swift in Sources */,
+				B00000010000000000000031 /* ListeningClozePassageView.swift in Sources */,
+				B00000010000000000000032 /* LabelDiagramView.swift in Sources */,
+				B00000010000000000000033 /* FreeWritingView.swift in Sources */,
+				B00000010000000000000034 /* WritingTutorService.swift in Sources */,
+				B00000010000000000000035 /* IPAMinimalPairsView.swift in Sources */,
+				B00000010000000000000036 /* ConjugationDrillView.swift in Sources */,
 				B00000010000000000000019 /* SelfEvaluationView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

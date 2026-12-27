@@ -526,7 +526,7 @@ struct UnitDetailView: View {
 
                         VStack(alignment: .leading, spacing: 3) {
                             HStack(spacing: 6) {
-                                Text(exercise.type.badgeTitle)
+                                Text(exerciseBadgeTitle(for: exercise))
                                     .font(.system(size: 10.5, weight: .bold))
                                     .padding(.horizontal, 7)
                                     .padding(.vertical, 2)
@@ -566,6 +566,16 @@ struct UnitDetailView: View {
                 .buttonStyle(.plain)
             }
         }
+    }
+
+    private func exerciseBadgeTitle(for exercise: Exercise) -> String {
+        if let diagram = exercise.resolvedLabelDiagramPayload {
+            switch diagram.diagramKind {
+            case .clock: return "Clock"
+            case .postcard: return "Postcard"
+            }
+        }
+        return exercise.type.badgeTitle
     }
 
     private func markTheoryCompleted() {
