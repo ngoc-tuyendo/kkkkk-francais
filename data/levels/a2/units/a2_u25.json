@@ -1,0 +1,1276 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u25",
+  "unitNumber": 25,
+  "moduleId": "a2_m05",
+  "titleFr": "L'imparfait",
+  "titleVi": "Thì quá khứ chưa hoàn thành (Imparfait)",
+  "subtitleVi": "Cách dùng và chia thì quá khứ chưa hoàn thành (l'imparfait) trong tiếng Pháp.",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    58,
+    59,
+    60,
+    94
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_tenses"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u08",
+    "a2_u09",
+    "a2_u22"
+  ],
+  "nextInSpiralUnitIds": [
+    "a2_u26",
+    "b1_u02",
+    "b1_u03"
+  ],
+  "autoEvaluationIds": [
+    "a2_ae_10"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Unit này hướng dẫn cách sử dụng và chia động từ ở thì quá khứ chưa hoàn thành (l'imparfait), dùng để diễn tả thói quen trong quá khứ, mô tả tình trạng hoặc bối cảnh.",
+    "tables": [
+      {
+        "id": "a2_u25_tbl_01",
+        "titleFr": "Formation de l'imparfait : ALLER (nous all-ons)",
+        "titleVi": "Cấu tạo thì Imparfait — mẫu chia động từ ALLER (từ gốc nous all-ons)",
+        "headers": [
+          "Tiếng Pháp",
+          "Nghĩa tiếng Việt"
+        ],
+        "rows": [
+          [
+            "J'allais",
+            "Tôi đã từng đi / đang đi"
+          ],
+          [
+            "Tu allais",
+            "Bạn đã từng đi / đang đi"
+          ],
+          [
+            "Il allait",
+            "Anh ấy đã từng đi / đang đi"
+          ],
+          [
+            "Elle allait",
+            "Cô ấy đã từng đi / đang đi"
+          ],
+          [
+            "On allait",
+            "Chúng ta / Người ta đã từng đi / đang đi"
+          ],
+          [
+            "Nous allions",
+            "Chúng tôi đã từng đi / đang đi"
+          ],
+          [
+            "Vous alliez",
+            "Các bạn / Ngài đã từng đi / đang đi"
+          ],
+          [
+            "Ils allaient",
+            "Họ (nam) đã từng đi / đang đi"
+          ],
+          [
+            "Elles allaient",
+            "Họ (nữ) đã từng đi / đang đi"
+          ]
+        ]
+      },
+      {
+        "id": "a2_u25_tbl_02",
+        "titleFr": "Exemples de conjugaison",
+        "titleVi": "Ví dụ chia động từ",
+        "headers": [
+          "Nghĩa ngôi",
+          "AVOIR (đã có)",
+          "PRENDRE (đã lấy)",
+          "ÉCRIRE (đã viết)"
+        ],
+        "rows": [
+          [
+            "Tôi",
+            "J'avais",
+            "Je prenais",
+            "J'écrivais"
+          ],
+          [
+            "Bạn",
+            "Tu avais",
+            "Tu prenais",
+            "Tu écrivais"
+          ],
+          [
+            "Anh ấy",
+            "Il avait",
+            "Il prenait",
+            "Il écrivait"
+          ],
+          [
+            "Cô ấy",
+            "Elle avait",
+            "Elle prenait",
+            "Elle écrivait"
+          ],
+          [
+            "Chúng ta / Người ta",
+            "On avait",
+            "On prenait",
+            "On écrivait"
+          ],
+          [
+            "Chúng tôi",
+            "Nous avions",
+            "Nous prenions",
+            "Nous écrivions"
+          ],
+          [
+            "Các bạn / Ngài",
+            "Vous aviez",
+            "Vous preniez",
+            "Vous écriviez"
+          ],
+          [
+            "Họ (nam)",
+            "Ils avaient",
+            "Ils prenaient",
+            "Ils écrivaient"
+          ],
+          [
+            "Họ (nữ)",
+            "Elles avaient",
+            "Elles prenaient",
+            "Elles écrivaient"
+          ]
+        ]
+      },
+      {
+        "id": "a2_u25_tbl_03",
+        "titleFr": "ÊTRE",
+        "titleVi": "Động từ ÊTRE",
+        "headers": [
+          "Tiếng Pháp",
+          "Nghĩa tiếng Việt"
+        ],
+        "rows": [
+          [
+            "J'étais",
+            "Tôi đã là / đã ở"
+          ],
+          [
+            "Tu étais",
+            "Bạn đã là / đã ở"
+          ],
+          [
+            "Il était",
+            "Anh ấy đã là / đã ở"
+          ],
+          [
+            "Elle était",
+            "Cô ấy đã là / đã ở"
+          ],
+          [
+            "On était",
+            "Chúng ta / Người ta đã là / đã ở"
+          ],
+          [
+            "Nous étions",
+            "Chúng tôi đã là / đã ở"
+          ],
+          [
+            "Vous étiez",
+            "Các bạn / Ngài đã là / đã ở"
+          ],
+          [
+            "Ils étaient",
+            "Họ (nam) đã là / đã ở"
+          ],
+          [
+            "Elles étaient",
+            "Họ (nữ) đã là / đã ở"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a2_u25_rule_01",
+        "kind": "rule",
+        "bodyFr": "On utilise l'imparfait pour décrire une situation sans limites précises, parler d'une habitude, ou exprimer l'hypothèse.",
+        "bodyVi": "Dùng để miêu tả một sự việc/tình huống trong quá khứ không xác định giới hạn thời gian rõ ràng, kể về thói quen, hoặc diễn tả giả thiết.",
+        "titleFr": "Utilisation de l'imparfait",
+        "titleVi": "Cách sử dụng l'imparfait",
+        "examples": [
+          {
+            "fr": "Ce jour-là, il faisait beau et Marie portait une robe rouge.",
+            "vi": "Hôm đó trời đẹp và Marie mặc một chiếc váy đỏ."
+          },
+          {
+            "fr": "Quand j'étais jeune, j'allais tous les ans en vacances chez mon oncle Jules.",
+            "vi": "Khi tôi còn trẻ, năm nào tôi cũng đi nghỉ hè ở nhà chú Jules."
+          }
+        ]
+      },
+      {
+        "id": "a2_u25_rule_02",
+        "kind": "attention",
+        "bodyFr": "On forme l'imparfait en ajoutant les terminaisons -ais, -ais, -ait, -ions, -iez, -aient au radical de la 1ère personne du pluriel du présent (nous).",
+        "bodyVi": "Lấy gốc động từ từ ngôi 'nous' ở thì hiện tại, bỏ '-ons' rồi thêm các đuôi: -ais, -ais, -ait, -ions, -iez, -aient.",
+        "titleFr": "Règle de formation",
+        "titleVi": "Quy tắc chia đuôi"
+      },
+      {
+        "id": "a2_u25_rule_03",
+        "kind": "tip_vi",
+        "bodyFr": "Attention au radical pour les verbes irréguliers comme être (ét-) ou avoir (av-).",
+        "bodyVi": "Hãy chú ý gốc từ của các động từ bất quy tắc như 'être' (gốc 'ét-') và 'avoir' (gốc 'av-'). Đuôi chia của imparfait luôn giữ nguyên cho mọi nhóm động từ.",
+        "titleFr": "Lưu ý cho người Việt",
+        "titleVi": "Mẹo học cho học viên Việt Nam"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u25_ex01",
+      "exerciseNumber": 1,
+      "type": "inline_choice",
+      "instructionFr": "Écute le CD, puis coche si les phrases sont au présent, au passé-composé ou à l'imparfait.",
+      "instructionVi": "Nghe CD và chọn thì của câu (hiện tại, quá khứ kép, hoặc quá khứ chưa hoàn thành).",
+      "sourcePage": 58,
+      "grammarTag": "identify_tenses",
+      "difficulty": 1,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u25_ex01_i01",
+            "beforeBlank": "1.",
+            "options": [
+              "présent",
+              "passé composé",
+              "imparfait"
+            ],
+            "correctOption": "passé composé",
+            "afterBlank": "(Je suis allé au marché.)",
+            "explanationVi": "Câu dùng trợ động từ 'suis' + phân từ 'allé' là thì passé composé.",
+            "audioStartSec": 8.66,
+            "audioEndSec": 10.02,
+            "audioTranscriptFr": "Je suis allé au marché."
+          },
+          {
+            "id": "a2_u25_ex01_i02",
+            "beforeBlank": "2.",
+            "options": [
+              "présent",
+              "passé composé",
+              "imparfait"
+            ],
+            "correctOption": "présent",
+            "afterBlank": "(Je prends du pain.)",
+            "explanationVi": "Động từ 'prends' chia ở ngôi je ở hiện tại.",
+            "audioStartSec": 14.66,
+            "audioEndSec": 15.64,
+            "audioTranscriptFr": "Je prends du pain."
+          },
+          {
+            "id": "a2_u25_ex01_i03",
+            "beforeBlank": "3.",
+            "options": [
+              "présent",
+              "passé composé",
+              "imparfait"
+            ],
+            "correctOption": "présent",
+            "afterBlank": "(Je vais à l'école à pied.)",
+            "explanationVi": "Động từ 'vais' chia ở hiện tại.",
+            "audioStartSec": 20.04,
+            "audioEndSec": 21.38,
+            "audioTranscriptFr": "Je vais à l'école à pied."
+          },
+          {
+            "id": "a2_u25_ex01_i04",
+            "beforeBlank": "4.",
+            "options": [
+              "présent",
+              "passé composé",
+              "imparfait"
+            ],
+            "correctOption": "imparfait",
+            "afterBlank": "(J'allais en vacances à la mer.)",
+            "explanationVi": "Động từ 'allais' có đuôi '-ais' là thì imparfait.",
+            "audioStartSec": 26.44,
+            "audioEndSec": 28.0,
+            "audioTranscriptFr": "J'allais en vacances à la mer."
+          },
+          {
+            "id": "a2_u25_ex01_i05",
+            "beforeBlank": "5.",
+            "options": [
+              "présent",
+              "passé composé",
+              "imparfait"
+            ],
+            "correctOption": "présent",
+            "afterBlank": "(Vous avez des stylos ?)",
+            "explanationVi": "Động từ 'avez' ở thì hiện tại.",
+            "audioStartSec": 32.4,
+            "audioEndSec": 33.56,
+            "audioTranscriptFr": "Vous avez des stylos ?"
+          },
+          {
+            "id": "a2_u25_ex01_i06",
+            "beforeBlank": "6.",
+            "options": [
+              "présent",
+              "passé composé",
+              "imparfait"
+            ],
+            "correctOption": "imparfait",
+            "afterBlank": "(Vous aviez faim ?)",
+            "explanationVi": "Động từ 'aviez' với đuôi '-iez' là thì imparfait.",
+            "audioStartSec": 37.54,
+            "audioEndSec": 38.46,
+            "audioTranscriptFr": "Vous aviez faim ?"
+          },
+          {
+            "id": "a2_u25_ex01_i07",
+            "beforeBlank": "7.",
+            "options": [
+              "présent",
+              "passé composé",
+              "imparfait"
+            ],
+            "correctOption": "passé composé",
+            "afterBlank": "(Il a fait du sport toute la journée.)",
+            "explanationVi": "Cấu trúc 'a fait' gồm trợ động từ avoir + phân từ fait là passé composé.",
+            "audioStartSec": 42.56,
+            "audioEndSec": 44.4,
+            "audioTranscriptFr": "Il a fait du sport toute la journée."
+          }
+        ]
+      },
+      "points": 7,
+      "cdTrackNumber": 27,
+      "audioFile": "a2_cd_27.mp3"
+    },
+    {
+      "id": "a2_u25_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète le tableau suivant.",
+      "instructionVi": "Hoàn thành bảng chia động từ sau.",
+      "sourcePage": 59,
+      "grammarTag": "imparfait_conjugation",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u25_ex02_i01",
+            "template": "1. Dire — nous disons — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "je disais"
+                ]
+              }
+            ],
+            "explanationVi": "Gốc 'dis-' + '-ais'."
+          },
+          {
+            "id": "a2_u25_ex02_i02",
+            "template": "2. Regarder — nous regardons — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "je regardais"
+                ]
+              }
+            ],
+            "explanationVi": "Gốc 'regard-' + '-ais'."
+          },
+          {
+            "id": "a2_u25_ex02_i03",
+            "template": "3. Finir — nous finissons — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "je finissais"
+                ]
+              }
+            ],
+            "explanationVi": "Gốc 'finiss-' + '-ais'."
+          },
+          {
+            "id": "a2_u25_ex02_i04",
+            "template": "4. Boire — nous buvons — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "je buvais"
+                ]
+              }
+            ],
+            "explanationVi": "Gốc 'buv-' + '-ais'."
+          },
+          {
+            "id": "a2_u25_ex02_i05",
+            "template": "5. Pouvoir — nous pouvons — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "je pouvais"
+                ]
+              }
+            ],
+            "explanationVi": "Gốc 'pouv-' + '-ais'."
+          },
+          {
+            "id": "a2_u25_ex02_i06",
+            "template": "6. Vouloir — nous voulons — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "je voulais"
+                ]
+              }
+            ],
+            "explanationVi": "Gốc 'voul-' + '-ais'."
+          },
+          {
+            "id": "a2_u25_ex02_i07",
+            "template": "7. Manger — nous mangeons — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "je mangeais"
+                ]
+              }
+            ],
+            "explanationVi": "Gốc 'mange-' + '-ais' (giữ e trước a)."
+          },
+          {
+            "id": "a2_u25_ex02_i08",
+            "template": "8. Commencer — nous commençons — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "je commençais"
+                ]
+              }
+            ],
+            "explanationVi": "Gốc 'commenç-' + '-ais' (thêm ç)."
+          },
+          {
+            "id": "a2_u25_ex02_i09",
+            "template": "9. Grandir — nous grandissons — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "je grandissais"
+                ]
+              }
+            ],
+            "explanationVi": "Gốc 'grandiss-' + '-ais'."
+          },
+          {
+            "id": "a2_u25_ex02_i10",
+            "template": "10. Sentir — nous sentons — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "je sentais"
+                ]
+              }
+            ],
+            "explanationVi": "Gốc 'sent-' + '-ais'."
+          },
+          {
+            "id": "a2_u25_ex02_i11",
+            "template": "11. Faire — nous faisons — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "je faisais"
+                ]
+              }
+            ],
+            "explanationVi": "Gốc 'fais-' + '-ais'."
+          },
+          {
+            "id": "a2_u25_ex02_i12",
+            "template": "12. Prendre — nous prenons — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "je prenais"
+                ]
+              }
+            ],
+            "explanationVi": "Gốc 'pren-' + '-ais'."
+          },
+          {
+            "id": "a2_u25_ex02_i13",
+            "template": "13. Mettre — nous mettons — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "je mettais"
+                ]
+              }
+            ],
+            "explanationVi": "Gốc 'mett-' + '-ais'."
+          },
+          {
+            "id": "a2_u25_ex02_i14",
+            "template": "14. Accompagner — nous accompagnons — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "j'accompagnais",
+                  "j’accompagnais"
+                ]
+              }
+            ],
+            "explanationVi": "Gốc 'accompagn-' + '-ais' (elision avec j')."
+          },
+          {
+            "id": "a2_u25_ex02_i15",
+            "template": "15. Regarder — nous regardons — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "je regardais"
+                ]
+              }
+            ],
+            "explanationVi": "Gốc 'regard-' + '-ais'."
+          },
+          {
+            "id": "a2_u25_ex02_i16",
+            "template": "16. Écouter — nous écoutons — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "j'écoutais",
+                  "j’écoutais"
+                ]
+              }
+            ],
+            "explanationVi": "Gốc 'écout-' + '-ais'."
+          },
+          {
+            "id": "a2_u25_ex02_i17",
+            "template": "17. Venir — nous venons — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "je venais"
+                ]
+              }
+            ],
+            "explanationVi": "Gốc 'ven-' + '-ais'."
+          },
+          {
+            "id": "a2_u25_ex02_i18",
+            "template": "18. Dormir — nous dormons — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "je dormais"
+                ]
+              }
+            ],
+            "explanationVi": "Gốc 'dorm-' + '-ais'."
+          }
+        ]
+      },
+      "points": 18,
+      "example": {
+        "promptFr": "1. Dire -> nous disons",
+        "answerFr": "je disais",
+        "noteVi": "Lấy gốc dis- từ 'disons' + đuôi -ais."
+      }
+    },
+    {
+      "id": "a2_u25_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Mets les verbes à l'imparfait pour compléter les paroles de la chanson de Michel Jonaszt Les vacances au bord de la mer.",
+      "instructionVi": "Chia động từ ở thì imparfait để hoàn thành lời bài hát.",
+      "sourcePage": 59,
+      "grammarTag": "song_imparfait",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u25_ex03_i01",
+            "template": "On 1 ___ (aller) au bord de la mer",
+            "blanks": [
+              {
+                "accepted": [
+                  "allait"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'On' chia giống 'il/elle' (allait)."
+          },
+          {
+            "id": "a2_u25_ex03_i02",
+            "template": "On 2 ___ (regarder) les autres gens",
+            "blanks": [
+              {
+                "accepted": [
+                  "regardait"
+                ]
+              }
+            ],
+            "explanationVi": "'On' đi với động từ chia ngôi số ít (regardait)."
+          },
+          {
+            "id": "a2_u25_ex03_i03",
+            "template": "Comme ils 3 ___ (dépenser) leur argent",
+            "blanks": [
+              {
+                "accepted": [
+                  "dépensaient"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'ils' đi với đuôi '-aient' (dépensaient)."
+          },
+          {
+            "id": "a2_u25_ex03_i04",
+            "template": "Nous, il 4 ___ (falloir) faire attention",
+            "blanks": [
+              {
+                "accepted": [
+                  "fallait"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ impersonal 'falloir' chia ở imparfait là 'fallait'."
+          },
+          {
+            "id": "a2_u25_ex03_i05",
+            "template": "Quand on 5 ___ (avoir) payé le prix d'une location",
+            "blanks": [
+              {
+                "accepted": [
+                  "avait"
+                ]
+              }
+            ],
+            "explanationVi": "'On' đi với động từ avoir (avait)."
+          },
+          {
+            "id": "a2_u25_ex03_i06",
+            "template": "Il ne nous 6 ___ (rester) pas grand-chose",
+            "blanks": [
+              {
+                "accepted": [
+                  "restait"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ thực tế là 'grand-chose' (ngôi số ít), chia là 'restait'."
+          },
+          {
+            "id": "a2_u25_ex03_i07",
+            "template": "Alors on 7 ___ (regarder) les bateaux",
+            "blanks": [
+              {
+                "accepted": [
+                  "regardait"
+                ]
+              }
+            ],
+            "explanationVi": "'On' đi với 'regardait'."
+          },
+          {
+            "id": "a2_u25_ex03_i08",
+            "template": "On 8 ___ (sucer) des glaces à l'eau",
+            "blanks": [
+              {
+                "accepted": [
+                  "suçait"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'sucer' thêm ç trước a -> 'suçait'."
+          },
+          {
+            "id": "a2_u25_ex03_i09",
+            "template": "On ne 9 ___ (faire) que passer devant",
+            "blanks": [
+              {
+                "accepted": [
+                  "faisait"
+                ]
+              }
+            ],
+            "explanationVi": "'On' với 'faire' -> 'faisait'."
+          },
+          {
+            "id": "a2_u25_ex03_i10",
+            "template": "Et on 10 ___ (regarder) les bateaux",
+            "blanks": [
+              {
+                "accepted": [
+                  "regardait"
+                ]
+              }
+            ],
+            "explanationVi": "'On' với 'regarder' -> 'regardait'."
+          },
+          {
+            "id": "a2_u25_ex03_i11",
+            "template": "Le matin on se 11 ___ (lever) tôt",
+            "blanks": [
+              {
+                "accepted": [
+                  "levait"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ phản thân 'se lever' -> 'se levait'."
+          },
+          {
+            "id": "a2_u25_ex03_i12",
+            "template": "On 12 ___ (prendre) de belles couleurs",
+            "blanks": [
+              {
+                "accepted": [
+                  "prenait"
+                ]
+              }
+            ],
+            "explanationVi": "'On' với 'prendre' -> 'prenait'."
+          },
+          {
+            "id": "a2_u25_ex03_i13",
+            "template": "On 13 ___ (aller) au bord de la mer",
+            "blanks": [
+              {
+                "accepted": [
+                  "allait"
+                ]
+              }
+            ],
+            "explanationVi": "'On' với 'aller' -> 'allait'."
+          }
+        ]
+      },
+      "points": 13
+    },
+    {
+      "id": "a2_u25_ex04",
+      "exerciseNumber": 4,
+      "type": "sentence_transform",
+      "instructionFr": "Mets les phrases à l'imparfait.",
+      "instructionVi": "Chuyển các câu sau sang thì imparfait.",
+      "sourcePage": 60,
+      "grammarTag": "transform_imparfait",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u25_ex04_i01",
+            "template": "1. Marie-Laure rentre tard du travail.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Marie-Laure rentrait tard du travail."
+                ]
+              }
+            ],
+            "explanationVi": "rentre -> rentrait"
+          },
+          {
+            "id": "a2_u25_ex04_i02",
+            "template": "2. Jean-Luc fait toujours des crêpes à Noël.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Jean-Luc faisait toujours des crêpes à Noël."
+                ]
+              }
+            ],
+            "explanationVi": "fait -> faisait"
+          },
+          {
+            "id": "a2_u25_ex04_i03",
+            "template": "3. Nous accompagnons les enfants à l’école tous les matins.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous accompagnions les enfants à l’école tous les matins.",
+                  "Nous accompagnions les enfants à l'école tous les matins."
+                ]
+              }
+            ],
+            "explanationVi": "accompagnons -> accompagnions"
+          },
+          {
+            "id": "a2_u25_ex04_i04",
+            "template": "4. Ils dorment tous dans la même chambre.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils dormaient tous dans la même chambre."
+                ]
+              }
+            ],
+            "explanationVi": "dorment -> dormaient"
+          },
+          {
+            "id": "a2_u25_ex04_i05",
+            "template": "5. Vous arrivez ponctuel à tous les rendez-vous.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous arriviez ponctuel à tous les rendez-vous."
+                ]
+              }
+            ],
+            "explanationVi": "arrivez -> arriviez"
+          },
+          {
+            "id": "a2_u25_ex04_i06",
+            "template": "6. Le temps passe et tu grandis rapidement.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Le temps passait et tu grandissais rapidement."
+                ]
+              }
+            ],
+            "explanationVi": "passe -> passait, grandis -> grandissais"
+          },
+          {
+            "id": "a2_u25_ex04_i07",
+            "template": "7. Vous vous promenez avec votre chien tous les dimanches.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous vous promeniez avec votre chien tous les dimanches."
+                ]
+              }
+            ],
+            "explanationVi": "promenez -> promeniez"
+          },
+          {
+            "id": "a2_u25_ex04_i08",
+            "template": "8. Les enfants se lavent les dents avant d’aller au lit.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les enfants se lavaient les dents avant d’aller au lit.",
+                  "Les enfants se lavaient les dents avant d'aller au lit."
+                ]
+              }
+            ],
+            "explanationVi": "lavent -> lavaient"
+          },
+          {
+            "id": "a2_u25_ex04_i09",
+            "template": "9. Le matin, nous prenons le temps de faire un bon déjeuner.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Le matin, nous prenions le temps de faire un bon déjeuner."
+                ]
+              }
+            ],
+            "explanationVi": "prenons -> prenions"
+          },
+          {
+            "id": "a2_u25_ex04_i10",
+            "template": "10. Parfois, il écoute de la musique dans sa chambre.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Parfois, il écoutait de la musique dans sa chambre."
+                ]
+              }
+            ],
+            "explanationVi": "écoute -> écoutait"
+          },
+          {
+            "id": "a2_u25_ex04_i11",
+            "template": "11. Elles téléphonent régulièrement pour prendre des nouvelles.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elles téléphonaient régulièrement pour prendre des nouvelles."
+                ]
+              }
+            ],
+            "explanationVi": "téléphonent -> téléphonaient"
+          },
+          {
+            "id": "a2_u25_ex04_i12",
+            "template": "12. Leur chien mange tout ce qu’il trouve.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Leur chien mangeait tout ce qu’il trouvait.",
+                  "Leur chien mangeait tout ce qu'il trouvait."
+                ]
+              }
+            ],
+            "explanationVi": "mange -> mangeait, trouve -> trouvait"
+          },
+          {
+            "id": "a2_u25_ex04_i13",
+            "template": "13. Tu ne sors pas le samedi soir ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu ne sortais pas le samedi soir ?"
+                ]
+              }
+            ],
+            "explanationVi": "sors -> sortais"
+          },
+          {
+            "id": "a2_u25_ex04_i14",
+            "template": "14. Nous pensons à toi.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous pensions à toi."
+                ]
+              }
+            ],
+            "explanationVi": "pensons -> pensions"
+          }
+        ]
+      },
+      "points": 14
+    },
+    {
+      "id": "a2_u25_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases avec l'imparfait à la forme négative, comme dans l'exemple.",
+      "instructionVi": "Hoàn thành các câu với thì imparfait ở thể phủ định giống ví dụ.",
+      "sourcePage": 60,
+      "grammarTag": "imparfait_negative",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u25_ex05_i01",
+            "template": "1. Maintenant je marche souvent, mais avant, ___ .",
+            "blanks": [
+              {
+                "accepted": [
+                  "je ne marchais jamais"
+                ]
+              }
+            ],
+            "explanationVi": "marche -> ne marchais jamais"
+          },
+          {
+            "id": "a2_u25_ex05_i02",
+            "template": "2. Maintenant je parle français, mais avant, ___ .",
+            "blanks": [
+              {
+                "accepted": [
+                  "je ne parlais pas français"
+                ]
+              }
+            ],
+            "explanationVi": "parle -> ne parlais pas français"
+          },
+          {
+            "id": "a2_u25_ex05_i03",
+            "template": "3. Maintenant je comprends tout, mais avant, ___ .",
+            "blanks": [
+              {
+                "accepted": [
+                  "je ne comprenais rien"
+                ]
+              }
+            ],
+            "explanationVi": "comprends -> ne comprenais rien"
+          },
+          {
+            "id": "a2_u25_ex05_i04",
+            "template": "4. Maintenant j'ai beaucoup d'amis, mais avant, ___ .",
+            "blanks": [
+              {
+                "accepted": [
+                  "je n’avais guère d’amis",
+                  "je n'avais guère d'amis",
+                  "je n'avais pas beaucoup d'amis"
+                ]
+              }
+            ],
+            "explanationVi": "ai -> n'avais guère d'amis"
+          },
+          {
+            "id": "a2_u25_ex05_i05",
+            "template": "5. Maintenant je suis sérieux, mais avant, ___ .",
+            "blanks": [
+              {
+                "accepted": [
+                  "je n’étais pas sérieux",
+                  "je n'étais pas sérieux"
+                ]
+              }
+            ],
+            "explanationVi": "suis -> n'étais pas sérieux"
+          },
+          {
+            "id": "a2_u25_ex05_i06",
+            "template": "6. Maintenant je lis les journaux, mais avant, ___ .",
+            "blanks": [
+              {
+                "accepted": [
+                  "je ne lisais pas de journaux"
+                ]
+              }
+            ],
+            "explanationVi": "lis -> ne lisais pas de journaux"
+          },
+          {
+            "id": "a2_u25_ex05_i07",
+            "template": "7. Maintenant je fais du sport, mais avant, ___ .",
+            "blanks": [
+              {
+                "accepted": [
+                  "je ne faisais pas de sport"
+                ]
+              }
+            ],
+            "explanationVi": "fais -> ne faisais pas de sport"
+          },
+          {
+            "id": "a2_u25_ex05_i08",
+            "template": "8. Maintenant je vais souvent au cinéma, mais avant, ___ .",
+            "blanks": [
+              {
+                "accepted": [
+                  "je n’allais jamais au cinéma",
+                  "je n'allais jamais au cinéma"
+                ]
+              }
+            ],
+            "explanationVi": "vais -> n'allais jamais au cinéma"
+          },
+          {
+            "id": "a2_u25_ex05_i09",
+            "template": "9. Maintenant je regarde parfois la télé, mais avant, ___ .",
+            "blanks": [
+              {
+                "accepted": [
+                  "je ne regardais jamais la télé"
+                ]
+              }
+            ],
+            "explanationVi": "regarde -> ne regardais jamais la télé"
+          },
+          {
+            "id": "a2_u25_ex05_i10",
+            "template": "10. Maintenant je sais nager, mais avant, ___ .",
+            "blanks": [
+              {
+                "accepted": [
+                  "je ne savais pas nager"
+                ]
+              }
+            ],
+            "explanationVi": "sais -> ne savais pas nager"
+          }
+        ]
+      },
+      "points": 10,
+      "example": {
+        "promptFr": "1. Maintenant je marche souvent, mais avant, je ne marchais jamais.",
+        "answerFr": "je ne marchais jamais",
+        "noteVi": "Thể phủ định: ne + động từ imparfait + jamais/pas."
+      }
+    },
+    {
+      "id": "a2_u25_ex06",
+      "exerciseNumber": 6,
+      "type": "fill_in_blank",
+      "instructionFr": "Écute le CD, puis écris les verbes que tu entends.",
+      "instructionVi": "Nghe CD và viết các động từ bạn nghe được.",
+      "sourcePage": 60,
+      "grammarTag": "listening_present_imparfait",
+      "difficulty": 2,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u25_ex06_i01",
+            "template": "1. Nous ___ la télévision tous les soirs.",
+            "blanks": [
+              {
+                "accepted": [
+                  "regardons"
+                ]
+              }
+            ],
+            "explanationVi": "Thì hiện tại (Présent).",
+            "audioTranscriptFr": "Nous regardons la télévision tous les soirs.",
+            "audioStartSec": 8.52,
+            "audioEndSec": 11.44
+          },
+          {
+            "id": "a2_u25_ex06_i02",
+            "template": "2. J'___ à la campagne.",
+            "blanks": [
+              {
+                "accepted": [
+                  "habitais"
+                ]
+              }
+            ],
+            "explanationVi": "Thì imparfait.",
+            "audioTranscriptFr": "J'habitais à la campagne.",
+            "audioStartSec": 19.98,
+            "audioEndSec": 22.32
+          },
+          {
+            "id": "a2_u25_ex06_i03",
+            "template": "3. Tu le ___ souvent ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "rencontrais"
+                ]
+              }
+            ],
+            "explanationVi": "Thì imparfait.",
+            "audioTranscriptFr": "Tu le rencontrais souvent ?",
+            "audioStartSec": 29.14,
+            "audioEndSec": 30.94
+          },
+          {
+            "id": "a2_u25_ex06_i04",
+            "template": "4. Elle ___ ses devoirs.",
+            "blanks": [
+              {
+                "accepted": [
+                  "finissait"
+                ]
+              }
+            ],
+            "explanationVi": "Thì imparfait.",
+            "audioTranscriptFr": "Elle finissait ses devoirs.",
+            "audioStartSec": 38.06,
+            "audioEndSec": 40
+          },
+          {
+            "id": "a2_u25_ex06_i05",
+            "template": "5. Ses enfants ___ rapidement.",
+            "blanks": [
+              {
+                "accepted": [
+                  "grandissent"
+                ]
+              }
+            ],
+            "explanationVi": "Thì hiện tại.",
+            "audioTranscriptFr": "Ses enfants grandissent rapidement.",
+            "audioStartSec": 47.32,
+            "audioEndSec": 50.64
+          },
+          {
+            "id": "a2_u25_ex06_i06",
+            "template": "6. Pascal ___ trop de crêpes.",
+            "blanks": [
+              {
+                "accepted": [
+                  "mangeait"
+                ]
+              }
+            ],
+            "explanationVi": "Thì imparfait.",
+            "audioTranscriptFr": "Pascal mangeait trop de crêpes.",
+            "audioStartSec": 57.74,
+            "audioEndSec": 60.3
+          },
+          {
+            "id": "a2_u25_ex06_i07",
+            "template": "7. Sophie et Julie ___ avec leurs poupées dans la chambre.",
+            "blanks": [
+              {
+                "accepted": [
+                  "jouent"
+                ]
+              }
+            ],
+            "explanationVi": "Thì hiện tại.",
+            "audioTranscriptFr": "Sophie et Julie jouent avec leurs poupées dans la chambre.",
+            "audioStartSec": 68.6,
+            "audioEndSec": 73.06
+          },
+          {
+            "id": "a2_u25_ex06_i08",
+            "template": "8. Elles ___ souvent.",
+            "blanks": [
+              {
+                "accepted": [
+                  "rougissaient"
+                ]
+              }
+            ],
+            "explanationVi": "Thì imparfait.",
+            "audioTranscriptFr": "Elles rougissaient souvent.",
+            "audioStartSec": 82.14,
+            "audioEndSec": 84.02
+          },
+          {
+            "id": "a2_u25_ex06_i09",
+            "template": "9. Vous ___ une glace à la vanille ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "préférez"
+                ]
+              }
+            ],
+            "explanationVi": "Thì hiện tại.",
+            "audioTranscriptFr": "Vous préférez une glace à la vanille ?",
+            "audioStartSec": 91.42,
+            "audioEndSec": 93.94
+          },
+          {
+            "id": "a2_u25_ex06_i10",
+            "template": "10. Il ___ toujours en retard.",
+            "blanks": [
+              {
+                "accepted": [
+                  "arrivait"
+                ]
+              }
+            ],
+            "explanationVi": "Thì imparfait.",
+            "audioTranscriptFr": "Il arrivait toujours en retard.",
+            "audioStartSec": 101.5,
+            "audioEndSec": 104.36
+          }
+        ]
+      },
+      "points": 10,
+      "cdTrackNumber": 28,
+      "example": {
+        "promptFr": "1. Nous regardons la télévision tous les soirs.",
+        "answerFr": "regardons",
+        "noteVi": "Động từ ở thì hiện tại."
+      },
+      "audioFile": "a2_cd_28.mp3"
+    }
+  ]
+}

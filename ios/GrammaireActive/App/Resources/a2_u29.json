@@ -1,0 +1,888 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u29",
+  "unitNumber": 29,
+  "moduleId": "a2_m05",
+  "titleFr": "Le discours indirect au présent",
+  "titleVi": "Câu tường thuật gián tiếp ở thì hiện tại",
+  "subtitleVi": "Học cách chuyển đổi lời nói trực tiếp sang gián tiếp ở thì hiện tại trong tiếng Pháp.",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    70,
+    71,
+    72,
+    95
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_sentences",
+    "concept_communication"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u10",
+    "a1_u25"
+  ],
+  "nextInSpiralUnitIds": [
+    "b1_u04"
+  ],
+  "autoEvaluationIds": [
+    "a2_ae_21"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Unit này hướng dẫn cách tường thuật lại lời nói của người khác (câu khẳng định, câu hỏi, câu mệnh lệnh) khi động từ dẫn ở thì hiện tại.",
+    "tables": [
+      {
+        "id": "a2_u29_tbl_01",
+        "titleFr": "Phrase affirmative",
+        "titleVi": "Câu khẳng định",
+        "headers": [
+          "DISCOURS DIRECT",
+          "DISCOURS INDIRECT"
+        ],
+        "rows": [
+          [
+            "Margot : « Je veux sortir »",
+            "Margot dit qu'elle veut sortir."
+          ]
+        ]
+      },
+      {
+        "id": "a2_u29_tbl_02",
+        "titleFr": "Phrase interrogative",
+        "titleVi": "Câu hỏi",
+        "headers": [
+          "DISCOURS DIRECT",
+          "DISCOURS INDIRECT"
+        ],
+        "rows": [
+          [
+            "« Elle vient ? »",
+            "Je demande si elle vient."
+          ],
+          [
+            "Luc : « Tu arrives quand ? »",
+            "Luc demande quand tu arrives."
+          ],
+          [
+            "Marie : « Pourquoi téléphonons-nous ? »",
+            "Marie demande pourquoi nous téléphonons."
+          ],
+          [
+            "Mes parents : « Où vas-tu ? »",
+            "Mes parents me demandent où je vais."
+          ]
+        ]
+      },
+      {
+        "id": "a2_u29_tbl_03",
+        "titleFr": "Phrase à l'impératif",
+        "titleVi": "Câu mệnh lệnh",
+        "headers": [
+          "DISCOURS DIRECT",
+          "DISCOURS INDIRECT"
+        ],
+        "rows": [
+          [
+            "« Venez ici ! »",
+            "Elle leur dit de venir ici."
+          ],
+          [
+            "« Regarde ! »",
+            "Elle lui dit de regarder."
+          ],
+          [
+            "« Ne parle pas ! »",
+            "Elle lui dit de ne pas parler."
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a2_u29_rule_01",
+        "kind": "rule",
+        "bodyFr": "Le discours indirect sert à rapporter les paroles de quelqu'un. On supprime les guillemets et on introduit la phrase avec un verbe (dire que, expliquer que, demander si/quand/pourquoi/où, dire de + infinitif).",
+        "bodyVi": "Câu gián tiếp dùng để thuật lại lời nói của ai đó. Ta bỏ dấu ngoặc kép, dùng các động từ dẫn phù hợp và thay đổi đại từ, thời gian nếu cần.",
+        "titleFr": "Le discours indirect",
+        "titleVi": "Câu tường thuật gián tiếp",
+        "examples": [
+          {
+            "fr": "Margot dit qu'elle veut sortir.",
+            "vi": "Margot nói rằng cô ấy muốn đi chơi."
+          }
+        ]
+      },
+      {
+        "id": "a2_u29_rule_02",
+        "kind": "attention",
+        "bodyFr": "« Qui vient ? » -> Je demande qui vient.\n« Que se passe-t-il ? » -> Je demande ce qui se passe.\n« Que regardes-tu ? » -> Je demande ce que tu regardes.",
+        "bodyVi": "Khi chuyển câu hỏi có 'qui' hoặc 'que', cần chú ý giữ nguyên trật tự từ và dùng 'ce qui' (cho chủ ngữ) hoặc 'ce que' (cho tân ngữ).",
+        "titleFr": "Attention !",
+        "titleVi": "Lưu ý cấu trúc câu hỏi với Qu'est-ce qui / Qu'est-ce que / Qui",
+        "examples": [
+          {
+            "fr": "« Qu'est-ce qui se passe ? » -> Je demande ce qui se passe.",
+            "vi": "Chuyện gì đang xảy ra vậy? -> Tôi hỏi chuyện gì đang xảy ra."
+          }
+        ]
+      },
+      {
+        "id": "a2_u29_rule_03",
+        "kind": "tip_vi",
+        "bodyFr": "Dans le discours indirect, il ne faut jamais utiliser l'inversion sujet-verbe. L'ordre sujet + verbe doit toujours être respecté (ex: 'demande quand tu arrives' et non 'demande quand arrives-tu').",
+        "bodyVi": "Người Việt thường hay quên đổi thứ tự chủ ngữ - động từ trong câu hỏi gián tiếp. Hãy nhớ sau các từ để hỏi (quand, où, comment, pourquoi...) hoặc 'si', ta dùng cấu trúc câu khẳng định (Chủ ngữ + Động từ).",
+        "titleFr": "Mẹo cho người Việt",
+        "titleVi": "Tránh lộn xộn trật tự từ",
+        "examples": [
+          {
+            "fr": "Luc demande quand tu arrives.",
+            "vi": "Luc hỏi khi nào bạn đến. (Không dùng: quand arrives-tu)."
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u29_ex01",
+      "exerciseNumber": 1,
+      "type": "sentence_transform",
+      "instructionFr": "Transforme au discours indirect ces phrases affirmatives.",
+      "instructionVi": "Chuyển các câu khẳng định sau sang câu gián tiếp.",
+      "sourcePage": 70,
+      "grammarTag": "indirect_affirmative",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u29_ex01_i01",
+            "template": "Pierre : « Il est tard pour regarder la télévision. »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Pierre dit qu’il est tard pour regarder la télévision.",
+                  "Pierre dit qu'il est tard pour regarder la télévision."
+                ]
+              }
+            ],
+            "explanationVi": "Thêm 'dit que' và giữ nguyên thì hiện tại vì động từ dẫn ở hiện tại."
+          },
+          {
+            "id": "a2_u29_ex01_i02",
+            "template": "Marine : « Demain j'irai à la piscine. »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Marine dit que demain elle ira à la piscine.",
+                  "Marine dit que demain elle ira a la piscine."
+                ]
+              }
+            ],
+            "explanationVi": "Đổi đại từ 'je' thành 'elle' phù hợp với chủ ngữ Marine."
+          },
+          {
+            "id": "a2_u29_ex01_i03",
+            "template": "La boulangère : « Mes baguettes sortent juste du four ! »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "La boulangère dit que ses baguettes sortent juste du four.",
+                  "La boulangere dit que ses baguettes sortent juste du four."
+                ]
+              }
+            ],
+            "explanationVi": "Đổi tính từ sở hữu 'mes' thành 'ses'."
+          },
+          {
+            "id": "a2_u29_ex01_i04",
+            "template": "Jean : « mes examens ne sont pas bien passés. »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Jean dit que ses examens ne sont pas bien passés.",
+                  "Jean dit que ses examens ne sont pas bien passes."
+                ]
+              }
+            ],
+            "explanationVi": "Đổi 'mes' thành 'ses'."
+          },
+          {
+            "id": "a2_u29_ex01_i05",
+            "template": "La secrétaire : « Monsieur Duval est absent pour le moment. »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "La secrétaire dit que Monsieur Duval est absent pour le moment.",
+                  "La secretaire dit que Monsieur Duval est absent pour le moment."
+                ]
+              }
+            ],
+            "explanationVi": "Thêm liên từ 'que' nối mệnh đề."
+          },
+          {
+            "id": "a2_u29_ex01_i06",
+            "template": "La cliente : « Je prends 1kg de tomates et de la salade. »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "La cliente dit qu’elle prend 1kg de tomates et de la salade.",
+                  "La cliente dit qu'elle prend 1kg de tomates et de la salade."
+                ]
+              }
+            ],
+            "explanationVi": "Đổi 'Je' thành 'elle' và lược âm 'que' thành 'qu’'."
+          }
+        ]
+      },
+      "points": 6
+    },
+    {
+      "id": "a2_u29_ex02",
+      "exerciseNumber": 2,
+      "type": "sentence_transform",
+      "instructionFr": "Transforme au discours indirect ces phrases interrogatives.",
+      "instructionVi": "Chuyển các câu hỏi sau sang câu gián tiếp.",
+      "sourcePage": 71,
+      "grammarTag": "indirect_interrogative",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u29_ex02_i01",
+            "template": "Emmanuel : « Tu as vu le dernier film de cet acteur ? »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Emmanuel demande si tu as vu le dernier film de cet acteur."
+                ]
+              }
+            ],
+            "explanationVi": "Câu hỏi bắt đầu bằng 'Est-ce que' hoặc đảo ngữ Yes/No sẽ dùng 'si'."
+          },
+          {
+            "id": "a2_u29_ex02_i02",
+            "template": "Mon frère : « Viendras-tu aussi au concert ? »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Mon frère demande si tu viendras aussi au concert.",
+                  "Mon frere demande si tu viendras aussi au concert."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển đảo ngữ 'Viendras-tu' thành trật tự thẳng 'tu viendras'."
+          },
+          {
+            "id": "a2_u29_ex02_i03",
+            "template": "Mes parents : « Vous restez diner avec nous ? »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Mes parents demandent si vous restez diner avec nous.",
+                  "Mes parents demandent si vous restez dîner avec nous."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'si' kết nối câu hỏi."
+          },
+          {
+            "id": "a2_u29_ex02_i04",
+            "template": "Martine : « Est-ce que tu as tout compris ? »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Martine demande si tu as tout compris."
+                ]
+              }
+            ],
+            "explanationVi": "Bỏ cụm 'Est-ce que' và thay bằng 'si'."
+          },
+          {
+            "id": "a2_u29_ex02_i05",
+            "template": "Les enfants : « Les dinosaures existent encore ? »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les enfants demandent si les dinosaures existent encore."
+                ]
+              }
+            ],
+            "explanationVi": "Giữ nguyên chủ ngữ 'les dinosaures'."
+          },
+          {
+            "id": "a2_u29_ex02_i06",
+            "template": "Les voisins : « Que se passe-t-il ? »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les voisins demandent ce qui se passe."
+                ]
+              }
+            ],
+            "explanationVi": "Với 'Qu'est-ce qui' hoặc 'Que se passe-t-il', ta dùng 'ce qui'."
+          },
+          {
+            "id": "a2_u29_ex02_i07",
+            "template": "Hélène : « Où vont-ils ? »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Hélène demande où ils vont.",
+                  "Helene demande où ils vont."
+                ]
+              }
+            ],
+            "explanationVi": "Giữ từ để hỏi 'où' và đổi đảo ngữ 'vont-ils' thành 'ils vont'."
+          },
+          {
+            "id": "a2_u29_ex02_i08",
+            "template": "Fabrice : « Qu'est-ce qu'on fait pendant les vacances ? »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Fabrice demande ce qu’on fait pendant les vacances.",
+                  "Fabrice demande ce qu'on fait pendant les vacances."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển 'Qu'est-ce que' thành 'ce que' (hoặc 'ce qu'')."
+          },
+          {
+            "id": "a2_u29_ex02_i09",
+            "template": "Ma sœur : « Il va venir avec nous ? »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ma sœur demande s’il va venir avec nous.",
+                  "Ma soeur demande s'il va venir avec nous."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'si' và lược âm trước 'il' thành 's’'."
+          }
+        ]
+      },
+      "points": 10,
+      "example": {
+        "promptFr": "Le professeur : « Connaissez-vous cet écrivain ? »",
+        "answerFr": "Le professeur demande si vous connaissez cet écrivain.",
+        "noteVi": "Dùng 'si' cho câu hỏi Yes/No và bỏ đảo ngữ."
+      }
+    },
+    {
+      "id": "a2_u29_ex03",
+      "exerciseNumber": 3,
+      "type": "sentence_transform",
+      "instructionFr": "Transforme au discours indirect comme dans l'exemple.",
+      "instructionVi": "Chuyển sang câu gián tiếp giống như ví dụ.",
+      "sourcePage": 71,
+      "grammarTag": "indirect_questions_ce_que",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u29_ex03_i01",
+            "template": "« Qu'est-ce que tu manges ? »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il veut savoir ce que tu manges."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển 'Qu'est-ce que' thành 'ce que'."
+          },
+          {
+            "id": "a2_u29_ex03_i02",
+            "template": "« Que voulez-vous regarder ? »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il veut savoir ce que vous voulez regarder."
+                ]
+              }
+            ],
+            "explanationVi": "Đổi cấu trúc đảo ngữ 'voulez-vous' thành 'vous voulez'."
+          },
+          {
+            "id": "a2_u29_ex03_i03",
+            "template": "« Qu'est-ce que tu lui as dit ? »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il veut savoir ce que tu lui as dit."
+                ]
+              }
+            ],
+            "explanationVi": "Giữ nguyên thì quá khứ kép (passé composé)."
+          },
+          {
+            "id": "a2_u29_ex03_i04",
+            "template": "« Que ferez-vous demain ? »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il veut savoir ce que vous ferez demain."
+                ]
+              }
+            ],
+            "explanationVi": "Giữ nguyên thì tương lai đơn (futur simple)."
+          },
+          {
+            "id": "a2_u29_ex03_i05",
+            "template": "« Qu'est-ce que tu lui as répondu ? »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il veut savoir ce que tu lui as répondu.",
+                  "Il veut savoir ce que tu lui as repondu."
+                ]
+              }
+            ],
+            "explanationVi": "Giữ nguyên cấu trúc và đổi thành mệnh đề phụ."
+          },
+          {
+            "id": "a2_u29_ex03_i06",
+            "template": "« Que donnes-tu à ton copain ? »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il veut savoir ce que tu donnes à ton copain.",
+                  "Il veut savoir ce que tu donnes a ton copain."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển 'donnes-tu' thành 'tu donnes'."
+          },
+          {
+            "id": "a2_u29_ex03_i07",
+            "template": "« Qu'est-ce que tu penses de cette histoire ? »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il veut savoir ce que tu penses de cette histoire."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển 'Qu'est-ce que' thành 'ce que'."
+          }
+        ]
+      },
+      "points": 8,
+      "example": {
+        "promptFr": "« Qu'est-ce que tu veux ? »",
+        "answerFr": "Il veut savoir ce que tu veux.",
+        "noteVi": "Dùng 'Il veut savoir ce que' để tường thuật câu hỏi với vật/sự việc."
+      }
+    },
+    {
+      "id": "a2_u29_ex04",
+      "exerciseNumber": 4,
+      "type": "sentence_transform",
+      "instructionFr": "Mets les phrases au discours indirect comme dans l'exemple. Choisis entre ce qui et ce que.",
+      "instructionVi": "Chuyển các câu sau sang gián tiếp như ví dụ. Chọn dùng 'ce qui' hoặc 'ce que'.",
+      "sourcePage": 71,
+      "grammarTag": "indirect_questions_ce_qui_ce_que",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u29_ex04_i01",
+            "template": "« Qu'est-ce qui vous amuse ? »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il demande ce qui vous amuse."
+                ]
+              }
+            ],
+            "explanationVi": "'Qu'est-ce qui' làm chủ ngữ nên chuyển thành 'ce qui'."
+          },
+          {
+            "id": "a2_u29_ex04_i02",
+            "template": "« Que préférez-vous comme musique ? »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il demande ce que vous préférez comme musique.",
+                  "Il demande quelle musique vous préférez."
+                ]
+              }
+            ],
+            "explanationVi": "'Que' làm tân ngữ nên dùng 'ce que'."
+          },
+          {
+            "id": "a2_u29_ex04_i03",
+            "template": "« Qu'est-ce qui vous fait rire ? »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il demande ce qui vous fait rire."
+                ]
+              }
+            ],
+            "explanationVi": "'Qu'est-ce qui' làm chủ ngữ nên dùng 'ce qui'."
+          },
+          {
+            "id": "a2_u29_ex04_i04",
+            "template": "« Qu'est-ce qui ne va pas dans votre école ? »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il demande ce qui ne va pas dans votre école.",
+                  "Il demande ce qui ne va pas dans votre ecole."
+                ]
+              }
+            ],
+            "explanationVi": "'Qu'est-ce qui' làm chủ ngữ nên dùng 'ce qui'."
+          },
+          {
+            "id": "a2_u29_ex04_i05",
+            "template": "« Qu'est-ce qui te fait plaisir ? »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il demande ce qui te fait plaisir."
+                ]
+              }
+            ],
+            "explanationVi": "'Qu'est-ce qui' làm chủ ngữ nên dùng 'ce qui'."
+          }
+        ]
+      },
+      "points": 6,
+      "example": {
+        "promptFr": "« Qu'est-ce qui vous intéresse ? »",
+        "answerFr": "Il demande ce qui vous intéresse.",
+        "noteVi": "Dùng 'ce qui' vì cụm từ hỏi đóng vai trò làm chủ ngữ."
+      }
+    },
+    {
+      "id": "a2_u29_ex05",
+      "exerciseNumber": 5,
+      "type": "sentence_transform",
+      "instructionFr": "Mets au discours indirect ces phrases à l'impératif.",
+      "instructionVi": "Chuyển các câu mệnh lệnh sau sang câu gián tiếp.",
+      "sourcePage": 72,
+      "grammarTag": "indirect_imperative",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u29_ex05_i01",
+            "template": "« Ne mangez pas dans la salle de lecture ! » La bibliothécaire\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "La bibliothécaire dit de ne pas manger dans la salle de lecture.",
+                  "La bibliothecaire dit de ne pas manger dans la salle de lecture."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng cấu trúc 'dire de ne pas + infinitif'."
+          },
+          {
+            "id": "a2_u29_ex05_i02",
+            "template": "« N'oubliez pas de prendre un parapluie ! » Papa\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Papa dit de ne pas oublier de prendre un parapluie."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển 'N'oubliez pas' thành 'de ne pas oublier'."
+          },
+          {
+            "id": "a2_u29_ex05_i03",
+            "template": "« Faites silence ! » L'institutrice\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "L'institutrice dit de faire silence."
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'faites' chuyển thành nguyên thể 'faire'."
+          },
+          {
+            "id": "a2_u29_ex05_i04",
+            "template": "« N'allez pas trop vite ! » La police\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "La police dit de ne pas aller trop vite."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển thành 'de ne pas aller'."
+          },
+          {
+            "id": "a2_u29_ex05_i05",
+            "template": "« Respectez l'environnement ! » L'écologiste\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "L'écologiste dit de respecter l'environnement.",
+                  "L'ecologiste dit de respecter l'environnement."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển 'respectez' thành nguyên thể 'respecter'."
+          },
+          {
+            "id": "a2_u29_ex05_i06",
+            "template": "« Ne touchez pas les tableaux ! » Le gardien du musée\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Le gardien du musée dit de ne pas toucher les tableaux.",
+                  "Le gardien du musee dit de ne pas toucher les tableaux."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển thành 'de ne pas toucher'."
+          },
+          {
+            "id": "a2_u29_ex05_i07",
+            "template": "« Prenez vos médicaments ! » Le médecin\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Le médecin dit de prendre nos médicaments.",
+                  "Le medecin dit de prendre vos médicaments."
+                ]
+              }
+            ],
+            "explanationVi": "Đổi tính từ sở hữu 'vos' thành 'nos' hoặc giữ nguyên tùy ngữ cảnh."
+          }
+        ]
+      },
+      "points": 8,
+      "example": {
+        "promptFr": "« Ne regardez pas trop la télévision ! » Maman",
+        "answerFr": "Maman dit de ne pas trop regarder la télévision.",
+        "noteVi": "Câu mệnh lệnh chuyển thành 'dire de + động từ nguyên thể'."
+      }
+    },
+    {
+      "id": "a2_u29_ex06",
+      "exerciseNumber": 6,
+      "type": "inline_choice",
+      "instructionFr": "Pour chaque phrase au discours direct, coche la bonne phrase au discours indirect.",
+      "instructionVi": "Chọn câu gián tiếp đúng cho mỗi câu trực tiếp.",
+      "sourcePage": 72,
+      "grammarTag": "indirect_speech_multiple_choice",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u29_ex06_i01",
+            "beforeBlank": "1. « Que lisez-vous ? » ->",
+            "options": [
+              "Elle demande qu'est-ce que vous lisez.",
+              "Elle demande ce que vous lisez.",
+              "Elle demande quoi vous lisez."
+            ],
+            "correctOption": "Elle demande ce que vous lisez.",
+            "afterBlank": "",
+            "explanationVi": "Dùng 'ce que' trong câu hỏi gián tiếp với đại từ 'que'."
+          },
+          {
+            "id": "a2_u29_ex06_i02",
+            "beforeBlank": "2. « Que prends-tu comme boisson ? » ->",
+            "options": [
+              "Elle demande que tu prends comme boisson.",
+              "Elle demande que prends-tu comme boisson.",
+              "Elle demande ce que tu prends comme boisson."
+            ],
+            "correctOption": "Elle demande ce que tu prends comme boisson.",
+            "afterBlank": "",
+            "explanationVi": "Phải dùng 'ce que' và không đảo ngữ."
+          },
+          {
+            "id": "a2_u29_ex06_i03",
+            "beforeBlank": "3. « Que faites-vous pendant vos loisirs ? » ->",
+            "options": [
+              "Elle demande qu'est-ce que vous faites pendant vos loisirs",
+              "Elle demande ce que faites-vous pendant vos loisirs",
+              "Elle demande ce que vous faites pendant vos loisirs."
+            ],
+            "correctOption": "Elle demande ce que vous faites pendant vos loisirs.",
+            "afterBlank": "",
+            "explanationVi": "Cấu trúc đúng là 'ce que' + chủ ngữ + động từ."
+          },
+          {
+            "id": "a2_u29_ex06_i04",
+            "beforeBlank": "4. « Qui est-ce qui vient ce soir ? » ->",
+            "options": [
+              "Elle demande qui vient ce soir.",
+              "Elle demande qui c'est qui vient ce soir.",
+              "Elle demande que vient ce soir."
+            ],
+            "correctOption": "Elle demande qui vient ce soir.",
+            "afterBlank": "",
+            "explanationVi": "Với 'qui est-ce qui' (chủ ngữ là người), ta dùng trực tiếp 'qui'."
+          },
+          {
+            "id": "a2_u29_ex06_i05",
+            "beforeBlank": "5. « Comment rentres-tu ? » ->",
+            "options": [
+              "Elle demande comment rentres-tu ?",
+              "Elle demande comment rentres-tu.",
+              "Elle demande comment tu rentres."
+            ],
+            "correctOption": "Elle demande comment tu rentres.",
+            "afterBlank": "",
+            "explanationVi": "Bỏ đảo ngữ, đổi thành 'tu rentres'."
+          },
+          {
+            "id": "a2_u29_ex06_i06",
+            "beforeBlank": "6. « Où tu iras cet été ? » ->",
+            "options": [
+              "Elle demande où tu iras cet été.",
+              "Elle demande où iras-tu cet été.",
+              "Elle demande si tu iras cet été."
+            ],
+            "correctOption": "Elle demande où tu iras cet été.",
+            "afterBlank": "",
+            "explanationVi": "Giữ từ để hỏi 'où' và trật tự thẳng."
+          },
+          {
+            "id": "a2_u29_ex06_i07",
+            "beforeBlank": "7. « Tu as soif ? » ->",
+            "options": [
+              "Elle demande que tu as soif.",
+              "Elle demande si tu as soif.",
+              "Elle demande ce que tu as soif."
+            ],
+            "correctOption": "Elle demande si tu as soif.",
+            "afterBlank": "",
+            "explanationVi": "Câu hỏi Yes/No dùng 'si'."
+          },
+          {
+            "id": "a2_u29_ex06_i08",
+            "beforeBlank": "8. « Je vais acheter du pain ! » ->",
+            "options": [
+              "Elle demande si je vais acheter du pain.",
+              "Elle dit d'acheter du pain.",
+              "Elle dit qu’elle va acheter du pain."
+            ],
+            "correctOption": "Elle dit qu’elle va acheter du pain.",
+            "afterBlank": "",
+            "explanationVi": "Đây là câu khẳng định, dùng 'dire que'."
+          }
+        ]
+      },
+      "points": 8
+    },
+    {
+      "id": "a2_u29_ex07",
+      "exerciseNumber": 7,
+      "type": "inline_choice",
+      "instructionFr": "Écoute le CD, puis coche si les phrases sont au discours direct ou indirect.",
+      "instructionVi": "Nghe băng CD và đánh dấu xem các câu ở dạng trực tiếp hay gián tiếp.",
+      "sourcePage": 72,
+      "grammarTag": "listening_direct_indirect",
+      "difficulty": 1,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u29_ex07_i01",
+            "beforeBlank": "1. Maman a dit de faire tes devoirs ! ->",
+            "options": [
+              "DIRECT",
+              "INDIRECT"
+            ],
+            "correctOption": "INDIRECT",
+            "afterBlank": "",
+            "explanationVi": "Câu có động từ dẫn 'a dit de' nên là câu gián tiếp.",
+            "audioStartSec": 8.0,
+            "audioEndSec": 9.84,
+            "audioTranscriptFr": "Maman a dit de faire tes devoirs !"
+          },
+          {
+            "id": "a2_u29_ex07_i02",
+            "beforeBlank": "2. « N'oublie pas ton sac ! » ->",
+            "options": [
+              "DIRECT",
+              "INDIRECT"
+            ],
+            "correctOption": "DIRECT",
+            "afterBlank": "",
+            "explanationVi": "Có dấu ngoặc kép và dấu chấm than, đây là câu trực tiếp.",
+            "audioStartSec": 14.52,
+            "audioEndSec": 15.78,
+            "audioTranscriptFr": "« N'oublie pas ton sac ! »"
+          },
+          {
+            "id": "a2_u29_ex07_i03",
+            "beforeBlank": "3. « Qu'est-ce que tu fais cet après-midi ? » ->",
+            "options": [
+              "DIRECT",
+              "INDIRECT"
+            ],
+            "correctOption": "DIRECT",
+            "afterBlank": "",
+            "explanationVi": "Có dấu ngoặc kép, đây là câu trực tiếp.",
+            "audioStartSec": 20.4,
+            "audioEndSec": 22.0,
+            "audioTranscriptFr": "« Qu'est-ce que tu fais cet après-midi ? »"
+          },
+          {
+            "id": "a2_u29_ex07_i04",
+            "beforeBlank": "4. Marc dit que le musée est magnifique. ->",
+            "options": [
+              "DIRECT",
+              "INDIRECT"
+            ],
+            "correctOption": "INDIRECT",
+            "afterBlank": "",
+            "explanationVi": "Có cấu trúc 'dit que', đây là câu gián tiếp.",
+            "audioStartSec": 26.66,
+            "audioEndSec": 29.16,
+            "audioTranscriptFr": "Marc dit que le musée est magnifique."
+          },
+          {
+            "id": "a2_u29_ex07_i05",
+            "beforeBlank": "5. Elle demande avec qui tu sors. ->",
+            "options": [
+              "DIRECT",
+              "INDIRECT"
+            ],
+            "correctOption": "INDIRECT",
+            "afterBlank": "",
+            "explanationVi": "Có động từ 'demande' và không có ngoặc kép, đây là câu gián tiếp.",
+            "audioStartSec": 33.66,
+            "audioEndSec": 35.48,
+            "audioTranscriptFr": "Elle demande avec qui tu sors."
+          },
+          {
+            "id": "a2_u29_ex07_i06",
+            "beforeBlank": "6. Le professeur explique qu'il faut rester assis. ->",
+            "options": [
+              "DIRECT",
+              "INDIRECT"
+            ],
+            "correctOption": "INDIRECT",
+            "afterBlank": "",
+            "explanationVi": "Có cấu trúc 'explique que', đây là câu gián tiếp.",
+            "audioStartSec": 40.2,
+            "audioEndSec": 43.14,
+            "audioTranscriptFr": "Le professeur explique qu'il faut rester assis."
+          }
+        ]
+      },
+      "points": 6,
+      "cdTrackNumber": 32,
+      "audioFile": "a2_cd_32.mp3"
+    }
+  ]
+}

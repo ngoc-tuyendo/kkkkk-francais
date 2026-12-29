@@ -2,16 +2,36 @@ import Foundation
 
 public enum DrillTense: String, Codable, CaseIterable, Identifiable, Sendable {
     case present
+    case passeCompose
+    case imparfait
+    case futur
     case imperatif
     case mixed
+    case mixedA2
 
     public var id: String { rawValue }
 
     public var labelFr: String {
         switch self {
         case .present: return "Présent"
+        case .passeCompose: return "Passé comp."
+        case .imparfait: return "Imparfait"
+        case .futur: return "Futur"
         case .imperatif: return "Impératif"
-        case .mixed: return "Mix"
+        case .mixed: return "Mix A1"
+        case .mixedA2: return "All 5"
+        }
+    }
+
+    public var badgeLabel: String {
+        switch self {
+        case .present: return "PRÉSENT"
+        case .passeCompose: return "PASSÉ COMPOSÉ"
+        case .imparfait: return "IMPARFAIT"
+        case .futur: return "FUTUR SIMPLE"
+        case .imperatif: return "IMPÉRATIF"
+        case .mixed: return "MIX A1"
+        case .mixedA2: return "ALL 5"
         }
     }
 }
@@ -32,18 +52,24 @@ public enum DrillInputMode: String, Codable, CaseIterable, Identifiable, Sendabl
 
 public enum DrillVerbScope: String, Codable, CaseIterable, Identifiable, Sendable {
     case all
+    case a1
+    case a2New
     case core
     case group1
     case group3
+    case pronominal
 
     public var id: String { rawValue }
 
     public var label: String {
         switch self {
-        case .all: return "All 21"
+        case .all: return "All 41"
+        case .a1: return "A1 · 21"
+        case .a2New: return "A2 · +20"
         case .core: return "Core 8"
         case .group1: return "Group 1"
         case .group3: return "Group 3"
+        case .pronominal: return "Pronominal"
         }
     }
 }
@@ -53,11 +79,11 @@ public struct ConjugationDrillQuestion: Identifiable, Sendable, Equatable {
     public let verbInfinitive: String
     public let meaningVi: String
     public let unitRef: Int
-    public let tense: DrillTense          // Always .present or .imperatif
+    public let tense: DrillTense          // Concrete tense (.present, .passeCompose, .imparfait, .futur, .imperatif)
     public let pronounLabel: String       // e.g. "je / j'", "vous", "(tu)"
-    public let expectedForm: String       // e.g. "vais", "faites", "Sache"
-    public let acceptedAnswers: [String]  // bare form + full pronoun form
-    public let spokenFrench: String       // e.g. "je vais", "vous faites", "Sache !"
+    public let expectedForm: String       // e.g. "vais", "ai parlé", "suis allé", "Sache"
+    public let acceptedAnswers: [String]  // bare form + gender variants + full pronoun form
+    public let spokenFrench: String       // e.g. "je vais", "j'ai parlé", "Sache !"
     public let choices: [String]          // 4 unique options including expectedForm
     public let notesVi: String
 
@@ -113,12 +139,18 @@ public enum ConjugationDrillEngine {
         switch scope {
         case .all:
             filtered = verbs
+        case .a1:
+            filtered = verbs.filter { $0.effectiveLevel == .a1 }
+        case .a2New:
+            filtered = verbs.filter { $0.effectiveLevel == .a2 }
         case .core:
             filtered = verbs.filter { coreVerbInfinitives.contains($0.infinitive.lowercased()) }
         case .group1:
             filtered = verbs.filter { $0.group == 1 }
         case .group3:
             filtered = verbs.filter { $0.group == 3 || $0.group == 0 }
+        case .pronominal:
+            filtered = verbs.filter { $0.isPronominal }
         }
         return filtered.isEmpty ? verbs : filtered
     }
@@ -130,69 +162,83 @@ public enum ConjugationDrillEngine {
         scope: DrillVerbScope = .all
     ) -> [ConjugationDrillQuestion] {
         let scoped = filterVerbs(verbs, scope: scope)
-        let globalFormPool = collectAllForms(from: verbs)
+        let concreteTenses = resolveConcreteTenses(for: tense)
         var questions: [ConjugationDrillQuestion] = []
 
+        // Build per-tense distractor pools so Passé composé distractors look like Passé composé, etc.
+        var globalPoolByTense: [DrillTense: [String]] = [:]
+        for ct in concreteTenses {
+            globalPoolByTense[ct] = verbs.flatMap { collectVerbForms(from: $0, tense: ct) }
+        }
+        let allGlobalForms = verbs.flatMap { collectAllForms(from: $0) }
+
         for verb in scoped {
-            if tense == .present || tense == .mixed {
-                for row in verb.present.orderedRows {
-                    let parsed = extractVerbForm(fromPresentCell: row.form)
+            for ct in concreteTenses {
+                let sameVerbSameTense = collectVerbForms(from: verb, tense: ct)
+                let sameVerbAll = collectAllForms(from: verb)
+                let fallbackPool = (globalPoolByTense[ct] ?? []) + allGlobalForms
+
+                if ct == .imperatif {
+                    guard !verb.imperatif.isEmpty else { continue }
+                    let impPersons = ["(tu)", "(nous)", "(vous)"]
+                    for (idx, rawForm) in verb.imperatif.enumerated() {
+                        let cleanForm = rawForm
+                            .replacingOccurrences(of: "!", with: "")
+                            .trimmingCharacters(in: .whitespacesAndNewlines)
+                        guard !cleanForm.isEmpty else { continue }
+                        let person = idx < impPersons.count ? impPersons[idx] : "(imp.)"
+                        let choices = makeChoices(
+                            correct: cleanForm,
+                            sameVerbPool: sameVerbSameTense + sameVerbAll,
+                            fallbackPool: fallbackPool
+                        )
+
+                        questions.append(
+                            ConjugationDrillQuestion(
+                                id: "\(verb.infinitive)_imp_\(idx)",
+                                verbInfinitive: verb.infinitive,
+                                meaningVi: verb.meaningVi,
+                                unitRef: verb.unitRef,
+                                tense: .imperatif,
+                                pronounLabel: person,
+                                expectedForm: cleanForm,
+                                acceptedAnswers: [cleanForm, "\(cleanForm) !", "\(cleanForm)!"],
+                                spokenFrench: rawForm,
+                                choices: choices,
+                                notesVi: verb.notesVi
+                            )
+                        )
+                    }
+                    continue
+                }
+
+                guard let formsTable = formsTable(for: verb, tense: ct) else { continue }
+                for row in formsTable.orderedRows {
+                    let parsed = extractVerbForm(fromCell: row.form)
                     guard !parsed.bareForm.isEmpty else { continue }
 
-                    var accepted = [parsed.bareForm]
+                    var accepted = parsed.bareVariants
                     for variant in parsed.fullVariants where !accepted.contains(variant) {
                         accepted.append(variant)
                     }
 
                     let choices = makeChoices(
                         correct: parsed.bareForm,
-                        sameVerbPool: collectVerbForms(from: verb),
-                        fallbackPool: globalFormPool
+                        sameVerbPool: sameVerbSameTense + sameVerbAll,
+                        fallbackPool: fallbackPool
                     )
 
                     questions.append(
                         ConjugationDrillQuestion(
-                            id: "\(verb.infinitive)_pres_\(row.pronoun)",
+                            id: "\(verb.infinitive)_\(ct.rawValue)_\(row.pronoun)",
                             verbInfinitive: verb.infinitive,
                             meaningVi: verb.meaningVi,
                             unitRef: verb.unitRef,
-                            tense: .present,
+                            tense: ct,
                             pronounLabel: parsed.displayPronoun,
                             expectedForm: parsed.bareForm,
                             acceptedAnswers: accepted,
                             spokenFrench: parsed.spokenPhrase,
-                            choices: choices,
-                            notesVi: verb.notesVi
-                        )
-                    )
-                }
-            }
-
-            if (tense == .imperatif || tense == .mixed) && !verb.imperatif.isEmpty {
-                let impPersons = ["(tu)", "(nous)", "(vous)"]
-                for (idx, rawForm) in verb.imperatif.enumerated() {
-                    let cleanForm = rawForm
-                        .replacingOccurrences(of: "!", with: "")
-                        .trimmingCharacters(in: .whitespacesAndNewlines)
-                    guard !cleanForm.isEmpty else { continue }
-                    let person = idx < impPersons.count ? impPersons[idx] : "(imp.)"
-                    let choices = makeChoices(
-                        correct: cleanForm,
-                        sameVerbPool: collectVerbForms(from: verb),
-                        fallbackPool: globalFormPool
-                    )
-
-                    questions.append(
-                        ConjugationDrillQuestion(
-                            id: "\(verb.infinitive)_imp_\(idx)",
-                            verbInfinitive: verb.infinitive,
-                            meaningVi: verb.meaningVi,
-                            unitRef: verb.unitRef,
-                            tense: .imperatif,
-                            pronounLabel: person,
-                            expectedForm: cleanForm,
-                            acceptedAnswers: [cleanForm, "\(cleanForm) !", "\(cleanForm)!"],
-                            spokenFrench: rawForm,
                             choices: choices,
                             notesVi: verb.notesVi
                         )
@@ -240,7 +286,6 @@ public enum ConjugationDrillEngine {
             )
 
         case .accentWarning:
-            // Preserve streak on accent-only slip and award partial credit
             return ConjugationDrillScoreOutcome(
                 pointsAwarded: max(5, base / 2),
                 multiplierLabel: "Accent",
@@ -260,75 +305,179 @@ public enum ConjugationDrillEngine {
 
     // MARK: - Helpers
 
-    private struct ParsedPresentCell {
+    private static func resolveConcreteTenses(for tense: DrillTense) -> [DrillTense] {
+        switch tense {
+        case .present: return [.present]
+        case .passeCompose: return [.passeCompose]
+        case .imparfait: return [.imparfait]
+        case .futur: return [.futur]
+        case .imperatif: return [.imperatif]
+        case .mixed: return [.present, .imperatif]
+        case .mixedA2: return [.present, .passeCompose, .imparfait, .futur, .imperatif]
+        }
+    }
+
+    private static func formsTable(for verb: VerbConjugation, tense: DrillTense) -> VerbConjugation.PresentForms? {
+        switch tense {
+        case .present: return verb.present
+        case .passeCompose: return verb.passeCompose
+        case .imparfait: return verb.imparfait
+        case .futur: return verb.futur
+        case .imperatif, .mixed, .mixedA2: return nil
+        }
+    }
+
+    private struct ParsedCell {
         let displayPronoun: String
         let bareForm: String
+        let bareVariants: [String]
         let spokenPhrase: String
         let fullVariants: [String]
     }
 
-    private static func extractVerbForm(fromPresentCell raw: String) -> ParsedPresentCell {
+    /// Expands optional gender/plural markers like "allé(e)", "allé(e)s", "allé(e)(s)", "assis(es)"
+    /// into canonical display form + all valid written variants.
+    private static func expandAgreementVariants(_ raw: String) -> (canonical: String, variants: [String]) {
+        let trimmed = raw.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard trimmed.contains("(") else {
+            return (trimmed, [trimmed])
+        }
+        var results: [String] = []
+        func appendUnique(_ s: String) {
+            let clean = s.trimmingCharacters(in: .whitespacesAndNewlines)
+            if !clean.isEmpty && !results.contains(clean) {
+                results.append(clean)
+            }
+        }
+
+        if trimmed.contains("(e)(s)") {
+            let base = trimmed.replacingOccurrences(of: "(e)(s)", with: "")
+            let mascPl = base + "s"
+            let femSg = base + "e"
+            let femPl = base + "es"
+            appendUnique(base)
+            appendUnique(femSg)
+            appendUnique(mascPl)
+            appendUnique(femPl)
+            appendUnique(trimmed)
+            return (base, results)
+        }
+        if trimmed.contains("(e)s") {
+            let mascPl = trimmed.replacingOccurrences(of: "(e)s", with: "s")
+            let femPl = trimmed.replacingOccurrences(of: "(e)s", with: "es")
+            appendUnique(mascPl)
+            appendUnique(femPl)
+            appendUnique(trimmed)
+            return (mascPl, results)
+        }
+        if trimmed.contains("(es)") {
+            let masc = trimmed.replacingOccurrences(of: "(es)", with: "")
+            let fem = trimmed.replacingOccurrences(of: "(es)", with: "es")
+            appendUnique(masc)
+            appendUnique(fem)
+            appendUnique(trimmed)
+            return (masc, results)
+        }
+        if trimmed.contains("(e)") {
+            let masc = trimmed.replacingOccurrences(of: "(e)", with: "")
+            let fem = trimmed.replacingOccurrences(of: "(e)", with: "e")
+            appendUnique(masc)
+            appendUnique(fem)
+            appendUnique(trimmed)
+            return (masc, results)
+        }
+
+        let stripped = trimmed
+            .replacingOccurrences(of: "(", with: "")
+            .replacingOccurrences(of: ")", with: "")
+        appendUnique(stripped)
+        appendUnique(trimmed)
+        return (stripped, results)
+    }
+
+    private static func extractVerbForm(fromCell raw: String) -> ParsedCell {
         let trimmed = raw.trimmingCharacters(in: .whitespacesAndNewlines)
         let lower = trimmed.lowercased()
 
-        // Elided j' (e.g. "j'appelle", "j'ai", "j'écris")
+        // Elided j' (e.g. "j'appelle", "j'ai parlé", "j'irai")
         if lower.hasPrefix("j'") || lower.hasPrefix("j’") {
             let idx = trimmed.index(trimmed.startIndex, offsetBy: 2)
-            let bare = String(trimmed[idx...]).trimmingCharacters(in: .whitespaces)
-            return ParsedPresentCell(
+            let rest = String(trimmed[idx...]).trimmingCharacters(in: .whitespaces)
+            let expanded = expandAgreementVariants(rest)
+            let fulls = expanded.variants.map { "j'\($0)" }
+            return ParsedCell(
                 displayPronoun: "j'",
-                bareForm: bare,
-                spokenPhrase: trimmed,
-                fullVariants: [trimmed, "j'\(bare)"]
+                bareForm: expanded.canonical,
+                bareVariants: expanded.variants,
+                spokenPhrase: "j'\(expanded.canonical)",
+                fullVariants: fulls
             )
         }
 
-        // Composite subject "il / elle / on va" or "ils / elles vont"
-        if let slashSplit = trimmed.components(separatedBy: " ").last, !slashSplit.isEmpty {
-            let prefixWords = trimmed.dropLast(slashSplit.count).trimmingCharacters(in: .whitespaces)
-            let lowerPrefix = prefixWords.lowercased()
-            if lowerPrefix.contains("elle") && lowerPrefix.contains("on") {
-                return ParsedPresentCell(
-                    displayPronoun: "il / elle / on",
-                    bareForm: slashSplit,
-                    spokenPhrase: "il \(slashSplit)",
-                    fullVariants: ["il \(slashSplit)", "elle \(slashSplit)", "on \(slashSplit)"]
+        // Known subject pronoun prefixes (longest first so "il / elle / on " matches before "il ")
+        let prefixRules: [(prefix: String, display: String, spokenSubjects: [String])] = [
+            ("il / elle / on ", "il / elle / on", ["il", "elle", "on"]),
+            ("ils / elles ", "ils / elles", ["ils", "elles"]),
+            ("nous ", "nous", ["nous"]),
+            ("vous ", "vous", ["vous"]),
+            ("je ", "je", ["je"]),
+            ("tu ", "tu", ["tu"]),
+            ("il ", "il", ["il"])
+        ]
+
+        for rule in prefixRules {
+            if lower.hasPrefix(rule.prefix) {
+                let idx = trimmed.index(trimmed.startIndex, offsetBy: rule.prefix.count)
+                let rest = String(trimmed[idx...]).trimmingCharacters(in: .whitespaces)
+                let expanded = expandAgreementVariants(rest)
+                var fulls: [String] = []
+                for subj in rule.spokenSubjects {
+                    for v in expanded.variants {
+                        let candidate = "\(subj) \(v)"
+                        if !fulls.contains(candidate) { fulls.append(candidate) }
+                    }
+                }
+                let primarySubj = rule.spokenSubjects.first ?? rule.display
+                return ParsedCell(
+                    displayPronoun: rule.display,
+                    bareForm: expanded.canonical,
+                    bareVariants: expanded.variants,
+                    spokenPhrase: "\(primarySubj) \(expanded.canonical)",
+                    fullVariants: fulls
                 )
             }
-            if lowerPrefix.contains("ils") && lowerPrefix.contains("elles") {
-                return ParsedPresentCell(
-                    displayPronoun: "ils / elles",
-                    bareForm: slashSplit,
-                    spokenPhrase: "ils \(slashSplit)",
-                    fullVariants: ["ils \(slashSplit)", "elles \(slashSplit)"]
-                )
-            }
-            return ParsedPresentCell(
-                displayPronoun: prefixWords.isEmpty ? "il" : prefixWords,
-                bareForm: slashSplit,
-                spokenPhrase: trimmed,
-                fullVariants: [trimmed]
-            )
         }
 
-        return ParsedPresentCell(displayPronoun: "", bareForm: trimmed, spokenPhrase: trimmed, fullVariants: [trimmed])
+        let expanded = expandAgreementVariants(trimmed)
+        return ParsedCell(
+            displayPronoun: "",
+            bareForm: expanded.canonical,
+            bareVariants: expanded.variants,
+            spokenPhrase: expanded.canonical,
+            fullVariants: expanded.variants
+        )
     }
 
-    private static func collectVerbForms(from verb: VerbConjugation) -> [String] {
-        var forms: [String] = []
-        for row in verb.present.orderedRows {
-            let bare = extractVerbForm(fromPresentCell: row.form).bareForm
-            if !bare.isEmpty { forms.append(bare) }
+    private static func collectVerbForms(from verb: VerbConjugation, tense: DrillTense) -> [String] {
+        if tense == .imperatif {
+            return verb.imperatif.compactMap { imp in
+                let clean = imp.replacingOccurrences(of: "!", with: "").trimmingCharacters(in: .whitespacesAndNewlines)
+                return clean.isEmpty ? nil : clean
+            }
         }
-        for imp in verb.imperatif {
-            let clean = imp.replacingOccurrences(of: "!", with: "").trimmingCharacters(in: .whitespacesAndNewlines)
-            if !clean.isEmpty { forms.append(clean) }
+        guard let table = formsTable(for: verb, tense: tense) else { return [] }
+        return table.orderedRows.compactMap { row in
+            let bare = extractVerbForm(fromCell: row.form).bareForm
+            return bare.isEmpty ? nil : bare
+        }
+    }
+
+    private static func collectAllForms(from verb: VerbConjugation) -> [String] {
+        var forms: [String] = []
+        for t in [DrillTense.present, .passeCompose, .imparfait, .futur, .imperatif] {
+            forms.append(contentsOf: collectVerbForms(from: verb, tense: t))
         }
         return forms
-    }
-
-    private static func collectAllForms(from verbs: [VerbConjugation]) -> [String] {
-        verbs.flatMap { collectVerbForms(from: $0) }
     }
 
     private static func makeChoices(

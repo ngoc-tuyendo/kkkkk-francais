@@ -34,6 +34,10 @@ public enum AnswerEvaluator {
         }
         // Remove space immediately after elided l' (e.g., "l' homme" -> "l'homme")
         result = result.replacingOccurrences(of: "' ", with: "'")
+        // Normalize French typographic spacing before high punctuation (?, !, :, ;)
+        for mark in ["?", "!", ":", ";"] {
+            result = result.replacingOccurrences(of: " \(mark)", with: mark)
+        }
 
         if stripTrailingPunctuation {
             while let last = result.last, [".", "!", "?", ";", ","].contains(last) {

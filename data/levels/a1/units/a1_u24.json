@@ -31,33 +31,45 @@
         "titleFr": "VOULOIR",
         "titleVi": "Động từ Vouloir (Muốn)",
         "headers": [
-          "Pronom",
-          "Forme"
+          "Tiếng Pháp",
+          "Nghĩa tiếng Việt"
         ],
         "rows": [
           [
-            "Je",
-            "veux"
+            "Je veux",
+            "Tôi muốn"
           ],
           [
-            "Tu",
-            "veux"
+            "Tu veux",
+            "Bạn muốn"
           ],
           [
-            "Il / Elle / On",
-            "veut"
+            "Il veut",
+            "Anh ấy muốn"
           ],
           [
-            "Nous",
-            "voulons"
+            "Elle veut",
+            "Cô ấy muốn"
           ],
           [
-            "Vous",
-            "voulez"
+            "On veut",
+            "Chúng ta / Người ta muốn"
           ],
           [
-            "Ils / Elles",
-            "veulent"
+            "Nous voulons",
+            "Chúng tôi muốn"
+          ],
+          [
+            "Vous voulez",
+            "Các bạn / Ngài muốn"
+          ],
+          [
+            "Ils veulent",
+            "Họ (nam) muốn"
+          ],
+          [
+            "Elles veulent",
+            "Họ (nữ) muốn"
           ]
         ]
       },
@@ -66,33 +78,45 @@
         "titleFr": "POUVOIR",
         "titleVi": "Động từ Pouvoir (Có thể)",
         "headers": [
-          "Pronom",
-          "Forme"
+          "Tiếng Pháp",
+          "Nghĩa tiếng Việt"
         ],
         "rows": [
           [
-            "Je",
-            "peux"
+            "Je peux",
+            "Tôi có thể"
           ],
           [
-            "Tu",
-            "peux"
+            "Tu peux",
+            "Bạn có thể"
           ],
           [
-            "Il / Elle / On",
-            "peut"
+            "Il peut",
+            "Anh ấy có thể"
           ],
           [
-            "Nous",
-            "pouvons"
+            "Elle peut",
+            "Cô ấy có thể"
           ],
           [
-            "Vous",
-            "pouvez"
+            "On peut",
+            "Chúng ta / Người ta có thể"
           ],
           [
-            "Ils / Elles",
-            "peuvent"
+            "Nous pouvons",
+            "Chúng tôi có thể"
+          ],
+          [
+            "Vous pouvez",
+            "Các bạn / Ngài có thể"
+          ],
+          [
+            "Ils peuvent",
+            "Họ (nam) có thể"
+          ],
+          [
+            "Elles peuvent",
+            "Họ (nữ) có thể"
           ]
         ]
       },
@@ -101,33 +125,45 @@
         "titleFr": "DEVOIR",
         "titleVi": "Động từ Devoir (Phải)",
         "headers": [
-          "Pronom",
-          "Forme"
+          "Tiếng Pháp",
+          "Nghĩa tiếng Việt"
         ],
         "rows": [
           [
-            "Je",
-            "dois"
+            "Je dois",
+            "Tôi phải"
           ],
           [
-            "Tu",
-            "dois"
+            "Tu dois",
+            "Bạn phải"
           ],
           [
-            "Il / Elle / On",
-            "doit"
+            "Il doit",
+            "Anh ấy phải"
           ],
           [
-            "Nous",
-            "devons"
+            "Elle doit",
+            "Cô ấy phải"
           ],
           [
-            "Vous",
-            "devez"
+            "On doit",
+            "Chúng ta / Người ta phải"
           ],
           [
-            "Ils / Elles",
-            "doivent"
+            "Nous devons",
+            "Chúng tôi phải"
+          ],
+          [
+            "Vous devez",
+            "Các bạn / Ngài phải"
+          ],
+          [
+            "Ils doivent",
+            "Họ (nam) phải"
+          ],
+          [
+            "Elles doivent",
+            "Họ (nữ) phải"
           ]
         ]
       }

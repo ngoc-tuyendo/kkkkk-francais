@@ -1,0 +1,1549 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u27",
+  "unitNumber": 27,
+  "moduleId": "a2_m05",
+  "titleFr": "Le futur simple",
+  "titleVi": "Thì tương lai đơn (Futur simple)",
+  "subtitleVi": "Học cách chia và sử dụng thì tương lai đơn (le futur simple) để diễn tả dự định và tương lai.",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    64,
+    65,
+    66,
+    67,
+    95
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_tenses"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u09",
+    "a1_u31",
+    "a2_u05"
+  ],
+  "nextInSpiralUnitIds": [
+    "a2_u30",
+    "b1_u02"
+  ],
+  "autoEvaluationIds": [
+    "a2_ae_11"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Thì tương lai đơn diễn tả hành động sẽ xảy ra trong tương lai hoặc các dự định. Được cấu tạo bằng cách thêm các đuôi tương lai vào nguyên thể động từ.",
+    "tables": [
+      {
+        "id": "a2_u27_tbl_01",
+        "titleFr": "PARLER / HABITER / PRENDRE",
+        "titleVi": "Chia thì Futur simple theo quy tắc",
+        "headers": [
+          "Nghĩa ngôi",
+          "PARLER (sẽ nói)",
+          "HABITER (sẽ sống)",
+          "PRENDRE (sẽ lấy)"
+        ],
+        "rows": [
+          [
+            "Tôi",
+            "Je parlerai",
+            "J'habiterai",
+            "Je prendrai"
+          ],
+          [
+            "Bạn",
+            "Tu parleras",
+            "Tu habiteras",
+            "Tu prendras"
+          ],
+          [
+            "Anh ấy",
+            "Il parlera",
+            "Il habitera",
+            "Il prendra"
+          ],
+          [
+            "Cô ấy",
+            "Elle parlera",
+            "Elle habitera",
+            "Elle prendra"
+          ],
+          [
+            "Chúng ta / Người ta",
+            "On parlera",
+            "On habitera",
+            "On prendra"
+          ],
+          [
+            "Chúng tôi",
+            "Nous parlerons",
+            "Nous habiterons",
+            "Nous prendrons"
+          ],
+          [
+            "Các bạn / Ngài",
+            "Vous parlerez",
+            "Vous habiterez",
+            "Vous prendrez"
+          ],
+          [
+            "Họ (nam)",
+            "Ils parleront",
+            "Ils habiteront",
+            "Ils prendront"
+          ],
+          [
+            "Họ (nữ)",
+            "Elles parleront",
+            "Elles habiteront",
+            "Elles prendront"
+          ]
+        ]
+      },
+      {
+        "id": "a2_u27_tbl_02a",
+        "titleFr": "Irréguliers : ÊTRE (ser-) & AVOIR (aur-)",
+        "titleVi": "Động từ bất quy tắc chính: ÊTRE và AVOIR",
+        "headers": [
+          "Nghĩa ngôi",
+          "ÊTRE (sẽ là)",
+          "AVOIR (sẽ có)"
+        ],
+        "rows": [
+          [
+            "Tôi",
+            "Je serai",
+            "J'aurai"
+          ],
+          [
+            "Bạn",
+            "Tu seras",
+            "Tu auras"
+          ],
+          [
+            "Anh ấy",
+            "Il sera",
+            "Il aura"
+          ],
+          [
+            "Cô ấy",
+            "Elle sera",
+            "Elle aura"
+          ],
+          [
+            "Chúng ta / Người ta",
+            "On sera",
+            "On aura"
+          ],
+          [
+            "Chúng tôi",
+            "Nous serons",
+            "Nous aurons"
+          ],
+          [
+            "Các bạn / Ngài",
+            "Vous serez",
+            "Vous aurez"
+          ],
+          [
+            "Họ (nam)",
+            "Ils seront",
+            "Ils auront"
+          ],
+          [
+            "Họ (nữ)",
+            "Elles seront",
+            "Elles auront"
+          ]
+        ]
+      },
+      {
+        "id": "a2_u27_tbl_02b",
+        "titleFr": "Irréguliers : ALLER (ir-) & FAIRE (fer-)",
+        "titleVi": "Động từ bất quy tắc chính: ALLER và FAIRE",
+        "headers": [
+          "Nghĩa ngôi",
+          "ALLER (sẽ đi)",
+          "FAIRE (sẽ làm)"
+        ],
+        "rows": [
+          [
+            "Tôi",
+            "J'irai",
+            "Je ferai"
+          ],
+          [
+            "Bạn",
+            "Tu iras",
+            "Tu feras"
+          ],
+          [
+            "Anh ấy",
+            "Il ira",
+            "Il fera"
+          ],
+          [
+            "Cô ấy",
+            "Elle ira",
+            "Elle fera"
+          ],
+          [
+            "Chúng ta / Người ta",
+            "On ira",
+            "On fera"
+          ],
+          [
+            "Chúng tôi",
+            "Nous irons",
+            "Nous ferons"
+          ],
+          [
+            "Các bạn / Ngài",
+            "Vous irez",
+            "Vous ferez"
+          ],
+          [
+            "Họ (nam)",
+            "Ils iront",
+            "Ils feront"
+          ],
+          [
+            "Họ (nữ)",
+            "Elles iront",
+            "Elles feront"
+          ]
+        ]
+      },
+      {
+        "id": "a2_u27_tbl_03a",
+        "titleFr": "Irréguliers : VENIR (viendr-) & TENIR (tiendr-)",
+        "titleVi": "Động từ bất quy tắc: VENIR và TENIR",
+        "headers": [
+          "Nghĩa ngôi",
+          "VENIR (sẽ đến)",
+          "TENIR (sẽ giữ)"
+        ],
+        "rows": [
+          [
+            "Tôi",
+            "Je viendrai",
+            "Je tiendrai"
+          ],
+          [
+            "Bạn",
+            "Tu viendras",
+            "Tu tiendras"
+          ],
+          [
+            "Anh ấy",
+            "Il viendra",
+            "Il tiendra"
+          ],
+          [
+            "Cô ấy",
+            "Elle viendra",
+            "Elle tiendra"
+          ],
+          [
+            "Chúng ta / Người ta",
+            "On viendra",
+            "On tiendra"
+          ],
+          [
+            "Chúng tôi",
+            "Nous viendrons",
+            "Nous tiendrons"
+          ],
+          [
+            "Các bạn / Ngài",
+            "Vous viendrez",
+            "Vous tiendrez"
+          ],
+          [
+            "Họ (nam)",
+            "Ils viendront",
+            "Ils tiendront"
+          ],
+          [
+            "Họ (nữ)",
+            "Elles viendront",
+            "Elles tiendront"
+          ]
+        ]
+      },
+      {
+        "id": "a2_u27_tbl_03b",
+        "titleFr": "Irréguliers : VOIR (verr-) & VOULOIR (voudr-)",
+        "titleVi": "Động từ bất quy tắc: VOIR và VOULOIR",
+        "headers": [
+          "Nghĩa ngôi",
+          "VOIR (sẽ thấy)",
+          "VOULOIR (sẽ muốn)"
+        ],
+        "rows": [
+          [
+            "Tôi",
+            "Je verrai",
+            "Je voudrai"
+          ],
+          [
+            "Bạn",
+            "Tu verras",
+            "Tu voudras"
+          ],
+          [
+            "Anh ấy",
+            "Il verra",
+            "Il voudra"
+          ],
+          [
+            "Cô ấy",
+            "Elle verra",
+            "Elle voudra"
+          ],
+          [
+            "Chúng ta / Người ta",
+            "On verra",
+            "On voudra"
+          ],
+          [
+            "Chúng tôi",
+            "Nous verrons",
+            "Nous voudrons"
+          ],
+          [
+            "Các bạn / Ngài",
+            "Vous verrez",
+            "Vous voudrez"
+          ],
+          [
+            "Họ (nam)",
+            "Ils verront",
+            "Ils voudront"
+          ],
+          [
+            "Họ (nữ)",
+            "Elles verront",
+            "Elles voudront"
+          ]
+        ]
+      },
+      {
+        "id": "a2_u27_tbl_04",
+        "titleFr": "Irréguliers : POUVOIR (pourr-) & RECEVOIR (recevr-)",
+        "titleVi": "Động từ bất quy tắc: POUVOIR và RECEVOIR",
+        "headers": [
+          "Nghĩa ngôi",
+          "POUVOIR (sẽ có thể)",
+          "RECEVOIR (sẽ nhận)"
+        ],
+        "rows": [
+          [
+            "Tôi",
+            "Je pourrai",
+            "Je recevrai"
+          ],
+          [
+            "Bạn",
+            "Tu pourras",
+            "Tu recevras"
+          ],
+          [
+            "Anh ấy",
+            "Il pourra",
+            "Il recevra"
+          ],
+          [
+            "Cô ấy",
+            "Elle pourra",
+            "Elle recevra"
+          ],
+          [
+            "Chúng ta / Người ta",
+            "On pourra",
+            "On recevra"
+          ],
+          [
+            "Chúng tôi",
+            "Nous pourrons",
+            "Nous recevrons"
+          ],
+          [
+            "Các bạn / Ngài",
+            "Vous pourrez",
+            "Vous recevrez"
+          ],
+          [
+            "Họ (nam)",
+            "Ils pourront",
+            "Ils recevront"
+          ],
+          [
+            "Họ (nữ)",
+            "Elles pourront",
+            "Elles recevront"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a2_u27_rule_01",
+        "kind": "rule",
+        "bodyFr": "On forme le futur simple avec l'infinitif + -ai ; -as ; -a ; -ons ; -ez ; -ent.",
+        "bodyVi": "Thì tương lai đơn được tạo thành bằng cách lấy nguyên thể động từ cộng với các đuôi: -ai, -as, -a, -ons, -ez, -ent.",
+        "titleFr": "Règle générale",
+        "titleVi": "Quy tắc chung",
+        "examples": [
+          {
+            "fr": "Je parlerai",
+            "vi": "Tôi sẽ nói chuyện",
+            "highlight": "-ai"
+          }
+        ]
+      },
+      {
+        "id": "a2_u27_rule_02",
+        "kind": "attention",
+        "bodyFr": "Les infinitifs en -e, perdent le -e au futur.",
+        "bodyVi": "Các động từ nguyên thể kết thúc bằng -e (như prendre) sẽ bỏ chữ -e cuối trước khi thêm đuôi chia thì tương lai.",
+        "titleFr": "Attention",
+        "titleVi": "Lưu ý",
+        "examples": [
+          {
+            "fr": "prendre -> je prendrai",
+            "vi": "lấy -> tôi sẽ lấy",
+            "highlight": "prendr-"
+          }
+        ]
+      },
+      {
+        "id": "a2_u27_rule_03",
+        "kind": "tip_vi",
+        "bodyFr": "Attention aux verbes irréguliers dont le radical change (ex: avoir -> aur-, être -> ser-, aller -> ir-).",
+        "bodyVi": "Người Việt Nam hay quên các gốc động từ bất quy tắc ở thì tương lai. Hãy ghi nhớ kỹ phần biến đổi gốc từ (radical) của các động từ nhóm 3 thường gặp như aller, avoir, être, faire.",
+        "titleFr": "Mẹo cho người Việt",
+        "titleVi": "Mẹo học tập"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u27_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Conjugue les verbes au futur.",
+      "instructionVi": "Chia các động từ ở thì tương lai đơn.",
+      "sourcePage": 65,
+      "grammarTag": "futur_simple_conjugation",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u27_ex01_i01",
+            "template": "MANGER : je ___, tu ___, il/elle ___, nous ___, vous ___, ils/elles ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "mangerai"
+                ]
+              },
+              {
+                "accepted": [
+                  "mangeras"
+                ]
+              },
+              {
+                "accepted": [
+                  "mangera"
+                ]
+              },
+              {
+                "accepted": [
+                  "mangerons"
+                ]
+              },
+              {
+                "accepted": [
+                  "mangerez"
+                ]
+              },
+              {
+                "accepted": [
+                  "mangeront"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ manger giữ nguyên mẫu và thêm đuôi tương lai theo các ngôi."
+          },
+          {
+            "id": "a2_u27_ex01_i02",
+            "template": "DORMIR : je ___, tu ___, il/elle ___, nous ___, vous ___, ils/elles ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "dormirai"
+                ]
+              },
+              {
+                "accepted": [
+                  "dormiras"
+                ]
+              },
+              {
+                "accepted": [
+                  "dormira"
+                ]
+              },
+              {
+                "accepted": [
+                  "dormirons"
+                ]
+              },
+              {
+                "accepted": [
+                  "dormirez"
+                ]
+              },
+              {
+                "accepted": [
+                  "dormiront"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ dormir nhóm 3 nhưng chia theo quy tắc lấy nguyên thể cộng đuôi tương lai."
+          },
+          {
+            "id": "a2_u27_ex01_i03",
+            "template": "ATTENDRE : j'___, tu ___, il/elle ___, nous ___, vous ___, ils/elles ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "attendrai",
+                  "j’attendrai"
+                ]
+              },
+              {
+                "accepted": [
+                  "attendras"
+                ]
+              },
+              {
+                "accepted": [
+                  "attendra"
+                ]
+              },
+              {
+                "accepted": [
+                  "attendrons"
+                ]
+              },
+              {
+                "accepted": [
+                  "attendrez"
+                ]
+              },
+              {
+                "accepted": [
+                  "attendront"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ kết thúc bằng -re bỏ -e cuối rồi thêm đuôi tương lai."
+          }
+        ]
+      },
+      "points": 18
+    },
+    {
+      "id": "a2_u27_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases comme dans l'exemple.",
+      "instructionVi": "Hoàn thành các câu như trong ví dụ.",
+      "sourcePage": 65,
+      "grammarTag": "futur_simple_tourist",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u27_ex02_i01",
+            "template": "2 Prendre des photos. -> Tu ___ des photos.",
+            "blanks": [
+              {
+                "accepted": [
+                  "prendras"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ prendre bỏ -e rồi thêm -as cho ngôi tu."
+          },
+          {
+            "id": "a2_u27_ex02_i02",
+            "template": "3 Parler poliment. -> Tu ___ poliment.",
+            "blanks": [
+              {
+                "accepted": [
+                  "parleras"
+                ]
+              }
+            ],
+            "explanationVi": "Ngôi tu với động từ parler thêm -eras."
+          },
+          {
+            "id": "a2_u27_ex02_i03",
+            "template": "4 Acheter des souvenirs. -> Tu ___ des souvenirs.",
+            "blanks": [
+              {
+                "accepted": [
+                  "achèteras"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ acheter đổi thành achèter- ở thì tương lai."
+          },
+          {
+            "id": "a2_u27_ex02_i04",
+            "template": "5 Visiter les musées. -> Tu ___ les musées.",
+            "blanks": [
+              {
+                "accepted": [
+                  "visiteras"
+                ]
+              }
+            ],
+            "explanationVi": "Ngôi tu với visiter thêm -eras."
+          },
+          {
+            "id": "a2_u27_ex02_i05",
+            "template": "6 Aller se baigner. -> Tu ___ se baigner.",
+            "blanks": [
+              {
+                "accepted": [
+                  "iras"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ aller bất quy tắc có gốc ir-."
+          },
+          {
+            "id": "a2_u27_ex02_i06",
+            "template": "7 S'intéresser à la vie locale. -> Tu ___ à la vie locale.",
+            "blanks": [
+              {
+                "accepted": [
+                  "t’intéresseras",
+                  "t'intéresseras"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ phản thân s'intéresser đi với tu thành t'intéresseras."
+          },
+          {
+            "id": "a2_u27_ex02_i07",
+            "template": "8 Lire les journaux locaux. -> Tu ___ les journaux locaux.",
+            "blanks": [
+              {
+                "accepted": [
+                  "liras"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ lire bỏ -e thành lirr- rồi thêm -as."
+          },
+          {
+            "id": "a2_u27_ex02_i08",
+            "template": "9 Se conformer aux habitudes. -> Tu ___ aux habitudes.",
+            "blanks": [
+              {
+                "accepted": [
+                  "te conformeras"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ phản thân se conformer chia thành te conformeras."
+          },
+          {
+            "id": "a2_u27_ex02_i09",
+            "template": "10 Manger les plats typiques. -> Tu ___ les plats typiques.",
+            "blanks": [
+              {
+                "accepted": [
+                  "mangeras"
+                ]
+              }
+            ],
+            "explanationVi": "Ngôi tu với manger thêm -eras."
+          }
+        ]
+      },
+      "points": 9,
+      "example": {
+        "promptFr": "1 Respecter les monuments.",
+        "answerFr": "Tu respecteras les monuments.",
+        "noteVi": "Chuyển động từ nguyên thể thành thì tương lai ngôi tu."
+      }
+    },
+    {
+      "id": "a2_u27_ex03",
+      "exerciseNumber": 3,
+      "type": "matching_pairs",
+      "instructionFr": "Relie les pronoms personnels à la phrase qui correspond.",
+      "instructionVi": "Nối đại từ nhân xưng với câu tương ứng.",
+      "sourcePage": 65,
+      "grammarTag": "pronouns_future_matching",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "pairs": [
+          {
+            "id": "a2_u27_ex03_p1",
+            "left": "1. Je",
+            "right": "c. partirai avec toi",
+            "explanationVi": "Je đi với động từ kết thúc bằng đuôi -ai (partirai)."
+          },
+          {
+            "id": "a2_u27_ex03_p2",
+            "left": "2. Nous",
+            "right": "e. aurons un nouvel ordinateur.",
+            "explanationVi": "Nous đi với động từ kết thúc bằng đuôi -ons (aurons)."
+          },
+          {
+            "id": "a2_u27_ex03_p3",
+            "left": "3. Il",
+            "right": "f. parlera avec Pierre.",
+            "explanationVi": "Il đi với động từ kết thúc bằng đuôi -a (parlera)."
+          },
+          {
+            "id": "a2_u27_ex03_p4",
+            "left": "4. Vous",
+            "right": "g. écouterez ce disque ?",
+            "explanationVi": "Vous đi với động từ kết thúc bằng đuôi -ez (écouterez)."
+          },
+          {
+            "id": "a2_u27_ex03_p5",
+            "left": "5. Elles",
+            "right": "b. iront au cinéma.",
+            "explanationVi": "Elles (số nhiều giống cái) đi với iront."
+          },
+          {
+            "id": "a2_u27_ex03_p6",
+            "left": "6. Tu",
+            "right": "h. ne feras pas le fou !",
+            "explanationVi": "Tu đi với động từ kết thúc bằng đuôi -as (feras)."
+          },
+          {
+            "id": "a2_u27_ex03_p7",
+            "left": "7. Ils",
+            "right": "i. auront du travail !",
+            "explanationVi": "Ils (số nhiều giống đực) đi với auront."
+          },
+          {
+            "id": "a2_u27_ex03_p8",
+            "left": "8. Elle",
+            "right": "d. viendra à 4 heures.",
+            "explanationVi": "Elle đi với viendra."
+          },
+          {
+            "id": "a2_u27_ex03_p9",
+            "left": "9. On",
+            "right": "a. sera à l'heure.",
+            "explanationVi": "On chia giống il/elle, đi với sera."
+          }
+        ]
+      },
+      "points": 9
+    },
+    {
+      "id": "a2_u27_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Ajoute les terminaisons aux verbes pour mettre les phrases au futur.",
+      "instructionVi": "Thêm đuôi vào các động từ để đưa câu về thì tương lai.",
+      "sourcePage": 65,
+      "grammarTag": "future_endings",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u27_ex04_i01",
+            "template": "1 Ils voyager___ beaucoup l’année prochaine.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ont"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Ils đi với đuôi -ont."
+          },
+          {
+            "id": "a2_u27_ex04_i02",
+            "template": "2 Elle achèter___ un petit chien pour sa fille.",
+            "blanks": [
+              {
+                "accepted": [
+                  "a"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Elle đi với đuôi -a."
+          },
+          {
+            "id": "a2_u27_ex04_i03",
+            "template": "3 Nous fer___ une excursion à la montagne.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ons"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Nous đi với đuôi -ons (gốc fer- thành ferons)."
+          },
+          {
+            "id": "a2_u27_ex04_i04",
+            "template": "4 Pierre et Sophie enverr___ des cartes postales aux enfants.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ont"
+                ]
+              }
+            ],
+            "explanationVi": "Pierre et Sophie tương đương với ils, đi với đuôi -ont."
+          },
+          {
+            "id": "a2_u27_ex04_i05",
+            "template": "5 Nous ne boir___ pas de champagne.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ons"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Nous đi với đuôi -ons."
+          },
+          {
+            "id": "a2_u27_ex04_i06",
+            "template": "6 Elles ne manger___ pas toutes ces crêpes !",
+            "blanks": [
+              {
+                "accepted": [
+                  "ont"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Elles đi với đuôi -ont."
+          },
+          {
+            "id": "a2_u27_ex04_i07",
+            "template": "7 Vous habiter___ où l’année prochaine ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "ez"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Vous đi với đuôi -ez."
+          },
+          {
+            "id": "a2_u27_ex04_i08",
+            "template": "8 J’organiser___ un grand pique-nique.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ai"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Je đi với đuôi -ai."
+          },
+          {
+            "id": "a2_u27_ex04_i09",
+            "template": "9 Marc et Julien sortir___ les tables pour manger dehors.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ont"
+                ]
+              }
+            ],
+            "explanationVi": "Marc et Julien là số nhiều (ils), đi với đuôi -ont."
+          },
+          {
+            "id": "a2_u27_ex04_i10",
+            "template": "10 Je fer___ attention à Amélie.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ai"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Je đi với đuôi -ai."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a2_u27_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Mets les verbes au futur, comme dans l'exemple.",
+      "instructionVi": "Chia động từ ở thì tương lai đơn như trong ví dụ.",
+      "sourcePage": 66,
+      "grammarTag": "future_projects_money",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u27_ex05_i01",
+            "template": "2 Faire le tour du monde -> Je ___ le tour du monde.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ferai"
+                ]
+              }
+            ],
+            "explanationVi": "Faire ở ngôi je tương lai là ferai."
+          },
+          {
+            "id": "a2_u27_ex05_i02",
+            "template": "3 Arrêter de travailler -> J'___ de travailler.",
+            "blanks": [
+              {
+                "accepted": [
+                  "arrêterai",
+                  "J’arrêterai",
+                  "J'arrêterai"
+                ]
+              }
+            ],
+            "explanationVi": "Arrêter ở ngôi je tương lai là arrêterai."
+          },
+          {
+            "id": "a2_u27_ex05_i03",
+            "template": "4 Le brûler -> Je le ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "brulerai",
+                  "brûlerai"
+                ]
+              }
+            ],
+            "explanationVi": "Brûler ở ngôi je tương lai là brûlerai."
+          },
+          {
+            "id": "a2_u27_ex05_i04",
+            "template": "5 Le distribuer -> Je le ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "distribuerai"
+                ]
+              }
+            ],
+            "explanationVi": "Distribuer ở ngôi je tương lai là distribuerai."
+          },
+          {
+            "id": "a2_u27_ex05_i05",
+            "template": "6 Le cacher sous le matelas -> Je le ___ sous le matelas.",
+            "blanks": [
+              {
+                "accepted": [
+                  "cacherai"
+                ]
+              }
+            ],
+            "explanationVi": "Cacher ở ngôi je tương lai là cacherai."
+          },
+          {
+            "id": "a2_u27_ex05_i06",
+            "template": "7 Jouer au casino -> Je ___ au casino.",
+            "blanks": [
+              {
+                "accepted": [
+                  "jouerai"
+                ]
+              }
+            ],
+            "explanationVi": "Jouer ở ngôi je tương lai là jouerai."
+          },
+          {
+            "id": "a2_u27_ex05_i07",
+            "template": "8 Aider une œuvre sociale -> J'___ une œuvre sociale.",
+            "blanks": [
+              {
+                "accepted": [
+                  "aiderai",
+                  "J’aiderai",
+                  "J'aiderai"
+                ]
+              }
+            ],
+            "explanationVi": "Aider ở ngôi je tương lai là aiderai."
+          },
+          {
+            "id": "a2_u27_ex05_i08",
+            "template": "9 Construire une villa -> Je ___ une villa.",
+            "blanks": [
+              {
+                "accepted": [
+                  "construirai"
+                ]
+              }
+            ],
+            "explanationVi": "Construire ở ngôi je tương lai là construirai."
+          },
+          {
+            "id": "a2_u27_ex05_i09",
+            "template": "10 Devenir avare -> Je ___ avare.",
+            "blanks": [
+              {
+                "accepted": [
+                  "deviendrai"
+                ]
+              }
+            ],
+            "explanationVi": "Devenir ở ngôi je tương lai là deviendrai."
+          },
+          {
+            "id": "a2_u27_ex05_i10",
+            "template": "11 Acheter une île déserte -> J'___ une île déserte.",
+            "blanks": [
+              {
+                "accepted": [
+                  "achèterai",
+                  "J’achèterai",
+                  "J'achèterai"
+                ]
+              }
+            ],
+            "explanationVi": "Acheter đổi thành achèterai ở ngôi je."
+          },
+          {
+            "id": "a2_u27_ex05_i11",
+            "template": "12 Changer de meubles -> Je ___ de meubles.",
+            "blanks": [
+              {
+                "accepted": [
+                  "changerai"
+                ]
+              }
+            ],
+            "explanationVi": "Changer ở ngôi je tương lai là changerai."
+          },
+          {
+            "id": "a2_u27_ex05_i12",
+            "template": "13 Vivre une vie normale -> Je ___ une vie normale.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vivrai"
+                ]
+              }
+            ],
+            "explanationVi": "Vivre ở ngôi je tương lai là vivrai."
+          },
+          {
+            "id": "a2_u27_ex05_i13",
+            "template": "14 Offrir des cadeaux à tout le monde -> J'___ des cadeaux à tout le monde.",
+            "blanks": [
+              {
+                "accepted": [
+                  "offrirai",
+                  "J’offrirai",
+                  "J'offrirai"
+                ]
+              }
+            ],
+            "explanationVi": "Offrir ở ngôi je tương lai là offrirai."
+          }
+        ]
+      },
+      "points": 13,
+      "example": {
+        "promptFr": "1 Le placer dans une banque",
+        "answerFr": "Je le placerai à la banque.",
+        "noteVi": "Chuyển cụm động từ nguyên thể thành câu hoàn chỉnh với Je ở thì tương lai."
+      }
+    },
+    {
+      "id": "a2_u27_ex06",
+      "exerciseNumber": 6,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases en mettant les verbes au futur.",
+      "instructionVi": "Hoàn thành các câu bằng cách chia động từ ở thì tương lai.",
+      "sourcePage": 66,
+      "grammarTag": "future_political_promises",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u27_ex06_i01",
+            "template": "1 Vous ___ (construire) de nouvelles écoles ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "construirez"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Vous đi với động từ construire chia ở tương lai là construirez."
+          },
+          {
+            "id": "a2_u27_ex06_i02",
+            "template": "2 Vous ___ (augmenter) les salaires ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "augmenterez"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Vous đi với augmenterez."
+          },
+          {
+            "id": "a2_u27_ex06_i03",
+            "template": "3 Tout le monde ___ (pouvoir) aller à l'Université ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "pourra"
+                ]
+              }
+            ],
+            "explanationVi": "Tout le monde tương đương ngôi il, động từ pouvoir ở tương lai là pourra."
+          },
+          {
+            "id": "a2_u27_ex06_i04",
+            "template": "4 Les hôpitaux et soins médicaux ___ (être) gratuits ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "seront"
+                ]
+              }
+            ],
+            "explanationVi": "Les hôpitaux et soins là số nhiều (ils), động từ être ở tương lai là seront."
+          },
+          {
+            "id": "a2_u27_ex06_i05",
+            "template": "5 Vous ___ (laisser) plus de place à l'écologie ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "laisserez"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Vous đi với laisserez."
+          },
+          {
+            "id": "a2_u27_ex06_i06",
+            "template": "6 Vous ___ (donner) du travail à tout le monde ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "donnerez"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ Vous đi với donnerez."
+          }
+        ]
+      },
+      "points": 6
+    },
+    {
+      "id": "a2_u27_ex07",
+      "exerciseNumber": 7,
+      "type": "fill_in_blank",
+      "instructionFr": "Mets au futur, comme dans l'exemple.",
+      "instructionVi": "Chuyển sang thì tương lai như trong ví dụ.",
+      "sourcePage": 66,
+      "grammarTag": "future_contrast_present",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u27_ex07_i01",
+            "template": "2 Maintenant, nous n'avons pas d'argent, mais plus tard, nous ___ beaucoup d'argent.",
+            "blanks": [
+              {
+                "accepted": [
+                  "aurons"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ avoir ở ngôi nous thì tương lai là aurons."
+          },
+          {
+            "id": "a2_u27_ex07_i02",
+            "template": "3 Maintenant, elle ne peut pas sortir, mais plus tard, elle ___ sortir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pourra"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ pouvoir ở ngôi elle thì tương lai là pourra."
+          },
+          {
+            "id": "a2_u27_ex07_i03",
+            "template": "4 Maintenant, il n'a pas de travail, mais plus tard, il ___ un travail intéressant.",
+            "blanks": [
+              {
+                "accepted": [
+                  "aura"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ avoir ở ngôi il thì tương lai là aura."
+          },
+          {
+            "id": "a2_u27_ex07_i04",
+            "template": "5 Maintenant, je suis lycéen, mais plus tard, je ___ ingénieur.",
+            "blanks": [
+              {
+                "accepted": [
+                  "serai"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ être ở ngôi je thì tương lai là serai."
+          },
+          {
+            "id": "a2_u27_ex07_i05",
+            "template": "6 Maintenant, je ne fais pas de sport, mais plus tard j'___ beaucoup.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ferai",
+                  "j’ferai",
+                  "j'ferai"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ faire ở ngôi je thì tương lai là ferai."
+          },
+          {
+            "id": "a2_u27_ex07_i06",
+            "template": "7 Maintenant, je n'ai pas le temps de sortir, mais plus tard, j'___ l'occasion de m'amuser.",
+            "blanks": [
+              {
+                "accepted": [
+                  "aurai",
+                  "j’aurai",
+                  "j'aurai"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ avoir ở ngôi je thì tương lai là aurai."
+          },
+          {
+            "id": "a2_u27_ex07_i07",
+            "template": "8 Maintenant, je ne lis pas de roman, mais cet été, je ___ des livres.",
+            "blanks": [
+              {
+                "accepted": [
+                  "lirai"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ lire ở ngôi je thì tương lai là lirai."
+          },
+          {
+            "id": "a2_u27_ex07_i08",
+            "template": "9 Maintenant, vous ne voulez pas jouer, mais plus tard , vous ___ voir les jeux.",
+            "blanks": [
+              {
+                "accepted": [
+                  "voudrez"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ vouloir ở ngôi vous thì tương lai là voudrez."
+          },
+          {
+            "id": "a2_u27_ex07_i09",
+            "template": "10 Maintenant, je vais à l'école, mais plus tard, j'___ à l'université.",
+            "blanks": [
+              {
+                "accepted": [
+                  "irai",
+                  "j’irai",
+                  "j'irai"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ aller ở ngôi je thì tương lai là irai."
+          }
+        ]
+      },
+      "points": 10,
+      "example": {
+        "promptFr": "1 Maintenant, j'habite avec mes parents",
+        "answerFr": "Maintenant, j'habite avec mes parents mais plus tard, j'habiterai seul.",
+        "noteVi": "Chuyển mệnh đề sau mais sang thì tương lai với chủ ngữ tương ứng."
+      }
+    },
+    {
+      "id": "a2_u27_ex08",
+      "exerciseNumber": 8,
+      "type": "fill_in_blank",
+      "instructionFr": "Mets au futur.",
+      "instructionVi": "Chuyển các câu sau sang thì tương lai (bắt đầu bằng Demain).",
+      "sourcePage": 67,
+      "grammarTag": "future_demain_transformation",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u27_ex08_i01",
+            "template": "2 Aujourd'hui, tu viens chez moi. -> Demain tu ___ chez moi.",
+            "blanks": [
+              {
+                "accepted": [
+                  "viendras"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ venir ở ngôi tu thì tương lai là viendras."
+          },
+          {
+            "id": "a2_u27_ex08_i02",
+            "template": "3 Aujourd'hui, il part en vacances. -> Demain il ___ en vacances.",
+            "blanks": [
+              {
+                "accepted": [
+                  "partira"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ partir ở ngôi il thì tương lai là partira."
+          },
+          {
+            "id": "a2_u27_ex08_i03",
+            "template": "4 Aujourd'hui, nous visitons le Louvre. -> Demain nous ___ le Louvre.",
+            "blanks": [
+              {
+                "accepted": [
+                  "visiterons"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ visiter ở ngôi nous thì tương lai là visiterons."
+          },
+          {
+            "id": "a2_u27_ex08_i04",
+            "template": "5 Aujourd'hui, tu pars pour Paris. -> Demain tu ___ pour Paris.",
+            "blanks": [
+              {
+                "accepted": [
+                  "partiras"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ partir ở ngôi tu thì tương lai là partiras."
+          },
+          {
+            "id": "a2_u27_ex08_i05",
+            "template": "6 Aujourd'hui, vous entrez dans une nouvelle école. -> Demain vous ___ dans une nouvelle école.",
+            "blanks": [
+              {
+                "accepted": [
+                  "entrerez"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ entrer ở ngôi vous thì tương lai là entrerez."
+          },
+          {
+            "id": "a2_u27_ex08_i06",
+            "template": "7 Aujourd'hui, ils mangent au restaurant. -> Demain ils ___ au restaurant.",
+            "blanks": [
+              {
+                "accepted": [
+                  "mangeront"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ manger ở ngôi ils thì tương lai là mangeront."
+          },
+          {
+            "id": "a2_u27_ex08_i07",
+            "template": "8 Aujourd'hui, nous sommes en Allemagne. -> Demain nous ___ en Allemagne.",
+            "blanks": [
+              {
+                "accepted": [
+                  "serons"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ être ở ngôi nous thì tương lai là serons."
+          },
+          {
+            "id": "a2_u27_ex08_i08",
+            "template": "9 Aujourd'hui, elle rentre chez elle. -> Demain elle ___ chez elle.",
+            "blanks": [
+              {
+                "accepted": [
+                  "rentrera"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ rentrer ở ngôi elle thì tương lai là rentrera."
+          },
+          {
+            "id": "a2_u27_ex08_i09",
+            "template": "10 Aujourd'hui, ils sortent avec leurs amis. -> Demain ils ___ avec leurs amis.",
+            "blanks": [
+              {
+                "accepted": [
+                  "sortiront"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ sortir ở ngôi ils thì tương lai là sortiront."
+          },
+          {
+            "id": "a2_u27_ex08_i10",
+            "template": "11 Aujourd'hui, je vais au cinéma. -> Demain j'___ au cinéma.",
+            "blanks": [
+              {
+                "accepted": [
+                  "irai",
+                  "j’irai",
+                  "j'irai"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ aller ở ngôi je thì tương lai là irai."
+          }
+        ]
+      },
+      "points": 10,
+      "example": {
+        "promptFr": "1 Aujourd'hui, nous allons au cirque.",
+        "answerFr": "Demain nous irons au cirque.",
+        "noteVi": "Chuyển trạng từ chỉ thời gian và động từ sang thì tương lai."
+      }
+    },
+    {
+      "id": "a2_u27_ex09",
+      "exerciseNumber": 9,
+      "type": "free_writing",
+      "instructionFr": "Imagine ta vie dans quinze ans et décris-la en utilisant des verbes au futur.",
+      "instructionVi": "Hãy tưởng tượng cuộc sống của bạn trong 15 năm tới và miêu tả lại sử dụng thì tương lai đơn.",
+      "sourcePage": 67,
+      "grammarTag": "free_writing_future",
+      "difficulty": 4,
+      "hasAudio": false,
+      "payload": {
+        "promptsFr": [
+          "Dans quinze ans, j'aurai..."
+        ],
+        "referenceAnswersFr": [
+          "Production libre de l'élève."
+        ],
+        "rubricVi": "Viết tối thiểu 3 câu sử dụng thì tương lai đơn (le futur simple) để nói về nghề nghiệp, nơi sinh sống hoặc gia đình trong tương lai."
+      }
+    },
+    {
+      "id": "a2_u27_ex10",
+      "exerciseNumber": 10,
+      "type": "inline_choice",
+      "instructionFr": "Écute le CD et coche les bonnes réponses.",
+      "instructionVi": "Nghe CD và đánh dấu vào câu trả lời đúng.",
+      "sourcePage": 67,
+      "grammarTag": "listening_comprehension_future",
+      "difficulty": 3,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u27_ex10_i01",
+            "beforeBlank": "1 Il s’agit",
+            "options": [
+              "d’une annonce.",
+              "d’un message téléphonique.",
+              "d’une émission de radio."
+            ],
+            "correctOption": "d’un message téléphonique.",
+            "afterBlank": "",
+            "explanationVi": "Đoạn ghi âm là lời nhắn thoại của Philippe gửi cho Marc.",
+            "audioStartSec": 6.64,
+            "audioEndSec": 47.32,
+            "audioTranscriptFr": "Salut Marc, c'est Philippe... Alors samedi on partira à 8h00 du matin. On ira directement à Paris sans faire de pause pour arriver à 12h00. Une fois arrivés, on mangera quelque chose rapidement et on aura l'après-midi libre. Le soir nous serons certainement invités chez les amis de Jean. Le dimanche matin Jean et moi on fera un peu de shopping, tu pourras venir si tu veux. Nous rentrerons le dimanche vers 15h00. Dis-moi si ça te va comme programme ! À plus !"
+          },
+          {
+            "id": "a2_u27_ex10_i02",
+            "beforeBlank": "2 Le départ est prévu",
+            "options": [
+              "à 8:00 du soir.",
+              "Samedi.",
+              "de Paris."
+            ],
+            "correctOption": "Samedi.",
+            "afterBlank": "",
+            "explanationVi": "Philippe nhắc trong băng: 'Alors samedi on partira à 8h00 du matin'."
+          },
+          {
+            "id": "a2_u27_ex10_i03",
+            "beforeBlank": "3 Le samedi après-midi, les amis",
+            "options": [
+              "repartiront.",
+              "seront en voyage.",
+              "seront libres."
+            ],
+            "correctOption": "seront libres.",
+            "afterBlank": "",
+            "explanationVi": "Philippe nói: 'on aura l'après-midi libre'."
+          },
+          {
+            "id": "a2_u27_ex10_i04",
+            "beforeBlank": "4 Le samedi soir, les amis",
+            "options": [
+              "iront manger chez des gens.",
+              "sortiront dans Paris.",
+              "se coucheront tôt."
+            ],
+            "correctOption": "iront manger chez des gens.",
+            "afterBlank": "",
+            "explanationVi": "Philippe nói: 'Le soir nous serons certainement invités chez les amis de Jean'."
+          },
+          {
+            "id": "a2_u27_ex10_i05",
+            "beforeBlank": "5 Le dimanche,",
+            "options": [
+              "ils iront au cinéma.",
+              "ils feront du shopping et rentreront.",
+              "ils resteront chez eux."
+            ],
+            "correctOption": "ils feront du shopping et rentreront.",
+            "afterBlank": "",
+            "explanationVi": "Philippe nói: 'Le dimanche matin Jean et moi on fera un peu de shopping... Nous rentrerons le dimanche vers 15h00'."
+          }
+        ]
+      },
+      "points": 5,
+      "cdTrackNumber": 30,
+      "audioFile": "a2_cd_30.mp3"
+    }
+  ]
+}

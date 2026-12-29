@@ -4,10 +4,23 @@ import SwiftData
 #endif
 #if os(macOS)
 import AppKit
+
+final class MacAppDelegate: NSObject, NSApplicationDelegate {
+    func applicationDidFinishLaunching(_ notification: Notification) {
+        NSApplication.shared.activate(ignoringOtherApps: true)
+    }
+
+    func applicationShouldTerminateAfterLastWindowClosed(_ sender: NSApplication) -> Bool {
+        true
+    }
+}
 #endif
 
 @main
 struct GrammaireActiveApp: App {
+    #if os(macOS)
+    @NSApplicationDelegateAdaptor(MacAppDelegate.self) private var appDelegate
+    #endif
     @State private var store = CurriculumStore()
     @State private var speech = SpeechService()
     @State private var bookAudio = BookAudioPlayerService()

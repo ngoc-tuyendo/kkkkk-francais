@@ -134,6 +134,38 @@ public struct Exercise: Codable, Identifiable, Sendable {
         case cdTrackNumber, audioFile, example, payload
     }
 
+    public init(
+        id: String,
+        exerciseNumber: Int,
+        type: ExerciseType,
+        instructionFr: String,
+        instructionVi: String,
+        sourcePage: Int,
+        grammarTag: String,
+        difficulty: Int,
+        points: Int? = nil,
+        hasAudio: Bool? = nil,
+        cdTrackNumber: Int? = nil,
+        audioFile: String? = nil,
+        example: ExerciseExample? = nil,
+        payload: ExercisePayload
+    ) {
+        self.id = id
+        self.exerciseNumber = exerciseNumber
+        self.type = type
+        self.instructionFr = instructionFr
+        self.instructionVi = instructionVi
+        self.sourcePage = sourcePage
+        self.grammarTag = grammarTag
+        self.difficulty = difficulty
+        self.points = points
+        self.hasAudio = hasAudio
+        self.cdTrackNumber = cdTrackNumber
+        self.audioFile = audioFile
+        self.example = example
+        self.payload = payload
+    }
+
     public init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
         self.id = try c.decode(String.self, forKey: .id)

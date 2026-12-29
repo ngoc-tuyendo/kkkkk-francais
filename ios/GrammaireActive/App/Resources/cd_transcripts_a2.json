@@ -1,0 +1,2361 @@
+{
+  "schemaVersion": "1.0.0",
+  "levelId": "a2",
+  "bookTitle": "Grammaire active A2",
+  "sourcePages": [
+    91,
+    92,
+    93,
+    94,
+    95
+  ],
+  "tracks": [
+    {
+      "trackNumber": 1,
+      "unitNumber": 1,
+      "exerciseNumber": 4,
+      "sourcePage": 91,
+      "items": [
+        "« C'est la voiture du directeur ? »\n« Oui, c'est la sienne. »",
+        "C'est leur frère ? Oui, c'est le leur.",
+        "Ce sont tes affaires ? Oui, ce sont les miennes.",
+        "C'est le professeur de Julie ? Oui, c'est le sien.",
+        "C'est ton pantalon ? Oui, c'est le mien.",
+        "C'est votre appartement ? Oui, c'est le nôtre.",
+        "Ce sont les clés de Pierre ? Oui, ce sont les siennes.",
+        "C'est ma chaise ? Oui, c'est la tienne.",
+        "Ce sont les cousins de Pierre et Jérémie ? Oui, ce sont les leurs.",
+        "C'est la trousse de Sandrine ? Oui, c'est la sienne.",
+        "Ce sont tes copines ? Oui, ce sont les miennes.",
+        "Ce sont nos places ? Oui, ce sont les nôtres."
+      ],
+      "sourceFile": "01 Traccia 1.mp3",
+      "audioFile": "a2_cd_01.mp3",
+      "durationSec": 108.08,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "« C'est la voiture du directeur ? »\n« Oui, c'est la sienne. »",
+          "startSec": 8.7,
+          "endSec": 12.68
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "C'est leur frère ? Oui, c'est le leur.",
+          "startSec": 16.74,
+          "endSec": 20.42
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Ce sont tes affaires ? Oui, ce sont les miennes.",
+          "startSec": 24.52,
+          "endSec": 28.78
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "C'est le professeur de Julie ? Oui, c'est le sien.",
+          "startSec": 33.18,
+          "endSec": 37.76
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "C'est ton pantalon ? Oui, c'est le mien.",
+          "startSec": 41.92,
+          "endSec": 45.42
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "C'est votre appartement ? Oui, c'est le nôtre.",
+          "startSec": 49.72,
+          "endSec": 53.4
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "Ce sont les clés de Pierre ? Oui, ce sont les siennes.",
+          "startSec": 57.86,
+          "endSec": 61.56
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "C'est ma chaise ? Oui, c'est la tienne.",
+          "startSec": 66.2,
+          "endSec": 69.78
+        },
+        {
+          "itemIndex": 9,
+          "textFr": "Ce sont les cousins de Pierre et Jérémie ? Oui, ce sont les leurs.",
+          "startSec": 73.96,
+          "endSec": 78.7
+        },
+        {
+          "itemIndex": 10,
+          "textFr": "C'est la trousse de Sandrine ? Oui, c'est la sienne.",
+          "startSec": 82.86,
+          "endSec": 86.68
+        },
+        {
+          "itemIndex": 11,
+          "textFr": "Ce sont tes copines ? Oui, ce sont les miennes.",
+          "startSec": 91.08,
+          "endSec": 95.02
+        },
+        {
+          "itemIndex": 12,
+          "textFr": "Ce sont nos places ? Oui, ce sont les nôtres.",
+          "startSec": 99.9,
+          "endSec": 103.82
+        }
+      ]
+    },
+    {
+      "trackNumber": 2,
+      "unitNumber": 1,
+      "exerciseNumber": 5,
+      "sourcePage": 91,
+      "items": [
+        "MARC : Salut !",
+        "JOËL : Salut ! C'est ton sac ?",
+        "MARC : Non, ce n'est pas le mien, c'est celui de Paul.",
+        "JOËL : Et, cette veste, c'est la tienne ?",
+        "MARC : Oui, c'est la mienne pourquoi ?",
+        "JOËL : Parce que la mienne est presque identique. Ces chaussures, ce sont les chaussures de Paul ?",
+        "MARC : Oui, ce sont les siennes ! Elles sont belles, n'est-ce pas ?",
+        "JOËL : Oui mais les miennes sont plus modernes !"
+      ],
+      "sourceFile": "02 Traccia 2.mp3",
+      "audioFile": "a2_cd_02.mp3",
+      "durationSec": 35.84,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "MARC : Salut !",
+          "startSec": 6.68,
+          "endSec": 7.22
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "JOËL : Salut ! C'est ton sac ?",
+          "startSec": 7.92,
+          "endSec": 9.78
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "MARC : Non, ce n'est pas le mien, c'est celui de Paul.",
+          "startSec": 10.52,
+          "endSec": 13.14
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "JOËL : Et, cette veste, c'est la tienne ?",
+          "startSec": 13.7,
+          "endSec": 16.28
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "MARC : Oui, c'est la mienne pourquoi ?",
+          "startSec": 16.94,
+          "endSec": 18.5
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "JOËL : Parce que la mienne est presque identique. Ces chaussures, ce sont les chaussures de Paul ?",
+          "startSec": 19,
+          "endSec": 24.72
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "MARC : Oui, ce sont les siennes ! Elles sont belles, n'est-ce pas ?",
+          "startSec": 25.44,
+          "endSec": 28.44
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "JOËL : Oui mais les miennes sont plus modernes !",
+          "startSec": 29.02,
+          "endSec": 31.14
+        }
+      ]
+    },
+    {
+      "trackNumber": 3,
+      "unitNumber": 2,
+      "exerciseNumber": 4,
+      "sourcePage": 91,
+      "items": [
+        "Quelle viande prends-tu pour faire le curry ?\nDe la viande blanche.\nOui, mais laquelle ?",
+        "Lequel est le plus intéressant ? Celui-ci ou celui-là ?\nJe ne sais pas quel genre de livres vous lisez d'habitude.",
+        "Tu as vu le garçon, là-bas ?\nLequel ?\nLe blond !",
+        "Elle a rendez-vous avec un ami.\nAh, oui ! Lequel ?\nJe ne sais pas quels amis elle fréquente !",
+        "Quelle chanson écoutes-tu ?\nUne du dernier album de ZAZ.\nOui, mais laquelle ?"
+      ],
+      "sourceFile": "03 Traccia 3.mp3",
+      "audioFile": "a2_cd_03.mp3",
+      "durationSec": 63.02,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Quelle viande prends-tu pour faire le curry ?\nDe la viande blanche.\nOui, mais laquelle ?",
+          "startSec": 8.52,
+          "endSec": 15.06
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Lequel est le plus intéressant ? Celui-ci ou celui-là ?\nJe ne sais pas quel genre de livres vous lisez d'habitude.",
+          "startSec": 19.36,
+          "endSec": 27.12
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Tu as vu le garçon, là-bas ?\nLequel ?\nLe blond !",
+          "startSec": 32.06,
+          "endSec": 35.92
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Elle a rendez-vous avec un ami.\nAh, oui ! Lequel ?\nJe ne sais pas quels amis elle fréquente !",
+          "startSec": 40.84,
+          "endSec": 47.92
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Quelle chanson écoutes-tu ?\nUne du dernier album de ZAZ.\nOui, mais laquelle ?",
+          "startSec": 52.98,
+          "endSec": 58.48
+        }
+      ]
+    },
+    {
+      "trackNumber": 4,
+      "unitNumber": 2,
+      "exerciseNumber": 5,
+      "sourcePage": 91,
+      "items": [
+        "Quelle est sa profession ?",
+        "Dans quel bureau travaille Sandra ?",
+        "Lequel mets-tu ce soir ?",
+        "Tu as beaucoup de jeux, lequel préfères-tu ?",
+        "Quels sports pratiquez-vous ?",
+        "Lesquelles veut-elle ?",
+        "Dans quel quartier habites-tu ?",
+        "Dans quelle rue habite-t-il ?"
+      ],
+      "sourceFile": "04 Traccia 4.mp3",
+      "audioFile": "a2_cd_04.mp3",
+      "durationSec": 55.49,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Quelle est sa profession ?",
+          "startSec": 8.74,
+          "endSec": 10.04
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Dans quel bureau travaille Sandra ?",
+          "startSec": 13.82,
+          "endSec": 15.96
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Lequel mets-tu ce soir ?",
+          "startSec": 19.96,
+          "endSec": 21.36
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Tu as beaucoup de jeux, lequel préfères-tu ?",
+          "startSec": 25.76,
+          "endSec": 28.74
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Quels sports pratiquez-vous ?",
+          "startSec": 32.86,
+          "endSec": 34.58
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "Lesquelles veut-elle ?",
+          "startSec": 38.44,
+          "endSec": 39.74
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "Dans quel quartier habites-tu ?",
+          "startSec": 43.76,
+          "endSec": 45.5
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "Dans quelle rue habite-t-il ?",
+          "startSec": 49.46,
+          "endSec": 51.1
+        }
+      ]
+    },
+    {
+      "trackNumber": 5,
+      "unitNumber": 3,
+      "exerciseNumber": 4,
+      "sourcePage": 91,
+      "items": [
+        "Voici un bon livre, c'est celui que Pierre préfère !",
+        "Ma tante, c'est celle qui a un sac bleu.",
+        "Les cahiers rouges sont ceux de biologie.",
+        "Le nouveau voisin est celui qui parle avec la boulangère.",
+        "Quelle carte postale veux-tu ? Celle-ci ou celle-là ?",
+        "Ces voitures sont belles mais celles-ci sont plus sûres.",
+        "Prends la veste de Jean, c'est celle qui est dans l'armoire.",
+        "Regarde cette fille, celle qui boit un café.",
+        "Passe-moi le journal, celui qui est sur la table.",
+        "Tu préfères ces coussins ou ceux-là ?",
+        "Je te donne ces clés et celles du bureau.",
+        "Choisis de belles poires... par exemple celles-là !"
+      ],
+      "sourceFile": "05 Traccia 5.mp3",
+      "audioFile": "a2_cd_05.mp3",
+      "durationSec": 137.71,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Voici un bon livre, c'est celui que Pierre préfère !",
+          "startSec": 8.68,
+          "endSec": 12.7
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Ma tante, c'est celle qui a un sac bleu.",
+          "startSec": 19.88,
+          "endSec": 23.14
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Les cahiers rouges sont ceux de biologie.",
+          "startSec": 29.28,
+          "endSec": 32.24
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Le nouveau voisin est celui qui parle avec la boulangère.",
+          "startSec": 37.88,
+          "endSec": 41.92
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Quelle carte postale veux-tu ? Celle-ci ou celle-là ?",
+          "startSec": 49.98,
+          "endSec": 54.32
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "Ces voitures sont belles mais celles-ci sont plus sûres.",
+          "startSec": 61.96,
+          "endSec": 65.68
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "Prends la veste de Jean, c'est celle qui est dans l'armoire.",
+          "startSec": 73.16,
+          "endSec": 76.8
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "Regarde cette fille, celle qui boit un café.",
+          "startSec": 84.36,
+          "endSec": 87.9
+        },
+        {
+          "itemIndex": 9,
+          "textFr": "Passe-moi le journal, celui qui est sur la table.",
+          "startSec": 94.72,
+          "endSec": 98.28
+        },
+        {
+          "itemIndex": 10,
+          "textFr": "Tu préfères ces coussins ou ceux-là ?",
+          "startSec": 106.24,
+          "endSec": 108.96
+        },
+        {
+          "itemIndex": 11,
+          "textFr": "Je te donne ces clés et celles du bureau.",
+          "startSec": 115.08,
+          "endSec": 118.08
+        },
+        {
+          "itemIndex": 12,
+          "textFr": "Choisis de belles poires... par exemple celles-là !",
+          "startSec": 125.04,
+          "endSec": 128.44
+        }
+      ]
+    },
+    {
+      "trackNumber": 6,
+      "unitNumber": 3,
+      "exerciseNumber": 5,
+      "sourcePage": 91,
+      "items": [
+        "Celui-ci s'il vous plaît.",
+        "Ces pommes sont celles du jardin.",
+        "MMMh !! Ce sont ceux que je préfère !",
+        "Ces chaussures-ci sont plus belles que celles-là.",
+        "Ce bus est celui que je prends le matin.",
+        "Attendez ! Ceux-là sont à moi !!",
+        "Bonjour vous désirez ?\nDeux baguettes ... Celles-ci s'il vous plaît.",
+        "Tous ces objets sont très beaux mais ceux-là sont les plus chers."
+      ],
+      "sourceFile": "06 Traccia 6.mp3",
+      "audioFile": "a2_cd_06.mp3",
+      "durationSec": 66.62,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Celui-ci s'il vous plaît.",
+          "startSec": 8.88,
+          "endSec": 10.36
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Ces pommes sont celles du jardin.",
+          "startSec": 14.98,
+          "endSec": 17.18
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "MMMh !! Ce sont ceux que je préfère !",
+          "startSec": 21.2,
+          "endSec": 24.1
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Ces chaussures-ci sont plus belles que celles-là.",
+          "startSec": 28.7,
+          "endSec": 31.52
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Ce bus est celui que je prends le matin.",
+          "startSec": 35.74,
+          "endSec": 38.08
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "Attendez ! Ceux-là sont à moi !!",
+          "startSec": 43.46,
+          "endSec": 44.64
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "Bonjour vous désirez ?\nDeux baguettes ... Celles-ci s'il vous plaît.",
+          "startSec": 48.98,
+          "endSec": 53.88
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "Tous ces objets sont très beaux mais ceux-là sont les plus chers.",
+          "startSec": 58.5,
+          "endSec": 62.02
+        }
+      ]
+    },
+    {
+      "trackNumber": 7,
+      "unitNumber": 4,
+      "exerciseNumber": 5,
+      "sourcePage": 91,
+      "items": [
+        "Nous étendons le linge dehors.",
+        "Ils craignent une nouvelle crise.",
+        "Tu nous rejoins après ton entraînement ?",
+        "Elles repeignent les chaises de jardin en blanc.",
+        "Ces matières fondent facilement au soleil.",
+        "Ils ne s'entendent pas bien."
+      ],
+      "sourceFile": "07 Traccia 7.mp3",
+      "audioFile": "a2_cd_07.mp3",
+      "durationSec": 54.71,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Nous étendons le linge dehors.",
+          "startSec": 8.52,
+          "endSec": 11.44
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Ils craignent une nouvelle crise.",
+          "startSec": 16.12,
+          "endSec": 18.94
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Tu nous rejoins après ton entraînement ?",
+          "startSec": 23.64,
+          "endSec": 25.68
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Elles repeignent les chaises de jardin en blanc.",
+          "startSec": 30.32,
+          "endSec": 33.98
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Ces matières fondent facilement au soleil.",
+          "startSec": 38.9,
+          "endSec": 42.36
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "Ils ne s'entendent pas bien.",
+          "startSec": 47.26,
+          "endSec": 49.04
+        }
+      ]
+    },
+    {
+      "trackNumber": 8,
+      "unitNumber": 4,
+      "exerciseNumber": 6,
+      "sourcePage": 91,
+      "items": [
+        "Tu reprends le bus pour rentrer ?",
+        "Nous ne comprenons pas ce qu'il raconte.",
+        "Vous reprenez du thé ?",
+        "Les filles de Julie apprennent les langues avec facilité.",
+        "Vous me surprenez toujours !",
+        "J'apprends mes maths.",
+        "Elle comprend l'allemand ?",
+        "Vous apprenez à conduire ?",
+        "Elles prennent du temps pour leurs parents.",
+        "Vous me comprenez ?"
+      ],
+      "sourceFile": "08 Traccia 8.mp3",
+      "audioFile": "a2_cd_08.mp3",
+      "durationSec": 92.94,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Tu reprends le bus pour rentrer ?",
+          "startSec": 7.86,
+          "endSec": 9.52
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Nous ne comprenons pas ce qu'il raconte.",
+          "startSec": 16.24,
+          "endSec": 18.24
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Vous reprenez du thé ?",
+          "startSec": 24.82,
+          "endSec": 25.98
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Les filles de Julie apprennent les langues avec facilité.",
+          "startSec": 32.8,
+          "endSec": 36.38
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Vous me surprenez toujours !",
+          "startSec": 43.3,
+          "endSec": 44.9
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "J'apprends mes maths.",
+          "startSec": 51.66,
+          "endSec": 52.84
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "Elle comprend l'allemand ?",
+          "startSec": 59.64,
+          "endSec": 60.78
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "Vous apprenez à conduire ?",
+          "startSec": 67.7,
+          "endSec": 69.04
+        },
+        {
+          "itemIndex": 9,
+          "textFr": "Elles prennent du temps pour leurs parents.",
+          "startSec": 76.04,
+          "endSec": 77.88
+        },
+        {
+          "itemIndex": 10,
+          "textFr": "Vous me comprenez ?",
+          "startSec": 84.54,
+          "endSec": 85.46
+        }
+      ]
+    },
+    {
+      "trackNumber": 9,
+      "unitNumber": 5,
+      "exerciseNumber": 3,
+      "sourcePage": 92,
+      "items": [
+        "Nous buvons de l'eau.",
+        "Ils boivent beaucoup.",
+        "Il ne boit pas pendant le repas.",
+        "Bois, il fait chaud !",
+        "Vous buvez du café ou du thé ?",
+        "Je bois un jus d'orange.",
+        "Les enfants croient leurs parents.",
+        "Je crois à ton histoire.",
+        "Nous croyons bien faire.",
+        "Il croit qu'il va pleuvoir.",
+        "Vous croyez que c'est facile ?",
+        "Ne crois pas cette histoire !"
+      ],
+      "sourceFile": "09 Traccia 9.mp3",
+      "audioFile": "a2_cd_09.mp3",
+      "durationSec": 104.22,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Nous buvons de l'eau.",
+          "startSec": 8.16,
+          "endSec": 9.76
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Ils boivent beaucoup.",
+          "startSec": 15.44,
+          "endSec": 16.9
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Il ne boit pas pendant le repas.",
+          "startSec": 22.42,
+          "endSec": 25.2
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Bois, il fait chaud !",
+          "startSec": 32.02,
+          "endSec": 32.96
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Vous buvez du café ou du thé ?",
+          "startSec": 38.74,
+          "endSec": 41.46
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "Je bois un jus d'orange.",
+          "startSec": 47.64,
+          "endSec": 49.68
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "Les enfants croient leurs parents.",
+          "startSec": 55.56,
+          "endSec": 58.14
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "Je crois à ton histoire.",
+          "startSec": 64.3,
+          "endSec": 66.36
+        },
+        {
+          "itemIndex": 9,
+          "textFr": "Nous croyons bien faire.",
+          "startSec": 72.4,
+          "endSec": 74.16
+        },
+        {
+          "itemIndex": 10,
+          "textFr": "Il croit qu'il va pleuvoir.",
+          "startSec": 79.98,
+          "endSec": 82.18
+        },
+        {
+          "itemIndex": 11,
+          "textFr": "Vous croyez que c'est facile ?",
+          "startSec": 88.08,
+          "endSec": 89.82
+        },
+        {
+          "itemIndex": 12,
+          "textFr": "Ne crois pas cette histoire !",
+          "startSec": 96.06,
+          "endSec": 97.7
+        }
+      ]
+    },
+    {
+      "trackNumber": 10,
+      "unitNumber": 6,
+      "exerciseNumber": 4,
+      "sourcePage": 92,
+      "items": [
+        "D'abord, prenez la pâte brisée ou bien de la pâte feuilletée si vous n'avez pas de pâte brisée.",
+        "Ensuite mélangez 4 ou 5 œufs avec du gruyère, du jambon, des champignons (tous les légumes vont bien dans cette recette c'est pourquoi vous pouvez choisir de mettre ce que vous préférez : courgettes, brocolis, asperges, ...).",
+        "Ajoutez 10 cl de crème fraîche puis 10cl de lait dans le but de rendre la préparation plus légère.",
+        "Enfin, mettez la préparation sur la pâte et laissez environ 30 mn au four."
+      ],
+      "sourceFile": "10 Traccia 10.mp3",
+      "audioFile": "a2_cd_10.mp3",
+      "durationSec": 54.05,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "D'abord, prenez la pâte brisée ou bien de la pâte feuilletée si vous n'avez pas de pâte brisée.",
+          "startSec": 6.9,
+          "endSec": 17.34
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Ensuite mélangez 4 ou 5 œufs avec du gruyère, du jambon, des champignons (tous les légumes vont bien dans cette recette c'est pourquoi vous pouvez choisir de mettre ce que vous préférez : courgettes, brocolis, asperges, ...).",
+          "startSec": 17.6,
+          "endSec": 31.62
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Ajoutez 10 cl de crème fraîche puis 10cl de lait dans le but de rendre la préparation plus légère.",
+          "startSec": 33.34,
+          "endSec": 41.72
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Enfin, mettez la préparation sur la pâte et laissez environ 30 mn au four.",
+          "startSec": 43.32,
+          "endSec": 49.5
+        }
+      ]
+    },
+    {
+      "trackNumber": 11,
+      "unitNumber": 7,
+      "exerciseNumber": 5,
+      "sourcePage": 92,
+      "items": [
+        "Je ne t'invite pas.",
+        "Vous ne m'invitez pas au cinéma.",
+        "Vous ne nous écoutez pas.",
+        "Il ne les reçoit pas.",
+        "Il ne l'attend pas derrière la porte.",
+        "Nous ne les prenons pas à quatre heures.",
+        "Nous ne vous écoutons pas.",
+        "Vous ne la préparez pas."
+      ],
+      "sourceFile": "11 Traccia 11.mp3",
+      "audioFile": "a2_cd_11.mp3",
+      "durationSec": 54.68,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Je ne t'invite pas.",
+          "startSec": 8.22,
+          "endSec": 9.52
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Vous ne m'invitez pas au cinéma.",
+          "startSec": 13.62,
+          "endSec": 15.62
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Vous ne nous écoutez pas.",
+          "startSec": 19.52,
+          "endSec": 21.26
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Il ne les reçoit pas.",
+          "startSec": 25.44,
+          "endSec": 26.92
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Il ne l'attend pas derrière la porte.",
+          "startSec": 30.86,
+          "endSec": 32.62
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "Nous ne les prenons pas à quatre heures.",
+          "startSec": 36.8,
+          "endSec": 38.6
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "Nous ne vous écoutons pas.",
+          "startSec": 42.72,
+          "endSec": 44.5
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "Vous ne la préparez pas.",
+          "startSec": 48.58,
+          "endSec": 50.0
+        }
+      ]
+    },
+    {
+      "trackNumber": 12,
+      "unitNumber": 7,
+      "exerciseNumber": 7,
+      "sourcePage": 92,
+      "items": [
+        "Je le mange.",
+        "Il les donne à sa sœur.",
+        "Nous la prenons.",
+        "Vous l'ouvrez.",
+        "Tu l'écoutes.",
+        "Ils les appellent."
+      ],
+      "sourceFile": "12 Traccia 12.mp3",
+      "audioFile": "a2_cd_12.mp3",
+      "durationSec": 53.27,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Je le mange.",
+          "startSec": 8.3,
+          "endSec": 9.42
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Il les donne à sa sœur.",
+          "startSec": 15.54,
+          "endSec": 17.14
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Nous la prenons.",
+          "startSec": 23.26,
+          "endSec": 24.84
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Vous l'ouvrez.",
+          "startSec": 31.04,
+          "endSec": 31.98
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Tu l'écoutes.",
+          "startSec": 37.92,
+          "endSec": 39.0
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "Ils les appellent.",
+          "startSec": 45.46,
+          "endSec": 46.74
+        }
+      ]
+    },
+    {
+      "trackNumber": 13,
+      "unitNumber": 8,
+      "exerciseNumber": 5,
+      "sourcePage": 92,
+      "items": [
+        "Mon frère ? Je le garde souvent.",
+        "À mes amis ? Je leur téléphone, je ne veux pas leur écrire.",
+        "Nos grands-parents ? Nous les invitons le dimanche.",
+        "Bernard ? Vous le rencontrez tous les jours à l'école.",
+        "Christelle ? Tu la vois demain.",
+        "À mon copain ? Je lui offre un CD pour son anniversaire.",
+        "À Marc et Charles ? Nous leur donnons une réponse demain.",
+        "Ton vélo ? Je vais l'essayer.",
+        "Aux enfants ? Nous allons leur offrir un voyage au Parc d'Astérix.",
+        "Ma nouvelle robe ? Je la mets dans l'armoire.",
+        "Mon petit chat ? Je l'aime beaucoup !",
+        "À notre tante ? Nous lui téléphonons tous les dimanches."
+      ],
+      "sourceFile": "13 Traccia 13.mp3",
+      "audioFile": "a2_cd_13.mp3",
+      "durationSec": 104.54,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Mon frère ? Je le garde souvent.",
+          "startSec": 8.5,
+          "endSec": 11.26
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "À mes amis ? Je leur téléphone, je ne veux pas leur écrire.",
+          "startSec": 15.6,
+          "endSec": 20.34
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Nos grands-parents ? Nous les invitons le dimanche.",
+          "startSec": 24.64,
+          "endSec": 28.62
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Bernard ? Vous le rencontrez tous les jours à l'école.",
+          "startSec": 33.14,
+          "endSec": 37.02
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Christelle ? Tu la vois demain.",
+          "startSec": 41.42,
+          "endSec": 44.0
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "À mon copain ? Je lui offre un CD pour son anniversaire.",
+          "startSec": 48.18,
+          "endSec": 52.46
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "À Marc et Charles ? Nous leur donnons une réponse demain.",
+          "startSec": 57.06,
+          "endSec": 61.8
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "Ton vélo ? Je vais l'essayer.",
+          "startSec": 65.78,
+          "endSec": 68.38
+        },
+        {
+          "itemIndex": 9,
+          "textFr": "Aux enfants ? Nous allons leur offrir un voyage au Parc d'Astérix.",
+          "startSec": 72.88,
+          "endSec": 76.84
+        },
+        {
+          "itemIndex": 10,
+          "textFr": "Ma nouvelle robe ? Je la mets dans l'armoire.",
+          "startSec": 81.34,
+          "endSec": 84.6
+        },
+        {
+          "itemIndex": 11,
+          "textFr": "Mon petit chat ? Je l'aime beaucoup !",
+          "startSec": 88.94,
+          "endSec": 91.64
+        },
+        {
+          "itemIndex": 12,
+          "textFr": "À notre tante ? Nous lui téléphonons tous les dimanches.",
+          "startSec": 95.92,
+          "endSec": 99.78
+        }
+      ]
+    },
+    {
+      "trackNumber": 14,
+      "unitNumber": 8,
+      "exerciseNumber": 6,
+      "sourcePage": 92,
+      "items": [
+        "Tu lui donnes des livres.",
+        "Nous leur téléphonons.",
+        "Elle lui dit bonjour.",
+        "Je t'offre un CD.",
+        "Vous nous téléphonez ce soir.",
+        "Mes parents m'interdisent de sortir."
+      ],
+      "sourceFile": "14 Traccia 14.mp3",
+      "audioFile": "a2_cd_14.mp3",
+      "durationSec": 101.83,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Tu lui donnes des livres.",
+          "startSec": 8.4,
+          "endSec": 12
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Nous leur téléphonons.",
+          "startSec": 24.4,
+          "endSec": 30.46
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Elle lui dit bonjour.",
+          "startSec": 38.1,
+          "endSec": 44.26
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Je t'offre un CD.",
+          "startSec": 52.32,
+          "endSec": 58.5
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Vous nous téléphonez ce soir.",
+          "startSec": 66.62,
+          "endSec": 73.92
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "Mes parents m'interdisent de sortir.",
+          "startSec": 82.38,
+          "endSec": 91.82
+        }
+      ]
+    },
+    {
+      "trackNumber": 15,
+      "unitNumber": 9,
+      "exerciseNumber": 4,
+      "sourcePage": 92,
+      "items": [
+        "Il a mis le café dans la tasse",
+        "Il a mis le lait dans la tasse de café",
+        "Il a mis le sucre dans le café au lait.",
+        "Avec la petite cuiller",
+        "Il a tourné",
+        "Il a bu le café au lait",
+        "et il a reposé la tasse",
+        "Sans me parler",
+        "Il a allumé une cigarette",
+        "Il a fait des ronds avec la fumée",
+        "Il a mis les cendres dans le cendrier",
+        "Sans me parler",
+        "Sans me regarder",
+        "Il s'est levé",
+        "Il a mis son chapeau sur sa tête",
+        "Il a mis son manteau de pluie",
+        "Parce qu'il pleuvait",
+        "Et il est parti sous la pluie",
+        "Sans une parole, sans me regarder",
+        "Et moi j'ai pris ma tête dans ma main",
+        "Et j'ai pleuré."
+      ],
+      "sourceFile": "15 Traccia 15.mp3",
+      "audioFile": "a2_cd_15.mp3",
+      "durationSec": 59.14,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Il a mis le café dans la tasse",
+          "startSec": 6.72,
+          "endSec": 8.78
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Il a mis le lait dans la tasse de café",
+          "startSec": 9.36,
+          "endSec": 11.58
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Il a mis le sucre dans le café au lait.",
+          "startSec": 12.22,
+          "endSec": 14.58
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Avec la petite cuiller",
+          "startSec": 15.9,
+          "endSec": 18.56
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Il a tourné",
+          "startSec": 18.98,
+          "endSec": 20.52
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "Il a bu le café au lait",
+          "startSec": 20.88,
+          "endSec": 22.52
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "et il a reposé la tasse",
+          "startSec": 23.42,
+          "endSec": 24.54
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "Sans me parler",
+          "startSec": 25.0,
+          "endSec": 26.5
+        },
+        {
+          "itemIndex": 9,
+          "textFr": "Il a allumé une cigarette",
+          "startSec": 27.14,
+          "endSec": 29.14
+        },
+        {
+          "itemIndex": 10,
+          "textFr": "Il a fait des ronds avec la fumée",
+          "startSec": 29.74,
+          "endSec": 32.0
+        },
+        {
+          "itemIndex": 11,
+          "textFr": "Il a mis les cendres dans le cendrier",
+          "startSec": 33.18,
+          "endSec": 34.26
+        },
+        {
+          "itemIndex": 12,
+          "textFr": "Sans me parler",
+          "startSec": 34.54,
+          "endSec": 35.8
+        },
+        {
+          "itemIndex": 13,
+          "textFr": "Sans me regarder",
+          "startSec": 36.4,
+          "endSec": 37.42
+        },
+        {
+          "itemIndex": 14,
+          "textFr": "Il s'est levé",
+          "startSec": 38.12,
+          "endSec": 40.16
+        },
+        {
+          "itemIndex": 15,
+          "textFr": "Il a mis son chapeau sur sa tête",
+          "startSec": 40.84,
+          "endSec": 42.62
+        },
+        {
+          "itemIndex": 16,
+          "textFr": "Il a mis son manteau de pluie",
+          "startSec": 43.32,
+          "endSec": 44.42
+        },
+        {
+          "itemIndex": 17,
+          "textFr": "Parce qu'il pleuvait",
+          "startSec": 45.08,
+          "endSec": 46.68
+        },
+        {
+          "itemIndex": 18,
+          "textFr": "Et il est parti sous la pluie",
+          "startSec": 47.16,
+          "endSec": 48.28
+        },
+        {
+          "itemIndex": 19,
+          "textFr": "Sans une parole, sans me regarder",
+          "startSec": 48.52,
+          "endSec": 49.72
+        },
+        {
+          "itemIndex": 20,
+          "textFr": "Et moi j'ai pris ma tête dans ma main",
+          "startSec": 50.54,
+          "endSec": 52.66
+        },
+        {
+          "itemIndex": 21,
+          "textFr": "Et j'ai pleuré.",
+          "startSec": 53.54,
+          "endSec": 54.48
+        }
+      ]
+    },
+    {
+      "trackNumber": 16,
+      "unitNumber": 9,
+      "exerciseNumber": 7,
+      "sourcePage": 93,
+      "items": [
+        "J'ai mangé.",
+        "J'ai habité.",
+        "Je marche.",
+        "Je téléphone.",
+        "J'ai parlé.",
+        "Je donne.",
+        "J'ai regardé.",
+        "Je range.",
+        "J'écoute.",
+        "J'ai demandé.",
+        "Je préfère."
+      ],
+      "sourceFile": "16 Traccia 16.mp3",
+      "audioFile": "a2_cd_16.mp3",
+      "durationSec": 65.1,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "J'ai mangé.",
+          "startSec": 8.08,
+          "endSec": 9.04
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "J'ai habité.",
+          "startSec": 13.08,
+          "endSec": 14.22
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Je marche.",
+          "startSec": 18.14,
+          "endSec": 19.06
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Je téléphone.",
+          "startSec": 23.22,
+          "endSec": 24.36
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "J'ai parlé.",
+          "startSec": 28.6,
+          "endSec": 29.52
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "Je donne.",
+          "startSec": 33.82,
+          "endSec": 34.72
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "J'ai regardé.",
+          "startSec": 38.94,
+          "endSec": 40.0
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "Je range.",
+          "startSec": 43.76,
+          "endSec": 44.86
+        },
+        {
+          "itemIndex": 9,
+          "textFr": "J'écoute.",
+          "startSec": 48.86,
+          "endSec": 49.86
+        },
+        {
+          "itemIndex": 10,
+          "textFr": "J'ai demandé.",
+          "startSec": 54.02,
+          "endSec": 55.22
+        },
+        {
+          "itemIndex": 11,
+          "textFr": "Je préfère.",
+          "startSec": 59.48,
+          "endSec": 60.4
+        }
+      ]
+    },
+    {
+      "trackNumber": 17,
+      "unitNumber": 10,
+      "exerciseNumber": 6,
+      "sourcePage": 93,
+      "items": [
+        "Nous sommes allé(e)s au cinéma.",
+        "Vous avez vu quel film ?",
+        "Cette fille est devenue très belle.",
+        "La maison a été achetée.",
+        "Les filles sont venues nous voir.",
+        "Les professeurs ont dit de travailler.",
+        "Elles ont attendu Martine.",
+        "Tes livres ? Je les ai vus sur la table !",
+        "Ma sœur a parlé de son voyage en Afrique.",
+        "Elle a dormi."
+      ],
+      "sourceFile": "17 Traccia 17.mp3",
+      "audioFile": "a2_cd_17.mp3",
+      "durationSec": 167.61,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Nous sommes allé(e)s au cinéma.",
+          "startSec": 8.64,
+          "endSec": 11.56
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Vous avez vu quel film ?",
+          "startSec": 13.7,
+          "endSec": 16.62
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Cette fille est devenue très belle.",
+          "startSec": 23.16,
+          "endSec": 31
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "La maison a été achetée.",
+          "startSec": 36.92,
+          "endSec": 40.6
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Les filles sont venues nous voir.",
+          "startSec": 42.92,
+          "endSec": 46.6
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "Les professeurs ont dit de travailler.",
+          "startSec": 53.22,
+          "endSec": 56.56
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "Elles ont attendu Martine.",
+          "startSec": 58.7,
+          "endSec": 62.04
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "Tes livres ? Je les ai vus sur la table !",
+          "startSec": 68.52,
+          "endSec": 72.2
+        },
+        {
+          "itemIndex": 9,
+          "textFr": "Ma sœur a parlé de son voyage en Afrique.",
+          "startSec": 84.8,
+          "endSec": 89.22
+        },
+        {
+          "itemIndex": 10,
+          "textFr": "Elle a dormi.",
+          "startSec": 91.62,
+          "endSec": 96.02
+        }
+      ]
+    },
+    {
+      "trackNumber": 18,
+      "unitNumber": 11,
+      "exerciseNumber": 5,
+      "sourcePage": 93,
+      "items": [
+        "C'est un métier que les Français aiment beaucoup et qui est assez difficile mais dont les satisfactions ne manquent pas. Le magasin où se pratique ce métier sent bon. La dame qui y travaille est souvent la femme du propriétaire. C'est elle qui s'occupe de vendre ce que son mari a produit. Ce sont des produits qui sont toujours frais.\nC'est le métier de boulanger",
+        "C'est un métier qui est très important pour les enfants, surtout dans les petits villages où il n'y a pas beaucoup de distractions. Les enfants aiment la personne qui fait ce métier car elle leur fait découvrir une multitude de choses et elle les intéresse à tout ce qui a un rapport avec la nature. La personne qui a cette profession doit vraiment aimer les enfants et vouloir leur apprendre à apprendre.\nC'est le métier d'instituteur / d'enseignant ou de professeur.",
+        "C'est un métier que tous les petits garçons rêvent de faire et qui les attire. Les hommes qui l'exercent sont les héros des temps modernes. Ils sont très courageux et n'ont peur ni de l'eau ni du feu. Ils travaillent avec un gros camion rouge où ils ont tout leur matériel. Ils vendent un calendrier qui leur permet de récolter un peu d'argent et où on explique tout ce qu'ils font.\nC'est le métier de pompier"
+      ],
+      "sourceFile": "18 Traccia 18.mp3",
+      "audioFile": "a2_cd_18.mp3",
+      "durationSec": 126.66,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "C'est un métier que les Français aiment beaucoup et qui est assez difficile mais dont les satisfactions ne manquent pas. Le magasin où se pratique ce métier sent bon. La dame qui y travaille est souvent la femme du propriétaire. C'est elle qui s'occupe de vendre ce que son mari a produit. Ce sont des produits qui sont toujours frais.\nC'est le métier de boulanger",
+          "startSec": 8.74,
+          "endSec": 39.94
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "C'est un métier qui est très important pour les enfants, surtout dans les petits villages où il n'y a pas beaucoup de distractions. Les enfants aiment la personne qui fait ce métier car elle leur fait découvrir une multitude de choses et elle les intéresse à tout ce qui a un rapport avec la nature. La personne qui a cette profession doit vraiment aimer les enfants et vouloir leur apprendre à apprendre.\nC'est le métier d'instituteur / d'enseignant ou de professeur.",
+          "startSec": 44.56,
+          "endSec": 79.1
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "C'est un métier que tous les petits garçons rêvent de faire et qui les attire. Les hommes qui l'exercent sont les héros des temps modernes. Ils sont très courageux et n'ont peur ni de l'eau ni du feu. Ils travaillent avec un gros camion rouge où ils ont tout leur matériel. Ils vendent un calendrier qui leur permet de récolter un peu d'argent et où on explique tout ce qu'ils font.\nC'est le métier de pompier",
+          "startSec": 83.9,
+          "endSec": 122.24
+        }
+      ]
+    },
+    {
+      "trackNumber": 19,
+      "unitNumber": 12,
+      "exerciseNumber": 5,
+      "sourcePage": 93,
+      "items": [
+        "Notre tante étant française, nous allons tous les ans en vacances chez elle pendant l'été.",
+        "Étant elle aussi en vacances et ayant du temps libre, nous faisons tous les matins un petit cours de français. Les vacances durant deux semaines, nous progressons sans effort en écoutant des CD, en regardant la télévision, en parlant avec les gens. En revenant chez nous, nous sommes heureux de retrouver nos habitudes, tout en étant tristes de quitter nos cousins et en sachant qu'il faut attendre les prochaines vacances pour les revoir. Pendant l'année nous écrivons des lettres ou des mails donnant des nouvelles. À Noël et Pâques, nous envoyons toujours un mail souhaitant les vœux et parfois, les dimanches quand il pleut, nous restons à la maison et écrivons de longues lettres racontant ce que nous avons fait pendant la semaine."
+      ],
+      "sourceFile": "19 Traccia 19.mp3",
+      "audioFile": "a2_cd_19.mp3",
+      "durationSec": 66.04,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Notre tante étant française, nous allons tous les ans en vacances chez elle pendant l'été.",
+          "startSec": 7.02,
+          "endSec": 29.92
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Étant elle aussi en vacances et ayant du temps libre, nous faisons tous les matins un petit cours de français. Les vacances durant deux semaines, nous progressons sans effort en écoutant des CD, en regardant la télévision, en parlant avec les gens. En revenant chez nous, nous sommes heureux de retrouver nos habitudes, tout en étant tristes de quitter nos cousins et en sachant qu'il faut attendre les prochaines vacances pour les revoir. Pendant l'année nous écrivons des lettres ou des mails donnant des nouvelles. À Noël et Pâques, nous envoyons toujours un mail souhaitant les vœux et parfois, les dimanches quand il pleut, nous restons à la maison et écrivons de longues lettres racontant ce que nous avons fait pendant la semaine.",
+          "startSec": 31.6,
+          "endSec": 61.22
+        }
+      ]
+    },
+    {
+      "trackNumber": 20,
+      "unitNumber": 13,
+      "exerciseNumber": 8,
+      "sourcePage": 93,
+      "items": [
+        "Commissaire : Monsieur Duval, vous êtes le seul témoin. Avez-vous entendu quelque chose samedi soir dans votre immeuble ou dans la rue ?",
+        "M. Duval : Non, je n'ai rien entendu et je n'ai vu personne.",
+        "Commissaire : Quand vous êtes rentré, il y avait quelqu'un devant l'immeuble ?",
+        "M. Duval : Oui, j'ai vu un homme mais ce n'est pas quelqu'un que je connais.",
+        "Commissaire : Faisait-il encore jour ?",
+        "M. Duval : Non, il ne faisait plus jour et je n'ai pas bien vu.",
+        "Commissaire : Il avait quelque chose dans les mains ?",
+        "M. Duval : Non, rien.",
+        "Commissaire : Il y avait quelqu'un avec lui ?",
+        "M. Duval : Non, personne.",
+        "Commissaire : Rentrez-vous toujours chez vous à la même heure ?",
+        "M. Duval : Non, jamais.",
+        "Commissaire : Avez-vous invité quelqu'un chez vous ce soir là ou fait quelque chose de spécial ?",
+        "M. Duval : Non, je n'ai invité personne et je n'ai rien fait !"
+      ],
+      "sourceFile": "20 Traccia 20.mp3",
+      "audioFile": "a2_cd_20.mp3",
+      "durationSec": 62.16,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Commissaire : Monsieur Duval, vous êtes le seul témoin. Avez-vous entendu quelque chose samedi soir dans votre immeuble ou dans la rue ?",
+          "startSec": 6.64,
+          "endSec": 14.56
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "M. Duval : Non, je n'ai rien entendu et je n'ai vu personne.",
+          "startSec": 14.84,
+          "endSec": 19.3
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Commissaire : Quand vous êtes rentré, il y avait quelqu'un devant l'immeuble ?",
+          "startSec": 20.08,
+          "endSec": 23.74
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "M. Duval : Oui, j'ai vu un homme mais ce n'est pas quelqu'un que je connais.",
+          "startSec": 24.22,
+          "endSec": 27.98
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Commissaire : Faisait-il encore jour ?",
+          "startSec": 28.36,
+          "endSec": 29.68
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "M. Duval : Non, il ne faisait plus jour et je n'ai pas bien vu.",
+          "startSec": 30.14,
+          "endSec": 32.92
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "Commissaire : Il avait quelque chose dans les mains ?",
+          "startSec": 33.66,
+          "endSec": 35.56
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "M. Duval : Non, rien.",
+          "startSec": 35.96,
+          "endSec": 36.92
+        },
+        {
+          "itemIndex": 9,
+          "textFr": "Commissaire : Il y avait quelqu'un avec lui ?",
+          "startSec": 37.32,
+          "endSec": 38.86
+        },
+        {
+          "itemIndex": 10,
+          "textFr": "M. Duval : Non, personne.",
+          "startSec": 39.62,
+          "endSec": 40.88
+        },
+        {
+          "itemIndex": 11,
+          "textFr": "Commissaire : Rentrez-vous toujours chez vous à la même heure ?",
+          "startSec": 41.72,
+          "endSec": 44.96
+        },
+        {
+          "itemIndex": 12,
+          "textFr": "M. Duval : Non, jamais.",
+          "startSec": 45.56,
+          "endSec": 46.94
+        },
+        {
+          "itemIndex": 13,
+          "textFr": "Commissaire : Avez-vous invité quelqu'un chez vous ce soir là ou fait quelque chose de spécial ?",
+          "startSec": 48.0,
+          "endSec": 51.4
+        },
+        {
+          "itemIndex": 14,
+          "textFr": "M. Duval : Non, je n'ai invité personne et je n'ai rien fait !",
+          "startSec": 52.04,
+          "endSec": 57.4
+        }
+      ]
+    },
+    {
+      "trackNumber": 21,
+      "unitNumber": 15,
+      "exerciseNumber": 5,
+      "sourcePage": 93,
+      "items": [
+        "Toutes les fois que je le vois, je le salue.",
+        "Ils étaient tout contents de faire sa connaissance.",
+        "Ils sont tous allés en boîte.",
+        "Il a regardé tout le film.",
+        "Les enfants ont mangé toute la tarte.",
+        "Ces feuilles sont toutes jaunes.",
+        "Vous avez parlé toute la nuit.",
+        "Elles sont toutes contentes de sortir ensemble.",
+        "Elles sont tout agitées.",
+        "Elles sont toutes seules aujourd'hui."
+      ],
+      "sourceFile": "21 Traccia 21.mp3",
+      "audioFile": "a2_cd_21.mp3",
+      "durationSec": 71.98,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Toutes les fois que je le vois, je le salue.",
+          "startSec": 8.96,
+          "endSec": 11.52
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Ils étaient tout contents de faire sa connaissance.",
+          "startSec": 15.62,
+          "endSec": 18.36
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Ils sont tous allés en boîte.",
+          "startSec": 22.48,
+          "endSec": 24.56
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Il a regardé tout le film.",
+          "startSec": 28.82,
+          "endSec": 30.62
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Les enfants ont mangé toute la tarte.",
+          "startSec": 35.1,
+          "endSec": 37.5
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "Ces feuilles sont toutes jaunes.",
+          "startSec": 41.72,
+          "endSec": 43.5
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "Vous avez parlé toute la nuit.",
+          "startSec": 47.72,
+          "endSec": 49.6
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "Elles sont toutes contentes de sortir ensemble.",
+          "startSec": 53.56,
+          "endSec": 56.26
+        },
+        {
+          "itemIndex": 9,
+          "textFr": "Elles sont tout agitées.",
+          "startSec": 60.32,
+          "endSec": 61.68
+        },
+        {
+          "itemIndex": 10,
+          "textFr": "Elles sont toutes seules aujourd'hui.",
+          "startSec": 65.64,
+          "endSec": 67.36
+        }
+      ]
+    },
+    {
+      "trackNumber": 22,
+      "unitNumber": 17,
+      "exerciseNumber": 1,
+      "sourcePage": 94,
+      "items": [
+        "Tu as acheté quelque chose ?",
+        "Ils sont allés quelque part ?",
+        "Il est resté quelque temps à Marseille ?",
+        "Il vous a dit quelque chose ?",
+        "Elles sont allées quelque part ?",
+        "Vous y travaillez depuis quelque temps ?",
+        "Tu fais quelque chose ce soir ?",
+        "Tu pars pour quelque temps ?",
+        "Il doit aller quelque part ?",
+        "Tu as vu quelque chose ?"
+      ],
+      "sourceFile": "22 Traccia 22.mp3",
+      "audioFile": "a2_cd_22.mp3",
+      "durationSec": 67.71,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Tu as acheté quelque chose ?",
+          "startSec": 9.04,
+          "endSec": 10.72
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Ils sont allés quelque part ?",
+          "startSec": 15.18,
+          "endSec": 16.84
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Il est resté quelque temps à Marseille ?",
+          "startSec": 21.12,
+          "endSec": 23.26
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Il vous a dit quelque chose ?",
+          "startSec": 27.76,
+          "endSec": 29.38
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Elles sont allées quelque part ?",
+          "startSec": 33.78,
+          "endSec": 35.34
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "Vous y travaillez depuis quelque temps ?",
+          "startSec": 39.74,
+          "endSec": 41.72
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "Tu fais quelque chose ce soir ?",
+          "startSec": 45.96,
+          "endSec": 47.72
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "Tu pars pour quelque temps ?",
+          "startSec": 50.82,
+          "endSec": 52.26
+        },
+        {
+          "itemIndex": 9,
+          "textFr": "Il doit aller quelque part ?",
+          "startSec": 55.98,
+          "endSec": 57.5
+        },
+        {
+          "itemIndex": 10,
+          "textFr": "Tu as vu quelque chose ?",
+          "startSec": 61.66,
+          "endSec": 63.06
+        }
+      ]
+    },
+    {
+      "trackNumber": 23,
+      "unitNumber": 17,
+      "exerciseNumber": 5,
+      "sourcePage": 94,
+      "items": [
+        "Il s'est passé quelque chose ce matin ?",
+        "Si tu arrives en retard, quelqu'un va prendre ta place.",
+        "Depuis quelque temps, elle ne donne plus de nouvelles. Je sais seulement qu'elle habite quelque part en Amérique du Sud.",
+        "« Avez-vous quelques questions ? » « Oui, j'en ai quelques-unes. »",
+        "Si quelque chose ne va pas, il faut le dire.",
+        "J'ai des CD dans mon sac. Quelques-uns sont tout neufs."
+      ],
+      "sourceFile": "23 Traccia 23.mp3",
+      "audioFile": "a2_cd_23.mp3",
+      "durationSec": 73.84,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Il s'est passé quelque chose ce matin ?",
+          "startSec": 8.7,
+          "endSec": 10.56
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Si tu arrives en retard, quelqu'un va prendre ta place.",
+          "startSec": 17.62,
+          "endSec": 20.72
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Depuis quelque temps, elle ne donne plus de nouvelles. Je sais seulement qu'elle habite quelque part en Amérique du Sud.",
+          "startSec": 27.92,
+          "endSec": 34.2
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "« Avez-vous quelques questions ? » « Oui, j'en ai quelques-unes. »",
+          "startSec": 41.26,
+          "endSec": 45.34
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Si quelque chose ne va pas, il faut le dire.",
+          "startSec": 52.4,
+          "endSec": 55.02
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "J'ai des CD dans mon sac. Quelques-uns sont tout neufs.",
+          "startSec": 62.6,
+          "endSec": 66.02
+        }
+      ]
+    },
+    {
+      "trackNumber": 24,
+      "unitNumber": 19,
+      "exerciseNumber": 6,
+      "sourcePage": 94,
+      "items": [
+        "Sophie s'est couchée tard hier soir ? Et elle s'est levée à quelle heure ce matin ?",
+        "Les enfants se sont habillés comme il faut ?",
+        "Elle s'est reposée.",
+        "Nous nous sommes promenés toute la journée à la campagne.",
+        "Manon s'est mariée à 20 ans.",
+        "Mes grands-parents se sont promenés en plein air.",
+        "Les filles se sont déplacées à toute vitesse.",
+        "Mes amies se sont douchées après le match de basket.",
+        "Les Durant se sont préparés pour recevoir toute la famille.",
+        "Les garçons, vous vous êtes entraînés avec le professeur de gymnastique ?"
+      ],
+      "sourceFile": "24 Traccia 24.mp3",
+      "audioFile": "a2_cd_24.mp3",
+      "durationSec": 141.55,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Sophie s'est couchée tard hier soir ? Et elle s'est levée à quelle heure ce matin ?",
+          "startSec": 9.24,
+          "endSec": 18.82
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Les enfants se sont habillés comme il faut ?",
+          "startSec": 25.42,
+          "endSec": 29.82
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Elle s'est reposée.",
+          "startSec": 37.3,
+          "endSec": 39.84
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Nous nous sommes promenés toute la journée à la campagne.",
+          "startSec": 47.78,
+          "endSec": 49.92
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Manon s'est mariée à 20 ans.",
+          "startSec": 61.4,
+          "endSec": 63.6
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "Mes grands-parents se sont promenés en plein air.",
+          "startSec": 73.12,
+          "endSec": 74.6
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "Les filles se sont déplacées à toute vitesse.",
+          "startSec": 87.8,
+          "endSec": 91.04
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "Mes amies se sont douchées après le match de basket.",
+          "startSec": 100.36,
+          "endSec": 103.74
+        },
+        {
+          "itemIndex": 9,
+          "textFr": "Les Durant se sont préparés pour recevoir toute la famille.",
+          "startSec": 115.38,
+          "endSec": 119.78
+        },
+        {
+          "itemIndex": 10,
+          "textFr": "Les garçons, vous vous êtes entraînés avec le professeur de gymnastique ?",
+          "startSec": 130.26,
+          "endSec": 134.54
+        }
+      ]
+    },
+    {
+      "trackNumber": 25,
+      "unitNumber": 20,
+      "exerciseNumber": 1,
+      "sourcePage": 94,
+      "items": [
+        "Cette chaise est plus vieille que la table.",
+        "Les filles lisent plus de livres que les garçons.",
+        "Ton sac est moins lourd que mon sac.",
+        "Le prof de maths donne plus de devoirs que le prof de français.",
+        "Les croissants sont aussi bons que les pains au chocolat.",
+        "J'ai autant d'argent que toi.",
+        "Il fait moins chaud à l'ombre qu'au soleil.",
+        "Les grands ont moins peur que les petits.",
+        "Laura boit plus que Jessica.",
+        "Ce chat est aussi gros que ce chien.",
+        "J'aime autant les chevaux que les hommes.",
+        "Je suis aussi intelligent que toi !",
+        "Jacques est plus sympathique que Pierre.",
+        "Pierre est moins bavard que Marie."
+      ],
+      "sourceFile": "25 Traccia 25.mp3",
+      "audioFile": "a2_cd_25.mp3",
+      "durationSec": 221.22,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Cette chaise est plus vieille que la table.",
+          "startSec": 10.68,
+          "endSec": 12.98
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Les filles lisent plus de livres que les garçons.",
+          "startSec": 16.52,
+          "endSec": 18.82
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Ton sac est moins lourd que mon sac.",
+          "startSec": 25.4,
+          "endSec": 29.64
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Le prof de maths donne plus de devoirs que le prof de français.",
+          "startSec": 31.88,
+          "endSec": 36.12
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Les croissants sont aussi bons que les pains au chocolat.",
+          "startSec": 58,
+          "endSec": 61.38
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "J'ai autant d'argent que toi.",
+          "startSec": 65.42,
+          "endSec": 68.78
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "Il fait moins chaud à l'ombre qu'au soleil.",
+          "startSec": 76.92,
+          "endSec": 80.5
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "Les grands ont moins peur que les petits.",
+          "startSec": 82.88,
+          "endSec": 86.48
+        },
+        {
+          "itemIndex": 9,
+          "textFr": "Laura boit plus que Jessica.",
+          "startSec": 106.1,
+          "endSec": 108.74
+        },
+        {
+          "itemIndex": 10,
+          "textFr": "Ce chat est aussi gros que ce chien.",
+          "startSec": 111.22,
+          "endSec": 113.88
+        },
+        {
+          "itemIndex": 11,
+          "textFr": "J'aime autant les chevaux que les hommes.",
+          "startSec": 134,
+          "endSec": 136.32
+        },
+        {
+          "itemIndex": 12,
+          "textFr": "Je suis aussi intelligent que toi !",
+          "startSec": 138.7,
+          "endSec": 141.02
+        },
+        {
+          "itemIndex": 13,
+          "textFr": "Jacques est plus sympathique que Pierre.",
+          "startSec": 162.04,
+          "endSec": 165.44
+        },
+        {
+          "itemIndex": 14,
+          "textFr": "Pierre est moins bavard que Marie.",
+          "startSec": 167.9,
+          "endSec": 171.3
+        }
+      ]
+    },
+    {
+      "trackNumber": 26,
+      "unitNumber": 22,
+      "exerciseNumber": 2,
+      "sourcePage": 94,
+      "items": [
+        "J'adore cette émission de télé !! Je la regarde tous les soirs !",
+        "Lucie et Géraldine adorent skier... quelquefois en hiver, elles partent toutes les deux en week-end à la montagne.",
+        "Je déteste les lentilles, je ne les cuisine pas et n'en mange surtout pas !!",
+        "Tom et Carine font tous les deux du sport, ils se voient tous les mercredis au club de gym.",
+        "Les filles habitent dans le même quartier, elles se rencontrent souvent.",
+        "Je ne suis pas fort aux jeux vidéos... parfois j'y joue mais je préfère jouer au ballon dehors, c'est plus amusant !",
+        "En général, je fais mes courses le samedi matin.",
+        "Les élèves réussissent ce test dans 100% des cas.",
+        "Julien passe 50% de son temps à étudier.",
+        "Ce petit garçon ne pleure jamais, il est vraiment gentil."
+      ],
+      "sourceFile": "26 Traccia 26.mp3",
+      "audioFile": "a2_cd_26.mp3",
+      "durationSec": 99.04,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "J'adore cette émission de télé !! Je la regarde tous les soirs !",
+          "startSec": 8.92,
+          "endSec": 12.86
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Lucie et Géraldine adorent skier... quelquefois en hiver, elles partent toutes les deux en week-end à la montagne.",
+          "startSec": 17.16,
+          "endSec": 23.96
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Je déteste les lentilles, je ne les cuisine pas et n'en mange surtout pas !!",
+          "startSec": 28.48,
+          "endSec": 33.18
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Tom et Carine font tous les deux du sport, ils se voient tous les mercredis au club de gym.",
+          "startSec": 38.18,
+          "endSec": 43.52
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Les filles habitent dans le même quartier, elles se rencontrent souvent.",
+          "startSec": 48.34,
+          "endSec": 52.28
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "Je ne suis pas fort aux jeux vidéos... parfois j'y joue mais je préfère jouer au ballon dehors, c'est plus amusant !",
+          "startSec": 57.28,
+          "endSec": 63.48
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "En général, je fais mes courses le samedi matin.",
+          "startSec": 67.68,
+          "endSec": 70.9
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "Les élèves réussissent ce test dans 100% des cas.",
+          "startSec": 75.38,
+          "endSec": 78.56
+        },
+        {
+          "itemIndex": 9,
+          "textFr": "Julien passe 50% de son temps à étudier.",
+          "startSec": 83.2,
+          "endSec": 86.3
+        },
+        {
+          "itemIndex": 10,
+          "textFr": "Ce petit garçon ne pleure jamais, il est vraiment gentil.",
+          "startSec": 90.98,
+          "endSec": 94.16
+        }
+      ]
+    },
+    {
+      "trackNumber": 27,
+      "unitNumber": 25,
+      "exerciseNumber": 1,
+      "sourcePage": 94,
+      "items": [
+        "Je suis allé au marché.",
+        "Je prends du pain.",
+        "Je vais à l'école à pied.",
+        "J'allais en vacances à la mer.",
+        "Vous avez des stylos ?",
+        "Vous aviez faim ?",
+        "Il a fait du sport toute la journée."
+      ],
+      "sourceFile": "27 Traccia 27.mp3",
+      "audioFile": "a2_cd_27.mp3",
+      "durationSec": 48.89,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Je suis allé au marché.",
+          "startSec": 8.66,
+          "endSec": 10.02
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Je prends du pain.",
+          "startSec": 14.66,
+          "endSec": 15.64
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Je vais à l'école à pied.",
+          "startSec": 20.04,
+          "endSec": 21.38
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "J'allais en vacances à la mer.",
+          "startSec": 26.44,
+          "endSec": 28.0
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Vous avez des stylos ?",
+          "startSec": 32.4,
+          "endSec": 33.56
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "Vous aviez faim ?",
+          "startSec": 37.54,
+          "endSec": 38.46
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "Il a fait du sport toute la journée.",
+          "startSec": 42.56,
+          "endSec": 44.4
+        }
+      ]
+    },
+    {
+      "trackNumber": 28,
+      "unitNumber": 25,
+      "exerciseNumber": 6,
+      "sourcePage": 94,
+      "items": [
+        "Nous regardons la télévision tous les soirs.",
+        "J'habitais à la campagne.",
+        "Tu le rencontrais souvent ?",
+        "Elle finissait ses devoirs.",
+        "Ses enfants grandissent rapidement.",
+        "Pascal mangeait trop de crêpes.",
+        "Sophie et Julie jouent avec leurs poupées dans la chambre.",
+        "Elles rougissaient souvent.",
+        "Vous préférez une glace à la vanille ?",
+        "Il arrivait toujours en retard."
+      ],
+      "sourceFile": "28 Traccia 28.mp3",
+      "audioFile": "a2_cd_28.mp3",
+      "durationSec": 112.36,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Nous regardons la télévision tous les soirs.",
+          "startSec": 8.52,
+          "endSec": 11.44
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "J'habitais à la campagne.",
+          "startSec": 19.98,
+          "endSec": 22.32
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Tu le rencontrais souvent ?",
+          "startSec": 29.14,
+          "endSec": 30.94
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Elle finissait ses devoirs.",
+          "startSec": 38.06,
+          "endSec": 40
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Ses enfants grandissent rapidement.",
+          "startSec": 47.32,
+          "endSec": 50.64
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "Pascal mangeait trop de crêpes.",
+          "startSec": 57.74,
+          "endSec": 60.3
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "Sophie et Julie jouent avec leurs poupées dans la chambre.",
+          "startSec": 68.6,
+          "endSec": 73.06
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "Elles rougissaient souvent.",
+          "startSec": 82.14,
+          "endSec": 84.02
+        },
+        {
+          "itemIndex": 9,
+          "textFr": "Vous préférez une glace à la vanille ?",
+          "startSec": 91.42,
+          "endSec": 93.94
+        },
+        {
+          "itemIndex": 10,
+          "textFr": "Il arrivait toujours en retard.",
+          "startSec": 101.5,
+          "endSec": 104.36
+        }
+      ]
+    },
+    {
+      "trackNumber": 29,
+      "unitNumber": 26,
+      "exerciseNumber": 5,
+      "sourcePage": 95,
+      "items": [
+        "Ce jour-là, Bruno s'est levé tôt car c'était une journée importante pour lui. À 9h00 il passait son examen oral à l'université et il était très anxieux. Il s'est préparé, a déjeuné, puis est sorti en avance pour se rendre à son rendez-vous. Il est monté dans le premier bus qui passait à l'endroit habituel et s'est assis. Au bout d'un moment, il a vu que le bus ne prenait pas la direction du centre ville... Il a demandé au chauffeur de lui confirmer qu'il était dans le bon bus et le chauffeur a rit ! Non, nous n'allons pas en ville, a répondu le chauffeur... Bruno est descendu du bus et a attendu que passe un autre bus qui le ramène en ville. Il était impatient et agité, « Comment j'ai pu monter dans le mauvais bus ! quel imbécile ! » Il regardait sa montre mais aucun bus n'arrivait... D'un seul coup, il a tonné et s'est mis à pleuvoir ! Bruno n'avait rien pour se protéger de la pluie et était tout mouillé... Puis un bus est arrivé, il retournait en ville... Bruno avait froid et regardait encore sa montre... il avait déjà 30 mn de retard ! Une fois en ville, il a couru jusqu'à l'Université, a sauté dans l'ascenseur et s'est présenté à la secrétaire avec ... 45 mn de retard...",
+        "Celle-ci le regardait gentiment et était certainement triste pour lui... elle lui a demandé son nom, puis a vérifié le dossier... Elle l'a regardé de nouveau avec un sourire :",
+        "Votre examen est demain Monsieur, vous vous êtes trompé de date."
+      ],
+      "sourceFile": "29 Traccia 29.mp3",
+      "audioFile": "a2_cd_29.mp3",
+      "durationSec": 160.47,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Ce jour-là, Bruno s'est levé tôt car c'était une journée importante pour lui. À 9h00 il passait son examen oral à l'université et il était très anxieux. Il s'est préparé, a déjeuné, puis est sorti en avance pour se rendre à son rendez-vous. Il est monté dans le premier bus qui passait à l'endroit habituel et s'est assis. Au bout d'un moment, il a vu que le bus ne prenait pas la direction du centre ville... Il a demandé au chauffeur de lui confirmer qu'il était dans le bon bus et le chauffeur a rit ! Non, nous n'allons pas en ville, a répondu le chauffeur... Bruno est descendu du bus et a attendu que passe un autre bus qui le ramène en ville. Il était impatient et agité, « Comment j'ai pu monter dans le mauvais bus ! quel imbécile ! » Il regardait sa montre mais aucun bus n'arrivait... D'un seul coup, il a tonné et s'est mis à pleuvoir ! Bruno n'avait rien pour se protéger de la pluie et était tout mouillé... Puis un bus est arrivé, il retournait en ville... Bruno avait froid et regardait encore sa montre... il avait déjà 30 mn de retard ! Une fois en ville, il a couru jusqu'à l'Université, a sauté dans l'ascenseur et s'est présenté à la secrétaire avec ... 45 mn de retard...",
+          "startSec": 8.08,
+          "endSec": 117.38
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Celle-ci le regardait gentiment et était certainement triste pour lui... elle lui a demandé son nom, puis a vérifié le dossier... Elle l'a regardé de nouveau avec un sourire :",
+          "startSec": 119.5,
+          "endSec": 139.58
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Votre examen est demain Monsieur, vous vous êtes trompé de date.",
+          "startSec": 141.18,
+          "endSec": 156.26
+        }
+      ]
+    },
+    {
+      "trackNumber": 30,
+      "unitNumber": 27,
+      "exerciseNumber": 10,
+      "sourcePage": 95,
+      "items": [
+        "Salut Marc, c'est Philippe... Alors samedi on partira à 8h00 du matin. On ira directement à Paris sans faire de pause pour arriver à 12h00. Une fois arrivés, on mangera quelque chose rapidement et on aura l'après-midi libre. Le soir nous serons certainement invités chez les amis de Jean. Le dimanche matin Jean et moi on fera un peu de shopping, tu pourras venir si tu veux. Nous rentrerons le dimanche vers 15h00. Dis-moi si ça te va comme programme ! À plus !"
+      ],
+      "sourceFile": "30 Traccia 30.mp3",
+      "audioFile": "a2_cd_30.mp3",
+      "durationSec": 51.45,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Salut Marc, c'est Philippe... Alors samedi on partira à 8h00 du matin. On ira directement à Paris sans faire de pause pour arriver à 12h00. Une fois arrivés, on mangera quelque chose rapidement et on aura l'après-midi libre. Le soir nous serons certainement invités chez les amis de Jean. Le dimanche matin Jean et moi on fera un peu de shopping, tu pourras venir si tu veux. Nous rentrerons le dimanche vers 15h00. Dis-moi si ça te va comme programme ! À plus !",
+          "startSec": 6.64,
+          "endSec": 47.32
+        }
+      ]
+    },
+    {
+      "trackNumber": 31,
+      "unitNumber": 28,
+      "exerciseNumber": 4,
+      "sourcePage": 95,
+      "items": [
+        "Les élèves feront ce devoir.",
+        "Ce devoir sera fait par les élèves.",
+        "Cette école a été construite il y a 50 ans.",
+        "Hier, j'ai fait du shopping.",
+        "La souris est mangée par le chat.",
+        "On a fait des crêpes !",
+        "Elle est appelée à l'accueil.",
+        "Le dîner est accompagné d'une boisson."
+      ],
+      "sourceFile": "31 Traccia 31.mp3",
+      "audioFile": "a2_cd_31.mp3",
+      "durationSec": 64.48,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Les élèves feront ce devoir.",
+          "startSec": 8.4,
+          "endSec": 10.82
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "Ce devoir sera fait par les élèves.",
+          "startSec": 15.6,
+          "endSec": 18.42
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "Cette école a été construite il y a 50 ans.",
+          "startSec": 22.82,
+          "endSec": 26.82
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Hier, j'ai fait du shopping.",
+          "startSec": 31.08,
+          "endSec": 33.28
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "La souris est mangée par le chat.",
+          "startSec": 37.72,
+          "endSec": 40.34
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "On a fait des crêpes !",
+          "startSec": 44.72,
+          "endSec": 45.88
+        },
+        {
+          "itemIndex": 7,
+          "textFr": "Elle est appelée à l'accueil.",
+          "startSec": 50.28,
+          "endSec": 52.26
+        },
+        {
+          "itemIndex": 8,
+          "textFr": "Le dîner est accompagné d'une boisson.",
+          "startSec": 56.6,
+          "endSec": 59.56
+        }
+      ]
+    },
+    {
+      "trackNumber": 32,
+      "unitNumber": 29,
+      "exerciseNumber": 7,
+      "sourcePage": 95,
+      "items": [
+        "Maman a dit de faire tes devoirs !",
+        "« N'oublie pas ton sac ! »",
+        "« Qu'est-ce que tu fais cet après-midi ? »",
+        "Marc dit que le musée est magnifique.",
+        "Elle demande avec qui tu sors.",
+        "Le professeur explique qu'il faut rester assis."
+      ],
+      "sourceFile": "32 Traccia 32.mp3",
+      "audioFile": "a2_cd_32.mp3",
+      "durationSec": 48.14,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Maman a dit de faire tes devoirs !",
+          "startSec": 8.0,
+          "endSec": 9.84
+        },
+        {
+          "itemIndex": 2,
+          "textFr": "« N'oublie pas ton sac ! »",
+          "startSec": 14.52,
+          "endSec": 15.78
+        },
+        {
+          "itemIndex": 3,
+          "textFr": "« Qu'est-ce que tu fais cet après-midi ? »",
+          "startSec": 20.4,
+          "endSec": 22.0
+        },
+        {
+          "itemIndex": 4,
+          "textFr": "Marc dit que le musée est magnifique.",
+          "startSec": 26.66,
+          "endSec": 29.16
+        },
+        {
+          "itemIndex": 5,
+          "textFr": "Elle demande avec qui tu sors.",
+          "startSec": 33.66,
+          "endSec": 35.48
+        },
+        {
+          "itemIndex": 6,
+          "textFr": "Le professeur explique qu'il faut rester assis.",
+          "startSec": 40.2,
+          "endSec": 43.14
+        }
+      ]
+    },
+    {
+      "trackNumber": 33,
+      "unitNumber": 30,
+      "exerciseNumber": 6,
+      "sourcePage": 95,
+      "items": [
+        "Demain, sur tout le Nord du pays, il fera froid et il y aura du vent. Il est déconseillé de prendre la mer ou de se baigner. Il fera mauvais temps jusqu'à vendredi. Dans le centre, les températures seront plus douces, le ciel sera nuageux avec un risque de pluie. Si vous sortez, il faudra prévoir un parapluie. Dans le Jura, il neigera et il gèlera. Dans le sud du pays il fera beau."
+      ],
+      "sourceFile": "33 Traccia 33.mp3",
+      "audioFile": "a2_cd_33.mp3",
+      "durationSec": 83.53,
+      "itemTimings": [
+        {
+          "itemIndex": 1,
+          "textFr": "Demain, sur tout le Nord du pays, il fera froid et il y aura du vent. Il est déconseillé de prendre la mer ou de se baigner. Il fera mauvais temps jusqu'à vendredi. Dans le centre, les températures seront plus douces, le ciel sera nuageux avec un risque de pluie. Si vous sortez, il faudra prévoir un parapluie. Dans le Jura, il neigera et il gèlera. Dans le sud du pays il fera beau.",
+          "startSec": 7,
+          "endSec": 77.3
+        }
+      ]
+    }
+  ]
+}

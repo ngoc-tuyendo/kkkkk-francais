@@ -34,20 +34,35 @@
         "titleFr": "Les articles partitifs",
         "titleVi": "Mạo từ bộ phận",
         "headers": [
-          "",
-          "SINGULIER",
-          "PLURIEL"
+          "Loại",
+          "Mạo từ",
+          "Ví dụ",
+          "Nghĩa tiếng Việt"
         ],
         "rows": [
           [
-            "MASCULIN",
-            "du / de l'",
-            "des"
+            "Đực số ít (phụ âm)",
+            "du",
+            "du pain",
+            "một ít bánh mì"
           ],
           [
-            "FÉMININ",
-            "de la / de l'",
-            "des"
+            "Cái số ít (phụ âm)",
+            "de la",
+            "de la confiture",
+            "một ít mứt"
+          ],
+          [
+            "Số ít (nguyên âm / h câm)",
+            "de l'",
+            "de l'eau",
+            "một ít nước"
+          ],
+          [
+            "Số nhiều (đực & cái)",
+            "des",
+            "des pâtes",
+            "một ít mì ống"
           ]
         ]
       }

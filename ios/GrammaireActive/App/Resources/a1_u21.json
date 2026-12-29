@@ -31,25 +31,50 @@
         "titleFr": "Pour écrire une lettre amicale / une carte postale",
         "titleVi": "Cách viết thư thân mật / bưu thiếp",
         "headers": [
-          "Éléments",
-          "Exemples"
+          "Thành phần",
+          "Ví dụ tiếng Pháp",
+          "Nghĩa tiếng Việt"
         ],
         "rows": [
           [
-            "Le lieu et la date",
-            "Dijon, le 22 octobre 20...."
+            "Địa điểm & ngày tháng",
+            "Dijon, le 22 octobre 2026",
+            "Dijon, ngày 22 tháng 10 năm 2026"
           ],
           [
-            "Le destinataire",
-            "Cher Pierre; Chère Marie; Chers amis; Chères Delphine et Julie..."
+            "Lời chào (nam số ít)",
+            "Cher Pierre,",
+            "Pierre thân mến,"
           ],
           [
-            "Les salutations",
-            "Grosses bises ; À bientôt..."
+            "Lời chào (nữ số ít)",
+            "Chère Marie,",
+            "Marie thân mến,"
           ],
           [
-            "La signature",
-            "Signature manuscrite"
+            "Lời chào (nam/hỗn hợp số nhiều)",
+            "Chers amis,",
+            "Các bạn thân mến,"
+          ],
+          [
+            "Lời chào (nữ số nhiều)",
+            "Chères Delphine et Julie,",
+            "Delphine và Julie thân mến,"
+          ],
+          [
+            "Lời kết thân mật",
+            "Grosses bises,",
+            "Gửi nhiều nụ hôn / Thân thương,"
+          ],
+          [
+            "Lời kết hẹn gặp",
+            "À bientôt,",
+            "Hẹn sớm gặp lại,"
+          ],
+          [
+            "Chữ ký",
+            "Signature manuscrite",
+            "Chữ ký viết tay của người gửi"
           ]
         ]
       }

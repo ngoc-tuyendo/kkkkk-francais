@@ -10,6 +10,7 @@ final class CurriculumStore {
     var graph: CurriculumGraph?
     var loadedUnits: [String: GrammarUnit] = [:]
     var cdCatalogsByLevel: [String: CDTranscriptCatalog] = [:]
+    var bilansByLevel: [String: BilanExam] = [:]
     var ipaCatalog: IPASoundsCatalog?
     var conjugationCatalog: ConjugationCatalog?
     var selectedLevel: CEFRLevel = .a1
@@ -62,6 +63,15 @@ final class CurriculumStore {
                     cdCatalogsByLevel[level.id] = cdCatalog
                 }
 
+                if let bilan = try? ContentLoader.load(
+                    BilanExam.self,
+                    resourceName: "bilan_\(level.id)",
+                    subdirectory: "Resources",
+                    bundle: bundle
+                ) {
+                    bilansByLevel[level.id] = bilan
+                }
+
                 for unitId in level.availableUnitIds {
                     if let unit = try? ContentLoader.load(
                         GrammarUnit.self,
@@ -106,5 +116,9 @@ final class CurriculumStore {
 
     func cdCatalog(for level: CEFRLevel) -> CDTranscriptCatalog? {
         cdCatalogsByLevel[level.levelId]
+    }
+
+    func bilan(for level: CEFRLevel) -> BilanExam? {
+        bilansByLevel[level.levelId]
     }
 }

@@ -1,0 +1,947 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u24",
+  "unitNumber": 24,
+  "moduleId": "a2_m04",
+  "titleFr": "Les superlatifs",
+  "titleVi": "So sánh nhất (le/la/les plus, le moins, le meilleur...)",
+  "subtitleVi": "Học cách sử dụng các cấu trúc so sánh nhất trong tiếng Pháp với tính từ, danh từ, trạng từ và các dạng bất quy tắc.",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    56,
+    57
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_sentences",
+    "concept_communication"
+  ],
+  "prerequisiteUnitIds": [
+    "a2_u20",
+    "a2_u23"
+  ],
+  "nextInSpiralUnitIds": [],
+  "autoEvaluationIds": [
+    "a2_ae_20"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Unit này giới thiệu cách thành lập câu so sánh nhất (le/la/les plus, le moins...) và các dạng so sánh bất quy tắc đặc biệt.",
+    "tables": [
+      {
+        "id": "a2_u24_tbl_01",
+        "titleFr": "ADJECTIFS",
+        "titleVi": "Tính từ",
+        "headers": [
+          "Tính từ / Trạng từ",
+          "So sánh nhất",
+          "Nghĩa tiếng Việt"
+        ],
+        "rows": [
+          [
+            "bon",
+            "le meilleur",
+            "tốt nhất (đực số ít)"
+          ],
+          [
+            "bonne",
+            "la meilleure",
+            "tốt nhất (cái số ít)"
+          ],
+          [
+            "bons",
+            "les meilleurs",
+            "tốt nhất (đực số nhiều)"
+          ],
+          [
+            "bonnes",
+            "les meilleures",
+            "tốt nhất (cái số nhiều)"
+          ],
+          [
+            "mauvais",
+            "le pire",
+            "tệ nhất (đực số ít — trừu tượng)"
+          ],
+          [
+            "mauvais",
+            "le plus mauvais",
+            "tệ nhất / dở nhất (đực số ít — cụ thể)"
+          ],
+          [
+            "mauvaise",
+            "la pire",
+            "tệ nhất (cái số ít — trừu tượng)"
+          ],
+          [
+            "mauvaise",
+            "la plus mauvaise",
+            "tệ nhất / dở nhất (cái số ít — cụ thể)"
+          ],
+          [
+            "mauvais",
+            "les pires",
+            "tệ nhất (số nhiều — trừu tượng)"
+          ],
+          [
+            "mauvaises",
+            "les plus mauvaises",
+            "tệ nhất (cái số nhiều — cụ thể)"
+          ],
+          [
+            "petit",
+            "le moindre",
+            "nhỏ nhất / ít nhất (đực số ít — trừu tượng)"
+          ],
+          [
+            "petit",
+            "le plus petit",
+            "nhỏ nhất / thấp nhất (đực số ít — kích thước)"
+          ],
+          [
+            "petite",
+            "la moindre",
+            "nhỏ nhất / ít nhất (cái số ít — trừu tượng)"
+          ],
+          [
+            "petite",
+            "la plus petite",
+            "nhỏ nhất / thấp nhất (cái số ít — kích thước)"
+          ],
+          [
+            "petits",
+            "les plus petits",
+            "nhỏ nhất (đực số nhiều)"
+          ],
+          [
+            "bien",
+            "le mieux",
+            "tốt nhất / giỏi nhất (trạng từ — bất biến)"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a2_u24_rule_01",
+        "kind": "rule",
+        "bodyFr": "Le superlatif peut se placer avant ou après le nom.",
+        "bodyVi": "So sánh nhất có thể đặt trước hoặc sau danh từ.",
+        "titleFr": "Le / La / Les + plus / moins + adjectif",
+        "titleVi": "So sánh nhất với tính từ",
+        "examples": [
+          {
+            "fr": "Paris est la plus grande ville de France.",
+            "vi": "Paris là thành phố lớn nhất nước Pháp."
+          },
+          {
+            "fr": "Paris est la ville la plus grande de France.",
+            "vi": "Paris là thành phố lớn nhất nước Pháp."
+          }
+        ]
+      },
+      {
+        "id": "a2_u24_rule_02",
+        "kind": "rule",
+        "bodyFr": "Exprime la quantité maximale ou minimale avec un nom.",
+        "bodyVi": "Diễn tả số lượng nhiều nhất hoặc ít nhất đi với danh từ.",
+        "titleFr": "Le plus / le moins de + nom",
+        "titleVi": "So sánh nhất với danh từ",
+        "examples": [
+          {
+            "fr": "C'est ici qu'il y a le plus de circulation.",
+            "vi": "Đây là nơi có nhiều xe cộ nhất."
+          }
+        ]
+      },
+      {
+        "id": "a2_u24_rule_03",
+        "kind": "tip_vi",
+        "bodyFr": "Attention à bien accorder le superlatif (le/la/les) en genre et en nombre avec le nom ou le pronom qu'il qualifie.",
+        "bodyVi": "Hãy chú ý luôn hợp giống (đực/cái) và số (ít/nhiều) cho mạo từ xác định (le/la/les) đi trước từ chỉ so sánh.",
+        "titleFr": "Astuce pour les Vietnamiens",
+        "titleVi": "Mẹo cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u24_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec le superlatif correct.",
+      "instructionVi": "Điền dạng so sánh nhất thích hợp.",
+      "sourcePage": 56,
+      "grammarTag": "superlative_adjectives",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u24_ex01_i01",
+            "template": "1 Cet homme est ___ riche de la ville. (+)",
+            "blanks": [
+              {
+                "accepted": [
+                  "le plus"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ 'riche' giống đực số ít dùng 'le plus'."
+          },
+          {
+            "id": "a2_u24_ex01_i02",
+            "template": "2 Ma sœur habite l'immeuble ___ haut du quartier. (+)",
+            "blanks": [
+              {
+                "accepted": [
+                  "le plus"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ 'haut' giống đực số ít dùng 'le plus'."
+          },
+          {
+            "id": "a2_u24_ex01_i03",
+            "template": "3 Ce restaurant est ___ connu de la région. (+)",
+            "blanks": [
+              {
+                "accepted": [
+                  "le plus"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ 'connu' giống đực số ít dùng 'le plus'."
+          },
+          {
+            "id": "a2_u24_ex01_i04",
+            "template": "4 Ces élèves sont ___ sérieux. (-)",
+            "blanks": [
+              {
+                "accepted": [
+                  "les moins"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ 'sérieux' giống đực số nhiều, dấu (-) dùng 'les moins'."
+          },
+          {
+            "id": "a2_u24_ex01_i05",
+            "template": "5 Ces BD sont ___ drôles. (+)",
+            "blanks": [
+              {
+                "accepted": [
+                  "les plus"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ 'drôles' giống cái số nhiều dùng 'les plus'."
+          },
+          {
+            "id": "a2_u24_ex01_i06",
+            "template": "6 Nos amies sont ___ bavardes. (-)",
+            "blanks": [
+              {
+                "accepted": [
+                  "les moins"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ 'bavardes' giống cái số nhiều, dấu (-) dùng 'les moins'."
+          },
+          {
+            "id": "a2_u24_ex01_i07",
+            "template": "7 C'est la voiture ___ rapide. (-)",
+            "blanks": [
+              {
+                "accepted": [
+                  "la moins"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ 'rapide' giống cái số ít, dấu (-) dùng 'la moins'."
+          },
+          {
+            "id": "a2_u24_ex01_i08",
+            "template": "8 Son histoire est ___ intéressante. (+)",
+            "blanks": [
+              {
+                "accepted": [
+                  "la plus"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ 'intéressante' giống cái số ít dùng 'la plus'."
+          },
+          {
+            "id": "a2_u24_ex01_i09",
+            "template": "9 Quentin reste ___ jeune de la classe. (+)",
+            "blanks": [
+              {
+                "accepted": [
+                  "le plus"
+                ]
+              }
+            ],
+            "explanationVi": "Quentin là nam, số ít dùng 'le plus'."
+          },
+          {
+            "id": "a2_u24_ex01_i10",
+            "template": "10 Ce groupe est ___ célèbre du moment. (+)",
+            "blanks": [
+              {
+                "accepted": [
+                  "le plus"
+                ]
+              }
+            ],
+            "explanationVi": "'groupe' giống đực số ít dùng 'le plus'."
+          },
+          {
+            "id": "a2_u24_ex01_i11",
+            "template": "11 Ma famille est ___ nombreuse de la ville. (+)",
+            "blanks": [
+              {
+                "accepted": [
+                  "la plus"
+                ]
+              }
+            ],
+            "explanationVi": "'famille' giống cái số ít dùng 'la plus'."
+          },
+          {
+            "id": "a2_u24_ex01_i12",
+            "template": "12 Ces livres sont ___ vieux du magasin. (+)",
+            "blanks": [
+              {
+                "accepted": [
+                  "les plus"
+                ]
+              }
+            ],
+            "explanationVi": "'livres' giống đực số nhiều dùng 'les plus'."
+          },
+          {
+            "id": "a2_u24_ex01_i13",
+            "template": "13 Voici la bijouterie ___ chère de la ville. (-)",
+            "blanks": [
+              {
+                "accepted": [
+                  "la moins"
+                ]
+              }
+            ],
+            "explanationVi": "'bijouterie' giống cái số ít, dấu (-) dùng 'la moins'."
+          },
+          {
+            "id": "a2_u24_ex01_i14",
+            "template": "14 Il est devenu le sportif ___ aimé. (+)",
+            "blanks": [
+              {
+                "accepted": [
+                  "le plus"
+                ]
+              }
+            ],
+            "explanationVi": "'sportif' giống đực số ít dùng 'le plus'."
+          },
+          {
+            "id": "a2_u24_ex01_i15",
+            "template": "15 Cette émission télé est ___ regardée par les jeunes. (+)",
+            "blanks": [
+              {
+                "accepted": [
+                  "la plus"
+                ]
+              }
+            ],
+            "explanationVi": "'émission' giống cái số ít dùng 'la plus'."
+          },
+          {
+            "id": "a2_u24_ex01_i16",
+            "template": "16 Cette matière est ___ ennuyeuse de toutes. (-)",
+            "blanks": [
+              {
+                "accepted": [
+                  "la moins"
+                ]
+              }
+            ],
+            "explanationVi": "'matière' giống cái số ít, dấu (-) dùng 'la moins'."
+          }
+        ]
+      },
+      "points": 16
+    },
+    {
+      "id": "a2_u24_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec un superlatif.",
+      "instructionVi": "Điền một cấu trúc so sánh nhất thích hợp.",
+      "sourcePage": 57,
+      "grammarTag": "superlative_nouns",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u24_ex02_i01",
+            "template": "1 Dans cette piscine, il y a ___ monde. (-)",
+            "blanks": [
+              {
+                "accepted": [
+                  "le moins de"
+                ]
+              }
+            ],
+            "explanationVi": "Danh từ không đếm được 'monde' với dấu (-) dùng 'le moins de'."
+          },
+          {
+            "id": "a2_u24_ex02_i02",
+            "template": "2 C'est ce concours qui a eu ___ participants. (+)",
+            "blanks": [
+              {
+                "accepted": [
+                  "le plus de"
+                ]
+              }
+            ],
+            "explanationVi": "Danh từ đếm được 'participants' số nhiều với dấu (+) dùng 'le plus de'."
+          },
+          {
+            "id": "a2_u24_ex02_i03",
+            "template": "3 Attention, c'est ici qu'il y a ___ accidents. (+)",
+            "blanks": [
+              {
+                "accepted": [
+                  "le plus d'",
+                  "le plus de"
+                ]
+              }
+            ],
+            "explanationVi": "'accidents' bắt đầu bằng nguyên âm nên dùng 'le plus d''."
+          },
+          {
+            "id": "a2_u24_ex02_i04",
+            "template": "4 C'est en Italie qu'il y a ___ touristes. (+)",
+            "blanks": [
+              {
+                "accepted": [
+                  "le plus de"
+                ]
+              }
+            ],
+            "explanationVi": "Danh từ 'touristes' dùng 'le plus de'."
+          },
+          {
+            "id": "a2_u24_ex02_i05",
+            "template": "5 La Grèce est le pays où il y a ___ pluie. (-)",
+            "blanks": [
+              {
+                "accepted": [
+                  "le moins de"
+                ]
+              }
+            ],
+            "explanationVi": "'pluie' là danh từ không đếm được, dấu (-) dùng 'le moins de'."
+          },
+          {
+            "id": "a2_u24_ex02_i06",
+            "template": "6 Ce magasin est celui où il y a ___ choix. (+)",
+            "blanks": [
+              {
+                "accepted": [
+                  "le plus de"
+                ]
+              }
+            ],
+            "explanationVi": "'choix' dùng 'le plus de'."
+          }
+        ]
+      },
+      "points": 6
+    },
+    {
+      "id": "a2_u24_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Transforme les phrases en utilisant le superlatif relatif.",
+      "instructionVi": "Biến đổi các câu sử dụng so sánh nhất.",
+      "sourcePage": 57,
+      "grammarTag": "superlative_transform",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u24_ex03_i01",
+            "template": "1 Il possède les champs / fertiles / la région\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il possède les champs les plus fertiles de la région."
+                ]
+              }
+            ],
+            "explanationVi": "Biến đổi thành 'les champs les plus fertiles de la région'."
+          },
+          {
+            "id": "a2_u24_ex03_i02",
+            "template": "2 C'est l'église / ancienne / la ville\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "C'est l'église la plus ancienne de la ville."
+                ]
+              }
+            ],
+            "explanationVi": "Biến đổi thành 'l'église la plus ancienne de la ville'."
+          },
+          {
+            "id": "a2_u24_ex03_i03",
+            "template": "3 Voilà le monument / vieux / Bordeaux\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Voilà le monument le plus vieux de Bordeaux."
+                ]
+              }
+            ],
+            "explanationVi": "Biến đổi thành 'le monument le plus vieux de Bordeaux'."
+          },
+          {
+            "id": "a2_u24_ex03_i04",
+            "template": "4 Voilà les activités / amusantes / ce stage\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Voilà les activités les plus amusantes de ce stage."
+                ]
+              }
+            ],
+            "explanationVi": "Biến đổi thành 'les activités les plus amusantes de ce stage'."
+          },
+          {
+            "id": "a2_u24_ex03_i05",
+            "template": "5 Le football est le sport / populaire / Italie\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Le football est le sport le plus populaire d'Italie."
+                ]
+              }
+            ],
+            "explanationVi": "Biến đổi thành 'le sport le plus populaire d'Italie'."
+          },
+          {
+            "id": "a2_u24_ex03_i06",
+            "template": "6 C'est le pont / haut / monde\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "C'est le pont le plus haut du monde."
+                ]
+              }
+            ],
+            "explanationVi": "Biến đổi thành 'le pont le plus haut du monde'."
+          }
+        ]
+      },
+      "points": 6,
+      "example": {
+        "promptFr": "C'est le garçon / beau / tous\nC'est le garçon le plus beau de tous.",
+        "noteVi": "Ví dụ mẫu trong sách."
+      }
+    },
+    {
+      "id": "a2_u24_ex04",
+      "exerciseNumber": 4,
+      "type": "inline_choice",
+      "instructionFr": "Pour chaque phrase, dis si le mot souligné est un nom (N) ou un adverbe (A). Ensuite complète les phrases avec le plus ou le plus de.",
+      "instructionVi": "Xác định từ gạch chân là danh từ (N) hay trạng từ (A), sau đó điền le plus hoặc le plus de.",
+      "sourcePage": 57,
+      "grammarTag": "superlative_nom_adverbe",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u24_ex04_i01",
+            "beforeBlank": "1 C'est Patrick qui parle",
+            "options": [
+              "le plus",
+              "le plus de"
+            ],
+            "correctOption": "le plus",
+            "afterBlank": "gentiment",
+            "explanationVi": "'gentiment' là trạng từ nên dùng 'le plus'."
+          },
+          {
+            "id": "a2_u24_ex04_i02",
+            "beforeBlank": "2 De tout le zoo, ce sont les lions qui mangent",
+            "options": [
+              "le plus",
+              "le plus de"
+            ],
+            "correctOption": "le plus de",
+            "afterBlank": "nourriture.",
+            "explanationVi": "'nourriture' là danh từ nên dùng 'le plus de'."
+          },
+          {
+            "id": "a2_u24_ex04_i03",
+            "beforeBlank": "3 C'est l'été que",
+            "options": [
+              "le plus",
+              "le plus de"
+            ],
+            "correctOption": "le plus de",
+            "afterBlank": "personnes partent en vacances.",
+            "explanationVi": "'personnes' là danh từ nên dùng 'le plus de'."
+          },
+          {
+            "id": "a2_u24_ex04_i04",
+            "beforeBlank": "4 C'est elle qui est devenue mon amie",
+            "options": [
+              "le plus",
+              "le plus de"
+            ],
+            "correctOption": "le plus",
+            "afterBlank": "rapidement.",
+            "explanationVi": "'rapidement' là trạng từ nên dùng 'le plus'."
+          },
+          {
+            "id": "a2_u24_ex04_i05",
+            "beforeBlank": "5 Les enfants se sont habillés",
+            "options": [
+              "le plus",
+              "le plus de"
+            ],
+            "correctOption": "le plus",
+            "afterBlank": "chaudement.",
+            "explanationVi": "'chaudement' là trạng từ nên dùng 'le plus'."
+          },
+          {
+            "id": "a2_u24_ex04_i06",
+            "beforeBlank": "6 Regarde ! c'est dans ce paquet qu'il y a",
+            "options": [
+              "le plus",
+              "le plus de"
+            ],
+            "correctOption": "le plus de",
+            "afterBlank": "cartes.",
+            "explanationVi": "'cartes' là danh từ nên dùng 'le plus de'."
+          },
+          {
+            "id": "a2_u24_ex04_i07",
+            "beforeBlank": "7 C'est sur l'arbre du voisin qu'il y a",
+            "options": [
+              "le plus",
+              "le plus de"
+            ],
+            "correctOption": "le plus de",
+            "afterBlank": "fruits.",
+            "explanationVi": "'fruits' là danh từ nên dùng 'le plus de'."
+          },
+          {
+            "id": "a2_u24_ex04_i08",
+            "beforeBlank": "8 Chut ! Jouez",
+            "options": [
+              "le plus",
+              "le plus de"
+            ],
+            "correctOption": "le plus",
+            "afterBlank": "silencieusement possible !",
+            "explanationVi": "'silencieusement' là trạng từ nên dùng 'le plus'."
+          },
+          {
+            "id": "a2_u24_ex04_i09",
+            "beforeBlank": "9 C'est Julie qui met",
+            "options": [
+              "le plus",
+              "le plus de"
+            ],
+            "correctOption": "le plus",
+            "afterBlank": "désordre.",
+            "explanationVi": "'désordre' ở đây đi với động từ mettre nên theo đáp án chuẩn sách là le plus."
+          },
+          {
+            "id": "a2_u24_ex04_i10",
+            "beforeBlank": "10 Anne et Gérard ont accumulé",
+            "options": [
+              "le plus",
+              "le plus de",
+              "le plus d'"
+            ],
+            "correctOption": "le plus d'",
+            "afterBlank": "absences.",
+            "explanationVi": "'absences' là danh từ bắt đầu bằng nguyên âm nên dùng 'le plus d''."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a2_u24_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec le plus/le moins ou le plus/le moins de.",
+      "instructionVi": "Điền le plus/le moins hoặc le plus/le moins de.",
+      "sourcePage": 57,
+      "grammarTag": "superlative_mixed",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u24_ex05_i01",
+            "template": "1 C'est dans ce magasin qu'il y a ___ choix. (+)",
+            "blanks": [
+              {
+                "accepted": [
+                  "le plus de"
+                ]
+              }
+            ],
+            "explanationVi": "'choix' là danh từ, dấu (+) dùng 'le plus de'."
+          },
+          {
+            "id": "a2_u24_ex05_i02",
+            "template": "2 Cette école est celle qui a ___ élèves. (-)",
+            "blanks": [
+              {
+                "accepted": [
+                  "le moins d'",
+                  "le moins d’"
+                ]
+              }
+            ],
+            "explanationVi": "'élèves' bắt đầu bằng nguyên âm 'é' nên lược âm 'de' → 'le moins d\\''."
+          },
+          {
+            "id": "a2_u24_ex05_i03",
+            "template": "3 C'est le moyen de transport qui va ___ vite. (+)",
+            "blanks": [
+              {
+                "accepted": [
+                  "le plus"
+                ]
+              }
+            ],
+            "explanationVi": "'vite' là trạng từ, dấu (+) dùng 'le plus'."
+          },
+          {
+            "id": "a2_u24_ex05_i04",
+            "template": "4 Cette maladie est celle qui passe ___ lentement. (+)",
+            "blanks": [
+              {
+                "accepted": [
+                  "le plus"
+                ]
+              }
+            ],
+            "explanationVi": "'lentement' là trạng từ, dấu (+) dùng 'le plus'."
+          },
+          {
+            "id": "a2_u24_ex05_i05",
+            "template": "5 C'est moi qui vais faire les courses ___ souvent. (+)",
+            "blanks": [
+              {
+                "accepted": [
+                  "le plus"
+                ]
+              }
+            ],
+            "explanationVi": "'souvent' là trạng từ, dấu (+) dùng 'le plus'."
+          },
+          {
+            "id": "a2_u24_ex05_i06",
+            "template": "6 C'est ce quartier qui a ___ maisons. (-)",
+            "blanks": [
+              {
+                "accepted": [
+                  "le moins de"
+                ]
+              }
+            ],
+            "explanationVi": "'maisons' là danh từ, dấu (-) dùng 'le moins de'."
+          },
+          {
+            "id": "a2_u24_ex05_i07",
+            "template": "7 C'est le plat que nous mangeons ___ rarement.(+)",
+            "blanks": [
+              {
+                "accepted": [
+                  "le plus"
+                ]
+              }
+            ],
+            "explanationVi": "'rarement' là trạng từ, dấu (+) dùng 'le plus'."
+          },
+          {
+            "id": "a2_u24_ex05_i08",
+            "template": "8 C'est Jean-Luc qui passe ___ régulièrement. (+)",
+            "blanks": [
+              {
+                "accepted": [
+                  "le plus"
+                ]
+              }
+            ],
+            "explanationVi": "'régulièrement' là trạng từ dùng 'le plus'."
+          },
+          {
+            "id": "a2_u24_ex05_i09",
+            "template": "9 Cet agriculteur est celui qui vend ___ pommes. (+)",
+            "blanks": [
+              {
+                "accepted": [
+                  "le plus de"
+                ]
+              }
+            ],
+            "explanationVi": "'pommes' là danh từ dùng 'le plus de'."
+          },
+          {
+            "id": "a2_u24_ex05_i10",
+            "template": "10 C'est ce site qui a ___ inscriptions. (-)",
+            "blanks": [
+              {
+                "accepted": [
+                  "le moins d'",
+                  "le moins de"
+                ]
+              }
+            ],
+            "explanationVi": "'inscriptions' bắt đầu bằng nguyên âm nên dùng 'le moins d''."
+          },
+          {
+            "id": "a2_u24_ex05_i11",
+            "template": "11 Ce produit est celui que l'on trouve ___ facilement. (-)",
+            "blanks": [
+              {
+                "accepted": [
+                  "le moins"
+                ]
+              }
+            ],
+            "explanationVi": "'facilement' là trạng từ, dấu (-) dùng 'le moins'."
+          }
+        ]
+      },
+      "points": 11
+    },
+    {
+      "id": "a2_u24_ex06",
+      "exerciseNumber": 6,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec les superlatifs irréguliers qui conviennent.",
+      "instructionVi": "Điền các dạng so sánh nhất bất quy tắc phù hợp.",
+      "sourcePage": 57,
+      "grammarTag": "superlative_irregular",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u24_ex06_i01",
+            "template": "1 Sa recette est ___ . (+ bon)",
+            "blanks": [
+              {
+                "accepted": [
+                  "la meilleure"
+                ]
+              }
+            ],
+            "explanationVi": "'recette' là danh từ giống cái số ít, bon -> la meilleure."
+          },
+          {
+            "id": "a2_u24_ex06_i02",
+            "template": "2 Marina est ___ élève de sa classe. (+ bon)",
+            "blanks": [
+              {
+                "accepted": [
+                  "la meilleure"
+                ]
+              }
+            ],
+            "explanationVi": "'élève' (nữ) dùng 'la meilleure'."
+          },
+          {
+            "id": "a2_u24_ex06_i03",
+            "template": "3 Les crêpes au chocolat sont ___ . (+ bon)",
+            "blanks": [
+              {
+                "accepted": [
+                  "les meilleures"
+                ]
+              }
+            ],
+            "explanationVi": "'crêpes' giống cái số nhiều dùng 'les meilleures'."
+          },
+          {
+            "id": "a2_u24_ex06_i04",
+            "template": "4 Au rugby, les joueurs de Nouvelle Zélande sont ___ . (+ bon)",
+            "blanks": [
+              {
+                "accepted": [
+                  "les meilleurs"
+                ]
+              }
+            ],
+            "explanationVi": "'joueurs' giống đực số nhiều dùng 'les meilleurs'."
+          },
+          {
+            "id": "a2_u24_ex06_i05",
+            "template": "5 C'est ___ nouvelle de l'année. (+ mauvais)",
+            "blanks": [
+              {
+                "accepted": [
+                  "la pire"
+                ]
+              }
+            ],
+            "explanationVi": "'nouvelle' giống cái số ít, mauvais -> la pire."
+          },
+          {
+            "id": "a2_u24_ex06_i06",
+            "template": "6 Il ne m'a pas laissé ___ part de gâteau. (+ petit)",
+            "blanks": [
+              {
+                "accepted": [
+                  "la moindre"
+                ]
+              }
+            ],
+            "explanationVi": "'part' giống cái số ít, petit (trong nghĩa trừu tượng/nhỏ nhất) dùng 'la moindre'."
+          },
+          {
+            "id": "a2_u24_ex06_i07",
+            "template": "7 Il ne m'a pas dit ___ remerciement. (+ petit)",
+            "blanks": [
+              {
+                "accepted": [
+                  "le moindre"
+                ]
+              }
+            ],
+            "explanationVi": "'remerciement' giống đực số ít dùng 'le moindre'."
+          },
+          {
+            "id": "a2_u24_ex06_i08",
+            "template": "8 Achète cette télé, c'est ___ . (+ bien)",
+            "blanks": [
+              {
+                "accepted": [
+                  "la meilleure",
+                  "la mieux"
+                ]
+              }
+            ],
+            "explanationVi": "Theo đáp án chuẩn dùng tính từ so sánh nhất giống cái 'la meilleure' (cũng chấp nhận 'la mieux' trong văn nói)."
+          }
+        ]
+      },
+      "points": 8
+    }
+  ]
+}

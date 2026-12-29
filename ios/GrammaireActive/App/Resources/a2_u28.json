@@ -1,0 +1,835 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u28",
+  "unitNumber": 28,
+  "moduleId": "a2_m05",
+  "titleFr": "La voix passive",
+  "titleVi": "Thể bị động (être + participe passé + par/de)",
+  "subtitleVi": "Nắm vững cách chuyển đổi giữa thể chủ động và thể bị động trong tiếng Pháp.",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    68,
+    69,
+    95
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_verbs_aux",
+    "concept_sentences",
+    "concept_gender_number"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u01",
+    "a2_u10"
+  ],
+  "nextInSpiralUnitIds": [
+    "b2_u01"
+  ],
+  "autoEvaluationIds": [],
+  "grammarLesson": {
+    "summaryVi": "Thể bị động chuyển tân ngữ trực tiếp của câu chủ động thành chủ ngữ, thêm trợ động từ être theo đúng thì và phân từ quá tác nhân bằng par hoặc de.",
+    "tables": [],
+    "rules": [
+      {
+        "id": "a2_u28_rule_01",
+        "kind": "rule",
+        "bodyFr": "La voix passive est une transformation qui met en valeur le complément d'objet direct. Le COD devient sujet, le sujet devient complément d'agent (par), et le verbe est remplacé par être + participe passé.",
+        "bodyVi": "Thể bị động làm nổi bật tân ngữ trực tiếp. Tân ngữ trực tiếp trở thành chủ ngữ mới, chủ ngữ cũ trở thành tác nhân (được giới thiệu bằng par), và động từ được chia thành être + phân từ quá khứ.",
+        "titleFr": "La voix passive",
+        "titleVi": "Thể bị động",
+        "examples": [
+          {
+            "fr": "Les professeurs organisent ce voyage → Ce voyage est organisé par les professeurs.",
+            "vi": "Các giáo viên tổ chức chuyến đi này → Chuyến đi này được tổ chức bởi các giáo viên."
+          }
+        ]
+      },
+      {
+        "id": "a2_u28_rule_02",
+        "kind": "attention",
+        "bodyFr": "Le participe passé s'accorde en genre et en nombre avec le sujet. Quand le sujet est on, on supprime le complément d'agent. Avec les verbes de sentiment ou connaître, oublier, ignorer, on utilise la préposition de.",
+        "bodyVi": "Phân từ quá khứ hợp giống và số với chủ ngữ. Khi chủ ngữ là on, ta bỏ tác nhân. Với các động từ chỉ cảm xúc hoặc connaître, oublier, ignorer, ta dùng giới từ de.",
+        "titleFr": "Attention !",
+        "titleVi": "Lưu ý !",
+        "examples": [
+          {
+            "fr": "Elle est aimée de tous ses amis.",
+            "vi": "Cô ấy được tất cả các bạn của mình yêu mến."
+          }
+        ]
+      },
+      {
+        "id": "a2_u28_rule_03",
+        "kind": "tip_vi",
+        "bodyFr": "N'oubliez pas d'accorder le participe passé avec le nouveau sujet en genre (féminin + e) et en nombre (pluriel + s), exactement comme pour les verbes avec être au passé composé.",
+        "bodyVi": "Đừng quên chia và hợp hợp giống/số cho phân từ quá khứ với chủ ngữ mới (thêm e nếu giống cái, s nếu số nhiều), tương tự như quy tắc đi với trợ động từ être.",
+        "titleFr": "Mẹo cho người Việt",
+        "titleVi": "Mẹo ghi nhớ cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u28_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Mets les phrases suivantes à la voix passive.",
+      "instructionVi": "Chuyển các câu sau sang thể bị động.",
+      "sourcePage": 68,
+      "grammarTag": "passive_voice_basic",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u28_ex01_i01",
+            "template": "1 Le jeune homme achète la voiture rouge.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "La voiture rouge est achetée par le jeune homme."
+                ]
+              }
+            ],
+            "explanationVi": "COD 'la voiture rouge' chuyển thành chủ ngữ, động từ 'achète' (thì hiện tại) chuyển thành 'est achetée' hợp giống cái, tác nhân là 'par le jeune homme'."
+          },
+          {
+            "id": "a2_u28_ex01_i02",
+            "template": "2 Les chats mangent les souris.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les souris sont mangées par les chats."
+                ]
+              }
+            ],
+            "explanationVi": "COD 'les souris' (giống cái số nhiều) chuyển thành chủ ngữ số nhiều, 'mangent' thành 'sont mangées', tác nhân 'par les chats'."
+          },
+          {
+            "id": "a2_u28_ex01_i03",
+            "template": "3 Le professeur interroge les élèves.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les élèves sont interrogés par le professeur."
+                ]
+              }
+            ],
+            "explanationVi": "COD 'les élèves' chuyển thành chủ ngữ, động từ thành 'sont interrogés', tác nhân 'par le professeur'."
+          },
+          {
+            "id": "a2_u28_ex01_i04",
+            "template": "4 Les enfants étudient la poésie.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "La poésie est étudiée par les enfants."
+                ]
+              }
+            ],
+            "explanationVi": "COD 'la poésie' chuyển thành chủ ngữ, 'est étudiée', tác nhân 'par les enfants'."
+          },
+          {
+            "id": "a2_u28_ex01_i05",
+            "template": "5 L'entreprise ECO construit le nouvel aéroport.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Le nouvel aéroport est construit par l’entreprise ECO.",
+                  "Le nouvel aéroport est construit par l'entreprise ECO."
+                ]
+              }
+            ],
+            "explanationVi": "COD 'le nouvel aéroport' chuyển thành chủ ngữ, 'est construit', tác nhân 'par l'entreprise ECO'."
+          },
+          {
+            "id": "a2_u28_ex01_i06",
+            "template": "6 Les nouveaux inscrits remplissent les formulaires bleus.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les formulaires bleus sont remplis par les nouveaux inscrits."
+                ]
+              }
+            ],
+            "explanationVi": "COD 'les formulaires bleus' chuyển thành chủ ngữ số nhiều, 'sont remplis', tác nhân 'par les nouveaux inscrits'."
+          },
+          {
+            "id": "a2_u28_ex01_i07",
+            "template": "7 Ses amis louent la villa de Nicolas.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "La villa de Nicolas est louée par ses amis."
+                ]
+              }
+            ],
+            "explanationVi": "COD 'la villa de Nicolas' chuyển thành chủ ngữ, 'est louée', tác nhân 'par ses amis'."
+          },
+          {
+            "id": "a2_u28_ex01_i08",
+            "template": "8 Notre horticulteur cultive ces plantes originales.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ces plantes originales sont cultivées par notre horticulteur."
+                ]
+              }
+            ],
+            "explanationVi": "COD 'ces plantes originales' chuyển thành chủ ngữ số nhiều, 'sont cultivées', tác nhân 'par notre horticulteur'."
+          },
+          {
+            "id": "a2_u28_ex01_i09",
+            "template": "9 La secrétaire a signalé cette disparition.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Cette disparition a été signalée par la secrétaire."
+                ]
+              }
+            ],
+            "explanationVi": "Thì passé composé 'a signalé' chuyển thành 'a été signalée' với chủ ngữ mới 'cette disparition'."
+          },
+          {
+            "id": "a2_u28_ex01_i10",
+            "template": "10 Ils mettent une annonce dans le journal.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Une annonce est mise dans le journal par eux.",
+                  "Une annonce est mise dans le journal."
+                ]
+              }
+            ],
+            "explanationVi": "COD 'une annonce' chuyển thành chủ ngữ, 'est mise', đại từ nhân xưng 'ils' chuyển thành đại từ nhấn mạnh 'par eux'."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a2_u28_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Complétez les phrases avec de ou par.",
+      "instructionVi": "Điền de hoặc par vào câu.",
+      "sourcePage": 68,
+      "grammarTag": "passive_agent_preposition",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u28_ex02_i01",
+            "template": "1 Le studio était équipé ___ meubles modernes.",
+            "blanks": [
+              {
+                "accepted": [
+                  "de"
+                ]
+              }
+            ],
+            "explanationVi": "Sau động từ trạng thái hoặc mô tả đặc điểm (équipé de), ta dùng giới từ de."
+          },
+          {
+            "id": "a2_u28_ex02_i02",
+            "template": "2 Ce théâtre a été rénové ___ Renzo Piano.",
+            "blanks": [
+              {
+                "accepted": [
+                  "par"
+                ]
+              }
+            ],
+            "explanationVi": "Tác nhân thực hiện hành động cụ thể (rénové par)."
+          },
+          {
+            "id": "a2_u28_ex02_i03",
+            "template": "3 Cet appartement est composé ___ six pièces.",
+            "blanks": [
+              {
+                "accepted": [
+                  "de"
+                ]
+              }
+            ],
+            "explanationVi": "Cấu trúc 'composé de' (bao gồm)."
+          },
+          {
+            "id": "a2_u28_ex02_i04",
+            "template": "4 Cette femme est estimée ___ tout le monde.",
+            "blanks": [
+              {
+                "accepted": [
+                  "de"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ chỉ thái độ/cảm xúc (estimer) đi với giới từ de ở thể bị động."
+          },
+          {
+            "id": "a2_u28_ex02_i05",
+            "template": "5 Cette chaise a été dessinée ___ un grand architecte.",
+            "blanks": [
+              {
+                "accepted": [
+                  "par"
+                ]
+              }
+            ],
+            "explanationVi": "Tác nhân sáng tạo ra vật thể (dessinée par)."
+          },
+          {
+            "id": "a2_u28_ex02_i06",
+            "template": "6 Ces cadeaux ont été achetés ___ mon père.",
+            "blanks": [
+              {
+                "accepted": [
+                  "par"
+                ]
+              }
+            ],
+            "explanationVi": "Hành động mua do tác nhân thực hiện (achetés par)."
+          },
+          {
+            "id": "a2_u28_ex02_i07",
+            "template": "7 Ce monument a été décoré ___ Christo.",
+            "blanks": [
+              {
+                "accepted": [
+                  "par"
+                ]
+              }
+            ],
+            "explanationVi": "Hành động trang trí do tác nhân thực hiện (décoré par)."
+          },
+          {
+            "id": "a2_u28_ex02_i08",
+            "template": "8 La voiture a été garée ___ ton frère.",
+            "blanks": [
+              {
+                "accepted": [
+                  "par"
+                ]
+              }
+            ],
+            "explanationVi": "Hành động đỗ xe do tác nhân thực hiện (garée par)."
+          },
+          {
+            "id": "a2_u28_ex02_i09",
+            "template": "9 Son sac était rempli ___ fruits.",
+            "blanks": [
+              {
+                "accepted": [
+                  "de"
+                ]
+              }
+            ],
+            "explanationVi": "Cấu trúc 'rempli de' (đầy ắp)."
+          },
+          {
+            "id": "a2_u28_ex02_i10",
+            "template": "10 Le cinéma a été créé ___ les frères Lumières.",
+            "blanks": [
+              {
+                "accepted": [
+                  "par"
+                ]
+              }
+            ],
+            "explanationVi": "Tác nhân sáng lập ra điện ảnh (créé par les frères Lumières)."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a2_u28_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Mets ces phrases à la voix active en utilisant on.",
+      "instructionVi": "Chuyển các câu này sang thể chủ động bằng cách sử dụng on.",
+      "sourcePage": 69,
+      "grammarTag": "passive_to_active_on",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u28_ex03_i01",
+            "template": "2 La valise est faite avec soin.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "On fait la valise avec soin."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển chủ ngữ thành 'on', đưa 'la valise' về làm tân ngữ COD, động từ 'est faite' về hiện tại 'fait'."
+          },
+          {
+            "id": "a2_u28_ex03_i02",
+            "template": "3 La voiture est contrôlée.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "On contrôle la voiture."
+                ]
+              }
+            ],
+            "explanationVi": "Chủ động hóa với 'on contrôle la voiture'."
+          },
+          {
+            "id": "a2_u28_ex03_i03",
+            "template": "4 La porte est fermée.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "On ferme la porte."
+                ]
+              }
+            ],
+            "explanationVi": "Chủ động hóa với 'on ferme la porte'."
+          },
+          {
+            "id": "a2_u28_ex03_i04",
+            "template": "5 Les plantes sont mises à l’intérieur.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "On met les plantes à l’intérieur.",
+                  "On met les plantes à l'intérieur."
+                ]
+              }
+            ],
+            "explanationVi": "Chủ động hóa với 'on met les plantes à l'intérieur'."
+          },
+          {
+            "id": "a2_u28_ex03_i05",
+            "template": "6 Les pauses du voyage sont organisées.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "On organise les pauses du voyage."
+                ]
+              }
+            ],
+            "explanationVi": "Chủ động hóa với 'on organise les pauses du voyage'."
+          },
+          {
+            "id": "a2_u28_ex03_i06",
+            "template": "7 L’hôtel est réservé.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "On réserve l’hôtel.",
+                  "On réserve l'hôtel."
+                ]
+              }
+            ],
+            "explanationVi": "Chủ động hóa với 'on réserve l'hôtel'."
+          },
+          {
+            "id": "a2_u28_ex03_i07",
+            "template": "8 Le pique-nique est préparé pour tout le monde.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "On prépare le pique-nique pour tout le monde."
+                ]
+              }
+            ],
+            "explanationVi": "Chủ động hóa với 'on prépare le pique-nique pour tout le monde'."
+          }
+        ]
+      },
+      "points": 8,
+      "example": {
+        "promptFr": "Les vacances sont attendues avec impatience.",
+        "answerFr": "On attend les vacances avec impatience.",
+        "noteVi": "Chuyển từ bị động sang chủ động dùng 'on'."
+      }
+    },
+    {
+      "id": "a2_u28_ex04",
+      "exerciseNumber": 4,
+      "type": "inline_choice",
+      "instructionFr": "Écoute le CD, puis coche si les phrases sont à la voix active ou à la voix passive.",
+      "instructionVi": "Nghe CD rồi đánh dấu xem câu ở thể chủ động hay bị động.",
+      "sourcePage": 69,
+      "grammarTag": "active_vs_passive_listening",
+      "difficulty": 2,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u28_ex04_i01",
+            "beforeBlank": "1. Les élèves feront ce devoir. ->",
+            "options": [
+              "ACTIVE",
+              "PASSIVE"
+            ],
+            "correctOption": "ACTIVE",
+            "afterBlank": "",
+            "explanationVi": "Câu ở thể chủ động với động từ thì tương lai 'feront'.",
+            "audioStartSec": 8.4,
+            "audioEndSec": 10.82,
+            "audioTranscriptFr": "Les élèves feront ce devoir."
+          },
+          {
+            "id": "a2_u28_ex04_i02",
+            "beforeBlank": "2. Ce devoir sera fait par les élèves. ->",
+            "options": [
+              "ACTIVE",
+              "PASSIVE"
+            ],
+            "correctOption": "PASSIVE",
+            "afterBlank": "",
+            "explanationVi": "Có cấu trúc 'sera fait par' -> thể bị động.",
+            "audioStartSec": 15.6,
+            "audioEndSec": 18.42,
+            "audioTranscriptFr": "Ce devoir sera fait par les élèves."
+          },
+          {
+            "id": "a2_u28_ex04_i03",
+            "beforeBlank": "3. Cette école a été construite il y a 50 ans. ->",
+            "options": [
+              "ACTIVE",
+              "PASSIVE"
+            ],
+            "correctOption": "PASSIVE",
+            "afterBlank": "",
+            "explanationVi": "Có cấu trúc 'a été construite' -> thể bị động.",
+            "audioStartSec": 22.82,
+            "audioEndSec": 26.82,
+            "audioTranscriptFr": "Cette école a été construite il y a 50 ans."
+          },
+          {
+            "id": "a2_u28_ex04_i04",
+            "beforeBlank": "4. Hier, j'ai fait du shopping. ->",
+            "options": [
+              "ACTIVE",
+              "PASSIVE"
+            ],
+            "correctOption": "ACTIVE",
+            "afterBlank": "",
+            "explanationVi": "Chủ ngữ tự thực hiện hành động 'ai fait' -> thể chủ động.",
+            "audioStartSec": 31.08,
+            "audioEndSec": 33.28,
+            "audioTranscriptFr": "Hier, j'ai fait du shopping."
+          },
+          {
+            "id": "a2_u28_ex04_i05",
+            "beforeBlank": "5. La souris est mangée par le chat. ->",
+            "options": [
+              "ACTIVE",
+              "PASSIVE"
+            ],
+            "correctOption": "PASSIVE",
+            "afterBlank": "",
+            "explanationVi": "Có cấu trúc 'est mangée par' -> thể bị động.",
+            "audioStartSec": 37.72,
+            "audioEndSec": 40.34,
+            "audioTranscriptFr": "La souris est mangée par le chat."
+          },
+          {
+            "id": "a2_u28_ex04_i06",
+            "beforeBlank": "6. On a fait des crêpes ! ->",
+            "options": [
+              "ACTIVE",
+              "PASSIVE"
+            ],
+            "correctOption": "ACTIVE",
+            "afterBlank": "",
+            "explanationVi": "Sử dụng đại từ 'on' với động từ 'a fait' -> thể chủ động.",
+            "audioStartSec": 44.72,
+            "audioEndSec": 45.88,
+            "audioTranscriptFr": "On a fait des crêpes !"
+          },
+          {
+            "id": "a2_u28_ex04_i07",
+            "beforeBlank": "7. Elle est appelée à l'accueil. ->",
+            "options": [
+              "ACTIVE",
+              "PASSIVE"
+            ],
+            "correctOption": "PASSIVE",
+            "afterBlank": "",
+            "explanationVi": "Có cấu trúc 'est appelée' -> thể bị động.",
+            "audioStartSec": 50.28,
+            "audioEndSec": 52.26,
+            "audioTranscriptFr": "Elle est appelée à l'accueil."
+          },
+          {
+            "id": "a2_u28_ex04_i08",
+            "beforeBlank": "8. Le dîner est accompagné d'une boisson. ->",
+            "options": [
+              "ACTIVE",
+              "PASSIVE"
+            ],
+            "correctOption": "PASSIVE",
+            "afterBlank": "",
+            "explanationVi": "Có cấu trúc 'est accompagné d'' -> thể bị động.",
+            "audioStartSec": 56.6,
+            "audioEndSec": 59.56,
+            "audioTranscriptFr": "Le dîner est accompagné d'une boisson."
+          }
+        ]
+      },
+      "points": 8,
+      "cdTrackNumber": 31,
+      "audioFile": "a2_cd_31.mp3"
+    },
+    {
+      "id": "a2_u28_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Mets les phrases suivantes à la voix passive. Attention au temps employé !",
+      "instructionVi": "Chuyển các câu sau sang thể bị động. Chú ý thì của động từ !",
+      "sourcePage": 69,
+      "grammarTag": "passive_tenses",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u28_ex05_i01",
+            "template": "1 Les professeurs ont été convoqués par le directeur.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les professeurs ont été convoqués par le directeur."
+                ]
+              }
+            ],
+            "explanationVi": "Ví dụ mẫu trong sách."
+          },
+          {
+            "id": "a2_u28_ex05_i02",
+            "template": "2 On construira un hôpital dans ce quartier.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Un hôpital sera construit dans ce quartier."
+                ]
+              }
+            ],
+            "explanationVi": "Thì tương lai đơn 'construira' chuyển thành 'sera construit'."
+          },
+          {
+            "id": "a2_u28_ex05_i03",
+            "template": "3 Magali et Carine organisent une grande fête.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Une grande fête est organisée par Magali et Carine.",
+                  "Une grande fête est organisée par Magali et Caroline."
+                ]
+              }
+            ],
+            "explanationVi": "Thì hiện tại 'organisent' chuyển thành 'est organisée'."
+          },
+          {
+            "id": "a2_u28_ex05_i04",
+            "template": "4 Ce pâtissier prépare les meilleurs macarons de la ville.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les meilleurs macarons de la ville sont préparés par ce pâtissier."
+                ]
+              }
+            ],
+            "explanationVi": "Thì hiện tại 'prépare' chuyển thành 'sont préparés'."
+          },
+          {
+            "id": "a2_u28_ex05_i05",
+            "template": "5 La secrétaire prendra votre rendez-vous.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Votre rendez-vous sera pris par la secrétaire."
+                ]
+              }
+            ],
+            "explanationVi": "Thì tương lai đơn 'prendra' chuyển thành 'sera pris'."
+          },
+          {
+            "id": "a2_u28_ex05_i06",
+            "template": "6 Les enfants de ma voisine ont réalisé ces beaux dessins.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ces beaux dessins ont été réalisés par les enfants de ma voisine."
+                ]
+              }
+            ],
+            "explanationVi": "Thì passé composé 'ont réalisé' chuyển thành 'ont été réalisés'."
+          },
+          {
+            "id": "a2_u28_ex05_i07",
+            "template": "7 Le chien protège cet enfant.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Cet enfant est protégé par le chien."
+                ]
+              }
+            ],
+            "explanationVi": "Thì hiện tại 'protège' chuyển thành 'est protégé'."
+          },
+          {
+            "id": "a2_u28_ex05_i08",
+            "template": "8 Tout le monde a vu ce film.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ce film a été vu de tout le monde.",
+                  "Ce film a été vu par tout le monde."
+                ]
+              }
+            ],
+            "explanationVi": "Passé composé 'a vu' chuyển thành 'a été vu', dùng de hoặc par."
+          }
+        ]
+      },
+      "points": 8,
+      "example": {
+        "promptFr": "Le directeur a convoqué les professeurs.",
+        "answerFr": "Les professeurs ont été convoqués par le directeur.",
+        "noteVi": "Chuyển passé composé sang bị động passé composé."
+      }
+    },
+    {
+      "id": "a2_u28_ex06",
+      "exerciseNumber": 6,
+      "type": "fill_in_blank",
+      "instructionFr": "Formule des phrases à la voix passive en suivant les indications données.",
+      "instructionVi": "Tạo câu ở thể bị động theo các gợi ý cho sẵn.",
+      "sourcePage": 69,
+      "grammarTag": "passive_guided_creation",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u28_ex06_i01",
+            "template": "2 Marc et Julien / interroger / le professeur. (présent)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Marc et Julien sont interrogés par le professeur."
+                ]
+              }
+            ],
+            "explanationVi": "Hiện tại số nhiều: 'sont interrogés par le professeur'."
+          },
+          {
+            "id": "a2_u28_ex06_i02",
+            "template": "3 Cette émission / animer / Jamel. (futur)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Cette émission sera animée par Jamel."
+                ]
+              }
+            ],
+            "explanationVi": "Tương lai đơn: 'sera animée par Jamel'."
+          },
+          {
+            "id": "a2_u28_ex06_i03",
+            "template": "4 Cette maman / adore / ses enfants. (présent)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Cette maman est adorée de ses enfants.",
+                  "Cette maman est adorée par ses enfants."
+                ]
+              }
+            ],
+            "explanationVi": "Động từ cảm xúc 'adorer' dùng với de: 'est adorée de ses enfants'."
+          },
+          {
+            "id": "a2_u28_ex06_i04",
+            "template": "5 Le chat / retrouver / Marie. (passé composé)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Le chat a été retrouvé par Marie."
+                ]
+              }
+            ],
+            "explanationVi": "Passé composé: 'a été retrouvé par Marie'."
+          },
+          {
+            "id": "a2_u28_ex06_i05",
+            "template": "6 Cette statue / offrir / la ville. (présent)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Cette statue est offerte par la ville."
+                ]
+              }
+            ],
+            "explanationVi": "Hiện tại: 'est offerte par la ville'."
+          },
+          {
+            "id": "a2_u28_ex06_i06",
+            "template": "7 Ce voyage / organiser / l’école. (futur)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ce voyage sera organisé par l’école.",
+                  "Ce voyage sera organisé par l'école."
+                ]
+              }
+            ],
+            "explanationVi": "Tương lai đơn: 'sera organisé par l'école'."
+          },
+          {
+            "id": "a2_u28_ex06_i07",
+            "template": "8 La bibliothèque / fréquenter / beaucoup de jeunes. (futur)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "La bibliothèque sera fréquentée par beaucoup de jeunes."
+                ]
+              }
+            ],
+            "explanationVi": "Tương lai đơn, giống cái: 'sera fréquentée par beaucoup de jeunes'."
+          },
+          {
+            "id": "a2_u28_ex06_i08",
+            "template": "9 Le musée / visiter / des millions de personnes. (passé composé)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Le musée a été visité par des millions de personnes."
+                ]
+              }
+            ],
+            "explanationVi": "Passé composé: 'a été visité par des millions de personnes'."
+          },
+          {
+            "id": "a2_u28_ex06_i09",
+            "template": "10 L’accident / provoquer / la neige. (passé composé)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "L’accident a été provoqué par la neige.",
+                  "L'accident a été provoqué par la neige."
+                ]
+              }
+            ],
+            "explanationVi": "Passé composé: 'a été provoqué par la neige'."
+          }
+        ]
+      },
+      "points": 10,
+      "example": {
+        "promptFr": "Le responsable de l’accident / identifier / des passants. (passé composé)",
+        "answerFr": "Le responsable de l’accident a été identifié par des passants.",
+        "noteVi": "Ghép từ và chia đúng thì passé composé ở thể bị động."
+      }
+    }
+  ]
+}

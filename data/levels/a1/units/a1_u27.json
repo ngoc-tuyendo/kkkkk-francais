@@ -31,33 +31,45 @@
         "titleFr": "ÉCRIRE (décrire, inscrire, ...)",
         "titleVi": "Nhóm -rire (Écrire, décrire, inscrire...)",
         "headers": [
-          "Pronom",
-          "Écrire"
+          "Tiếng Pháp",
+          "Nghĩa tiếng Việt"
         ],
         "rows": [
           [
-            "J'",
-            "écris"
+            "J'écris",
+            "Tôi viết"
           ],
           [
-            "Tu",
-            "écris"
+            "Tu écris",
+            "Bạn viết"
           ],
           [
-            "Il/Elle/On",
-            "écrit"
+            "Il écrit",
+            "Anh ấy viết"
           ],
           [
-            "Nous",
-            "écrivons"
+            "Elle écrit",
+            "Cô ấy viết"
           ],
           [
-            "Vous",
-            "écrivez"
+            "On écrit",
+            "Chúng ta / Người ta viết"
           ],
           [
-            "Ils/Elles",
-            "écrivent"
+            "Nous écrivons",
+            "Chúng tôi viết"
+          ],
+          [
+            "Vous écrivez",
+            "Các bạn / Ngài viết"
+          ],
+          [
+            "Ils écrivent",
+            "Họ (nam) viết"
+          ],
+          [
+            "Elles écrivent",
+            "Họ (nữ) viết"
           ]
         ]
       },
@@ -66,33 +78,45 @@
         "titleFr": "LIRE (interdire, conduire, construire, traduire, plaire...)",
         "titleVi": "Nhóm -ire (Lire, interdire, conduire...)",
         "headers": [
-          "Pronom",
-          "Lire"
+          "Tiếng Pháp",
+          "Nghĩa tiếng Việt"
         ],
         "rows": [
           [
-            "Je",
-            "lis"
+            "Je lis",
+            "Tôi đọc"
           ],
           [
-            "Tu",
-            "lis"
+            "Tu lis",
+            "Bạn đọc"
           ],
           [
-            "Il/Elle/On",
-            "lit"
+            "Il lit",
+            "Anh ấy đọc"
           ],
           [
-            "Nous",
-            "lisons"
+            "Elle lit",
+            "Cô ấy đọc"
           ],
           [
-            "Vous",
-            "lisez"
+            "On lit",
+            "Chúng ta / Người ta đọc"
           ],
           [
-            "Ils/Elles",
-            "lisent"
+            "Nous lisons",
+            "Chúng tôi đọc"
+          ],
+          [
+            "Vous lisez",
+            "Các bạn / Ngài đọc"
+          ],
+          [
+            "Ils lisent",
+            "Họ (nam) đọc"
+          ],
+          [
+            "Elles lisent",
+            "Họ (nữ) đọc"
           ]
         ]
       },
@@ -101,33 +125,45 @@
         "titleFr": "DORMIR (partir, sortir..)",
         "titleVi": "Nhóm -ir (Dormir, partir, sortir...)",
         "headers": [
-          "Pronom",
-          "Dormir"
+          "Tiếng Pháp",
+          "Nghĩa tiếng Việt"
         ],
         "rows": [
           [
-            "Je",
-            "dors"
+            "Je dors",
+            "Tôi ngủ"
           ],
           [
-            "Tu",
-            "dors"
+            "Tu dors",
+            "Bạn ngủ"
           ],
           [
-            "Il/Elle/On",
-            "dort"
+            "Il dort",
+            "Anh ấy ngủ"
           ],
           [
-            "Nous",
-            "dormons"
+            "Elle dort",
+            "Cô ấy ngủ"
           ],
           [
-            "Vous",
-            "dormez"
+            "On dort",
+            "Chúng ta / Người ta ngủ"
           ],
           [
-            "Ils/Elles",
-            "dorment"
+            "Nous dormons",
+            "Chúng tôi ngủ"
+          ],
+          [
+            "Vous dormez",
+            "Các bạn / Ngài ngủ"
+          ],
+          [
+            "Ils dorment",
+            "Họ (nam) ngủ"
+          ],
+          [
+            "Elles dorment",
+            "Họ (nữ) ngủ"
           ]
         ]
       },
@@ -136,33 +172,45 @@
         "titleFr": "METTRE (permettre, battre, promettre...)",
         "titleVi": "Nhóm -tre (Mettre, permettre, battre...)",
         "headers": [
-          "Pronom",
-          "Mettre"
+          "Tiếng Pháp",
+          "Nghĩa tiếng Việt"
         ],
         "rows": [
           [
-            "Je",
-            "mets"
+            "Je mets",
+            "Tôi đặt / mặc"
           ],
           [
-            "Tu",
-            "mets"
+            "Tu mets",
+            "Bạn đặt / mặc"
           ],
           [
-            "Il/Elle/On",
-            "met"
+            "Il met",
+            "Anh ấy đặt / mặc"
           ],
           [
-            "Nous",
-            "mettons"
+            "Elle met",
+            "Cô ấy đặt / mặc"
           ],
           [
-            "Vous",
-            "mettez"
+            "On met",
+            "Chúng ta / Người ta đặt / mặc"
           ],
           [
-            "Ils/Elles",
-            "mettent"
+            "Nous mettons",
+            "Chúng tôi đặt / mặc"
+          ],
+          [
+            "Vous mettez",
+            "Các bạn / Ngài đặt / mặc"
+          ],
+          [
+            "Ils mettent",
+            "Họ (nam) đặt / mặc"
+          ],
+          [
+            "Elles mettent",
+            "Họ (nữ) đặt / mặc"
           ]
         ]
       }

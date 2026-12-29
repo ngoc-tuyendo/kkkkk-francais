@@ -80,12 +80,20 @@
         "titleVi": "Chú ý: số ít/số nhiều và mạo từ!",
         "examples": [
           {
-            "fr": "C’est Pierre. / C’est un professeur. (≠ Il est professeur.)",
-            "vi": "Đó là Pierre (tên riêng, không mạo từ). / Đó là một giáo viên (có mạo từ 'un')."
+            "fr": "C’est Pierre.",
+            "vi": "Đó là Pierre (tên riêng, không dùng mạo từ)."
           },
           {
-            "fr": "Ce sont des livres. / Ce sont Pierre et Martine.",
-            "vi": "Đó là những cuốn sách. / Đó là Pierre và Martine. (Số nhiều)"
+            "fr": "C’est un professeur.",
+            "vi": "Đó là một giáo viên (có mạo từ 'un', khác với 'Il est professeur')."
+          },
+          {
+            "fr": "Ce sont des livres.",
+            "vi": "Đó là những cuốn sách (danh từ số nhiều)."
+          },
+          {
+            "fr": "Ce sont Pierre et Martine.",
+            "vi": "Đó là Pierre và Martine (nhiều người)."
           }
         ]
       },

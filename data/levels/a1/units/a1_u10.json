@@ -66,35 +66,45 @@
         "titleFr": "Les mots interrogatifs en début de phrase",
         "titleVi": "Các từ để hỏi đặt ở đầu câu",
         "headers": [
-          "Mot interrogatif",
-          "Nghĩa tiếng Việt",
-          "Exemple"
+          "Từ để hỏi",
+          "Ví dụ",
+          "Nghĩa tiếng Việt"
         ],
         "rows": [
           [
             "Où ?",
-            "Ở đâu?",
-            "Où tu travailles ? / Où est-ce que tu travailles ? / Où travailles-tu ?"
+            "Où tu travailles ?",
+            "Bạn làm việc ở đâu? (thân mật)"
+          ],
+          [
+            "Où ?",
+            "Où est-ce que tu travailles ?",
+            "Bạn làm việc ở đâu? (chuẩn)"
+          ],
+          [
+            "Où ?",
+            "Où travailles-tu ?",
+            "Bạn làm việc ở đâu? (trang trọng)"
           ],
           [
             "Quand ?",
-            "Khi nào?",
-            "Quand passez-vous chez nous ?"
+            "Quand passez-vous chez nous ?",
+            "Khi nào các bạn ghé nhà chúng tôi?"
           ],
           [
             "Comment ?",
-            "Như thế nào / Bằng cách nào?",
-            "Comment rentre-t-il chez lui ?"
+            "Comment rentre-t-il chez lui ?",
+            "Anh ấy về nhà bằng cách nào?"
           ],
           [
             "Pourquoi ?",
-            "Tại sao?",
-            "Pourquoi rentrez-vous à la maison ?"
+            "Pourquoi rentrez-vous à la maison ?",
+            "Tại sao các bạn về nhà?"
           ],
           [
             "Combien ?",
-            "Bao nhiêu?",
-            "Combien de frères as-tu ?"
+            "Combien de frères as-tu ?",
+            "Bạn có bao nhiêu anh/em trai?"
           ]
         ]
       }

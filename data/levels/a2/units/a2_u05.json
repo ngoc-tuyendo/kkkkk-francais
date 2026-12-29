@@ -1,0 +1,628 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u05",
+  "unitNumber": 5,
+  "moduleId": "a2_m01",
+  "titleFr": "Le présent des verbes en -oir et -oire (3ème groupe)",
+  "titleVi": "Thì hiện tại động từ nhóm 3 đuôi -oir và -oire",
+  "subtitleVi": "Học cách chia động từ nhóm 3 kết thúc bằng -oir và -oire ở thì hiện tại như recevoir, voir, croire, boire.",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    12,
+    92
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_tenses",
+    "concept_verbs_aux"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u24",
+    "a1_u27",
+    "a2_u04"
+  ],
+  "nextInSpiralUnitIds": [
+    "a2_u09",
+    "a2_u27"
+  ],
+  "autoEvaluationIds": [],
+  "grammarLesson": {
+    "summaryVi": "Đơn vị này hướng dẫn cách chia thì hiện tại của các động từ nhóm 3 tận cùng bằng -oir (như recevoir và các động từ cùng vần như apercevoir, décevoir, percevoir, concevoir) và các động từ bất quy tắc voir, croire, boire.",
+    "tables": [
+      {
+        "id": "a2_u05_tbl_01",
+        "titleFr": "RECEVOIR (Apercevoir, Décevoir, Percevoir, Concevoir)",
+        "titleVi": "Động từ recevoir và các động từ cùng mẫu",
+        "headers": [
+          "Tiếng Pháp",
+          "Nghĩa tiếng Việt"
+        ],
+        "rows": [
+          [
+            "Je reçois",
+            "Tôi nhận được"
+          ],
+          [
+            "Tu reçois",
+            "Bạn nhận được"
+          ],
+          [
+            "Il reçoit",
+            "Anh ấy nhận được"
+          ],
+          [
+            "Elle reçoit",
+            "Cô ấy nhận được"
+          ],
+          [
+            "On reçoit",
+            "Chúng ta / Người ta nhận được"
+          ],
+          [
+            "Nous recevons",
+            "Chúng tôi nhận được"
+          ],
+          [
+            "Vous recevez",
+            "Các bạn / Ngài nhận được"
+          ],
+          [
+            "Ils reçoivent",
+            "Họ (nam) nhận được"
+          ],
+          [
+            "Elles reçoivent",
+            "Họ (nữ) nhận được"
+          ]
+        ]
+      },
+      {
+        "id": "a2_u05_tbl_02",
+        "titleFr": "VOIR, CROIRE et BOIRE",
+        "titleVi": "Các động từ bất quy tắc voir, croire, boire",
+        "headers": [
+          "Nghĩa ngôi",
+          "VOIR (nhìn thấy)",
+          "CROIRE (tin)",
+          "BOIRE (uống)"
+        ],
+        "rows": [
+          [
+            "Tôi",
+            "Je vois",
+            "Je crois",
+            "Je bois"
+          ],
+          [
+            "Bạn",
+            "Tu vois",
+            "Tu crois",
+            "Tu bois"
+          ],
+          [
+            "Anh ấy",
+            "Il voit",
+            "Il croit",
+            "Il boit"
+          ],
+          [
+            "Cô ấy",
+            "Elle voit",
+            "Elle croit",
+            "Elle boit"
+          ],
+          [
+            "Chúng ta / Người ta",
+            "On voit",
+            "On croit",
+            "On boit"
+          ],
+          [
+            "Chúng tôi",
+            "Nous voyons",
+            "Nous croyons",
+            "Nous buvons"
+          ],
+          [
+            "Các bạn / Ngài",
+            "Vous voyez",
+            "Vous croyez",
+            "Vous buvez"
+          ],
+          [
+            "Họ (nam)",
+            "Ils voient",
+            "Ils croient",
+            "Ils boivent"
+          ],
+          [
+            "Họ (nữ)",
+            "Elles voient",
+            "Elles croient",
+            "Elles boivent"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a2_u05_rule_01",
+        "kind": "rule",
+        "bodyFr": "La majorité des verbes en -oir (comme recevoir) changent de radical au singulier et prennent des terminaisons en -s, -s, -t, tandis qu'au pluriel ils gardent la base en -ev- avec -ons, -ez, -ent (avec un c cédille ç devant o et u).",
+        "bodyVi": "Phần lớn các động từ đuôi -oir chia giống recevoir, đổi gốc ở số ít và giữ gốc -ev- ở số nhiều (có cédille ç trước o và u).",
+        "titleFr": "Les verbes en -oir",
+        "titleVi": "Quy tắc chia động từ nhóm 3 đuôi -oir",
+        "examples": [
+          {
+            "fr": "Je reçois, nous recevons",
+            "vi": "Tôi nhận, chúng tôi nhận",
+            "highlight": "reçois / recevons"
+          }
+        ]
+      },
+      {
+        "id": "a2_u05_rule_02",
+        "kind": "tip_vi",
+        "bodyFr": "Les verbes voir, croire et boire ont des radical très modifiés au pluriel (voyons, croyons, buvons). Attention à ne pas oublier la cédille dans recevoir (reçois, reçoivent).",
+        "bodyVi": "Các động từ voir, croire, boire đổi gốc bất quy tắc ở số nhiều (voyons, croyons, buvons). Nhớ thêm dấu cédille (ç) trong từ recevoir khi đi với o hoặc u.",
+        "titleFr": "Attention aux verbes irréguliers",
+        "titleVi": "Lưu ý cho người Việt học tiếng Pháp"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u05_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Conjugue les verbes au présent pour compléter les phrases.",
+      "instructionVi": "Chia động từ ở thì hiện tại để hoàn thành các câu sau.",
+      "sourcePage": 12,
+      "grammarTag": "recevoir_verbs_present",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u05_ex01_i01",
+            "template": "1 J'___ (apercevoir) un copain qui arrive.",
+            "blanks": [
+              {
+                "accepted": [
+                  "aperçois",
+                  "Aperçois"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Je' đi với động từ apercevoir thành 'aperçois'."
+          },
+          {
+            "id": "a2_u05_ex01_i02",
+            "template": "2 Nous ___ (concevoir) un beau dessin.",
+            "blanks": [
+              {
+                "accepted": [
+                  "concevons",
+                  "Concevons"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Nous' giữ gốc -ev- thành 'concevons'."
+          },
+          {
+            "id": "a2_u05_ex01_i03",
+            "template": "3 Les enfants ___ (recevoir) des cadeaux.",
+            "blanks": [
+              {
+                "accepted": [
+                  "reçoivent",
+                  "Reçoivent"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ số nhiều ngôi thứ 3 'Les enfants' dùng 'reçoivent'."
+          },
+          {
+            "id": "a2_u05_ex01_i04",
+            "template": "4 Vous ___ (décevoir) vos parents.",
+            "blanks": [
+              {
+                "accepted": [
+                  "décevez",
+                  "Décevez"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Vous' đi với đuôi -ez thành 'décevez'."
+          },
+          {
+            "id": "a2_u05_ex01_i05",
+            "template": "5 Tu ___ (recevoir) un mail de confirmation.",
+            "blanks": [
+              {
+                "accepted": [
+                  "reçois",
+                  "Reçois"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Tu' đi với 'reçois'."
+          },
+          {
+            "id": "a2_u05_ex01_i06",
+            "template": "6 On ___ (concevoir) que c'est difficile.",
+            "blanks": [
+              {
+                "accepted": [
+                  "conçoit",
+                  "Conçoit"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'On' chia giống ngôi 'il/elle' thành 'conçoit'."
+          },
+          {
+            "id": "a2_u05_ex01_i07",
+            "template": "7 Jeanne et Pierre ___ (apercevoir) un chat dans le jardin.",
+            "blanks": [
+              {
+                "accepted": [
+                  "aperçoivent",
+                  "Aperçoivent"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ số nhiều 'Jeanne et Pierre' dùng 'aperçoivent'."
+          },
+          {
+            "id": "a2_u05_ex01_i08",
+            "template": "8 Nous ___ (recevoir) des amis à la maison.",
+            "blanks": [
+              {
+                "accepted": [
+                  "recevons",
+                  "Recevons"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Nous' đi với 'recevons'."
+          }
+        ]
+      },
+      "points": 8
+    },
+    {
+      "id": "a2_u05_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Transforme les phrases à la personne demandée.",
+      "instructionVi": "Biến đổi các câu sang ngôi được yêu cầu.",
+      "sourcePage": 12,
+      "grammarTag": "transform_verbs_voir_croire",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u05_ex02_i01",
+            "template": "1 Je crois que c'est vrai.\nIl ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "croit que c'est vrai.",
+                  "Il croit que c'est vrai."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển 'Je crois' sang ngôi 'Il' thành 'Il croit que c'est vrai'."
+          },
+          {
+            "id": "a2_u05_ex02_i02",
+            "template": "2 Tu crois au père Noël.\nLes enfants ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "croient au père Noël.",
+                  "Les enfants croient au père Noël."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển sang số nhiều 'Les enfants' thành 'croient au père Noël'."
+          },
+          {
+            "id": "a2_u05_ex02_i03",
+            "template": "3 Ils croient bien faire.\nVous ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "croyez bien faire.",
+                  "Vous croyez bien faire."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển sang ngôi 'Vous' thành 'croyez bien faire'."
+          },
+          {
+            "id": "a2_u05_ex02_i04",
+            "template": "4 Il croit qu'il va réussir.\nNous ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "croyons qu'il va réussir.",
+                  "Nous croyons qu'il va réussir.",
+                  "croyons que nous allons réussir."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển sang ngôi 'Nous' thành 'croyons qu'il va réussir'."
+          },
+          {
+            "id": "a2_u05_ex02_i05",
+            "template": "5 Tu vois la prof ?\nVous ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "voyez la prof ?",
+                  "Vous voyez la prof ?"
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển từ 'Tu vois' sang 'Vous' thành 'voyez la prof ?'."
+          },
+          {
+            "id": "a2_u05_ex02_i06",
+            "template": "6 Il voit bien avec ses lunettes.\nJe ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vois bien avec ses lunettes.",
+                  "Je vois bien avec mes lunettes.",
+                  "Je vois bien avec ses lunettes."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển sang 'Je' thành 'vois bien avec ses lunettes'."
+          },
+          {
+            "id": "a2_u05_ex02_i07",
+            "template": "7 Nous voyons notre voisin tous les jours.\nIls ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "voient notre voisin tous les jours.",
+                  "Ils voient notre voisin tous les jours.",
+                  "voient leur voisin tous les jours."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển sang 'Ils' thành 'voient notre voisin tous les jours'."
+          },
+          {
+            "id": "a2_u05_ex02_i08",
+            "template": "8 On voit ta sœur au marché.\nElles ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "voient ta sœur au marché.",
+                  "Elles voient ta sœur au marché."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển sang 'Elles' thành 'voient ta sœur au marché'."
+          }
+        ]
+      },
+      "points": 8
+    },
+    {
+      "id": "a2_u05_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Écoute le CD et complète les phrases.",
+      "instructionVi": "Nghe đĩa CD và hoàn thành các câu.",
+      "sourcePage": 12,
+      "grammarTag": "listening_boire_croire",
+      "difficulty": 2,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u05_ex03_i01",
+            "template": "1 Nous ___ de l'eau.",
+            "blanks": [
+              {
+                "accepted": [
+                  "buvons",
+                  "Buvons"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền dạng chia của boire với Nous: buvons.",
+            "audioTranscriptFr": "Nous buvons de l'eau.",
+            "audioStartSec": 8.16,
+            "audioEndSec": 9.76
+          },
+          {
+            "id": "a2_u05_ex03_i02",
+            "template": "2 Ils ___ beaucoup.",
+            "blanks": [
+              {
+                "accepted": [
+                  "boivent",
+                  "Boivent"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền dạng chia của boire với Ils: boivent.",
+            "audioTranscriptFr": "Ils boivent beaucoup.",
+            "audioStartSec": 15.44,
+            "audioEndSec": 16.9
+          },
+          {
+            "id": "a2_u05_ex03_i03",
+            "template": "3 Il ne ___ pas pendant le repas.",
+            "blanks": [
+              {
+                "accepted": [
+                  "boit",
+                  "Boit"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền boit.",
+            "audioTranscriptFr": "Il ne boit pas pendant le repas.",
+            "audioStartSec": 22.42,
+            "audioEndSec": 25.2
+          },
+          {
+            "id": "a2_u05_ex03_i04",
+            "template": "4 ___, il fait chaud !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Bois",
+                  "bois"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền mệnh lệnh thức Bois.",
+            "audioTranscriptFr": "Bois, il fait chaud !",
+            "audioStartSec": 32.02,
+            "audioEndSec": 32.96
+          },
+          {
+            "id": "a2_u05_ex03_i05",
+            "template": "5 Vous ___ du café ou du thé ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "buvez",
+                  "Buvez"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền buvez.",
+            "audioTranscriptFr": "Vous buvez du café ou du thé ?",
+            "audioStartSec": 38.74,
+            "audioEndSec": 41.46
+          },
+          {
+            "id": "a2_u05_ex03_i06",
+            "template": "6 Je ___ un jus d'orange.",
+            "blanks": [
+              {
+                "accepted": [
+                  "bois",
+                  "Bois"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền bois.",
+            "audioTranscriptFr": "Je bois un jus d'orange.",
+            "audioStartSec": 47.64,
+            "audioEndSec": 49.68
+          },
+          {
+            "id": "a2_u05_ex03_i07",
+            "template": "7 Les enfants ___ leurs parents.",
+            "blanks": [
+              {
+                "accepted": [
+                  "croient",
+                  "Croient"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền croyant/croient.",
+            "audioTranscriptFr": "Les enfants croient leurs parents.",
+            "audioStartSec": 55.56,
+            "audioEndSec": 58.14
+          },
+          {
+            "id": "a2_u05_ex03_i08",
+            "template": "8 Je ___ à ton histoire.",
+            "blanks": [
+              {
+                "accepted": [
+                  "crois",
+                  "Crois"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền crois.",
+            "audioTranscriptFr": "Je crois à ton histoire.",
+            "audioStartSec": 64.3,
+            "audioEndSec": 66.36
+          },
+          {
+            "id": "a2_u05_ex03_i09",
+            "template": "9 Nous ___ bien faire.",
+            "blanks": [
+              {
+                "accepted": [
+                  "croyons",
+                  "Croyons"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền croyons.",
+            "audioTranscriptFr": "Nous croyons bien faire.",
+            "audioStartSec": 72.4,
+            "audioEndSec": 74.16
+          },
+          {
+            "id": "a2_u05_ex03_i10",
+            "template": "10 Il ___ qu'il va pleuvoir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "croit",
+                  "Croit"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền croit.",
+            "audioTranscriptFr": "Il croit qu'il va pleuvoir.",
+            "audioStartSec": 79.98,
+            "audioEndSec": 82.18
+          },
+          {
+            "id": "a2_u05_ex03_i11",
+            "template": "11 Vous ___ que c'est facile ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "croyez",
+                  "Croyez"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền croyez.",
+            "audioTranscriptFr": "Vous croyez que c'est facile ?",
+            "audioStartSec": 88.08,
+            "audioEndSec": 89.82
+          },
+          {
+            "id": "a2_u05_ex03_i12",
+            "template": "12 Ne ___ pas cette histoire !",
+            "blanks": [
+              {
+                "accepted": [
+                  "crois",
+                  "Crois"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền dạng mệnh lệnh Ne crois pas.",
+            "audioTranscriptFr": "Ne crois pas cette histoire !",
+            "audioStartSec": 96.06,
+            "audioEndSec": 97.7
+          }
+        ]
+      },
+      "points": 12,
+      "cdTrackNumber": 9,
+      "audioFile": "a2_cd_09.mp3"
+    }
+  ]
+}

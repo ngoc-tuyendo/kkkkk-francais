@@ -307,11 +307,6 @@ struct VocabStudioView: View {
                         }
                     }
 
-                    Text(word.meaningVi)
-                        .font(AppTheme.FontStyle.body)
-                        .foregroundStyle(AppTheme.textBody)
-                        .fixedSize(horizontal: false, vertical: true)
-
                     // Compact Smart Metadata Chips (IPA · Context Unit · Lookup Count · Schedule)
                     HStack(spacing: 6) {
                         if let ipa = word.ipa, !ipa.isEmpty {
@@ -378,6 +373,11 @@ struct VocabStudioView: View {
             if isExpanded {
                 VStack(alignment: .leading, spacing: 8) {
                     Rectangle().fill(AppTheme.divider).frame(height: 1)
+
+                    Text(word.meaningVi)
+                        .font(AppTheme.FontStyle.bodyMedium)
+                        .foregroundStyle(AppTheme.textPrimary)
+                        .fixedSize(horizontal: false, vertical: true)
 
                     if let forms = word.formsNote, !forms.isEmpty {
                         SelectableFrenchText(

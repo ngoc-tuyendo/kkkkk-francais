@@ -1,0 +1,954 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u07",
+  "unitNumber": 7,
+  "moduleId": "a2_m02",
+  "titleFr": "Les pronoms COD",
+  "titleVi": "Đại từ bổ ngữ trực tiếp COD (le, la, l', les)",
+  "subtitleVi": "Học cách sử dụng đại từ bổ ngữ trực tiếp (COD) le, la, l', les trong tiếng Pháp.",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    15,
+    16,
+    92
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_pronouns"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u02",
+    "a1_u29"
+  ],
+  "nextInSpiralUnitIds": [
+    "a2_u08",
+    "a2_u10",
+    "a2_u14",
+    "b2_u03"
+  ],
+  "autoEvaluationIds": [
+    "a2_ae_07",
+    "a2_ae_15"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Đại từ bổ ngữ trực tiếp (COD) thay thế cho danh từ xác định và trả lời cho câu hỏi Qui ? (Ai?) hoặc Quoi ? (Cái gì?). Chúng luôn đứng trước động từ.",
+    "tables": [
+      {
+        "id": "a2_u07_tbl_01",
+        "titleFr": "Les pronoms Compléments d'Objet Direct",
+        "titleVi": "Các đại từ bổ ngữ trực tiếp",
+        "headers": [
+          "Đại từ COD",
+          "Ví dụ",
+          "Nghĩa tiếng Việt"
+        ],
+        "rows": [
+          [
+            "me",
+            "Il me regarde.",
+            "Anh ấy nhìn tôi."
+          ],
+          [
+            "m'",
+            "Il m'écoute.",
+            "Anh ấy nghe tôi. (trước nguyên âm / h câm)"
+          ],
+          [
+            "te",
+            "Je te vois.",
+            "Tôi nhìn thấy bạn."
+          ],
+          [
+            "t'",
+            "Je t'appelle.",
+            "Tôi gọi cho bạn. (trước nguyên âm / h câm)"
+          ],
+          [
+            "le",
+            "Je le connais.",
+            "Tôi quen anh ấy / biết nó. (đực số ít)"
+          ],
+          [
+            "la",
+            "Je la connais.",
+            "Tôi quen cô ấy / biết nó. (cái số ít)"
+          ],
+          [
+            "l'",
+            "Je l'aime.",
+            "Tôi thích anh ấy / cô ấy / nó. (nguyên âm / h câm)"
+          ],
+          [
+            "nous",
+            "Il nous invite.",
+            "Anh ấy mời chúng tôi."
+          ],
+          [
+            "vous",
+            "Je vous écoute.",
+            "Tôi lắng nghe các bạn / ngài."
+          ],
+          [
+            "les",
+            "Je les vois.",
+            "Tôi nhìn thấy họ / chúng. (số nhiều)"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a2_u07_rule_01",
+        "kind": "rule",
+        "bodyFr": "Le pronom COD se place avant le verbe.",
+        "bodyVi": "Đại từ COD luôn đứng trước động từ chính.",
+        "titleFr": "Place du pronom COD",
+        "titleVi": "Vị trí của đại từ COD",
+        "examples": [
+          {
+            "fr": "J'appelle Marc -> Je l'appelle",
+            "vi": "Tôi gọi Marc -> Tôi gọi anh ấy",
+            "highlight": "l'"
+          },
+          {
+            "fr": "Je ne comprends pas cette leçon -> Je ne la comprends pas",
+            "vi": "Tôi không hiểu bài học này -> Tôi không hiểu nó",
+            "highlight": "la"
+          }
+        ]
+      },
+      {
+        "id": "a2_u07_rule_02",
+        "kind": "tip_vi",
+        "bodyFr": "En vietnamien, le complément d'objet vient généralement après le verbe. En français, attention à placer le pronom COD avant le verbe.",
+        "bodyVi": "Khác với tiếng Việt (bổ ngữ thường đứng sau động từ), trong tiếng Pháp đại từ COD phải đặt trước động từ.",
+        "titleFr": "Conseil pour les Vietnamiens",
+        "titleVi": "Mẹo cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u07_ex01",
+      "exerciseNumber": 1,
+      "type": "matching_pairs",
+      "instructionFr": "Relie les noms à la phrase avec le COD qui correspond.",
+      "instructionVi": "Nối các danh từ với câu có đại từ COD tương ứng.",
+      "sourcePage": 15,
+      "grammarTag": "cod_matching",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "pairs": [
+          {
+            "id": "a2_u07_ex01_p1",
+            "left": "1 Les livres",
+            "right": "b Je les lis.",
+            "explanationVi": "\"Les livres\" là danh từ số nhiều, dùng đại từ \"les\"."
+          },
+          {
+            "id": "a2_u07_ex01_p2",
+            "left": "2 La voiture",
+            "right": "h Je la conduis.",
+            "explanationVi": "\"La voiture\" là danh từ giống cái số ít, dùng đại từ \"la\"."
+          },
+          {
+            "id": "a2_u07_ex01_p3",
+            "left": "3 L'ordinateur",
+            "right": "c Je l'achète.",
+            "explanationVi": "\"L'ordinateur\" bắt đầu bằng nguyên âm, dùng l'."
+          },
+          {
+            "id": "a2_u07_ex01_p4",
+            "left": "4 Le garçon",
+            "right": "e Je le connais.",
+            "explanationVi": "\"Le garçon\" là danh từ giống đực số ít, dùng \"le\"."
+          },
+          {
+            "id": "a2_u07_ex01_p5",
+            "left": "5 Les jouets",
+            "right": "d Je les achète.",
+            "explanationVi": "\"Les jouets\" là danh từ số nhiều, dùng \"les\"."
+          },
+          {
+            "id": "a2_u07_ex01_p6",
+            "left": "6 La lampe",
+            "right": "a Je la laisse allumée.",
+            "explanationVi": "\"La lampe\" là danh từ giống cái số ít, dùng \"la\"."
+          },
+          {
+            "id": "a2_u07_ex01_p7",
+            "left": "7 La table",
+            "right": "f Je la mets.",
+            "explanationVi": "\"La table\" là danh từ giống cái số ít, dùng \"la\"."
+          },
+          {
+            "id": "a2_u07_ex01_p8",
+            "left": "8 Les filles",
+            "right": "g Je les appelle.",
+            "explanationVi": "\"Les filles\" là danh từ số nhiều, dùng \"les\"."
+          }
+        ]
+      },
+      "points": 8
+    },
+    {
+      "id": "a2_u07_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases avec le pronom COD qui convient.",
+      "instructionVi": "Hoàn thành các câu với đại từ COD phù hợp.",
+      "sourcePage": 15,
+      "grammarTag": "cod_fill_blank",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u07_ex02_i01",
+            "template": "1 « Regarde mon nouveau vélo ! » « Je ___ trouve très beau. Je peux ___ essayer ? »",
+            "blanks": [
+              {
+                "accepted": [
+                  "le",
+                  "l’",
+                  "l'"
+                ]
+              },
+              {
+                "accepted": [
+                  "le",
+                  "l’",
+                  "l'"
+                ]
+              }
+            ],
+            "explanationVi": "\"Le vélo\" là danh từ giống đực số ít, thay thế bằng \"le\"."
+          },
+          {
+            "id": "a2_u07_ex02_i02",
+            "template": "2 « Regarde ma nouvelle voiture ! Tu veux ___ essayer ? » « Non merci. J'ai peur de ___ casser ! »",
+            "blanks": [
+              {
+                "accepted": [
+                  "l’",
+                  "la",
+                  "l'"
+                ]
+              },
+              {
+                "accepted": [
+                  "l’",
+                  "la",
+                  "l'"
+                ]
+              }
+            ],
+            "explanationVi": "\"La voiture\" là giống cái, đứng trước nguyên âm dùng l'."
+          },
+          {
+            "id": "a2_u07_ex02_i03",
+            "template": "3 « Regarde mon nouvel ordinateur ! » « Il est moderne, tu sais ___ faire marcher ? »",
+            "blanks": [
+              {
+                "accepted": [
+                  "le",
+                  "l’",
+                  "l'"
+                ]
+              }
+            ],
+            "explanationVi": "\"Ordinateur\" bắt đầu bằng nguyên âm, dùng l'."
+          },
+          {
+            "id": "a2_u07_ex02_i04",
+            "template": "4 « J'ai un nouveau jeu vidéo ! Tu veux ___ voir ? » « Oui, tu ___ as ici ? »",
+            "blanks": [
+              {
+                "accepted": [
+                  "le",
+                  "l’",
+                  "l'"
+                ]
+              },
+              {
+                "accepted": [
+                  "le",
+                  "l’",
+                  "l'"
+                ]
+              }
+            ],
+            "explanationVi": "\"Le jeu vidéo\" thay thế bằng \"le\" hoặc l'."
+          }
+        ]
+      },
+      "points": 6
+    },
+    {
+      "id": "a2_u07_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Relie les mots des deux colonnes et fais des phrases, comme dans l'exemple.",
+      "instructionVi": "Nối các từ ở hai cột và viết thành câu giống như ví dụ.",
+      "sourcePage": 15,
+      "grammarTag": "cod_sentence_form",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u07_ex03_i01",
+            "template": "1 Mes livres, je ___ lis.",
+            "blanks": [
+              {
+                "accepted": [
+                  "les"
+                ]
+              }
+            ],
+            "explanationVi": "\"Mes livres\" số nhiều nên dùng \"les\"."
+          },
+          {
+            "id": "a2_u07_ex03_i02",
+            "template": "2 Le film, je ___ regarde.",
+            "blanks": [
+              {
+                "accepted": [
+                  "le"
+                ]
+              }
+            ],
+            "explanationVi": "\"Le film\" số ít đực nên dùng \"le\"."
+          },
+          {
+            "id": "a2_u07_ex03_i03",
+            "template": "3 La fenêtre, je ___ ouvre.",
+            "blanks": [
+              {
+                "accepted": [
+                  "l’",
+                  "l'"
+                ]
+              }
+            ],
+            "explanationVi": "\"La fenêtre\" đứng trước nguyên âm nên dùng l'."
+          },
+          {
+            "id": "a2_u07_ex03_i04",
+            "template": "4 Le chien, je ___ promène.",
+            "blanks": [
+              {
+                "accepted": [
+                  "le"
+                ]
+              }
+            ],
+            "explanationVi": "\"Le chien\" số ít đực nên dùng \"le\"."
+          },
+          {
+            "id": "a2_u07_ex03_i05",
+            "template": "5 Le chat, je ___ caresse.",
+            "blanks": [
+              {
+                "accepted": [
+                  "le"
+                ]
+              }
+            ],
+            "explanationVi": "\"Le chat\" số ít đực nên dùng \"le\"."
+          },
+          {
+            "id": "a2_u07_ex03_i06",
+            "template": "6 Les disques, je ___ écoute.",
+            "blanks": [
+              {
+                "accepted": [
+                  "les"
+                ]
+              }
+            ],
+            "explanationVi": "\"Les disques\" số nhiều nên dùng \"les\"."
+          },
+          {
+            "id": "a2_u07_ex03_i07",
+            "template": "7 Le jus d'orange, je ___ bois.",
+            "blanks": [
+              {
+                "accepted": [
+                  "le"
+                ]
+              }
+            ],
+            "explanationVi": "\"Le jus d'orange\" số ít đực nên dùng \"le\"."
+          },
+          {
+            "id": "a2_u07_ex03_i08",
+            "template": "8 La porte, je ___ ferme.",
+            "blanks": [
+              {
+                "accepted": [
+                  "la"
+                ]
+              }
+            ],
+            "explanationVi": "\"La porte\" số ít cái nên dùng \"la\"."
+          },
+          {
+            "id": "a2_u07_ex03_i09",
+            "template": "9 Le repas, je ___ prépare.",
+            "blanks": [
+              {
+                "accepted": [
+                  "le"
+                ]
+              }
+            ],
+            "explanationVi": "\"Le repas\" số ít đực nên dùng \"le\"."
+          },
+          {
+            "id": "a2_u07_ex03_i10",
+            "template": "10 Le ballon, je ___ lance.",
+            "blanks": [
+              {
+                "accepted": [
+                  "le"
+                ]
+              }
+            ],
+            "explanationVi": "\"Le ballon\" số ít đực nên dùng \"le\"."
+          }
+        ]
+      },
+      "points": 10,
+      "example": {
+        "promptFr": "la fenêtre + ouvrir",
+        "answerFr": "La fenêtre, je l’ouvre.",
+        "noteVi": "Ví dụ mẫu trong sách."
+      }
+    },
+    {
+      "id": "a2_u07_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Fais des phrases comme dans l'exemple.",
+      "instructionVi": "Viết thành câu giống như ví dụ.",
+      "sourcePage": 16,
+      "grammarTag": "cod_transform",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u07_ex04_i01",
+            "template": "1 Vous m'invitez au cinéma. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous m'invitez au cinéma."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển từ câu hỏi sang câu khẳng định với đại từ COD 'm'."
+          },
+          {
+            "id": "a2_u07_ex04_i02",
+            "template": "2 Vous nous écoutez. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous nous écoutez."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển 'nous' thành đại từ COD đứng trước động từ."
+          },
+          {
+            "id": "a2_u07_ex04_i03",
+            "template": "3 Il les reçoit. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il les reçoit."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'les' thay cho 'Mes parents'."
+          },
+          {
+            "id": "a2_u07_ex04_i04",
+            "template": "4 Il t'attend derrière la porte. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il t'attend derrière la porte."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 't'' cho 'Toi'."
+          },
+          {
+            "id": "a2_u07_ex04_i05",
+            "template": "5 Nous les prenons à quatre heures. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous les prenons à quatre heures."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'les' cho danh từ số nhiều."
+          },
+          {
+            "id": "a2_u07_ex04_i06",
+            "template": "6 Nous vous écoutons. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous vous écoutons."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'vous' cho đại từ tân ngữ."
+          },
+          {
+            "id": "a2_u07_ex04_i07",
+            "template": "7 Vous la préparez. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous la préparez."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'la' cho 'La tarte'."
+          }
+        ]
+      },
+      "points": 7,
+      "example": {
+        "promptFr": "J'invite qui ? Toi -> Je t'invite",
+        "answerFr": "Je t'invite",
+        "noteVi": "Ví dụ mẫu trong sách."
+      }
+    },
+    {
+      "id": "a2_u07_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Mets les phrases de l'exercice 4 à la forme négative, puis écoute le CD pour vérifier.",
+      "instructionVi": "Chuyển các câu ở bài 4 sang thể phủ định, sau đó nghe CD để kiểm tra.",
+      "sourcePage": 16,
+      "grammarTag": "cod_negative",
+      "difficulty": 3,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u07_ex05_i01",
+            "template": "1 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Je ne t'invite pas."
+                ]
+              }
+            ],
+            "explanationVi": "Thể phủ định bao quanh cụm đại từ COD và động từ: ne + COD + verbe + pas.",
+            "audioTranscriptFr": "Je ne t'invite pas.",
+            "audioStartSec": 8.22,
+            "audioEndSec": 9.52
+          },
+          {
+            "id": "a2_u07_ex05_i02",
+            "template": "2 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous ne m'invitez pas au cinéma."
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định với m'.",
+            "audioTranscriptFr": "Vous ne m'invitez pas au cinéma.",
+            "audioStartSec": 13.62,
+            "audioEndSec": 15.62
+          },
+          {
+            "id": "a2_u07_ex05_i03",
+            "template": "3 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous ne nous écoutez pas."
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định với nous.",
+            "audioTranscriptFr": "Vous ne nous écoutez pas.",
+            "audioStartSec": 19.52,
+            "audioEndSec": 21.26
+          },
+          {
+            "id": "a2_u07_ex05_i04",
+            "template": "4 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il ne les reçoit pas.",
+                  "Ils ne les reçoit pas."
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định với les.",
+            "audioTranscriptFr": "Il ne les reçoit pas.",
+            "audioStartSec": 25.44,
+            "audioEndSec": 26.92
+          },
+          {
+            "id": "a2_u07_ex05_i05",
+            "template": "5 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il ne l'attend pas derrière la porte.",
+                  "Il ne t’attends pas derrière la porte."
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định với l'.",
+            "audioTranscriptFr": "Il ne l'attend pas derrière la porte.",
+            "audioStartSec": 30.86,
+            "audioEndSec": 32.62
+          },
+          {
+            "id": "a2_u07_ex05_i06",
+            "template": "6 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous ne les prenons pas à quatre heures."
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định với les.",
+            "audioTranscriptFr": "Nous ne les prenons pas à quatre heures.",
+            "audioStartSec": 36.8,
+            "audioEndSec": 38.6
+          },
+          {
+            "id": "a2_u07_ex05_i07",
+            "template": "7 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous ne vous écoutons pas."
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định với vous.",
+            "audioTranscriptFr": "Nous ne vous écoutons pas.",
+            "audioStartSec": 42.72,
+            "audioEndSec": 44.5
+          },
+          {
+            "id": "a2_u07_ex05_i08",
+            "template": "8 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous ne la préparez pas."
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định với la.",
+            "audioTranscriptFr": "Vous ne la préparez pas.",
+            "audioStartSec": 48.58,
+            "audioEndSec": 50.0
+          }
+        ]
+      },
+      "points": 8,
+      "cdTrackNumber": 11,
+      "audioFile": "a2_cd_11.mp3"
+    },
+    {
+      "id": "a2_u07_ex06",
+      "exerciseNumber": 6,
+      "type": "fill_in_blank",
+      "instructionFr": "Remplace les COD par le pronom personnel qui convient, comme dans l'exemple.",
+      "instructionVi": "Thay thế các bổ ngữ trực tiếp (COD) bằng đại từ nhân xưng phù hợp, giống như ví dụ.",
+      "sourcePage": 16,
+      "grammarTag": "cod_replace",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u07_ex06_i01",
+            "template": "1 Nous proposons ce jeu. -> Nous ___ proposons.",
+            "blanks": [
+              {
+                "accepted": [
+                  "le"
+                ]
+              }
+            ],
+            "explanationVi": "\"Ce jeu\" là giống đực số ít -> le."
+          },
+          {
+            "id": "a2_u07_ex06_i02",
+            "template": "2 Ils offrent ces fleurs. -> Ils ___ offrent.",
+            "blanks": [
+              {
+                "accepted": [
+                  "les"
+                ]
+              }
+            ],
+            "explanationVi": "\"Ces fleurs\" là số nhiều -> les."
+          },
+          {
+            "id": "a2_u07_ex06_i03",
+            "template": "3 Vous lisez cette lettre. -> Vous ___ lisez.",
+            "blanks": [
+              {
+                "accepted": [
+                  "la"
+                ]
+              }
+            ],
+            "explanationVi": "\"Cette lettre\" là giống cái số ít -> la."
+          },
+          {
+            "id": "a2_u07_ex06_i04",
+            "template": "4 Elles ouvrent leurs cadeaux. -> Elles ___ ouvrent.",
+            "blanks": [
+              {
+                "accepted": [
+                  "les"
+                ]
+              }
+            ],
+            "explanationVi": "\"Leurs cadeaux\" là số nhiều -> les."
+          },
+          {
+            "id": "a2_u07_ex06_i05",
+            "template": "5 Elle garde sa petite sœur. -> Elle ___ garde.",
+            "blanks": [
+              {
+                "accepted": [
+                  "la"
+                ]
+              }
+            ],
+            "explanationVi": "\"Sa petite sœur\" là giống cái số ít -> la."
+          },
+          {
+            "id": "a2_u07_ex06_i06",
+            "template": "6 Nous écoutons ce CD. -> Nous ___ écoutons.",
+            "blanks": [
+              {
+                "accepted": [
+                  "l’",
+                  "l'"
+                ]
+              }
+            ],
+            "explanationVi": "\"Ce CD\" đứng trước nguyên âm nên dùng l'."
+          },
+          {
+            "id": "a2_u07_ex06_i07",
+            "template": "7 Nous achetons les livres de Paul. -> Nous ___ achetons.",
+            "blanks": [
+              {
+                "accepted": [
+                  "les"
+                ]
+              }
+            ],
+            "explanationVi": "\"Les livres\" số nhiều -> les."
+          },
+          {
+            "id": "a2_u07_ex06_i08",
+            "template": "8 Vous connaissez la boulangère ? -> Vous ___ connaissez ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "la"
+                ]
+              }
+            ],
+            "explanationVi": "\"La boulangère\" là giống cái số ít -> la."
+          },
+          {
+            "id": "a2_u07_ex06_i09",
+            "template": "9 Je préfère les bonbons. -> Je ___ préfère.",
+            "blanks": [
+              {
+                "accepted": [
+                  "les"
+                ]
+              }
+            ],
+            "explanationVi": "\"Les bonbons\" số nhiều -> les."
+          },
+          {
+            "id": "a2_u07_ex06_i10",
+            "template": "10 Elle fait une tarte aux pommes. -> Elle ___ fait.",
+            "blanks": [
+              {
+                "accepted": [
+                  "la"
+                ]
+              }
+            ],
+            "explanationVi": "\"Une tarte aux pommes\" là giống cái số ít -> la."
+          },
+          {
+            "id": "a2_u07_ex06_i11",
+            "template": "11 Il vend son vélo. -> Il ___ vend.",
+            "blanks": [
+              {
+                "accepted": [
+                  "le"
+                ]
+              }
+            ],
+            "explanationVi": "\"Son vélo\" là giống đực số ít -> le."
+          },
+          {
+            "id": "a2_u07_ex06_i12",
+            "template": "12 Je ferme la maison. -> Je ___ ferme.",
+            "blanks": [
+              {
+                "accepted": [
+                  "la"
+                ]
+              }
+            ],
+            "explanationVi": "\"La maison\" là giống cái số ít -> la."
+          }
+        ]
+      },
+      "points": 12,
+      "example": {
+        "promptFr": "Il prépare les bagages.",
+        "answerFr": "Il les prépare.",
+        "noteVi": "Ví dụ mẫu."
+      }
+    },
+    {
+      "id": "a2_u07_ex07",
+      "exerciseNumber": 7,
+      "type": "fill_in_blank",
+      "instructionFr": "Écoute le CD, puis écris les phrases que tu entends. Ensuite, trouve la photo correspondant à chaque phrase.",
+      "instructionVi": "Nghe CD, viết lại các câu nghe được và tìm bức ảnh tương ứng với mỗi câu.",
+      "sourcePage": 16,
+      "grammarTag": "cod_listening",
+      "difficulty": 3,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u07_ex07_i01",
+            "template": "1 ___ (Photo D)",
+            "blanks": [
+              {
+                "accepted": [
+                  "Je le mange."
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền câu chính xác.",
+            "audioTranscriptFr": "Je le mange.",
+            "audioStartSec": 8.3,
+            "audioEndSec": 9.42
+          },
+          {
+            "id": "a2_u07_ex07_i02",
+            "template": "2 ___ (Photo B)",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il les donne à sa sœur.",
+                  "Il les donne à sa sœur"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền câu chính xác.",
+            "audioTranscriptFr": "Il les donne à sa sœur.",
+            "audioStartSec": 15.54,
+            "audioEndSec": 17.14
+          },
+          {
+            "id": "a2_u07_ex07_i03",
+            "template": "3 ___ (Photo F)",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous la prenons."
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền câu chính xác.",
+            "audioTranscriptFr": "Nous la prenons.",
+            "audioStartSec": 23.26,
+            "audioEndSec": 24.84
+          },
+          {
+            "id": "a2_u07_ex07_i04",
+            "template": "4 ___ (Photo A)",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous l'ouvrez.",
+                  "Vous l’ouvrez."
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền câu chính xác.",
+            "audioTranscriptFr": "Vous l'ouvrez.",
+            "audioStartSec": 31.04,
+            "audioEndSec": 31.98
+          },
+          {
+            "id": "a2_u07_ex07_i05",
+            "template": "5 ___ (Photo E)",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu l'écoutes.",
+                  "Tu l’écoutes."
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền câu chính xác.",
+            "audioTranscriptFr": "Tu l'écoutes.",
+            "audioStartSec": 37.92,
+            "audioEndSec": 39.0
+          },
+          {
+            "id": "a2_u07_ex07_i06",
+            "template": "6 ___ (Photo C)",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils les appellent.",
+                  "Ils les appellent"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền câu chính xác.",
+            "audioTranscriptFr": "Ils les appellent.",
+            "audioStartSec": 45.46,
+            "audioEndSec": 46.74
+          }
+        ]
+      },
+      "points": 6,
+      "cdTrackNumber": 12,
+      "audioFile": "a2_cd_12.mp3"
+    }
+  ]
+}

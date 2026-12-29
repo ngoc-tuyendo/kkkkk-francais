@@ -1,0 +1,1130 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u14",
+  "unitNumber": 14,
+  "moduleId": "a2_m03",
+  "titleFr": "Les pronoms en et y",
+  "titleVi": "Đại từ thay thế en và y",
+  "subtitleVi": "Học cách sử dụng đại từ en và y để thay thế trạng ngữ chỉ nơi chốn, danh từ chỉ vật đi sau de hoặc à, và danh từ chỉ số lượng.",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    33,
+    34,
+    35
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_pronouns",
+    "concept_articles"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u02",
+    "a1_u28",
+    "a2_u07",
+    "a2_u08"
+  ],
+  "nextInSpiralUnitIds": [
+    "b1_u05",
+    "b2_u03"
+  ],
+  "autoEvaluationIds": [
+    "a2_ae_05",
+    "a2_ae_07",
+    "a2_ae_15",
+    "a2_ae_16"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Đại từ 'en' thay thế danh từ đi sau giới từ 'de' (số lượng, động từ với de, nơi chốn xuất phát). Đại từ 'y' thay thế trạng ngữ chỉ nơi chốn hoặc danh từ chỉ vật đi sau giới từ 'à'.",
+    "tables": [],
+    "rules": [
+      {
+        "id": "a2_u14_rule_01",
+        "kind": "rule",
+        "bodyFr": "Le pronom en remplace les noms précédés de la préposition de (quantités, verbes construits avec de, compléments de lieu introduits par de).",
+        "bodyVi": "Đại từ 'en' thay thế các danh từ đi sau giới từ 'de' (chỉ số lượng, động từ đi với de, hoặc nơi chốn xuất phát như venir de).",
+        "titleFr": "Le pronom en",
+        "titleVi": "Đại từ en",
+        "examples": [
+          {
+            "fr": "Vous voulez du café ? — Oui, j'en veux.",
+            "vi": "Bạn muốn cà phê không? — Vâng, tôi muốn.",
+            "highlight": "en"
+          },
+          {
+            "fr": "Vous parlez de votre travail ? — Oui, j'en parle.",
+            "vi": "Bạn nói về công việc của bạn à? — Vâng, tôi nói về nó.",
+            "highlight": "en"
+          }
+        ]
+      },
+      {
+        "id": "a2_u14_rule_02",
+        "kind": "attention",
+        "bodyFr": "Pour les noms de personnes introduits par de on n'utilise pas en. Exemple : Vous parlez de ma sœur ? — Oui, je parle d'elle.",
+        "bodyVi": "Đối với danh từ chỉ người đi sau 'de', ta KHÔNG dùng 'en' mà dùng đại từ nhấn mạnh (lui, elle, eux, elles).",
+        "titleFr": "Attention avec en",
+        "titleVi": "Lưu ý với en",
+        "examples": [
+          {
+            "fr": "Vous parlez de ma sœur ? — Oui, je parle d'elle.",
+            "vi": "Bạn nói về chị tôi à? — Vâng, tôi nói về chị ấy."
+          }
+        ]
+      },
+      {
+        "id": "a2_u14_rule_03",
+        "kind": "rule",
+        "bodyFr": "Le pronom y peut remplacer les compléments de lieu et les noms de choses introduites par à.",
+        "bodyVi": "Đại từ 'y' có thể thay thế trạng ngữ chỉ nơi chốn hoặc danh từ chỉ vật đi sau giới từ 'à'.",
+        "titleFr": "Le pronom y",
+        "titleVi": "Đại từ y",
+        "examples": [
+          {
+            "fr": "Julie est à Marseille ? — Oui, elle y est.",
+            "vi": "Julie ở Marseille à? — Vâng, cô ấy ở đó.",
+            "highlight": "y"
+          },
+          {
+            "fr": "Tu penses à tes vacances ? — Oui, j'y pense.",
+            "vi": "Bạn nghĩ về kỳ nghỉ của mình à? — Vâng, tôi nghĩ về nó.",
+            "highlight": "y"
+          }
+        ]
+      },
+      {
+        "id": "a2_u14_rule_04",
+        "kind": "attention",
+        "bodyFr": "Avec penser à + nom de personne on n'utilise pas y. Exemple : Tu penses à Marie ? — Oui, je pense à elle.",
+        "bodyVi": "Với cấu trúc penser à + danh từ chỉ người, ta KHÔNG dùng 'y'.",
+        "titleFr": "Attention avec y",
+        "titleVi": "Lưu ý với y",
+        "examples": [
+          {
+            "fr": "Tu penses à Marie ? — Oui, je pense à elle.",
+            "vi": "Bạn nghĩ đến Marie à? — Vâng, tôi nghĩ đến cô ấy."
+          }
+        ]
+      },
+      {
+        "id": "a2_u14_rule_05",
+        "kind": "attention",
+        "bodyFr": "Au passé composé, en et y ne s'accordent pas. Avec un infinitif, ils se placent devant l'infinitif. À l'impératif affirmatif, on ajoute un -s à la 1ère pers. du singulier pour les verbes en -er suivis de y/en (ex: Vas-y ! Achètes-en !).",
+        "bodyVi": "Ở thì quá khứ kép, en và y không hợp giống số với phân từ quá khứ. Đi với động từ nguyên mẫu, chúng đứng trước nguyên mẫu. Ở câu mệnh lệnh khẳng định, thêm -s cho động từ nhóm 1 nếu theo sau là y hoặc en.",
+        "titleFr": "Règles générales",
+        "titleVi": "Quy tắc chung về vị trí và ngữ pháp",
+        "examples": [
+          {
+            "fr": "Vas-y !",
+            "vi": "Cứ đi đi!"
+          },
+          {
+            "fr": "Achètes-en !",
+            "vi": "Mua thêm đi!"
+          }
+        ]
+      },
+      {
+        "id": "a2_u14_rule_06",
+        "kind": "tip_vi",
+        "bodyFr": "Attention à ne pas confondre la structure avec les personnes (où l'on utilise les pronoms toniques: de lui, à elle) et avec les choses/lieux (où l'on utilise en et y).",
+        "bodyVi": "Người Việt hay quên phân biệt khi nào dùng en/y (cho vật/nơi chốn) khi nào dùng đại từ nhân xưng (cho người). Hãy nhớ: người thì dùng đại từ đi kèm giới từ, vật/nơi chốn thì dùng en/y.",
+        "titleFr": "Mẹo cho người Việt",
+        "titleVi": "Mẹo ghi nhớ cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u14_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Transforme les phrases en remplaçant le complément de lieu par y ou en.",
+      "instructionVi": "Biến đổi các câu bằng cách thay thế trạng ngữ chỉ nơi chốn bằng y hoặc en.",
+      "sourcePage": 33,
+      "grammarTag": "pronoms_en_y_lieu",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u14_ex01_i01",
+            "template": "1 Ils sont au lycée Balzac. — Ils ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "y sont.",
+                  "y sont"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế au lycée Balzac bằng đại từ y."
+          },
+          {
+            "id": "a2_u14_ex01_i02",
+            "template": "2 Nous passons chez le boucher. — Nous ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "y passons.",
+                  "y passons"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế chez le boucher bằng y."
+          },
+          {
+            "id": "a2_u14_ex01_i03",
+            "template": "3 Ils viennent de l'aéroport. — Ils ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "en viennent.",
+                  "en viennent"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng en vì có giới từ de l'aéroport (xuất phát từ đâu)."
+          },
+          {
+            "id": "a2_u14_ex01_i04",
+            "template": "4 Vous descendez dans la Drôme ? — Vous ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "y descendrez ?",
+                  "y descendrez"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế dans la Drôme bằng y."
+          },
+          {
+            "id": "a2_u14_ex01_i05",
+            "template": "5 Elle va à Toulouse ? — Elle ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "y va ?",
+                  "y va"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế à Toulouse bằng y."
+          },
+          {
+            "id": "a2_u14_ex01_i06",
+            "template": "6 Il est chez lui. — Il ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "y est.",
+                  "y est"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế chez lui bằng y."
+          },
+          {
+            "id": "a2_u14_ex01_i07",
+            "template": "7 Il a oublié ses affaires dans le vestiaire. — Il ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "y a oublié ses affaires.",
+                  "y a oublié ses affaires"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế dans le vestiaire bằng y đứng trước trợ động từ."
+          },
+          {
+            "id": "a2_u14_ex01_i08",
+            "template": "8 Ils viennent à la campagne avec nous. — Ils ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "y viennent avec nous.",
+                  "y viennent avec nous"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế à la campagne bằng y."
+          },
+          {
+            "id": "a2_u14_ex01_i09",
+            "template": "9 Nous revenons de chez le boulanger. — Nous ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "en revenons.",
+                  "en revenons"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng en vì có giới từ de chez le boulanger."
+          },
+          {
+            "id": "a2_u14_ex01_i10",
+            "template": "10 Nous dormons souvent au sous-sol. — Nous ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "y dormons souvent.",
+                  "y dormons souvent"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế au sous-sol bằng y."
+          },
+          {
+            "id": "a2_u14_ex01_i11",
+            "template": "11 Ils parlent de leur travail. — Ils ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "en parlent.",
+                  "en parlent"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng en thay cho de leur travail (parler de quelque chose)."
+          }
+        ]
+      },
+      "points": 11,
+      "example": {
+        "promptFr": "Elle travaille dans ce bureau.",
+        "answerFr": "Elle y travaille.",
+        "noteVi": "Thay thế dans ce bureau bằng y đứng trước động từ."
+      }
+    },
+    {
+      "id": "a2_u14_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Transforme ces ordres en utilisant y ou en.",
+      "instructionVi": "Biến đổi các câu mệnh lệnh này bằng cách sử dụng y hoặc en.",
+      "sourcePage": 34,
+      "grammarTag": "pronoms_en_y_imperatif",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u14_ex02_i01",
+            "template": "1 Offre du café ! — ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Offres-en",
+                  "Offres-en !"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ nhóm 1 thêm -s trước en trong câu mệnh lệnh khẳng định.",
+            "visualCue": "☕",
+            "visualCaptionVi": "Mời cà phê"
+          },
+          {
+            "id": "a2_u14_ex02_i02",
+            "template": "2 Ajoute du beurre ! — ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ajoutes-en",
+                  "Ajoutes-en !"
+                ]
+              }
+            ],
+            "explanationVi": "Thay du beurre bằng en.",
+            "visualCue": "🧈",
+            "visualCaptionVi": "Thêm bơ"
+          },
+          {
+            "id": "a2_u14_ex02_i03",
+            "template": "3 Va dans ta chambre ! — ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vas-y",
+                  "Vas-y !"
+                ]
+              }
+            ],
+            "explanationVi": "Thay dans ta chambre bằng y, thêm -s cho va thành vas-y.",
+            "visualCue": "🚪",
+            "visualCaptionVi": "Đi vào phòng"
+          },
+          {
+            "id": "a2_u14_ex02_i04",
+            "template": "4 Mange des fruits ! — ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Manges-en",
+                  "Manges-en !"
+                ]
+              }
+            ],
+            "explanationVi": "Thay des fruits bằng en, thêm -s cho mange.",
+            "visualCue": "🍎",
+            "visualCaptionVi": "Ăn hoa quả"
+          },
+          {
+            "id": "a2_u14_ex02_i05",
+            "template": "5 Retourne en ville ! — ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Retournes-y",
+                  "Retournes-y !"
+                ]
+              }
+            ],
+            "explanationVi": "Thay en ville bằng y.",
+            "visualCue": "🏙️",
+            "visualCaptionVi": "Quay lại thành phố"
+          },
+          {
+            "id": "a2_u14_ex02_i06",
+            "template": "6 Invite des amis ! — ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Invites-en",
+                  "Invites-en !"
+                ]
+              }
+            ],
+            "explanationVi": "Thay des amis bằng en.",
+            "visualCue": "👥",
+            "visualCaptionVi": "Mời bạn bè"
+          },
+          {
+            "id": "a2_u14_ex02_i07",
+            "template": "7 Reste chez toi ! — ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Restes-y",
+                  "Restes-y !"
+                ]
+              }
+            ],
+            "explanationVi": "Thay chez toi bằng y.",
+            "visualCue": "📱",
+            "visualCaptionVi": "Ở lại đó"
+          },
+          {
+            "id": "a2_u14_ex02_i08",
+            "template": "8 Passe à la pharmacie ! — ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Passes-y",
+                  "Passes-y !"
+                ]
+              }
+            ],
+            "explanationVi": "Thay à la pharmacie bằng y.",
+            "visualCue": "🏥",
+            "visualCaptionVi": "Ghé qua tiệm thuốc"
+          },
+          {
+            "id": "a2_u14_ex02_i09",
+            "template": "9 Parle de ce tableau ! — ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Parles-en",
+                  "Parles-en !"
+                ]
+              }
+            ],
+            "explanationVi": "Thay de ce tableau bằng en.",
+            "visualCue": "🖼️",
+            "visualCaptionVi": "Nói về bức tranh"
+          },
+          {
+            "id": "a2_u14_ex02_i10",
+            "template": "10 Pense à cette solution ! — ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Penses-y",
+                  "Penses-y !"
+                ]
+              }
+            ],
+            "explanationVi": "Thay à cette solution bằng y.",
+            "visualCue": "💡",
+            "visualCaptionVi": "Nghĩ về giải pháp"
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a2_u14_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Réponds en utilisant le pronom y.",
+      "instructionVi": "Trả lời bằng cách sử dụng đại từ y.",
+      "sourcePage": 34,
+      "grammarTag": "pronoms_y_reponses",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u14_ex03_i01",
+            "template": "1 « Elle doit aller à Paris ? » (Non) — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, elle ne doit pas y aller.",
+                  "Non, elle ne doit pas y aller"
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định với y đứng trước động từ nguyên mẫu aller."
+          },
+          {
+            "id": "a2_u14_ex03_i02",
+            "template": "2 « Vous êtes restés à Strasbourg ? » (Oui) — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, nous y sommes restés.",
+                  "Oui, nous y sommes restés"
+                ]
+              }
+            ],
+            "explanationVi": "Khẳng định với y đứng trước trợ động từ."
+          },
+          {
+            "id": "a2_u14_ex03_i03",
+            "template": "3 « Vous allez au cinéma ? » (Oui) — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, nous y allons.",
+                  "Oui, nous y allons"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế au cinéma bằng y."
+          },
+          {
+            "id": "a2_u14_ex03_i04",
+            "template": "4 « Ils vont en ville en métro ? » (Oui) — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, ils y vont en métro.",
+                  "Oui, ils y vont en métro"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế en ville bằng y."
+          },
+          {
+            "id": "a2_u14_ex03_i05",
+            "template": "5 « Vous allez au cinéma ? » / « Vous allez à la gare ? » (Non) — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, nous n’y allons pas.",
+                  "Non, nous n'y allons pas"
+                ]
+              }
+            ],
+            "explanationVi": "Thể phủ định chứa y."
+          },
+          {
+            "id": "a2_u14_ex03_i06",
+            "template": "6 « Tu penses aux vacances ? » (Non) — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, je n’y pense pas.",
+                  "Non, je n'y pense pas"
+                ]
+              }
+            ],
+            "explanationVi": "Thay aux vacances bằng y trong câu phủ định."
+          }
+        ]
+      },
+      "points": 6
+    },
+    {
+      "id": "a2_u14_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Réponds affirmativement aux questions, remplace le complément souligné par le pronom personnel en.",
+      "instructionVi": "Trả lời khẳng định các câu hỏi, thay thế bổ ngữ gạch chân bằng đại từ en.",
+      "sourcePage": 35,
+      "grammarTag": "pronoms_en_positif",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u14_ex04_i01",
+            "template": "1 Vous avez mis du sel ? — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, nous en avons mis.",
+                  "Oui, nous en avons mis"
+                ]
+              }
+            ],
+            "explanationVi": "Thay du sel bằng en."
+          },
+          {
+            "id": "a2_u14_ex04_i02",
+            "template": "2 Il a envoyé un mail ? — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, il en a envoyé.",
+                  "Oui, il en a envoyé"
+                ]
+              }
+            ],
+            "explanationVi": "Thay un mail bằng en."
+          },
+          {
+            "id": "a2_u14_ex04_i03",
+            "template": "3 Tu achètes des fruits ? — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, j’en achète.",
+                  "Oui, j'en achète"
+                ]
+              }
+            ],
+            "explanationVi": "Thay des fruits bằng en."
+          },
+          {
+            "id": "a2_u14_ex04_i04",
+            "template": "4 Elle vous donne des conseils ? — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, elle nous en donne.",
+                  "Oui, elle nous en donne"
+                ]
+              }
+            ],
+            "explanationVi": "Kết hợp đại từ tân ngữ indirect nous và en."
+          },
+          {
+            "id": "a2_u14_ex04_i05",
+            "template": "5 Nous mangeons du riz à midi ? — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, vous en mangez à midi.",
+                  "Oui, nous en mangeons."
+                ]
+              }
+            ],
+            "explanationVi": "Thay du riz bằng en."
+          },
+          {
+            "id": "a2_u14_ex04_i06",
+            "template": "6 Vous buvez du coca ? — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, nous en buvons.",
+                  "Oui, nous en buvons"
+                ]
+              }
+            ],
+            "explanationVi": "Thay du coca bằng en."
+          },
+          {
+            "id": "a2_u14_ex04_i07",
+            "template": "7 Elle prend un café ? — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, elle en prend.",
+                  "Oui, elle en prend"
+                ]
+              }
+            ],
+            "explanationVi": "Thay un café bằng en."
+          },
+          {
+            "id": "a2_u14_ex04_i08",
+            "template": "8 Elle connaît du monde dans cette ville ? — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, elle en connaît.",
+                  "Oui, elle en connait"
+                ]
+              }
+            ],
+            "explanationVi": "Thay du monde bằng en."
+          },
+          {
+            "id": "a2_u14_ex04_i09",
+            "template": "9 Vous avez des enveloppes ? — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, nous en avons.",
+                  "Oui, nous en avons"
+                ]
+              }
+            ],
+            "explanationVi": "Thay des enveloppes bằng en."
+          },
+          {
+            "id": "a2_u14_ex04_i10",
+            "template": "10 Vous avez du travail ? — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, nous en avons.",
+                  "Oui, nous en avons"
+                ]
+              }
+            ],
+            "explanationVi": "Thay du travail bằng en."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a2_u14_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Réponds négativement aux questions de l'exercice précédent.",
+      "instructionVi": "Trả lời phủ định các câu hỏi ở bài tập trước.",
+      "sourcePage": 35,
+      "grammarTag": "pronoms_en_negatif",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u14_ex05_i01",
+            "template": "1 Vous avez mis du sel ? — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, nous n’en avons pas mis.",
+                  "Non, nous n'en avons pas mis."
+                ]
+              }
+            ],
+            "explanationVi": "Thể phủ định với en."
+          },
+          {
+            "id": "a2_u14_ex05_i02",
+            "template": "2 Il a envoyé un mail ? — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, il n’en a pas envoyé.",
+                  "Non, il n'en a pas envoyé."
+                ]
+              }
+            ],
+            "explanationVi": "Thể phủ định với en."
+          },
+          {
+            "id": "a2_u14_ex05_i03",
+            "template": "3 Tu achètes des fruits ? — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, je n’en achète pas.",
+                  "Non, je n'en achète pas."
+                ]
+              }
+            ],
+            "explanationVi": "Thể phủ định với en."
+          },
+          {
+            "id": "a2_u14_ex05_i04",
+            "template": "4 Elle vous donne des conseils ? — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, elle ne nous en donne pas.",
+                  "Non, elle ne nous en donne pas"
+                ]
+              }
+            ],
+            "explanationVi": "Thể phủ định với nous en."
+          },
+          {
+            "id": "a2_u14_ex05_i05",
+            "template": "5 Nous mangeons du riz à midi ? — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, vous n’en mangez pas à midi.",
+                  "Non, nous n'en mangeons pas."
+                ]
+              }
+            ],
+            "explanationVi": "Thể phủ định với en."
+          },
+          {
+            "id": "a2_u14_ex05_i06",
+            "template": "6 Vous buvez du coca ? — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, nous n’en buvons pas.",
+                  "Non, nous n'en buvons pas."
+                ]
+              }
+            ],
+            "explanationVi": "Thể phủ định với en."
+          },
+          {
+            "id": "a2_u14_ex05_i07",
+            "template": "7 Elle prend un café ? — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, elle n’en prend pas.",
+                  "Non, elle n'en prend pas."
+                ]
+              }
+            ],
+            "explanationVi": "Thể phủ định với en."
+          },
+          {
+            "id": "a2_u14_ex05_i08",
+            "template": "8 Elle connaît du monde dans cette ville ? — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, elle n’en connaît pas.",
+                  "Non, elle n'en connait pas."
+                ]
+              }
+            ],
+            "explanationVi": "Thể phủ định với en."
+          },
+          {
+            "id": "a2_u14_ex05_i09",
+            "template": "9 Vous avez des enveloppes ? — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, nous n’en avons pas.",
+                  "Non, nous n'en avons pas."
+                ]
+              }
+            ],
+            "explanationVi": "Thể phủ định với en."
+          },
+          {
+            "id": "a2_u14_ex05_i10",
+            "template": "10 Vous avez du travail ? — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, nous n’en avons pas.",
+                  "Non, nous n'en avons pas."
+                ]
+              }
+            ],
+            "explanationVi": "Thể phủ định với en."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a2_u14_ex06",
+      "exerciseNumber": 6,
+      "type": "fill_in_blank",
+      "instructionFr": "Réponds aux questions, comme dans l'exemple.",
+      "instructionVi": "Trả lời các câu hỏi giống như ví dụ.",
+      "sourcePage": 35,
+      "grammarTag": "pronoms_en_quantite",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u14_ex06_i01",
+            "template": "1 Vos enfants ont beaucoup de jouets ? (beaucoup) — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils en ont beaucoup.",
+                  "Ils en ont beaucoup"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng en để chỉ số lượng nhiều."
+          },
+          {
+            "id": "a2_u14_ex06_i02",
+            "template": "2 Il a deux profs de gym ? (un) — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il en a un.",
+                  "Il en a un"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ rõ số lượng un ở cuối."
+          },
+          {
+            "id": "a2_u14_ex06_i03",
+            "template": "3 Il y a trop d'étudiants ? (trop) — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il y en a trop.",
+                  "Il y en a trop"
+                ]
+              }
+            ],
+            "explanationVi": "Cấu trúc il y en a + trạng từ chỉ lượng."
+          },
+          {
+            "id": "a2_u14_ex06_i04",
+            "template": "4 Vous avez assez de travail ? (assez) — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "J’en ai assez.",
+                  "J'en ai assez."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng en kết hợp assez."
+          },
+          {
+            "id": "a2_u14_ex06_i05",
+            "template": "5 Il a combien de voitures ? (trois) — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il en a trois.",
+                  "Il en a trois"
+                ]
+              }
+            ],
+            "explanationVi": "Trả lời số lượng ba xe."
+          },
+          {
+            "id": "a2_u14_ex06_i06",
+            "template": "6 Vous avez un jardin ? (un) — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "J’en ai un.",
+                  "J'en ai un."
+                ]
+              }
+            ],
+            "explanationVi": "Trả lời có một cái."
+          },
+          {
+            "id": "a2_u14_ex06_i07",
+            "template": "7 Elle a combien de CD ? (cinquante) — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle en a cinquante.",
+                  "Elle en a cinquante"
+                ]
+              }
+            ],
+            "explanationVi": "Trả lời 50 cái CD."
+          },
+          {
+            "id": "a2_u14_ex06_i08",
+            "template": "8 Vous avez des enfants ? (trois) — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "J’en ai trois.",
+                  "Nous en avons trois."
+                ]
+              }
+            ],
+            "explanationVi": "Trả lời có 3 con."
+          },
+          {
+            "id": "a2_u14_ex06_i09",
+            "template": "9 Nous avons combien d'invités ? (six) — ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous en avez six.",
+                  "Nous en avons six."
+                ]
+              }
+            ],
+            "explanationVi": "Trả lời có 6 khách."
+          }
+        ]
+      },
+      "points": 10,
+      "example": {
+        "promptFr": "Vous avez des frères ? (deux)",
+        "answerFr": "J'en ai deux.",
+        "noteVi": "Lặp lại số lượng ở cuối câu khi dùng en."
+      }
+    },
+    {
+      "id": "a2_u14_ex07",
+      "exerciseNumber": 7,
+      "type": "fill_in_blank",
+      "instructionFr": "Réponds en utilisant un pronom. Attention avec les noms de personne !",
+      "instructionVi": "Trả lời bằng cách sử dụng đại từ. Chú ý với danh từ chỉ người!",
+      "sourcePage": 35,
+      "grammarTag": "pronoms_personnes_vs_choses",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u14_ex07_i01",
+            "template": "1 Il parle de sa sœur ? — Oui, ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "il parle d’elle.",
+                  "il parle d'elle."
+                ]
+              }
+            ],
+            "explanationVi": "Vì 'sa sœur' là người nên dùng đại từ nhấn mạnh d'elle, không dùng en."
+          },
+          {
+            "id": "a2_u14_ex07_i02",
+            "template": "2 Elles s’occupent de leur mère ? — Oui, ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "elles s’occupent d’elle.",
+                  "elles s'occupent d'elle."
+                ]
+              }
+            ],
+            "explanationVi": "Leur mère là người nên dùng d'elle."
+          },
+          {
+            "id": "a2_u14_ex07_i03",
+            "template": "3 Vous vous souvenez de Marie ? — Oui, ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "nous nous souvenons d’elle.",
+                  "nous nous souvenons d'elle."
+                ]
+              }
+            ],
+            "explanationVi": "Marie là người nên dùng d'elle."
+          },
+          {
+            "id": "a2_u14_ex07_i04",
+            "template": "4 Vous vous souvenez de ce voyage ? — Oui, ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "nous nous en souvenons.",
+                  "nous nous en souvenons"
+                ]
+              }
+            ],
+            "explanationVi": "Ce voyage là sự vật/sự việc nên dùng en."
+          },
+          {
+            "id": "a2_u14_ex07_i05",
+            "template": "5 Tu as rêvé de Paul ? — Oui, ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "j’ai rêvé de lui.",
+                  "j'ai rêvé de lui."
+                ]
+              }
+            ],
+            "explanationVi": "Paul là người (nam) nên dùng de lui."
+          },
+          {
+            "id": "a2_u14_ex07_i06",
+            "template": "6 Vous avez rêvé de cette maison ? — Oui, ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "nous en avons rêvé.",
+                  "nous en avons rêvé"
+                ]
+              }
+            ],
+            "explanationVi": "Cette maison là vật nên dùng en."
+          },
+          {
+            "id": "a2_u14_ex07_i07",
+            "template": "7 Il a parlé de ses parents ? — Oui, ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "il a parlé d’eux.",
+                  "il a parlé d'eux."
+                ]
+              }
+            ],
+            "explanationVi": "Ses parents là người (số nhiều) nên dùng d'eux."
+          },
+          {
+            "id": "a2_u14_ex07_i08",
+            "template": "8 Elle a parlé de son voyage ? — Oui, ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "elle en a parlé.",
+                  "elle en a parlé"
+                ]
+              }
+            ],
+            "explanationVi": "Son voyage là sự vật nên dùng en."
+          },
+          {
+            "id": "a2_u14_ex07_i09",
+            "template": "9 Vous avez pris de la tarte ? — Oui, ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "nous en avons pris.",
+                  "j'en ai pris."
+                ]
+              }
+            ],
+            "explanationVi": "De la tarte chỉ thực phẩm/số lượng nên dùng en."
+          }
+        ]
+      },
+      "points": 10,
+      "example": {
+        "promptFr": "Il parle de son travail ?",
+        "answerFr": "Oui, il en parle.",
+        "noteVi": "Công việc là vật/chú đề nên dùng en."
+      }
+    }
+  ]
+}

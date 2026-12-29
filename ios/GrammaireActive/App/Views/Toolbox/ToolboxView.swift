@@ -6,9 +6,24 @@ struct ToolboxView: View {
     @Environment(SpeechService.self) private var speech
     @Environment(AppSettingsStore.self) private var settings
 
+    private enum VerbLevelFilter: Hashable {
+        case all
+        case a1
+        case a2
+
+        var label: String {
+            switch self {
+            case .all: return "All"
+            case .a1: return "A1"
+            case .a2: return "A2 New"
+            }
+        }
+    }
+
     private enum VerbGroupFilter: Hashable {
         case all
         case group(Int)
+        case pronominal
 
         var label: String {
             switch self {
@@ -18,6 +33,7 @@ struct ToolboxView: View {
             case .group(2): return "Group 2"
             case .group(3): return "Group 3"
             case .group(let g): return "Group \(g)"
+            case .pronominal: return "Pronominal"
             }
         }
     }
@@ -32,7 +48,9 @@ struct ToolboxView: View {
 
     @State private var openIPACategoryId: String?
     @State private var openVerbId: String?
+    @State private var selectedVerbLevel: VerbLevelFilter = .all
     @State private var selectedVerbGroup: VerbGroupFilter = .all
+    @State private var selectedVerbTense: VerbConjugation.Tense = .present
     @State private var minimalPairsTarget: MinimalPairsLaunchTarget? = nil
     @State private var showConjugationDrill: Bool = false
 
@@ -366,48 +384,74 @@ struct ToolboxView: View {
         )
     }
 
-    // MARK: - Conjugaison View (Group Filter + Single-Focus AccordionCards)
+    // MARK: - Conjugaison View (Level + Group Filter + 5-Tense AccordionCards)
 
     private var conjugationContent: some View {
         let allVerbs = store.conjugationCatalog?.verbs ?? []
         let isSearching = !searchQuery.trimmingCharacters(in: .whitespaces).isEmpty
-        let verbs = allVerbs.filter { verb in
+        let levelScoped = allVerbs.filter { verb in
+            switch selectedVerbLevel {
+            case .all: return true
+            case .a1: return verb.effectiveLevel == .a1
+            case .a2: return verb.effectiveLevel == .a2
+            }
+        }
+        let verbs = levelScoped.filter { verb in
             let matchesGroup: Bool
             switch selectedVerbGroup {
             case .all:
                 matchesGroup = true
             case .group(let g):
                 matchesGroup = (verb.group == g)
+            case .pronominal:
+                matchesGroup = verb.isPronominal
             }
             let matchesText = !isSearching ||
                 verb.infinitive.matchesQuery(searchQuery) ||
-                verb.meaningVi.matchesQuery(searchQuery)
+                verb.meaningVi.matchesQuery(searchQuery) ||
+                (verb.relatedVerbs?.contains(where: { $0.matchesQuery(searchQuery) }) ?? false) ||
+                (verb.participePasse?.matchesQuery(searchQuery) ?? false)
             return matchesGroup && matchesText
         }
 
-        let groups = Array(Set(allVerbs.map(\.group))).sorted()
+        let levelItems: [FilterPillItem<VerbLevelFilter>] = [
+            FilterPillItem(value: .all, label: VerbLevelFilter.all.label, count: allVerbs.count),
+            FilterPillItem(value: .a1, label: VerbLevelFilter.a1.label, count: allVerbs.filter { $0.effectiveLevel == .a1 }.count),
+            FilterPillItem(value: .a2, label: VerbLevelFilter.a2.label, count: allVerbs.filter { $0.effectiveLevel == .a2 }.count)
+        ]
+
+        let groups = Array(Set(levelScoped.map(\.group))).sorted()
+        let pronominalCount = levelScoped.filter(\.isPronominal).count
         let filterItems: [FilterPillItem<VerbGroupFilter>] = [
-            FilterPillItem(value: .all, label: VerbGroupFilter.all.label, count: allVerbs.count)
+            FilterPillItem(value: .all, label: VerbGroupFilter.all.label, count: levelScoped.count)
         ] + groups.map { g in
             let filter = VerbGroupFilter.group(g)
             return FilterPillItem(
                 value: filter,
                 label: filter.label,
-                count: allVerbs.filter { $0.group == g }.count
+                count: levelScoped.filter { $0.group == g }.count
             )
-        }
+        } + (pronominalCount > 0 ? [
+            FilterPillItem(value: .pronominal, label: VerbGroupFilter.pronominal.label, count: pronominalCount)
+        ] : [])
 
         return VStack(alignment: .leading, spacing: 12) {
             if !isSearching && !allVerbs.isEmpty {
                 conjugationDrillLauncherCard(verbCount: allVerbs.count)
             }
 
+            FilterPillStrip(selection: $selectedVerbLevel, items: levelItems)
+                .onChange(of: selectedVerbLevel) { _, _ in
+                    selectedVerbGroup = .all
+                }
+
             FilterPillStrip(selection: $selectedVerbGroup, items: filterItems)
                 .onChange(of: selectedVerbGroup) { _, newValue in
-                    let filtered = allVerbs.filter { verb in
+                    let filtered = levelScoped.filter { verb in
                         switch newValue {
                         case .all: return true
                         case .group(let g): return verb.group == g
+                        case .pronominal: return verb.isPronominal
                         }
                     }
                     if let current = openVerbId, filtered.contains(where: { $0.id == current }) {
@@ -423,6 +467,7 @@ struct ToolboxView: View {
                     ctaTitle: "Reset",
                     onCTA: {
                         searchQuery = ""
+                        selectedVerbLevel = .all
                         selectedVerbGroup = .all
                     }
                 )
@@ -442,15 +487,21 @@ struct ToolboxView: View {
                                             Text(verb.infinitive)
                                                 .font(AppTheme.FontStyle.cardTitle)
                                                 .foregroundStyle(AppTheme.textPrimary)
-                                            Text("U\(verb.unitRef)")
+                                            let lvlPalette: DomainPalette = verb.effectiveLevel == .a2 ? .emerald : .blue
+                                            Text("\(verb.effectiveLevel.rawValue) · U\(verb.unitRef)")
                                                 .font(.system(size: 10, weight: .bold).monospacedDigit())
-                                                .foregroundStyle(DomainPalette.blue.text)
+                                                .foregroundStyle(lvlPalette.text)
                                                 .padding(.horizontal, 6)
                                                 .padding(.vertical, 2)
                                                 .background(
                                                     RoundedRectangle(cornerRadius: AppTheme.Radius.xs, style: .continuous)
-                                                        .fill(DomainPalette.blue.softBg)
+                                                        .fill(lvlPalette.softBg)
                                                 )
+                                            if let pp = verb.participePasse, !pp.isEmpty {
+                                                Text("p.p. \(pp)")
+                                                    .font(.system(size: 10, weight: .semibold))
+                                                    .foregroundStyle(AppTheme.textMuted)
+                                            }
                                         }
                                         Text(verb.meaningVi)
                                             .font(AppTheme.FontStyle.caption)
@@ -461,7 +512,10 @@ struct ToolboxView: View {
                             },
                             trailing: {
                                 IconActionButton(systemName: "speaker.wave.2", label: "Listen to conjugation", size: 30) {
-                                    let spoken = verb.present.orderedRows.map(\.form).joined(separator: ", ")
+                                    let activeForms = verb.forms(for: selectedVerbTense) ?? verb.present
+                                    let spoken = activeForms.expandedDisplayRows
+                                        .map(\.form)
+                                        .joined(separator: ", ")
                                     speech.speakFrench(spoken, slow: settings.slowSpeechDefault)
                                 }
                             },
@@ -476,35 +530,85 @@ struct ToolboxView: View {
     }
 
     private func verbBody(_ verb: VerbConjugation) -> some View {
-        VStack(alignment: .leading, spacing: 10) {
+        let availableTenses = verb.availableTenses
+        let activeTense = availableTenses.contains(selectedVerbTense) ? selectedVerbTense : .present
+        let activeForms = verb.forms(for: activeTense) ?? verb.present
+
+        return VStack(alignment: .leading, spacing: 10) {
+            if verb.participePasse != nil || verb.auxiliary != nil {
+                HStack(spacing: 8) {
+                    if let pp = verb.participePasse, !pp.isEmpty {
+                        Button {
+                            speech.speakFrench(pp, slow: settings.slowSpeechDefault)
+                        } label: {
+                            HStack(spacing: 4) {
+                                Text("Participe passé:")
+                                    .font(.system(size: 11, weight: .semibold))
+                                    .foregroundStyle(AppTheme.textMuted)
+                                Text(pp)
+                                    .font(.system(size: 12, weight: .bold))
+                                    .foregroundStyle(DomainPalette.emerald.text)
+                                Image(systemName: "speaker.wave.1")
+                                    .font(.system(size: 9.5))
+                                    .foregroundStyle(DomainPalette.emerald.solid)
+                            }
+                            .padding(.horizontal, 8)
+                            .padding(.vertical, 4)
+                            .background(
+                                RoundedRectangle(cornerRadius: AppTheme.Radius.xs, style: .continuous)
+                                    .fill(DomainPalette.emerald.softBg)
+                            )
+                        }
+                        .buttonStyle(.plain)
+                    }
+                    if let aux = verb.auxiliary, !aux.isEmpty {
+                        let auxPalette: DomainPalette = (aux == "être") ? .amber : .blue
+                        Text("Aux: \(aux)")
+                            .font(.system(size: 11, weight: .bold))
+                            .foregroundStyle(auxPalette.text)
+                            .padding(.horizontal, 8)
+                            .padding(.vertical, 4)
+                            .background(
+                                RoundedRectangle(cornerRadius: AppTheme.Radius.xs, style: .continuous)
+                                    .fill(auxPalette.softBg)
+                            )
+                    }
+                    Spacer()
+                }
+            }
+
+            if let related = verb.relatedVerbs, !related.isEmpty {
+                HStack(spacing: 6) {
+                    Text("Cùng nhóm chia:")
+                        .font(.system(size: 11, weight: .semibold))
+                        .foregroundStyle(AppTheme.textMuted)
+                    Text(related.joined(separator: ", "))
+                        .font(.system(size: 11.5, weight: .medium))
+                        .foregroundStyle(AppTheme.textBody)
+                        .lineLimit(2)
+                }
+            }
+
+            if availableTenses.count > 1 {
+                SegmentedPillControl(
+                    selection: $selectedVerbTense,
+                    options: availableTenses.map {
+                        SegmentedPillOption(value: $0, title: $0.shortLabelFr)
+                    }
+                )
+            }
+
             VStack(spacing: 0) {
-                ForEach(Array(verb.present.orderedRows.enumerated()), id: \.element.pronoun) { idx, row in
+                ForEach(Array(activeForms.expandedDisplayRows.enumerated()), id: \.element.id) { idx, row in
                     if idx > 0 {
                         Rectangle()
                             .fill(AppTheme.divider)
                             .frame(height: 1)
                     }
                     Button {
-                        speech.speakFrench(
-                            row.form.replacingOccurrences(of: "/", with: ", "),
-                            slow: settings.slowSpeechDefault
-                        )
+                        speech.speakFrench(row.form, slow: settings.slowSpeechDefault)
                     } label: {
-                        ProportionalTableRowLayout(weights: [0.34, 0.66]) {
-                            Text(row.pronoun)
-                                .font(.system(size: 12, weight: .semibold))
-                                .foregroundStyle(AppTheme.textMuted)
-                                .multilineTextAlignment(.leading)
-                                .fixedSize(horizontal: false, vertical: true)
-                                .padding(.horizontal, 10)
-                                .padding(.vertical, 8)
-                                .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
-                                .overlay(alignment: .trailing) {
-                                    Rectangle()
-                                        .fill(AppTheme.divider)
-                                        .frame(width: 1)
-                                }
-
+                        ProportionalTableRowLayout(weights: [0.58, 0.42]) {
                             HStack(spacing: 8) {
                                 Text(row.form)
                                     .font(AppTheme.FontStyle.bodyMedium)
@@ -519,6 +623,20 @@ struct ToolboxView: View {
                             .padding(.horizontal, 10)
                             .padding(.vertical, 8)
                             .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
+                            .overlay(alignment: .trailing) {
+                                Rectangle()
+                                    .fill(AppTheme.divider)
+                                    .frame(width: 1)
+                            }
+
+                            Text(row.pronounVi)
+                                .font(.system(size: 12, weight: .regular))
+                                .foregroundStyle(AppTheme.textMuted)
+                                .multilineTextAlignment(.leading)
+                                .fixedSize(horizontal: false, vertical: true)
+                                .padding(.horizontal, 10)
+                                .padding(.vertical, 8)
+                                .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
                         }
                         .background(idx.isMultiple(of: 2) ? AppTheme.nestedBg : AppTheme.cardBg)
                         .contentShape(Rectangle())
@@ -592,7 +710,7 @@ struct ToolboxView: View {
                     Text("60s Conjugation Drill")
                         .font(AppTheme.FontStyle.cardTitle)
                         .foregroundStyle(AppTheme.textPrimary)
-                    Text("A1 · \(verbCount) verbs")
+                    Text("A1–A2 · \(verbCount) verbs")
                         .font(.system(size: 10, weight: .bold).monospacedDigit())
                         .foregroundStyle(DomainPalette.indigo.text)
                         .padding(.horizontal, 6)
@@ -601,7 +719,7 @@ struct ToolboxView: View {
                 }
                 Text(highScore > 0
                      ? "High Score: \(highScore) pts · Best Combo: \(bestCombo)×"
-                     : "Luyện phản xạ Présent & Impératif trong 60 giây")
+                     : "Luyện phản xạ 5 thì (Présent, Passé composé, Imparfait, Futur, Impératif)")
                     .font(AppTheme.FontStyle.caption)
                     .foregroundStyle(AppTheme.textMuted)
                     .lineLimit(2)

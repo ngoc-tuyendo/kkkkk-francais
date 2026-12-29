@@ -1,0 +1,803 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u06",
+  "unitNumber": 6,
+  "moduleId": "a2_m01",
+  "titleFr": "Quelques articulateurs logiques simples",
+  "titleVi": "Các từ nối logic cơ bản (d'abord, ensuite, parce que, mais...)",
+  "subtitleVi": "Học cách sử dụng các từ nối logic cơ bản để diễn đạt nguyên nhân, kết quả, mục đích, điều kiện và sự đối lập.",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    13,
+    14,
+    92
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_sentences",
+    "concept_communication"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u21"
+  ],
+  "nextInSpiralUnitIds": [
+    "b2_u04"
+  ],
+  "autoEvaluationIds": [
+    "a2_ae_08",
+    "a2_ae_12"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Unit này giới thiệu các từ nối logic đơn giản giúp liên kết ý tưởng trong câu hoặc giữa các câu với nhau.",
+    "tables": [],
+    "rules": [
+      {
+        "id": "a2_u06_rule_01",
+        "kind": "rule",
+        "bodyFr": "Pour exprimer le but, on utilise 'pour' ou 'dans le but de'.",
+        "bodyVi": "Để diễn đạt mục đích, chúng ta dùng 'pour' hoặc 'dans le but de' (với mục đích là).",
+        "titleFr": "Le but",
+        "titleVi": "Mục đích",
+        "examples": [
+          {
+            "fr": "Nous allons à la piscine pour apprendre à nager.",
+            "vi": "Chúng tôi đến hồ bơi để học bơi.",
+            "highlight": "pour"
+          }
+        ]
+      },
+      {
+        "id": "a2_u06_rule_02",
+        "kind": "rule",
+        "bodyFr": "Pour exprimer la cause, on utilise 'car', 'parce que' ou 'puisque'.",
+        "bodyVi": "Để diễn đạt nguyên nhân, chúng ta dùng 'car', 'parce que' hoặc 'puisque'.",
+        "titleFr": "La cause",
+        "titleVi": "Nguyên nhân",
+        "examples": [
+          {
+            "fr": "Je prends un parapluie parce qu'il pleut.",
+            "vi": "Tôi mang ô vì trời đang mưa.",
+            "highlight": "parce que"
+          }
+        ]
+      },
+      {
+        "id": "a2_u06_rule_03",
+        "kind": "rule",
+        "bodyFr": "Pour exprimer la conséquence, on utilise 'donc' ou 'c'est pourquoi'.",
+        "bodyVi": "Để diễn đạt kết quả, chúng ta dùng 'donc' (vì vậy) hoặc 'c'est pourquoi' (đó là lý do tại sao).",
+        "titleFr": "La conséquence",
+        "titleVi": "Kết quả",
+        "examples": [
+          {
+            "fr": "Il pleut donc je prends un parapluie.",
+            "vi": "Trời mưa nên tôi mang ô.",
+            "highlight": "donc"
+          }
+        ]
+      },
+      {
+        "id": "a2_u06_rule_04",
+        "kind": "rule",
+        "bodyFr": "Pour exprimer l'opposition, on utilise 'mais' ou 'cependant'.",
+        "bodyVi": "Để diễn đạt sự đối lập, chúng ta dùng 'mais' (nhưng) hoặc 'cependant' (tuy nhiên).",
+        "titleFr": "L'opposition",
+        "titleVi": "Sự đối lập",
+        "examples": [
+          {
+            "fr": "Je suis fatigué mais je dois encore travailler.",
+            "vi": "Tôi mệt nhưng tôi vẫn phải làm việc tiếp.",
+            "highlight": "mais"
+          }
+        ]
+      },
+      {
+        "id": "a2_u06_rule_05",
+        "kind": "rule",
+        "bodyFr": "Pour exprimer la condition, on utilise 'si'.",
+        "bodyVi": "Để diễn đạt điều kiện, chúng ta dùng 'si' (nếu).",
+        "titleFr": "La condition",
+        "titleVi": "Điều kiện",
+        "examples": [
+          {
+            "fr": "Il a des bonnes notes s'il fait ses devoirs.",
+            "vi": "Cậu ấy có điểm tốt nếu làm bài tập về nhà.",
+            "highlight": "si"
+          }
+        ]
+      },
+      {
+        "id": "a2_u06_rule_06",
+        "kind": "rule",
+        "bodyFr": "Pour exprimer l'addition, on utilise 'et', 'puis' ou 'de plus'.",
+        "bodyVi": "Để bổ sung ý, chúng ta dùng 'et' (và), 'puis' (sau đó) hoặc 'de plus' (hơn nữa).",
+        "titleFr": "L'addition",
+        "titleVi": "Sự bổ sung",
+        "examples": [
+          {
+            "fr": "Je le trouve sympathique, de plus il parle bien français.",
+            "vi": "Tôi thấy anh ấy dễ mến, hơn nữa anh ấy nói tiếng Pháp rất giỏi.",
+            "highlight": "de plus"
+          }
+        ]
+      },
+      {
+        "id": "a2_u06_rule_07",
+        "kind": "rule",
+        "bodyFr": "Pour exprimer l'alternative, on utilise 'ou' hoặc 'ou bien'.",
+        "bodyVi": "Để diễn đạt sự lựa chọn giữa các phương án, dùng 'ou' hoặc 'ou bien' (hoặc).",
+        "titleFr": "L'alternative",
+        "titleVi": "Sự lựa chọn",
+        "examples": [
+          {
+            "fr": "Tu veux de l'eau ou bien du jus d'orange.",
+            "vi": "Bạn muốn uống nước lọc hay nước cam.",
+            "highlight": "ou bien"
+          }
+        ]
+      },
+      {
+        "id": "a2_u06_rule_08",
+        "kind": "rule",
+        "bodyFr": "Pour énumérer des actions ou des étapes, on utilise 'd'abord', 'ensuite', 'enfin'.",
+        "bodyVi": "Để liệt kê các hành động hoặc các bước, ta dùng 'd'abord' (trước tiên), 'ensuite' (sau đó), 'enfin' (cuối cùng).",
+        "titleFr": "L'énumération",
+        "titleVi": "Sự liệt kê / trình tự",
+        "examples": [
+          {
+            "fr": "D'abord, il a rangé sa chambre, ensuite il a étudié, enfin il s'est reposé.",
+            "vi": "Trước tiên, cậu ấy dọn phòng, sau đó học bài, cuối cùng nghỉ ngơi.",
+            "highlight": "d'abord"
+          }
+        ]
+      },
+      {
+        "id": "a2_u06_rule_09",
+        "kind": "tip_vi",
+        "bodyFr": "Attention à bien distinguer 'car' (trang trọng hơn, đứng giữa câu) và 'parce que' (phổ biến hơn). 'Donc' exprime une conséquence directe, tandis que 'c'est pourquoi' insiste davantage sur la cause-conséquence de manière plus explicite.",
+        "bodyVi": "Hãy chú ý phân biệt 'car' (trang trọng hơn, dùng để giải thích) và 'parce que' (trả lời cho câu hỏi 'pourquoi'). Tránh lạm dụng từ 'et' trong mọi trường hợp nối câu.",
+        "titleFr": "Conseil pour les Vietnamiens",
+        "titleVi": "Mẹo ghi nhớ cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u06_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec les articulateurs logiques demandés, puis récris la phrase avec les autres articulateurs possibles.",
+      "instructionVi": "Điền các từ nối logic theo yêu cầu, sau đó viết lại câu với các từ nối tương đương khác có thể.",
+      "sourcePage": 13,
+      "grammarTag": "logical_connectors_mixed",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u06_ex01_i01",
+            "template": "BUT\n1 Jean marche vite ___ arriver à l’heure.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pour",
+                  "dans le but d’",
+                  "dans le but de"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'pour' hoặc 'dans le but de' để chỉ mục đích."
+          },
+          {
+            "id": "a2_u06_ex01_i02",
+            "template": "2 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Jean marche vite dans le but d’arriver à l’heure."
+                ]
+              }
+            ],
+            "explanationVi": "Viết lại câu sử dụng từ nối chỉ mục đích thay thế."
+          },
+          {
+            "id": "a2_u06_ex01_i03",
+            "template": "CAUSE\n3 Nous faisons des crêpes ___ c’est la chandeleur.",
+            "blanks": [
+              {
+                "accepted": [
+                  "car",
+                  "parce que",
+                  "puisque"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'car', 'parce que' hoặc 'puisque' để chỉ nguyên nhân."
+          },
+          {
+            "id": "a2_u06_ex01_i04",
+            "template": "4 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous faisons des crêpes parce que c’est la chandeleur."
+                ]
+              }
+            ],
+            "explanationVi": "Viết lại câu với từ nối nguyên nhân tương đương."
+          },
+          {
+            "id": "a2_u06_ex01_i05",
+            "template": "5 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous faisons des crêpes puisque c’est la chandeleur."
+                ]
+              }
+            ],
+            "explanationVi": "Viết lại câu với 'puisque'."
+          },
+          {
+            "id": "a2_u06_ex01_i06",
+            "template": "OPPOSITION\n6 L’appartement est très petit ___ il est beau.",
+            "blanks": [
+              {
+                "accepted": [
+                  "mais",
+                  "cependant"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'mais' hoặc 'cependant' để chỉ sự đối lập."
+          },
+          {
+            "id": "a2_u06_ex01_i07",
+            "template": "7 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "L’appartement est très petit cependant il est beau."
+                ]
+              }
+            ],
+            "explanationVi": "Viết lại câu sử dụng 'cependant'."
+          },
+          {
+            "id": "a2_u06_ex01_i08",
+            "template": "CONDITION\n8 Elles peuvent sortir ___ il ne pleut pas.",
+            "blanks": [
+              {
+                "accepted": [
+                  "si"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'si' để biểu thị điều kiện."
+          },
+          {
+            "id": "a2_u06_ex01_i09",
+            "template": "ALTERNATIVE\n9 Le dimanche matin, j’aime faire du footing ___ jouer au tennis.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ou",
+                  "ou bien"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'ou' hoặc 'ou bien' để chỉ sự lựa chọn."
+          },
+          {
+            "id": "a2_u06_ex01_i10",
+            "template": "10 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Le dimanche matin, j’aime faire du footing ou bien jouer au tennis."
+                ]
+              }
+            ],
+            "explanationVi": "Viết lại câu với 'ou bien'."
+          },
+          {
+            "id": "a2_u06_ex01_i11",
+            "template": "CONDITION\n11 J’ai mal aux jambes ___ je reste debout.",
+            "blanks": [
+              {
+                "accepted": [
+                  "si"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'si' để chỉ điều kiện."
+          },
+          {
+            "id": "a2_u06_ex01_i12",
+            "template": "ADDITION\n12 Ce magasin est à côté de la maison ___ les produits ne sont pas chers.",
+            "blanks": [
+              {
+                "accepted": [
+                  "et",
+                  "puis",
+                  "de plus"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'et', 'puis' hoặc 'de plus' để thêm ý."
+          },
+          {
+            "id": "a2_u06_ex01_i13",
+            "template": "13 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ce magasin est à côté de la maison puis les produits ne sont pas chers."
+                ]
+              }
+            ],
+            "explanationVi": "Viết lại câu với 'puis'."
+          },
+          {
+            "id": "a2_u06_ex01_i14",
+            "template": "14 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ce magasin est à côté de la maison de plus les produits ne sont pas chers."
+                ]
+              }
+            ],
+            "explanationVi": "Viết lại câu với 'de plus'."
+          },
+          {
+            "id": "a2_u06_ex01_i15",
+            "template": "OPPOSITION\n15 Il a faim ___ il ne veut pas manger.",
+            "blanks": [
+              {
+                "accepted": [
+                  "mais",
+                  "cependant"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'mais' hoặc 'cependant' để chỉ sự đối lập."
+          },
+          {
+            "id": "a2_u06_ex01_i16",
+            "template": "16 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il a faim cependant il ne veut pas manger."
+                ]
+              }
+            ],
+            "explanationVi": "Viết lại câu với 'cependant'."
+          },
+          {
+            "id": "a2_u06_ex01_i17",
+            "template": "CONSÉQUENCE\n17 Il n’y a plus de farine, ___ nous ne faisons pas de gâteaux aujourd’hui.",
+            "blanks": [
+              {
+                "accepted": [
+                  "donc",
+                  "c’est pourquoi"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'donc' hoặc 'c’est pourquoi' để chỉ kết quả."
+          },
+          {
+            "id": "a2_u06_ex01_i18",
+            "template": "18 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il n’y a plus de farine, c’est pourquoi nous ne faisons pas de gâteaux aujourd’hui."
+                ]
+              }
+            ],
+            "explanationVi": "Viết lại câu với 'c’est pourquoi'."
+          }
+        ]
+      },
+      "points": 18
+    },
+    {
+      "id": "a2_u06_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec les articulateurs logiques de cause ou de conséquence.",
+      "instructionVi": "Điền các từ nối logic chỉ nguyên nhân hoặc kết quả.",
+      "sourcePage": 14,
+      "grammarTag": "cause_consequence",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u06_ex02_i01",
+            "template": "1 Les enfants aime le mercredi après-midi ___ ils ne vont pas à l’école.",
+            "blanks": [
+              {
+                "accepted": [
+                  "car",
+                  "parce que",
+                  "puisque"
+                ]
+              }
+            ],
+            "explanationVi": "Giải thích lý do trẻ em thích chiều thứ Tư -> dùng từ chỉ nguyên nhân."
+          },
+          {
+            "id": "a2_u06_ex02_i02",
+            "template": "2 Luc est arrivé en retard ___ il a eu un avertissement.",
+            "blanks": [
+              {
+                "accepted": [
+                  "donc",
+                  "c’est pourquoi"
+                ]
+              }
+            ],
+            "explanationVi": "Hậu quả của việc đi học muộn -> dùng từ chỉ kết quả."
+          },
+          {
+            "id": "a2_u06_ex02_i03",
+            "template": "3 Hélène invite des amis ___ c’est son anniversaire.",
+            "blanks": [
+              {
+                "accepted": [
+                  "car",
+                  "parce que",
+                  "puisque"
+                ]
+              }
+            ],
+            "explanationVi": "Nguyên nhân tổ chức tiệc -> dùng từ chỉ nguyên nhân."
+          },
+          {
+            "id": "a2_u06_ex02_i04",
+            "template": "4 Le cinéma est à 5 km ___ il faut prendre la voiture.",
+            "blanks": [
+              {
+                "accepted": [
+                  "donc",
+                  "c’est pourquoi"
+                ]
+              }
+            ],
+            "explanationVi": "Kết quả khoảng cách xa -> dùng từ chỉ kết quả."
+          },
+          {
+            "id": "a2_u06_ex02_i05",
+            "template": "5 Il fait du sport ___ ça le détend.",
+            "blanks": [
+              {
+                "accepted": [
+                  "car",
+                  "parce que",
+                  "puisque"
+                ]
+              }
+            ],
+            "explanationVi": "Lý do tập thể thao -> dùng từ chỉ nguyên nhân."
+          },
+          {
+            "id": "a2_u06_ex02_i06",
+            "template": "6 Je suis absent demain ___ je te laisse les clés de la maison.",
+            "blanks": [
+              {
+                "accepted": [
+                  "donc",
+                  "c’est pourquoi"
+                ]
+              }
+            ],
+            "explanationVi": "Hậu quả của việc vắng mặt -> dùng từ chỉ kết quả."
+          },
+          {
+            "id": "a2_u06_ex02_i07",
+            "template": "7 Mes cousines sont malades ___ elles ont trop mangées.",
+            "blanks": [
+              {
+                "accepted": [
+                  "car",
+                  "parce que",
+                  "puisque"
+                ]
+              }
+            ],
+            "explanationVi": "Nguyên nhân bị ốm -> dùng từ chỉ nguyên nhân."
+          },
+          {
+            "id": "a2_u06_ex02_i08",
+            "template": "8 Le bébé a mal aux dents ___ il pleure tout le temps.",
+            "blanks": [
+              {
+                "accepted": [
+                  "donc",
+                  "c’est pourquoi"
+                ]
+              }
+            ],
+            "explanationVi": "Kết quả của việc đau răng -> dùng từ chỉ kết quả."
+          },
+          {
+            "id": "a2_u06_ex02_i09",
+            "template": "9 Marine et Paul partent en vacances demain ___ ils doivent faire leurs valises.",
+            "blanks": [
+              {
+                "accepted": [
+                  "donc",
+                  "c’est pourquoi"
+                ]
+              }
+            ],
+            "explanationVi": "Kết quả chuẩn bị đi du lịch -> dùng từ chỉ kết quả."
+          },
+          {
+            "id": "a2_u06_ex02_i10",
+            "template": "10 Le chien est sale ___ il a joué dehors.",
+            "blanks": [
+              {
+                "accepted": [
+                  "car",
+                  "parce que",
+                  "puisque"
+                ]
+              }
+            ],
+            "explanationVi": "Nguyên nhân chú chó bị bẩn -> dùng từ chỉ nguyên nhân."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a2_u06_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec les articulateurs logiques indiquant l'opposition, l'addition et l'alternative.",
+      "instructionVi": "Điền các từ nối logic chỉ sự đối lập, bổ sung và lựa chọn.",
+      "sourcePage": 14,
+      "grammarTag": "opposition_addition_alternative",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u06_ex03_i01",
+            "template": "1 Il a une voiture ___ il se déplace toujours en vélo.",
+            "blanks": [
+              {
+                "accepted": [
+                  "mais",
+                  "cependant"
+                ]
+              }
+            ],
+            "explanationVi": "Ý tương phản giữa việc có ô tô và đi xe đạp -> dùng từ chỉ sự đối lập."
+          },
+          {
+            "id": "a2_u06_ex03_i02",
+            "template": "2 Mes amis font du sport ___ ils ne font pas de compétition.",
+            "blanks": [
+              {
+                "accepted": [
+                  "mais",
+                  "cependant"
+                ]
+              }
+            ],
+            "explanationVi": "Ý đối lập giữa chơi thể thao và không thi đấu."
+          },
+          {
+            "id": "a2_u06_ex03_i03",
+            "template": "3 J’adore les pommes ___ je n’aime pas la tarte aux pommes.",
+            "blanks": [
+              {
+                "accepted": [
+                  "mais",
+                  "cependant"
+                ]
+              }
+            ],
+            "explanationVi": "Ý đối lập thích táo nhưng không thích bánh táo."
+          },
+          {
+            "id": "a2_u06_ex03_i04",
+            "template": "4 Julie est sérieuse ___ ses parents ne la laissent pas sortir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "mais",
+                  "cependant"
+                ]
+              }
+            ],
+            "explanationVi": "Ý đối lập chăm chỉ nhưng không được phép ra ngoài."
+          },
+          {
+            "id": "a2_u06_ex03_i05",
+            "template": "5 Je suis d'accord pour aller au cinéma ___ il y a de très bons films en ce moment.",
+            "blanks": [
+              {
+                "accepted": [
+                  "si"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'si' hoặc giữ nguyên theo đáp án chính thức (lưu ý bài này thuộc nhóm bổ sung/điều kiện tùy ngữ cảnh sách)."
+          },
+          {
+            "id": "a2_u06_ex03_i06",
+            "template": "6 Ce soir je suis occupé : je dois ranger ma chambre ___ préparer le diner.",
+            "blanks": [
+              {
+                "accepted": [
+                  "et"
+                ]
+              }
+            ],
+            "explanationVi": "Liệt kê việc cần làm -> dùng 'et'."
+          },
+          {
+            "id": "a2_u06_ex03_i07",
+            "template": "7 L’été est ma saison préférée car il fait beau ___ on part en vacances.",
+            "blanks": [
+              {
+                "accepted": [
+                  "et",
+                  "puis"
+                ]
+              }
+            ],
+            "explanationVi": "Bổ sung ý -> dùng 'et' hoặc 'puis'."
+          },
+          {
+            "id": "a2_u06_ex03_i08",
+            "template": "8 J'ai tous les CD de ce chanteur ___ je suis allé à tous ses concerts.",
+            "blanks": [
+              {
+                "accepted": [
+                  "et",
+                  "de plus"
+                ]
+              }
+            ],
+            "explanationVi": "Bổ sung ý -> dùng 'et' hoặc 'de plus'."
+          },
+          {
+            "id": "a2_u06_ex03_i09",
+            "template": "9 On va se promener à pied ___ à vélo ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "ou",
+                  "ou bien"
+                ]
+              }
+            ],
+            "explanationVi": "Lựa chọn phương thức di chuyển -> dùng 'ou' hoặc 'ou bien'."
+          },
+          {
+            "id": "a2_u06_ex03_i10",
+            "template": "10 S’il te plaît, tu peux m’acheter un livre ___ un journal pour lire dans le train ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "ou",
+                  "ou bien"
+                ]
+              }
+            ],
+            "explanationVi": "Lựa chọn giữa sách và báo -> dùng 'ou' hoặc 'ou bien'."
+          },
+          {
+            "id": "a2_u06_ex03_i11",
+            "template": "11 Le week-end elle ne reste jamais seule : elle invite des amis ___ elle va chez ses parents en Bretagne.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ou",
+                  "ou bien"
+                ]
+              }
+            ],
+            "explanationVi": "Lựa chọn hoạt động cuối tuần -> dùng 'ou' hoặc 'ou bien'."
+          },
+          {
+            "id": "a2_u06_ex03_i12",
+            "template": "12 Vous préférez manger du fromage ___ un dessert ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "ou",
+                  "ou bien"
+                ]
+              }
+            ],
+            "explanationVi": "Lựa chọn món ăn cuối bữa -> dùng 'ou' hoặc 'ou bien'."
+          }
+        ]
+      },
+      "points": 12
+    },
+    {
+      "id": "a2_u06_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète la recette de cuisine avec les articulateurs logiques, puis écoute pour vérifier.",
+      "instructionVi": "Hoàn thành công thức nấu ăn với các từ nối logic, sau đó nghe lại để kiểm tra.",
+      "sourcePage": 14,
+      "grammarTag": "recipe_connectors",
+      "difficulty": 3,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u06_ex04_i01",
+            "template": "(1) ___, prenez la pâte brisée\n(2) ___ de la pâte feuilletée (3) ___ vous n’avez pas de pâte brisée. (4) ___ mélangez 4 ou 5 œufs avec du gruyère, du jambon, des champignons (tous les légumes vont bien dans cette recette (5) ___ vous pouvez choisir de mettre ce que vous préférez : courgettes, brocolis, asperges, ...).\nAjoutez 10 cl de crème fraîche (6) ___ 10cl de lait (7) ___ rendre la préparation plus légère.\n(8) ___, mettez la préparation sur la pâte et laissez environ 30 mn au four.",
+            "blanks": [
+              {
+                "accepted": [
+                  "D'abord",
+                  "D’abord"
+                ]
+              },
+              {
+                "accepted": [
+                  "ou bien"
+                ]
+              },
+              {
+                "accepted": [
+                  "si"
+                ]
+              },
+              {
+                "accepted": [
+                  "Ensuite"
+                ]
+              },
+              {
+                "accepted": [
+                  "c'est pourquoi",
+                  "c’est pourquoi"
+                ]
+              },
+              {
+                "accepted": [
+                  "puis",
+                  "et"
+                ]
+              },
+              {
+                "accepted": [
+                  "dans le but de",
+                  "pour"
+                ]
+              },
+              {
+                "accepted": [
+                  "Enfin"
+                ]
+              }
+            ],
+            "explanationVi": "Điền các từ nối trình tự thời gian (d'abord, ensuite, enfin), điều kiện (si), lựa chọn (ou bien), nguyên nhân/kết quả (c'est pourquoi) và mục đích (dans le but de) phù hợp với công thức làm bánh.",
+            "audioTranscriptFr": "D’abord, prenez la pate brisée ou bien de la pâte feuilletée si vous n’avez pas de pâte brisée. Ensuite mélangez 4 ou 5 œufs avec du gruyère, du jambon, des champignons (tous les légumes vont bien dans cette recette c’est pourquoi vous pouvez choisir de mettre ce que vous préférez : courgettes, brocolis, asperges, …). Ajoutez 10 cl de crème fraiche puis 10cl de lait dans le but de rendre la préparation plus légère. Enfin , mettez la préparation sur la pâte et laissez environ 30 mn au four.",
+            "visualCue": "🥧",
+            "visualCaptionVi": "Minh họa một chiếc bánh quiche thơm ngon.",
+            "audioStartSec": 6.9,
+            "audioEndSec": 17.34
+          }
+        ]
+      },
+      "points": 8,
+      "cdTrackNumber": 10,
+      "audioFile": "a2_cd_10.mp3"
+    }
+  ]
+}

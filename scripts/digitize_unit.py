@@ -74,10 +74,15 @@ Critical extraction rules:
    - Do NOT invent exercises that are not in the book, and do NOT skip exercises.
    - When an Official ELI Answer Key (Corrigés) block is provided in the prompt, treat it as the AUTHORITATIVE ground-truth answer key for every exercise (especially image_prompt_fill, fill_in_blank, inline_choice, matching_pairs, word_order, crossword_grid), while still adding helpful equivalent learner variants (apostrophes, punctuation, valid pronouns) in `accepted`.
 
-2. BILINGUAL VIETNAMESE PEDAGOGY:
+2. BILINGUAL VIETNAMESE PEDAGOGY & TTS-FRIENDLY THEORY TABLES:
    - Provide natural, accurate Vietnamese translations (`titleVi`, `subtitleVi`, `summaryVi`, `instructionVi`, `bodyVi`, `explanationVi`).
    - Add one helpful `kind: "tip_vi"` rule tailored to common mistakes Vietnamese learners make on this grammar point (e.g., forgetting silent endings, omitting accents, confusion with Vietnamese grammar).
    - Every exercise item MUST have a concise, specific `explanationVi` explaining WHY the French answer is correct.
+   - CRITICAL FOR `grammarLesson.tables` AND `grammarLesson.rules[].examples` (tapped for French TTS):
+     * NEVER merge multiple pronouns, variants, or sentences in one French cell or example with `/`, `;`, `\n`, `→`, or optional parentheses like `(e)`, `(s)`, `(ne)` (e.g., NEVER write `"Il / Elle / On parle"`, `"Ils/Elles sont parti(e)s"`, or `"J'appelle / Tu appelles"`).
+     * ALWAYS split each pronoun/form into its own natural French row (`Il parle`, `Elle parle`, `On parle`, `Ils parlent`, `Elles parlent`; `Je suis parti`, `Je suis partie`...) paired with an accurate Vietnamese meaning column (`Nghĩa tiếng Việt` or `Nghĩa ngôi`).
+     * For single-verb conjugation tables, prefer a clean 2-column layout `["Tiếng Pháp", "Nghĩa tiếng Việt"]` with all 9 separated pronoun rows (`Je`, `Tu`, `Il`, `Elle`, `On`, `Nous`, `Vous`, `Ils`, `Elles`).
+     * For multi-verb tables, keep at most 2–3 verb columns per table with Vietnamese verb glosses in headers plus a `Nghĩa ngôi` column so mobile columns stay readable.
 
 3. STRICT EXERCISE TYPE & PAYLOAD MAPPING:
    Choose the single best `type` and populate ONLY its matching `*Payload` field (leave all other `*Payload` fields null):

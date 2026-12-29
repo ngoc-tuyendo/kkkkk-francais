@@ -1,0 +1,2675 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "a2_bilan",
+  "levelId": "a2",
+  "cefrLevel": "A2",
+  "titleFr": "Bilan A2",
+  "titleVi": "Kiểm tra tổng hợp A2 (23 bài · 200 điểm)",
+  "sourcePages": [
+    78,
+    79,
+    80,
+    81,
+    82,
+    83
+  ],
+  "totalPoints": 200,
+  "sections": [
+    {
+      "id": "a2_bilan_01",
+      "exerciseNumber": 1,
+      "sourcePage": 78,
+      "maxPoints": 10,
+      "titleFr": "Les pronoms possessifs",
+      "titleVi": "Đại từ sở hữu",
+      "instructionFr": "Réécris la phrase en utilisant un pronom possessif pour éviter la répétition.",
+      "instructionVi": "Viết lại câu sử dụng đại từ sở hữu để tránh lặp danh từ.",
+      "linkedUnitIds": [
+        "a2_u01"
+      ],
+      "type": "sentence_transform",
+      "payload": {
+        "items": [
+          {
+            "id": "a2_b01_i01",
+            "template": "1 Ton appareil photo est plus neuf que mon appareil photo.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ton appareil photo est plus neuf que le mien.",
+                  "le mien"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'mon appareil photo' (m.sg) bằng 'le mien'."
+          },
+          {
+            "id": "a2_b01_i02",
+            "template": "2 Leur professeur est plus jeune que notre professeur.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Leur professeur est plus jeune que le nôtre.",
+                  "le nôtre"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'notre professeur' (m.sg) bằng 'le nôtre'."
+          },
+          {
+            "id": "a2_b01_i03",
+            "template": "3 Ses clés sont plus petites que tes clés.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ses clés sont plus petites que les tiennes.",
+                  "les tiennes"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'tes clés' (f.pl) bằng 'les tiennes'."
+          },
+          {
+            "id": "a2_b01_i04",
+            "template": "4 Leurs parents sont plus sévères que nos parents.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Leurs parents sont plus sévères que les nôtres.",
+                  "les nôtres"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'nos parents' (m.pl) bằng 'les nôtres'."
+          },
+          {
+            "id": "a2_b01_i05",
+            "template": "5 Mon bureau est moins grand que ton bureau.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Mon bureau est moins grand que le tien.",
+                  "le tien"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'ton bureau' (m.sg) bằng 'le tien'."
+          },
+          {
+            "id": "a2_b01_i06",
+            "template": "6 Notre directeur est aussi vieux que leur directeur.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Notre directeur est aussi vieux que le leur.",
+                  "le leur"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'leur directeur' (m.sg) bằng 'le leur'."
+          },
+          {
+            "id": "a2_b01_i07",
+            "template": "7 Ta bicyclette est plus grande que ma bicyclette.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ta bicyclette est plus grande que la mienne.",
+                  "la mienne"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'ma bicyclette' (f.sg) bằng 'la mienne'."
+          },
+          {
+            "id": "a2_b01_i08",
+            "template": "8 Mes chaussures sont plus belles que tes chaussures.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Mes chaussures sont plus belles que les tiennes.",
+                  "les tiennes"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'tes chaussures' (f.pl) bằng 'les tiennes'."
+          },
+          {
+            "id": "a2_b01_i09",
+            "template": "9 Ta voiture est plus rapide que sa voiture.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ta voiture est plus rapide que la sienne.",
+                  "la sienne"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'sa voiture' (f.sg) bằng 'la sienne'."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2_bilan_02",
+      "exerciseNumber": 2,
+      "sourcePage": 78,
+      "maxPoints": 8,
+      "titleFr": "Adjectifs & pronoms interrogatifs",
+      "titleVi": "Tính từ & đại từ nghi vấn",
+      "instructionFr": "Complète avec un adjectif ou un pronom interrogatif.",
+      "instructionVi": "Điền tính từ hoặc đại từ nghi vấn phù hợp.",
+      "linkedUnitIds": [
+        "a2_u02"
+      ],
+      "type": "fill_in_blank",
+      "payload": {
+        "items": [
+          {
+            "id": "a2_b02_i01",
+            "template": "1 ___ jour sommes-nous ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Quel",
+                  "quel"
+                ]
+              }
+            ],
+            "explanationVi": "'jour' (m.sg) → tính từ nghi vấn 'Quel'."
+          },
+          {
+            "id": "a2_b02_i02",
+            "template": "2 J'ai deux pommes, ___ veux-tu ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "laquelle"
+                ]
+              }
+            ],
+            "explanationVi": "Thay cho 'pomme' (f.sg) → đại từ 'laquelle'."
+          },
+          {
+            "id": "a2_b02_i03",
+            "template": "3 Je vais acheter des journaux, ___ je prends ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "lesquels"
+                ]
+              }
+            ],
+            "explanationVi": "Thay cho 'des journaux' (m.pl) → 'lesquels'."
+          },
+          {
+            "id": "a2_b02_i04",
+            "template": "4 Tu vas au cinéma avec ___ amis ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "quels"
+                ]
+              }
+            ],
+            "explanationVi": "'amis' (m.pl) → 'quels'."
+          },
+          {
+            "id": "a2_b02_i05",
+            "template": "5 Tu préfères ___ animaux ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "quels"
+                ]
+              }
+            ],
+            "explanationVi": "'animaux' (m.pl) → 'quels'."
+          },
+          {
+            "id": "a2_b02_i06",
+            "template": "6 ___ est le plus joli ? Le noir ou le bleu ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Lequel",
+                  "lequel"
+                ]
+              }
+            ],
+            "explanationVi": "Đại từ giống đực số ít → 'Lequel'."
+          },
+          {
+            "id": "a2_b02_i07",
+            "template": "7 ___ robe met-elle pour la fête ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Quelle",
+                  "quelle"
+                ]
+              }
+            ],
+            "explanationVi": "'robe' (f.sg) → 'Quelle'."
+          },
+          {
+            "id": "a2_b02_i08",
+            "template": "8 Il est difficile ? ___ plats je peux lui cuisiner ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Quels",
+                  "quels"
+                ]
+              }
+            ],
+            "explanationVi": "'plats' (m.pl) → 'Quels'."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2_bilan_03",
+      "exerciseNumber": 3,
+      "sourcePage": 78,
+      "maxPoints": 6,
+      "titleFr": "Adjectifs & pronoms démonstratifs",
+      "titleVi": "Tính từ & đại từ chỉ định",
+      "instructionFr": "Complète avec un adjectif ou un pronom démonstratif.",
+      "instructionVi": "Điền tính từ hoặc đại từ chỉ định thích hợp vào mỗi chỗ trống.",
+      "linkedUnitIds": [
+        "a2_u03"
+      ],
+      "type": "fill_in_blank",
+      "payload": {
+        "items": [
+          {
+            "id": "a2_b03_i01",
+            "template": "1 Prenez ___ fauteuil, moi je prends ___ de droite.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ce"
+                ]
+              },
+              {
+                "accepted": [
+                  "celui",
+                  "celui-ci"
+                ]
+              }
+            ],
+            "explanationVi": "'fauteuil' (m.sg) → 'ce' và đại từ 'celui' (trước 'de')."
+          },
+          {
+            "id": "a2_b03_i02",
+            "template": "2 N'achetez pas ___ ordinateur, achetez ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "cet"
+                ]
+              },
+              {
+                "accepted": [
+                  "celui-ci",
+                  "celui-là"
+                ]
+              }
+            ],
+            "explanationVi": "'ordinateur' (m.sg nguyên âm) → 'cet' và đại từ 'celui-ci'."
+          },
+          {
+            "id": "a2_b03_i03",
+            "template": "3 J'adore ___ CD, même si ___ est plus moderne.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ce"
+                ]
+              },
+              {
+                "accepted": [
+                  "celui-ci",
+                  "celui-là"
+                ]
+              }
+            ],
+            "explanationVi": "'CD' (m.sg) → 'ce' và 'celui-ci'."
+          },
+          {
+            "id": "a2_b03_i04",
+            "template": "4 Si tu mets ___ chaussures, moi je mets ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ces"
+                ]
+              },
+              {
+                "accepted": [
+                  "celles-là",
+                  "celles-ci"
+                ]
+              }
+            ],
+            "explanationVi": "'chaussures' (f.pl) → 'ces' và 'celles-là'."
+          },
+          {
+            "id": "a2_b03_i05",
+            "template": "5 ___ exposition aura lieu à Paris, ___ à Madrid.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Cette",
+                  "cette"
+                ]
+              },
+              {
+                "accepted": [
+                  "celle-là",
+                  "celle-ci"
+                ]
+              }
+            ],
+            "explanationVi": "'exposition' (f.sg) → 'Cette' và 'celle-là'."
+          },
+          {
+            "id": "a2_b03_i06",
+            "template": "6 ___ magazines sont vieux, ___ sont récents.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ces",
+                  "ces"
+                ]
+              },
+              {
+                "accepted": [
+                  "ceux-là",
+                  "ceux-ci"
+                ]
+              }
+            ],
+            "explanationVi": "'magazines' (m.pl) → 'Ces' và 'ceux-là'."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2_bilan_04",
+      "exerciseNumber": 4,
+      "sourcePage": 78,
+      "maxPoints": 10,
+      "titleFr": "Présent des verbes en -endre, -eindre, -aindre",
+      "titleVi": "Thì hiện tại động từ nhóm 3 (-endre, -eindre...)",
+      "instructionFr": "Conjugue les verbes entre parenthèses au présent.",
+      "instructionVi": "Chia các động từ trong ngoặc ở thì hiện tại.",
+      "linkedUnitIds": [
+        "a2_u04"
+      ],
+      "type": "fill_in_blank",
+      "payload": {
+        "items": [
+          {
+            "id": "a2_b04_i01",
+            "template": "1 Ils ___ (vendre) leur voiture.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vendent",
+                  "Ils vendent"
+                ]
+              }
+            ],
+            "explanationVi": "vendre ngôi ils → vendent."
+          },
+          {
+            "id": "a2_b04_i02",
+            "template": "2 Martin ___ (prétendre) qu'il est trop tard.",
+            "blanks": [
+              {
+                "accepted": [
+                  "prétend",
+                  "Martin prétend"
+                ]
+              }
+            ],
+            "explanationVi": "prétendre ngôi il → prétend (không thêm -t)."
+          },
+          {
+            "id": "a2_b04_i03",
+            "template": "3 Le président ___ (répondre) aux questions des journalistes.",
+            "blanks": [
+              {
+                "accepted": [
+                  "répond",
+                  "Le président répond"
+                ]
+              }
+            ],
+            "explanationVi": "répondre ngôi il → répond."
+          },
+          {
+            "id": "a2_b04_i04",
+            "template": "4 J'___ (étendre) les vêtements propres.",
+            "blanks": [
+              {
+                "accepted": [
+                  "étends",
+                  "J'étends"
+                ]
+              }
+            ],
+            "explanationVi": "étendre ngôi je → étends."
+          },
+          {
+            "id": "a2_b04_i05",
+            "template": "5 Nous ___ (attendre) le bus.",
+            "blanks": [
+              {
+                "accepted": [
+                  "attendons",
+                  "Nous attendons"
+                ]
+              }
+            ],
+            "explanationVi": "attendre ngôi nous → attendons."
+          },
+          {
+            "id": "a2_b04_i06",
+            "template": "6 Quand tu vas à la piscine, tu ___ (détendre).",
+            "blanks": [
+              {
+                "accepted": [
+                  "détends",
+                  "te détends",
+                  "tu détends"
+                ]
+              }
+            ],
+            "explanationVi": "détendre ngôi tu → détends."
+          },
+          {
+            "id": "a2_b04_i07",
+            "template": "7 Vous ___ (confondre) toujours les dates d'anniversaire.",
+            "blanks": [
+              {
+                "accepted": [
+                  "confondez",
+                  "Vous confondez"
+                ]
+              }
+            ],
+            "explanationVi": "confondre ngôi vous → confondez."
+          },
+          {
+            "id": "a2_b04_i08",
+            "template": "8 Les enfants se ___ (plaindre) d'avoir trop de devoirs.",
+            "blanks": [
+              {
+                "accepted": [
+                  "plaignent"
+                ]
+              }
+            ],
+            "explanationVi": "plaindre đổi -nd- → -gn- ở số nhiều: plaignent."
+          },
+          {
+            "id": "a2_b04_i09",
+            "template": "9 ___ (éteindre) la lumière, s'il te plaît !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Éteins",
+                  "éteins"
+                ]
+              }
+            ],
+            "explanationVi": "Mệnh lệnh ngôi tu của éteindre → Éteins."
+          },
+          {
+            "id": "a2_b04_i10",
+            "template": "10 Nous ___ (répondre) à son mail.",
+            "blanks": [
+              {
+                "accepted": [
+                  "répondons",
+                  "Nous répondons"
+                ]
+              }
+            ],
+            "explanationVi": "répondre ngôi nous → répondons."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2_bilan_05",
+      "exerciseNumber": 5,
+      "sourcePage": 79,
+      "maxPoints": 6,
+      "titleFr": "Présent de prendre et composés",
+      "titleVi": "Hiện tại của prendre, apprendre, comprendre, surprendre",
+      "instructionFr": "Conjugue les verbes entre parenthèses au présent.",
+      "instructionVi": "Chia các động từ họ prendre trong ngoặc ở thì hiện tại.",
+      "linkedUnitIds": [
+        "a2_u04"
+      ],
+      "type": "fill_in_blank",
+      "payload": {
+        "items": [
+          {
+            "id": "a2_b05_i01",
+            "template": "1 Il ___ (prendre) des photos magnifiques quand il voyage.",
+            "blanks": [
+              {
+                "accepted": [
+                  "prend",
+                  "Il prend"
+                ]
+              }
+            ],
+            "explanationVi": "prendre ngôi il → prend."
+          },
+          {
+            "id": "a2_b05_i02",
+            "template": "2 Vous ___ (apprendre) très vite !",
+            "blanks": [
+              {
+                "accepted": [
+                  "apprenez",
+                  "Vous apprenez"
+                ]
+              }
+            ],
+            "explanationVi": "apprendre ngôi vous bỏ 'd' → apprenez."
+          },
+          {
+            "id": "a2_b05_i03",
+            "template": "3 Les enfants ___ (comprendre) tout !",
+            "blanks": [
+              {
+                "accepted": [
+                  "comprennent",
+                  "Les enfants comprennent"
+                ]
+              }
+            ],
+            "explanationVi": "comprendre ngôi ils gấp đôi 'n' → comprennent."
+          },
+          {
+            "id": "a2_b05_i04",
+            "template": "4 Je le ___ (surprendre) toujours en train de dormir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "surprends",
+                  "Je le surprends"
+                ]
+              }
+            ],
+            "explanationVi": "surprendre ngôi je → surprends."
+          },
+          {
+            "id": "a2_b05_i05",
+            "template": "5 Nous ___ (reprendre) nos enfants s'ils parlent mal.",
+            "blanks": [
+              {
+                "accepted": [
+                  "reprenons",
+                  "Nous reprenons"
+                ]
+              }
+            ],
+            "explanationVi": "reprendre ngôi nous → reprenons."
+          },
+          {
+            "id": "a2_b05_i06",
+            "template": "6 Tu ___ (prendre) tes vacances en juillet ou en août ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "prends",
+                  "Tu prends"
+                ]
+              }
+            ],
+            "explanationVi": "prendre ngôi tu → prends."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2_bilan_06",
+      "exerciseNumber": 6,
+      "sourcePage": 79,
+      "maxPoints": 18,
+      "titleFr": "Présent de voir, boire, croire",
+      "titleVi": "Thì hiện tại của voir, boire, croire",
+      "instructionFr": "Conjugue les verbes suivants au présent (voir, boire, croire).",
+      "instructionVi": "Chia 3 động từ voir, boire, croire ở thì hiện tại cho đủ 6 ngôi.",
+      "linkedUnitIds": [
+        "a2_u05"
+      ],
+      "type": "fill_in_blank",
+      "payload": {
+        "items": [
+          {
+            "id": "a2_b06_i01",
+            "template": "VOIR : je ___, tu ___, il/elle ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "vois"
+                ]
+              },
+              {
+                "accepted": [
+                  "vois"
+                ]
+              },
+              {
+                "accepted": [
+                  "voit"
+                ]
+              }
+            ],
+            "explanationVi": "voir số ít: vois, vois, voit."
+          },
+          {
+            "id": "a2_b06_i02",
+            "template": "VOIR : nous ___, vous ___, ils/elles ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "voyons"
+                ]
+              },
+              {
+                "accepted": [
+                  "voyez"
+                ]
+              },
+              {
+                "accepted": [
+                  "voient"
+                ]
+              }
+            ],
+            "explanationVi": "voir số nhiều: voyons, voyez, voient."
+          },
+          {
+            "id": "a2_b06_i03",
+            "template": "BOIRE : je ___, tu ___, il/elle ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "bois"
+                ]
+              },
+              {
+                "accepted": [
+                  "bois"
+                ]
+              },
+              {
+                "accepted": [
+                  "boit"
+                ]
+              }
+            ],
+            "explanationVi": "boire số ít: bois, bois, boit."
+          },
+          {
+            "id": "a2_b06_i04",
+            "template": "BOIRE : nous ___, vous ___, ils/elles ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "buvons"
+                ]
+              },
+              {
+                "accepted": [
+                  "buvez"
+                ]
+              },
+              {
+                "accepted": [
+                  "boivent"
+                ]
+              }
+            ],
+            "explanationVi": "boire số nhiều: buvons, buvez, boivent."
+          },
+          {
+            "id": "a2_b06_i05",
+            "template": "CROIRE : je ___, tu ___, il/elle ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "crois"
+                ]
+              },
+              {
+                "accepted": [
+                  "crois"
+                ]
+              },
+              {
+                "accepted": [
+                  "croit"
+                ]
+              }
+            ],
+            "explanationVi": "croire số ít: crois, crois, croit."
+          },
+          {
+            "id": "a2_b06_i06",
+            "template": "CROIRE : nous ___, vous ___, ils/elles ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "croyons"
+                ]
+              },
+              {
+                "accepted": [
+                  "croyez"
+                ]
+              },
+              {
+                "accepted": [
+                  "croient"
+                ]
+              }
+            ],
+            "explanationVi": "croire số nhiều: croyons, croyez, croient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2_bilan_07",
+      "exerciseNumber": 7,
+      "sourcePage": 79,
+      "maxPoints": 8,
+      "titleFr": "Les pronoms COD",
+      "titleVi": "Đại từ bổ ngữ trực tiếp COD",
+      "instructionFr": "Remplace les mots soulignés par le pronom personnel COD qui convient.",
+      "instructionVi": "Thay cụm từ bổ ngữ trực tiếp bằng đại từ COD (le, la, l', les).",
+      "linkedUnitIds": [
+        "a2_u07"
+      ],
+      "type": "sentence_transform",
+      "payload": {
+        "items": [
+          {
+            "id": "a2_b07_i01",
+            "template": "1 Il prépare le gâteau.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il le prépare."
+                ]
+              }
+            ],
+            "explanationVi": "'le gâteau' (m.sg) → 'le'."
+          },
+          {
+            "id": "a2_b07_i02",
+            "template": "2 Ils appellent leurs amis.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils les appellent."
+                ]
+              }
+            ],
+            "explanationVi": "'leurs amis' (pl) → 'les'."
+          },
+          {
+            "id": "a2_b07_i03",
+            "template": "3 Vous envoyez la carte postale.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous l'envoyez."
+                ]
+              }
+            ],
+            "explanationVi": "'la carte postale' trước nguyên âm → 'l\\''."
+          },
+          {
+            "id": "a2_b07_i04",
+            "template": "4 Elles achètent ce roman policier.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elles l'achètent."
+                ]
+              }
+            ],
+            "explanationVi": "'ce roman policier' trước nguyên âm → 'l\\''."
+          },
+          {
+            "id": "a2_b07_i05",
+            "template": "5 Marianne boit la tisane chaude qui est sur la table.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Marianne la boit."
+                ]
+              }
+            ],
+            "explanationVi": "'la tisane...' (f.sg) → 'la'."
+          },
+          {
+            "id": "a2_b07_i06",
+            "template": "6 Nous écoutons le guide.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous l'écoutons."
+                ]
+              }
+            ],
+            "explanationVi": "'le guide' trước nguyên âm → 'l\\''."
+          },
+          {
+            "id": "a2_b07_i07",
+            "template": "7 Nous aimons notre chien.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous l'aimons."
+                ]
+              }
+            ],
+            "explanationVi": "'notre chien' trước nguyên âm → 'l\\''."
+          },
+          {
+            "id": "a2_b07_i08",
+            "template": "8 Garde tes idées pour toi !\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Garde-les pour toi !",
+                  "Garde-les pour toi"
+                ]
+              }
+            ],
+            "explanationVi": "Mệnh lệnh khẳng định đặt đại từ sau động từ nối bằng gạch nối: Garde-les !"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2_bilan_08",
+      "exerciseNumber": 8,
+      "sourcePage": 79,
+      "maxPoints": 6,
+      "titleFr": "Les pronoms COI",
+      "titleVi": "Đại từ bổ ngữ gián tiếp COI",
+      "instructionFr": "Réponds affirmativement aux questions en utilisant un pronom personnel afin d'éviter la répétition du COI.",
+      "instructionVi": "Dùng đại từ COI (lui, leur) để tránh lặp bổ ngữ gián tiếp.",
+      "linkedUnitIds": [
+        "a2_u08"
+      ],
+      "type": "sentence_transform",
+      "payload": {
+        "items": [
+          {
+            "id": "a2_b08_i01",
+            "template": "1 « Tu parles à Marina ? »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu lui parles ?",
+                  "Oui, je lui parle."
+                ]
+              }
+            ],
+            "explanationVi": "'à Marina' (số ít) → COI 'lui'."
+          },
+          {
+            "id": "a2_b08_i02",
+            "template": "2 « Tu rends ce livre à la vendeuse ? »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu lui rends ce livre ?",
+                  "Oui, je lui rends ce livre."
+                ]
+              }
+            ],
+            "explanationVi": "'à la vendeuse' (số ít) → COI 'lui'."
+          },
+          {
+            "id": "a2_b08_i03",
+            "template": "3 « Tu obéis à ton père ? »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu lui obéis ?",
+                  "Oui, je lui obéis."
+                ]
+              }
+            ],
+            "explanationVi": "'à ton père' (số ít) → COI 'lui'."
+          },
+          {
+            "id": "a2_b08_i04",
+            "template": "4 « Tu téléphones à tes copains ? »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu leur téléphones ?",
+                  "Oui, je leur téléphone."
+                ]
+              }
+            ],
+            "explanationVi": "'à tes copains' (số nhiều) → COI 'leur'."
+          },
+          {
+            "id": "a2_b08_i05",
+            "template": "5 « Tu empruntes de l'argent à Luc et Patrick ? »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu leur empruntes de l'argent ?",
+                  "Oui, je leur emprunte de l'argent."
+                ]
+              }
+            ],
+            "explanationVi": "'à Luc et Patrick' (số nhiều) → COI 'leur'."
+          },
+          {
+            "id": "a2_b08_i06",
+            "template": "6 « Tu prêtes une veste à Marcel ? »\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu lui prêtes une veste ?",
+                  "Oui, je lui prête une veste."
+                ]
+              }
+            ],
+            "explanationVi": "'à Marcel' (số ít) → COI 'lui'."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2_bilan_09",
+      "exerciseNumber": 9,
+      "sourcePage": 80,
+      "maxPoints": 8,
+      "titleFr": "Le passé composé",
+      "titleVi": "Thì Passé composé",
+      "instructionFr": "Mets les phrases au passé composé.",
+      "instructionVi": "Chuyển các câu sau sang thì Passé composé.",
+      "linkedUnitIds": [
+        "a2_u09",
+        "a2_u10"
+      ],
+      "type": "sentence_transform",
+      "payload": {
+        "items": [
+          {
+            "id": "a2_b09_i01",
+            "template": "1 Je fais un stage de deux semaines dans cette agence.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "J'ai fait un stage de deux semaines dans cette agence."
+                ]
+              }
+            ],
+            "explanationVi": "faire → j'ai fait."
+          },
+          {
+            "id": "a2_b09_i02",
+            "template": "2 J'apprends le français avec des amis Parisiens.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "J'ai appris le français avec des amis Parisiens.",
+                  "J'ai appris le français avec des amis parisiens."
+                ]
+              }
+            ],
+            "explanationVi": "apprendre → j'ai appris."
+          },
+          {
+            "id": "a2_b09_i03",
+            "template": "3 Il se promène dans la forêt.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il s'est promené dans la forêt."
+                ]
+              }
+            ],
+            "explanationVi": "Động từ phản thân se promener chia với être: il s'est promené."
+          },
+          {
+            "id": "a2_b09_i04",
+            "template": "4 Nous visitons cette école.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous avons visité cette école."
+                ]
+              }
+            ],
+            "explanationVi": "visiter → nous avons visité."
+          },
+          {
+            "id": "a2_b09_i05",
+            "template": "5 Vous êtes les meilleurs !\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous avez été les meilleurs !",
+                  "Vous avez été les meilleurs."
+                ]
+              }
+            ],
+            "explanationVi": "être ở Passé composé chia với avoir: vous avez été."
+          },
+          {
+            "id": "a2_b09_i06",
+            "template": "6 Le chien mange toute la viande.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Le chien a mangé toute la viande."
+                ]
+              }
+            ],
+            "explanationVi": "manger → a mangé."
+          },
+          {
+            "id": "a2_b09_i07",
+            "template": "7 J'entends des pas dans le couloir.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "J'ai entendu des pas dans le couloir."
+                ]
+              }
+            ],
+            "explanationVi": "entendre → j'ai entendu."
+          },
+          {
+            "id": "a2_b09_i08",
+            "template": "8 Tu as des bonnes notes à l'examen.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu as eu des bonnes notes à l'examen."
+                ]
+              }
+            ],
+            "explanationVi": "avoir → tu as eu."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2_bilan_10",
+      "exerciseNumber": 10,
+      "sourcePage": 80,
+      "maxPoints": 8,
+      "titleFr": "Les pronoms relatifs : qui, que, dont, où",
+      "titleVi": "Đại từ quan hệ qui, que, dont, où",
+      "instructionFr": "Complète les phrases avec qui, que, dont, où.",
+      "instructionVi": "Điền đại từ quan hệ thích hợp (qui, que, dont, où).",
+      "linkedUnitIds": [
+        "a2_u11"
+      ],
+      "type": "inline_choice",
+      "payload": {
+        "items": [
+          {
+            "id": "a2_b10_i01",
+            "beforeBlank": "1 Les cahiers",
+            "options": [
+              "qui",
+              "que",
+              "dont",
+              "où"
+            ],
+            "correctOption": "que",
+            "afterBlank": "tu cherches sont dans ton sac.",
+            "explanationVi": "'que' làm COD cho 'tu cherches'."
+          },
+          {
+            "id": "a2_b10_i02",
+            "beforeBlank": "2 Les gens",
+            "options": [
+              "qui",
+              "que",
+              "dont",
+              "où"
+            ],
+            "correctOption": "qui",
+            "afterBlank": "habitent ce quartier ont l'air heureux.",
+            "explanationVi": "'qui' làm chủ ngữ của 'habitent'."
+          },
+          {
+            "id": "a2_b10_i03",
+            "beforeBlank": "3 C'est un pays",
+            "options": [
+              "qui",
+              "que",
+              "dont",
+              "où"
+            ],
+            "correctOption": "où",
+            "afterBlank": "on parle anglais ?",
+            "explanationVi": "'où' chỉ địa điểm (dans ce pays)."
+          },
+          {
+            "id": "a2_b10_i04",
+            "beforeBlank": "4 C'est la fille",
+            "options": [
+              "qui",
+              "que",
+              "dont",
+              "où"
+            ],
+            "correctOption": "dont",
+            "afterBlank": "je te parle.",
+            "explanationVi": "parler DE quelqu'un → 'dont'."
+          },
+          {
+            "id": "a2_b10_i05",
+            "beforeBlank": "5 Le restaurant",
+            "options": [
+              "qui",
+              "que",
+              "dont",
+              "où"
+            ],
+            "correctOption": "où",
+            "afterBlank": "ils vont est très bon.",
+            "explanationVi": "'où' chỉ địa điểm (ils vont à ce restaurant)."
+          },
+          {
+            "id": "a2_b10_i06",
+            "beforeBlank": "6 Ce sont des livres",
+            "options": [
+              "qui",
+              "que",
+              "dont",
+              "où"
+            ],
+            "correctOption": "qui",
+            "afterBlank": "parlent de politique.",
+            "explanationVi": "'qui' làm chủ ngữ của 'parlent'."
+          },
+          {
+            "id": "a2_b10_i07",
+            "beforeBlank": "7 Je déteste les personnes",
+            "options": [
+              "qui",
+              "que",
+              "dont",
+              "où"
+            ],
+            "correctOption": "qui",
+            "afterBlank": "arrivent en retard !",
+            "explanationVi": "'qui' làm chủ ngữ của 'arrivent'."
+          },
+          {
+            "id": "a2_b10_i08",
+            "beforeBlank": "8 C'est le pays",
+            "options": [
+              "qui",
+              "que",
+              "dont",
+              "où"
+            ],
+            "correctOption": "où",
+            "afterBlank": "je veux aller vivre.",
+            "explanationVi": "'où' chỉ nơi chốn (vivre dans ce pays)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2_bilan_11",
+      "exerciseNumber": 11,
+      "sourcePage": 80,
+      "maxPoints": 8,
+      "titleFr": "Le participe présent",
+      "titleVi": "Hiện tại phân từ (Participe présent)",
+      "instructionFr": "Remplace les phrases relatives par un participe présent.",
+      "instructionVi": "Thay mệnh đề quan hệ (qui + V) bằng hiện tại phân từ (V-ant).",
+      "linkedUnitIds": [
+        "a2_u12"
+      ],
+      "type": "sentence_transform",
+      "payload": {
+        "items": [
+          {
+            "id": "a2_b11_i01",
+            "template": "1 Ce sont des gens qui ont beaucoup d'amis.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ce sont des gens ayant beaucoup d'amis."
+                ]
+              }
+            ],
+            "explanationVi": "avoir → ayant (bất quy tắc)."
+          },
+          {
+            "id": "a2_b11_i02",
+            "template": "2 La natation est un sport qui aide à maigrir.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "La natation est un sport aidant à maigrir."
+                ]
+              }
+            ],
+            "explanationVi": "aider → aidant."
+          },
+          {
+            "id": "a2_b11_i03",
+            "template": "3 C'est un boulanger qui fait du très bon pain.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "C'est un boulanger faisant du très bon pain."
+                ]
+              }
+            ],
+            "explanationVi": "faire (nous faisons) → faisant."
+          },
+          {
+            "id": "a2_b11_i04",
+            "template": "4 Ce sont des animaux qui mangent plusieurs kilos de viande par jour.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ce sont des animaux mangeant plusieurs kilos de viande par jour."
+                ]
+              }
+            ],
+            "explanationVi": "manger (nous mangeons) → mangeant (giữ 'e')."
+          },
+          {
+            "id": "a2_b11_i05",
+            "template": "5 Il y a un chat qui monte à l'arbre !\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il y a un chat montant à l'arbre !"
+                ]
+              }
+            ],
+            "explanationVi": "monter → montant."
+          },
+          {
+            "id": "a2_b11_i06",
+            "template": "6 C'est une situation qui pose problème.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "C'est une situation posant problème."
+                ]
+              }
+            ],
+            "explanationVi": "poser → posant."
+          },
+          {
+            "id": "a2_b11_i07",
+            "template": "7 Il y a un professeur qui offre des leçons gratuites de rattrapage.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il y a un professeur offrant des leçons gratuites de rattrapage."
+                ]
+              }
+            ],
+            "explanationVi": "offrir (nous offrons) → offrant."
+          },
+          {
+            "id": "a2_b11_i08",
+            "template": "8 C'est une fiche qui permet de s'inscrire au club.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "C'est une fiche permettant de s'inscrire au club."
+                ]
+              }
+            ],
+            "explanationVi": "permettre (nous permettons) → permettant."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2_bilan_12",
+      "exerciseNumber": 12,
+      "sourcePage": 80,
+      "maxPoints": 6,
+      "titleFr": "La négation complexe",
+      "titleVi": "Cấu trúc phủ định nâng cao",
+      "instructionFr": "Réponds négativement aux questions en reformulant toute la phrase.",
+      "instructionVi": "Trả lời phủ định đầy đủ cho các câu hỏi (ne... plus, rien, personne, jamais).",
+      "linkedUnitIds": [
+        "a2_u13"
+      ],
+      "type": "sentence_transform",
+      "payload": {
+        "items": [
+          {
+            "id": "a2_b12_i01",
+            "template": "1 Il est encore au bureau ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, il n'est plus au bureau."
+                ]
+              }
+            ],
+            "explanationVi": "encore → phủ định bằng 'ne... plus'."
+          },
+          {
+            "id": "a2_b12_i02",
+            "template": "2 Tu as dit quelque chose ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, je n'ai rien dit."
+                ]
+              }
+            ],
+            "explanationVi": "quelque chose → 'ne... rien' (rien đứng trước phân từ quá khứ 'dit')."
+          },
+          {
+            "id": "a2_b12_i03",
+            "template": "3 Nous pouvons inviter quelqu'un ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, vous ne pouvez inviter personne.",
+                  "Non, nous ne pouvons inviter personne."
+                ]
+              }
+            ],
+            "explanationVi": "quelqu'un → 'ne... personne' (đứng sau động từ nguyên mẫu)."
+          },
+          {
+            "id": "a2_b12_i04",
+            "template": "4 Tout le monde a aimé le concert ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, personne n'a aimé le concert."
+                ]
+              }
+            ],
+            "explanationVi": "Tout le monde (chủ ngữ) → 'Personne ne...'."
+          },
+          {
+            "id": "a2_b12_i05",
+            "template": "5 Est-ce que vous êtes toujours à l'heure ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, nous ne sommes jamais à l'heure.",
+                  "Non, je ne suis jamais à l'heure."
+                ]
+              }
+            ],
+            "explanationVi": "toujours → phủ định bằng 'ne... jamais'."
+          },
+          {
+            "id": "a2_b12_i06",
+            "template": "6 On achète quelque chose comme souvenir ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, on n'achète rien comme souvenir."
+                ]
+              }
+            ],
+            "explanationVi": "quelque chose → 'ne... rien'."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2_bilan_13",
+      "exerciseNumber": 13,
+      "sourcePage": 81,
+      "maxPoints": 8,
+      "titleFr": "Les pronoms en et y",
+      "titleVi": "Đại từ en và y",
+      "instructionFr": "Réponds affirmativement en utilisant les pronoms en et y.",
+      "instructionVi": "Trả lời khẳng định có sử dụng đại từ 'en' hoặc 'y'.",
+      "linkedUnitIds": [
+        "a2_u14"
+      ],
+      "type": "sentence_transform",
+      "payload": {
+        "items": [
+          {
+            "id": "a2_b13_i01",
+            "template": "1 Tu te souviens de la soirée chez les Durand ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, je m'en souviens."
+                ]
+              }
+            ],
+            "explanationVi": "se souvenir DE + vật → 'en'."
+          },
+          {
+            "id": "a2_b13_i02",
+            "template": "2 Il croit à toutes ces histoires ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, il y croit."
+                ]
+              }
+            ],
+            "explanationVi": "croire À + vật → 'y'."
+          },
+          {
+            "id": "a2_b13_i03",
+            "template": "3 Dans ce magasin on vend des œufs ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, on en vend."
+                ]
+              }
+            ],
+            "explanationVi": "mạo từ bất định 'des œufs' → 'en'."
+          },
+          {
+            "id": "a2_b13_i04",
+            "template": "4 Tu penses à la compétition de la semaine prochaine ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, j'y pense."
+                ]
+              }
+            ],
+            "explanationVi": "penser À + vật → 'y'."
+          },
+          {
+            "id": "a2_b13_i05",
+            "template": "5 Ton amie vit bien à Paris ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, elle y vit."
+                ]
+              }
+            ],
+            "explanationVi": "nơi chốn 'à Paris' → 'y'."
+          },
+          {
+            "id": "a2_b13_i06",
+            "template": "6 Il est tard ! Je dois aller au théâtre !\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, tu dois y aller."
+                ]
+              }
+            ],
+            "explanationVi": "'au théâtre' → 'y' đặt trước động từ nguyên mẫu 'aller'."
+          },
+          {
+            "id": "a2_b13_i07",
+            "template": "7 Achète de l'eau s'il te plaît !\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, j'en achète."
+                ]
+              }
+            ],
+            "explanationVi": "mạo từ bộ phận 'de l'eau' → 'en'."
+          },
+          {
+            "id": "a2_b13_i08",
+            "template": "8 Vous prenez un peu de café ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, j'en prends un peu.",
+                  "Oui, nous en prenons un peu."
+                ]
+              }
+            ],
+            "explanationVi": "số lượng 'un peu de café' → 'en' và giữ lại 'un peu'."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2_bilan_14",
+      "exerciseNumber": 14,
+      "sourcePage": 81,
+      "maxPoints": 10,
+      "titleFr": "Les indéfinis (tout, chaque, aucun, certain)",
+      "titleVi": "Từ bất định (tout, chaque, aucun, certain)",
+      "instructionFr": "Complète les phrases avec les mots proposés (tout, chaque, tous, toutes, chacun, aucun, certains, chacune, certaines, aucune).",
+      "instructionVi": "Điền từ bất định phù hợp trong khung vào mỗi câu.",
+      "linkedUnitIds": [
+        "a2_u15",
+        "a2_u16"
+      ],
+      "type": "fill_in_blank",
+      "payload": {
+        "items": [
+          {
+            "id": "a2_b14_i01",
+            "template": "1 Les filles du club de gym sont ___ très bonnes et font des compétitions.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toutes"
+                ]
+              }
+            ],
+            "explanationVi": "'Les filles' (f.pl) → 'toutes'."
+          },
+          {
+            "id": "a2_b14_i02",
+            "template": "2 Ces posters sont beaux ! Je les achète ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "tous"
+                ]
+              }
+            ],
+            "explanationVi": "'Ces posters' (m.pl) → đại từ 'tous' (đọc rõ âm [s])."
+          },
+          {
+            "id": "a2_b14_i03",
+            "template": "3 Les médecins disent qu'il faut marcher au moins une demie heure ___ jour.",
+            "blanks": [
+              {
+                "accepted": [
+                  "chaque"
+                ]
+              }
+            ],
+            "explanationVi": "Trước danh từ số ít 'jour' → 'chaque'."
+          },
+          {
+            "id": "a2_b14_i04",
+            "template": "4 « Tu préfères ce pantalon ou celui-là ? » « ___, ils ne sont pas beaux ! »",
+            "blanks": [
+              {
+                "accepted": [
+                  "Aucun",
+                  "aucun"
+                ]
+              }
+            ],
+            "explanationVi": "Thay cho 'pantalon' (m.sg) mang nghĩa phủ định → 'Aucun'."
+          },
+          {
+            "id": "a2_b14_i05",
+            "template": "5 ___ personnes sont vraiment méchantes...",
+            "blanks": [
+              {
+                "accepted": [
+                  "Certaines",
+                  "certaines"
+                ]
+              }
+            ],
+            "explanationVi": "'personnes' (f.pl) → 'Certaines'."
+          },
+          {
+            "id": "a2_b14_i06",
+            "template": "6 Regarde le chat, il est ___ noir !",
+            "blanks": [
+              {
+                "accepted": [
+                  "tout"
+                ]
+              }
+            ],
+            "explanationVi": "Trạng từ trước tính từ giống đực 'noir' → 'tout'."
+          },
+          {
+            "id": "a2_b14_i07",
+            "template": "7 Samedi nous organisons une fête, ___ amène quelque chose à manger ou à boire.",
+            "blanks": [
+              {
+                "accepted": [
+                  "chacun"
+                ]
+              }
+            ],
+            "explanationVi": "Đại từ chủ ngữ chỉ mỗi người → 'chacun'."
+          },
+          {
+            "id": "a2_b14_i08",
+            "template": "8 Cette professeur est très sévère, elle n'accepte ___ excuse.",
+            "blanks": [
+              {
+                "accepted": [
+                  "aucune"
+                ]
+              }
+            ],
+            "explanationVi": "'excuse' (f.sg) đi với phủ định 'ne...' → 'aucune'."
+          },
+          {
+            "id": "a2_b14_i09",
+            "template": "9 Ces deux sœurs ont ___ leur chambre.",
+            "blanks": [
+              {
+                "accepted": [
+                  "chacune"
+                ]
+              }
+            ],
+            "explanationVi": "'Ces deux sœurs' (f) → 'chacune'."
+          },
+          {
+            "id": "a2_b14_i10",
+            "template": "10 ___ jours, je perds vraiment espoir !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Certains",
+                  "certains"
+                ]
+              }
+            ],
+            "explanationVi": "'jours' (m.pl) → 'Certains'."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2_bilan_15",
+      "exerciseNumber": 15,
+      "sourcePage": 81,
+      "maxPoints": 8,
+      "titleFr": "N'importe (qui, quoi, où, quand...)",
+      "titleVi": "Cấu trúc N'importe",
+      "instructionFr": "Complète les phrases avec les mots proposés (n'importe laquelle, n'importe où, n'importe quand, n'importe comment, n'importe quoi, n'importe lesquels, n'importe lesquelles, n'importe qui).",
+      "instructionVi": "Chọn cụm 'n'importe...' thích hợp cho từng câu.",
+      "linkedUnitIds": [
+        "a2_u18"
+      ],
+      "type": "fill_in_blank",
+      "payload": {
+        "items": [
+          {
+            "id": "a2_b15_i01",
+            "template": "1 Réfléchis avant d'agir ! Tu fais ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe quoi"
+                ]
+              }
+            ],
+            "explanationVi": "faire n'importe quoi = làm bừa/bất cứ thứ gì."
+          },
+          {
+            "id": "a2_b15_i02",
+            "template": "2 La fenêtre est ouverte, ___ peut nous entendre.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe qui"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ người (bất cứ ai) → 'n'importe qui'."
+          },
+          {
+            "id": "a2_b15_i03",
+            "template": "3 Prends des fleurs, ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe lesquelles"
+                ]
+              }
+            ],
+            "explanationVi": "'des fleurs' (f.pl) → 'n'importe lesquelles'."
+          },
+          {
+            "id": "a2_b15_i04",
+            "template": "4 Il conduit ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe comment"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ cách thức (lái xe ẩu/kiểu gì cũng được) → 'n'importe comment'."
+          },
+          {
+            "id": "a2_b15_i05",
+            "template": "5 Je ne savais pas quels journaux acheter, j'ai pris ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe lesquels"
+                ]
+              }
+            ],
+            "explanationVi": "'quels journaux' (m.pl) → 'n'importe lesquels'."
+          },
+          {
+            "id": "a2_b15_i06",
+            "template": "6 Entre et prends une chaise, ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe laquelle"
+                ]
+              }
+            ],
+            "explanationVi": "'une chaise' (f.sg) → 'n'importe laquelle'."
+          },
+          {
+            "id": "a2_b15_i07",
+            "template": "7 « Tu préfères aller au cinéma jeudi ou vendredi ? » « ___, je suis libre toute la semaine. »",
+            "blanks": [
+              {
+                "accepted": [
+                  "N'importe quand",
+                  "n'importe quand"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ thời gian (lúc nào cũng được) → 'N'importe quand'."
+          },
+          {
+            "id": "a2_b15_i08",
+            "template": "8 Ces messieurs ne vont pas ___ quand ils vont au restaurant.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe où"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ địa điểm (bất cứ đâu) → 'n'importe où'."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2_bilan_16",
+      "exerciseNumber": 16,
+      "sourcePage": 81,
+      "maxPoints": 6,
+      "titleFr": "Les comparatifs",
+      "titleVi": "So sánh hơn, kém, bằng",
+      "instructionFr": "Complète les comparaisons grâce aux suggestions entre parenthèses.",
+      "instructionVi": "Hoàn thành câu so sánh theo gợi ý trong ngoặc.",
+      "linkedUnitIds": [
+        "a2_u20"
+      ],
+      "type": "fill_in_blank",
+      "payload": {
+        "items": [
+          {
+            "id": "a2_b16_i01",
+            "template": "1 Olivier est ___ Jérémy. (+ fort)",
+            "blanks": [
+              {
+                "accepted": [
+                  "plus fort que"
+                ]
+              }
+            ],
+            "explanationVi": "So sánh hơn với tính từ: plus + adj + que."
+          },
+          {
+            "id": "a2_b16_i02",
+            "template": "2 Cette maison est ___ celle-ci. (- grande)",
+            "blanks": [
+              {
+                "accepted": [
+                  "moins grande que"
+                ]
+              }
+            ],
+            "explanationVi": "So sánh kém với tính từ: moins + adj + que."
+          },
+          {
+            "id": "a2_b16_i03",
+            "template": "3 Cette classe a ___ celle-là. (+ élèves)",
+            "blanks": [
+              {
+                "accepted": [
+                  "plus d'élèves que",
+                  "plus d'élève que"
+                ]
+              }
+            ],
+            "explanationVi": "So sánh hơn với danh từ: plus de/d' + danh từ + que."
+          },
+          {
+            "id": "a2_b16_i04",
+            "template": "4 Carine est ___ Élisabeth. (= gentille)",
+            "blanks": [
+              {
+                "accepted": [
+                  "aussi gentille que"
+                ]
+              }
+            ],
+            "explanationVi": "So sánh bằng với tính từ: aussi + adj + que."
+          },
+          {
+            "id": "a2_b16_i05",
+            "template": "5 J'ai ___ toi. (= livres)",
+            "blanks": [
+              {
+                "accepted": [
+                  "autant de livres que"
+                ]
+              }
+            ],
+            "explanationVi": "So sánh bằng với danh từ: autant de + danh từ + que."
+          },
+          {
+            "id": "a2_b16_i06",
+            "template": "6 Le t-shirt rouge est ___ le t-shirt jaune. (- cher)",
+            "blanks": [
+              {
+                "accepted": [
+                  "moins cher que"
+                ]
+              }
+            ],
+            "explanationVi": "So sánh kém với tính từ: moins cher que."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2_bilan_17",
+      "exerciseNumber": 17,
+      "sourcePage": 82,
+      "maxPoints": 6,
+      "titleFr": "Situer dans le temps",
+      "titleVi": "Giới từ chỉ thời gian",
+      "instructionFr": "Complète les phrases avec une expression de temps (il y a, ça fait, pendant, depuis, dans, en, pour).",
+      "instructionVi": "Điền từ chỉ thời gian phù hợp vào chỗ trống.",
+      "linkedUnitIds": [
+        "a2_u21"
+      ],
+      "type": "fill_in_blank",
+      "payload": {
+        "items": [
+          {
+            "id": "a2_b17_i01",
+            "template": "1 ___ huit ans qu'il travaille dans ce magasin.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il y a",
+                  "Ça fait",
+                  "il y a",
+                  "ça fait"
+                ]
+              }
+            ],
+            "explanationVi": "Cấu trúc 'Il y a / Ça fait + khoảng thời gian + que + présent'."
+          },
+          {
+            "id": "a2_b17_i02",
+            "template": "2 Je serai absent ___ deux semaines.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pendant",
+                  "pour"
+                ]
+              }
+            ],
+            "explanationVi": "Khoảng thời gian xác định có điểm đầu/cuối → 'pendant'."
+          },
+          {
+            "id": "a2_b17_i03",
+            "template": "3 On en parle ___ trois mois et il n'a encore pas compris !",
+            "blanks": [
+              {
+                "accepted": [
+                  "depuis"
+                ]
+              }
+            ],
+            "explanationVi": "Hành động bắt đầu trong quá khứ kéo dài tới hiện tại → 'depuis'."
+          },
+          {
+            "id": "a2_b17_i04",
+            "template": "4 J'ai un rendez-vous ___ cinq minutes.",
+            "blanks": [
+              {
+                "accepted": [
+                  "dans"
+                ]
+              }
+            ],
+            "explanationVi": "Mốc thời gian trong tương lai ('trong 5 phút nữa') → 'dans'."
+          },
+          {
+            "id": "a2_b17_i05",
+            "template": "5 Cette recette est très rapide ! Elle se fait ___ 15 mn.",
+            "blanks": [
+              {
+                "accepted": [
+                  "en"
+                ]
+              }
+            ],
+            "explanationVi": "Thời gian cần thiết để hoàn thành việc gì → 'en'."
+          },
+          {
+            "id": "a2_b17_i06",
+            "template": "6 Il est parti ___ un mois.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pour",
+                  "il y a",
+                  "ça fait"
+                ]
+              }
+            ],
+            "explanationVi": "Thời hạn dự kiến của chuyến đi → 'pour' (hoặc 'il y a' = cách đây 1 tháng)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2_bilan_18",
+      "exerciseNumber": 18,
+      "sourcePage": 82,
+      "maxPoints": 4,
+      "titleFr": "Les adverbes de fréquence",
+      "titleVi": "Trạng từ chỉ tần suất",
+      "instructionFr": "Coche l'adverbe de fréquence qui correspond à chaque phrase.",
+      "instructionVi": "Chọn trạng từ chỉ tần suất phù hợp với ngữ cảnh mỗi câu.",
+      "linkedUnitIds": [
+        "a2_u22"
+      ],
+      "type": "inline_choice",
+      "payload": {
+        "items": [
+          {
+            "id": "a2_b18_i01",
+            "beforeBlank": "1 Martin finit l'école à 17h00 sauf quand un prof est absent. À quelle fréquence finit-il à 17h00 ?",
+            "options": [
+              "toujours",
+              "habituellement",
+              "rarement"
+            ],
+            "correctOption": "habituellement",
+            "afterBlank": "",
+            "explanationVi": "Trừ vài ngoại lệ ('sauf quand...') → 'habituellement' (thường lệ)."
+          },
+          {
+            "id": "a2_b18_i02",
+            "beforeBlank": "2 J'ai vu 2 concerts dans ma vie. À quelle fréquence je vais voir des concerts ?",
+            "options": [
+              "Jamais",
+              "Rarement",
+              "Parfois"
+            ],
+            "correctOption": "Rarement",
+            "afterBlank": "",
+            "explanationVi": "Chỉ 2 lần trong đời → 'Rarement' (hiếm khi)."
+          },
+          {
+            "id": "a2_b18_i03",
+            "beforeBlank": "3 Hélène ne boit pas de lait parce qu'elle est allergique. À quelle fréquence boit-elle du lait ?",
+            "options": [
+              "Jamais",
+              "Toujours",
+              "Rarement"
+            ],
+            "correctOption": "Jamais",
+            "afterBlank": "",
+            "explanationVi": "Dị ứng nên không uống chút nào → 'Jamais' (không bao giờ)."
+          },
+          {
+            "id": "a2_b18_i04",
+            "beforeBlank": "4 Pierre joue au basket deux ou trois fois par semaine. À quelle fréquence joue-t-il au basket ?",
+            "options": [
+              "Toujours",
+              "Parfois",
+              "Souvent"
+            ],
+            "correctOption": "Souvent",
+            "afterBlank": "",
+            "explanationVi": "2–3 lần mỗi tuần → 'Souvent' (thường xuyên)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2_bilan_19",
+      "exerciseNumber": 19,
+      "sourcePage": 82,
+      "maxPoints": 20,
+      "titleFr": "Les adverbes de manière",
+      "titleVi": "Trạng từ chỉ cách thức (-ment)",
+      "instructionFr": "Trouve l'adverbe de manière qui correspond aux adjectifs.",
+      "instructionVi": "Viết trạng từ chỉ cách thức tương ứng với từng tính từ.",
+      "linkedUnitIds": [
+        "a2_u23"
+      ],
+      "type": "fill_in_blank",
+      "payload": {
+        "items": [
+          {
+            "id": "a2_b19_i01",
+            "template": "1 Dur → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "durement"
+                ]
+              }
+            ],
+            "explanationVi": "dur → dure + ment = durement."
+          },
+          {
+            "id": "a2_b19_i02",
+            "template": "2 Doux → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "doucement"
+                ]
+              }
+            ],
+            "explanationVi": "doux → douce + ment = doucement."
+          },
+          {
+            "id": "a2_b19_i03",
+            "template": "3 Lent → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "lentement"
+                ]
+              }
+            ],
+            "explanationVi": "lent → lente + ment = lentement (ngoại lệ nhóm -ent)."
+          },
+          {
+            "id": "a2_b19_i04",
+            "template": "4 Rapide → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "rapidement"
+                ]
+              }
+            ],
+            "explanationVi": "rapide + ment = rapidement."
+          },
+          {
+            "id": "a2_b19_i05",
+            "template": "5 Fort → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "fortement"
+                ]
+              }
+            ],
+            "explanationVi": "fort → forte + ment = fortement."
+          },
+          {
+            "id": "a2_b19_i06",
+            "template": "6 Faible → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "faiblement"
+                ]
+              }
+            ],
+            "explanationVi": "faible + ment = faiblement."
+          },
+          {
+            "id": "a2_b19_i07",
+            "template": "7 Gentil → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "gentiment"
+                ]
+              }
+            ],
+            "explanationVi": "gentil → gentiment (bất quy tắc, bỏ 'l')."
+          },
+          {
+            "id": "a2_b19_i08",
+            "template": "8 Méchant → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "méchamment",
+                  "Méchamment"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ đuôi -ant → -amment: méchamment."
+          },
+          {
+            "id": "a2_b19_i09",
+            "template": "9 Drôle → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "drôlement"
+                ]
+              }
+            ],
+            "explanationVi": "drôle + ment = drôlement."
+          },
+          {
+            "id": "a2_b19_i10",
+            "template": "10 Bizarre → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "bizarrement"
+                ]
+              }
+            ],
+            "explanationVi": "bizarre + ment = bizarrement."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2_bilan_20",
+      "exerciseNumber": 20,
+      "sourcePage": 83,
+      "maxPoints": 12,
+      "titleFr": "L'imparfait",
+      "titleVi": "Thì quá khứ chưa hoàn thành (Imparfait)",
+      "instructionFr": "Complète les phrases en conjuguant les verbes à l'imparfait.",
+      "instructionVi": "Chia các động từ trong ngoặc ở thì Imparfait.",
+      "linkedUnitIds": [
+        "a2_u25"
+      ],
+      "type": "fill_in_blank",
+      "payload": {
+        "items": [
+          {
+            "id": "a2_b20_i01",
+            "template": "1 Le vendredi soir, il ___ (regarder) toujours une émission à la télé.",
+            "blanks": [
+              {
+                "accepted": [
+                  "regardait",
+                  "il regardait"
+                ]
+              }
+            ],
+            "explanationVi": "regarder → regardait."
+          },
+          {
+            "id": "a2_b20_i02",
+            "template": "2 Quand j'___ (être) petit, je ne ___ (finir) jamais mon assiette.",
+            "blanks": [
+              {
+                "accepted": [
+                  "étais",
+                  "j'étais"
+                ]
+              },
+              {
+                "accepted": [
+                  "finissais",
+                  "je ne finissais"
+                ]
+              }
+            ],
+            "explanationVi": "être → étais; finir (nous finissons) → finissais."
+          },
+          {
+            "id": "a2_b20_i03",
+            "template": "3 Il ___ (boire) un verre d'eau dans la cuisine quand elle est arrivée.",
+            "blanks": [
+              {
+                "accepted": [
+                  "buvait",
+                  "Il buvait"
+                ]
+              }
+            ],
+            "explanationVi": "boire (nous buvons) → buvait."
+          },
+          {
+            "id": "a2_b20_i04",
+            "template": "4 Nous ne ___ (pouvoir) rien dire pour garder le secret.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pouvions",
+                  "Nous ne pouvions"
+                ]
+              }
+            ],
+            "explanationVi": "pouvoir → pouvions."
+          },
+          {
+            "id": "a2_b20_i05",
+            "template": "5 Excusez-nous, nous ne ___ (vouloir) pas vous déranger !",
+            "blanks": [
+              {
+                "accepted": [
+                  "voulions",
+                  "nous ne voulions"
+                ]
+              }
+            ],
+            "explanationVi": "vouloir → voulions."
+          },
+          {
+            "id": "a2_b20_i06",
+            "template": "6 Parfois, ils ___ (manger) chez leurs cousins le dimanche.",
+            "blanks": [
+              {
+                "accepted": [
+                  "mangeaient",
+                  "ils mangeaient"
+                ]
+              }
+            ],
+            "explanationVi": "manger giữ 'e' trước 'a' → mangeaient."
+          },
+          {
+            "id": "a2_b20_i07",
+            "template": "7 L'année dernière tu ___ (commencer) tous tes cours à 9.00.",
+            "blanks": [
+              {
+                "accepted": [
+                  "commençais",
+                  "tu commençais"
+                ]
+              }
+            ],
+            "explanationVi": "commencer đổi c → ç trước 'a': commençais."
+          },
+          {
+            "id": "a2_b20_i08",
+            "template": "8 Les enfants ___ (grandir) très rapidement.",
+            "blanks": [
+              {
+                "accepted": [
+                  "grandissaient",
+                  "Les enfants grandissaient"
+                ]
+              }
+            ],
+            "explanationVi": "grandir (nhóm 2) → grandissaient."
+          },
+          {
+            "id": "a2_b20_i09",
+            "template": "9 J'___ (adorer) prendre le train, je me ___ (sentir) comme un aventurier partant pour un long voyage.",
+            "blanks": [
+              {
+                "accepted": [
+                  "adorais",
+                  "J'adorais"
+                ]
+              },
+              {
+                "accepted": [
+                  "sentais",
+                  "je me sentais"
+                ]
+              }
+            ],
+            "explanationVi": "adorer → adorais; se sentir → me sentais."
+          },
+          {
+            "id": "a2_b20_i10",
+            "template": "10 Vous ___ (faire) des courses quand votre téléphone a sonné.",
+            "blanks": [
+              {
+                "accepted": [
+                  "faisiez",
+                  "Vous faisiez"
+                ]
+              }
+            ],
+            "explanationVi": "faire (nous faisons) → faisiez."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2_bilan_21",
+      "exerciseNumber": 21,
+      "sourcePage": 83,
+      "maxPoints": 8,
+      "titleFr": "Imparfait et passé composé",
+      "titleVi": "Phối hợp Imparfait & Passé composé",
+      "instructionFr": "Complète les phrases en choisissant entre l'imparfait et le passé composé.",
+      "instructionVi": "Chia động từ chọn đúng giữa Imparfait (bối cảnh) và Passé composé (sự kiện đột ngột/hoàn tất).",
+      "linkedUnitIds": [
+        "a2_u26"
+      ],
+      "type": "fill_in_blank",
+      "payload": {
+        "items": [
+          {
+            "id": "a2_b21_i01",
+            "template": "1 Il ___ (faire) beau, puis il ___ (se mettre) à pleuvoir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "faisait"
+                ]
+              },
+              {
+                "accepted": [
+                  "s'est mis"
+                ]
+              }
+            ],
+            "explanationVi": "Bối cảnh thời tiết (Imparfait: faisait) → sự kiện mới xảy ra (Passé composé: s'est mis)."
+          },
+          {
+            "id": "a2_b21_i02",
+            "template": "2 Nous ___ (apprendre) le français car nous ___ (aller) tous les ans en France.",
+            "blanks": [
+              {
+                "accepted": [
+                  "avons appris"
+                ]
+              },
+              {
+                "accepted": [
+                  "allions"
+                ]
+              }
+            ],
+            "explanationVi": "Kết quả hoàn tất (avons appris) + thói quen lặp lại quá khứ (allions)."
+          },
+          {
+            "id": "a2_b21_i03",
+            "template": "3 Le chien ___ (vouloir) sortir et je lui ___ (ouvrir) la porte.",
+            "blanks": [
+              {
+                "accepted": [
+                  "voulait"
+                ]
+              },
+              {
+                "accepted": [
+                  "ai ouvert"
+                ]
+              }
+            ],
+            "explanationVi": "Trạng thái/mong muốn nền (voulait) + hành động cụ thể (ai ouvert)."
+          },
+          {
+            "id": "a2_b21_i04",
+            "template": "4 Vous ___ (ne pas venir) car vous ___ (être) malade.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'êtes pas venu",
+                  "n'êtes pas venue",
+                  "n'êtes pas venus",
+                  "n'êtes pas venues",
+                  "n'êtes pas venu(e)s"
+                ]
+              },
+              {
+                "accepted": [
+                  "étiez"
+                ]
+              }
+            ],
+            "explanationVi": "Hành động không đến (n'êtes pas venu(e)(s)) + nguyên nhân/trạng thái (étiez)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2_bilan_22",
+      "exerciseNumber": 22,
+      "sourcePage": 83,
+      "maxPoints": 10,
+      "titleFr": "Le futur simple",
+      "titleVi": "Thì tương lai đơn (Futur simple)",
+      "instructionFr": "Complète les phrases en conjuguant les verbes au futur.",
+      "instructionVi": "Chia các động từ trong ngoặc ở thì Futur simple.",
+      "linkedUnitIds": [
+        "a2_u27"
+      ],
+      "type": "fill_in_blank",
+      "payload": {
+        "items": [
+          {
+            "id": "a2_b22_i01",
+            "template": "1 La semaine prochaine nous ___ (aller) au cinéma.",
+            "blanks": [
+              {
+                "accepted": [
+                  "irons",
+                  "nous irons"
+                ]
+              }
+            ],
+            "explanationVi": "aller gốc Futur 'ir-' → irons."
+          },
+          {
+            "id": "a2_b22_i02",
+            "template": "2 L'été prochain il ___ (partir) au Canada.",
+            "blanks": [
+              {
+                "accepted": [
+                  "partira",
+                  "il partira"
+                ]
+              }
+            ],
+            "explanationVi": "partir → partira."
+          },
+          {
+            "id": "a2_b22_i03",
+            "template": "3 Quand vous ___ (être) riches, vous ___ (voyager) tout le temps.",
+            "blanks": [
+              {
+                "accepted": [
+                  "serez",
+                  "vous serez"
+                ]
+              },
+              {
+                "accepted": [
+                  "voyagerez",
+                  "vous voyagerez"
+                ]
+              }
+            ],
+            "explanationVi": "être → serez; voyager → voyagerez."
+          },
+          {
+            "id": "a2_b22_i04",
+            "template": "4 Quand je ___ (visiter) cette ville, je ___ (faire) beaucoup de photos.",
+            "blanks": [
+              {
+                "accepted": [
+                  "visiterai",
+                  "je visiterai"
+                ]
+              },
+              {
+                "accepted": [
+                  "ferai",
+                  "je ferai"
+                ]
+              }
+            ],
+            "explanationVi": "visiter → visiterai; faire gốc 'fer-' → ferai."
+          },
+          {
+            "id": "a2_b22_i05",
+            "template": "5 Tu ___ (pouvoir) m'aider quand tu ___ (avoir) le temps ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "pourras",
+                  "tu pourras"
+                ]
+              },
+              {
+                "accepted": [
+                  "auras",
+                  "tu auras"
+                ]
+              }
+            ],
+            "explanationVi": "pouvoir → pourras (2 chữ r); avoir → auras."
+          },
+          {
+            "id": "a2_b22_i06",
+            "template": "6 Les étudiants qui ___ (réussir) cet examen ___ (pouvoir) enseigner.",
+            "blanks": [
+              {
+                "accepted": [
+                  "réussiront"
+                ]
+              },
+              {
+                "accepted": [
+                  "pourront"
+                ]
+              }
+            ],
+            "explanationVi": "réussir → réussiront; pouvoir → pourront."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2_bilan_23",
+      "exerciseNumber": 23,
+      "sourcePage": 83,
+      "maxPoints": 6,
+      "titleFr": "La voix passive",
+      "titleVi": "Thể bị động (Voix passive)",
+      "instructionFr": "Mets les phrases à la voix passive.",
+      "instructionVi": "Chuyển các câu chủ động sau sang thể bị động.",
+      "linkedUnitIds": [
+        "a2_u28"
+      ],
+      "type": "sentence_transform",
+      "payload": {
+        "items": [
+          {
+            "id": "a2_b23_i01",
+            "template": "1 Marion achète ce DVD.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ce DVD est acheté par Marion."
+                ]
+              }
+            ],
+            "explanationVi": "Hiện tại bị động: est acheté par Marion."
+          },
+          {
+            "id": "a2_b23_i02",
+            "template": "2 Les enfants mangeront toutes les crêpes.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Toutes les crêpes sont mangées par les enfants.",
+                  "Toutes les crêpes seront mangées par les enfants."
+                ]
+              }
+            ],
+            "explanationVi": "Hợp giống cái số nhiều 'mangées' (tương lai 'seront mangées' hoặc theo Corrigés 'sont mangées')."
+          },
+          {
+            "id": "a2_b23_i03",
+            "template": "3 Les policiers ont arrêté les voleurs.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les voleurs ont été arrêtés par les policiers."
+                ]
+              }
+            ],
+            "explanationVi": "Passé composé bị động: ont été arrêtés."
+          },
+          {
+            "id": "a2_b23_i04",
+            "template": "4 Jean prend la chaise de Paul.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "La chaise de Paul est prise par Jean."
+                ]
+              }
+            ],
+            "explanationVi": "Hiện tại bị động, hợp giống cái 'prise'."
+          },
+          {
+            "id": "a2_b23_i05",
+            "template": "5 Martine rendra son devoir.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Le devoir sera rendu par Martine.",
+                  "Son devoir sera rendu par Martine."
+                ]
+              }
+            ],
+            "explanationVi": "Futur bị động: sera rendu par Martine."
+          },
+          {
+            "id": "a2_b23_i06",
+            "template": "6 Mon père faisait les courses tous les samedis.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les courses étaient faites par mon père tous les samedis.",
+                  "Des courses étaient faites par mon père tous les samedis."
+                ]
+              }
+            ],
+            "explanationVi": "Imparfait bị động, hợp giống cái số nhiều 'faites'."
+          }
+        ]
+      }
+    }
+  ]
+}

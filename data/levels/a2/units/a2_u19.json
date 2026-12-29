@@ -1,0 +1,1163 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u19",
+  "unitNumber": 19,
+  "moduleId": "a2_m04",
+  "titleFr": "Les verbes pronominaux",
+  "titleVi": "Động từ phản thân (hiện tại, mệnh lệnh & quá khứ)",
+  "subtitleVi": "Tìm hiểu cách sử dụng động từ phản thân ở thì hiện tại, thể mệnh lệnh và quá khứ",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    45,
+    46,
+    94
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_tenses",
+    "concept_pronouns",
+    "concept_gender_number"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u25",
+    "a2_u09",
+    "a2_u10"
+  ],
+  "nextInSpiralUnitIds": [
+    "a2_u25"
+  ],
+  "autoEvaluationIds": [
+    "a2_ae_03",
+    "a2_ae_06"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Unit 19 giới thiệu cấu trúc và cách chia động từ phản thân (verbes pronominaux) ở hiện tại, mệnh lệnh và quá khứ kép (passé composé với trợ động từ être), đồng thời phân biệt nghĩa phản thân và tương hỗ.",
+    "tables": [
+      {
+        "id": "a2_u19_tbl_01",
+        "titleFr": "Se lever — Présent",
+        "titleVi": "Động từ phản thân Se lever (Thức dậy) — Thì hiện tại",
+        "headers": [
+          "Tiếng Pháp",
+          "Nghĩa tiếng Việt"
+        ],
+        "rows": [
+          [
+            "Je me lève",
+            "Tôi thức dậy"
+          ],
+          [
+            "Tu te lèves",
+            "Bạn thức dậy"
+          ],
+          [
+            "Il se lève",
+            "Anh ấy thức dậy"
+          ],
+          [
+            "Elle se lève",
+            "Cô ấy thức dậy"
+          ],
+          [
+            "On se lève",
+            "Chúng ta / Người ta thức dậy"
+          ],
+          [
+            "Nous nous levons",
+            "Chúng tôi thức dậy"
+          ],
+          [
+            "Vous vous levez",
+            "Các bạn / Ngài thức dậy"
+          ],
+          [
+            "Ils se lèvent",
+            "Họ (nam) thức dậy"
+          ],
+          [
+            "Elles se lèvent",
+            "Họ (nữ) thức dậy"
+          ]
+        ]
+      },
+      {
+        "id": "a2_u19_tbl_02",
+        "titleFr": "Se lever — Impératif",
+        "titleVi": "Động từ phản thân Se lever — Thức mệnh lệnh",
+        "headers": [
+          "Tiếng Pháp",
+          "Nghĩa tiếng Việt"
+        ],
+        "rows": [
+          [
+            "Lève-toi !",
+            "Hãy thức dậy đi! (ngôi tu)"
+          ],
+          [
+            "Levons-nous !",
+            "Chúng ta hãy thức dậy nào! (ngôi nous)"
+          ],
+          [
+            "Levez-vous !",
+            "Các bạn / Ngài hãy thức dậy đi! (ngôi vous)"
+          ]
+        ]
+      },
+      {
+        "id": "a2_u19_tbl_03",
+        "titleFr": "Se lever — Passé composé",
+        "titleVi": "Động từ phản thân Se lever — Thì quá khứ kép",
+        "headers": [
+          "Tiếng Pháp",
+          "Nghĩa tiếng Việt"
+        ],
+        "rows": [
+          [
+            "Je me suis levé",
+            "Tôi đã thức dậy (nam)"
+          ],
+          [
+            "Je me suis levée",
+            "Tôi đã thức dậy (nữ)"
+          ],
+          [
+            "Tu t'es levé",
+            "Bạn đã thức dậy (nam)"
+          ],
+          [
+            "Tu t'es levée",
+            "Bạn đã thức dậy (nữ)"
+          ],
+          [
+            "Il s'est levé",
+            "Anh ấy đã thức dậy"
+          ],
+          [
+            "Elle s'est levée",
+            "Cô ấy đã thức dậy"
+          ],
+          [
+            "On s'est levés",
+            "Chúng ta đã thức dậy"
+          ],
+          [
+            "Nous nous sommes levés",
+            "Chúng tôi đã thức dậy (nam / hỗn hợp)"
+          ],
+          [
+            "Nous nous sommes levées",
+            "Chúng tôi đã thức dậy (nữ)"
+          ],
+          [
+            "Vous vous êtes levé",
+            "Ngài đã thức dậy (1 người nam lịch sự)"
+          ],
+          [
+            "Vous vous êtes levés",
+            "Các bạn đã thức dậy (số nhiều)"
+          ],
+          [
+            "Ils se sont levés",
+            "Họ đã thức dậy (nam / hỗn hợp)"
+          ],
+          [
+            "Elles se sont levées",
+            "Họ đã thức dậy (nữ)"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a2_u19_rule_01",
+        "kind": "rule",
+        "bodyFr": "Les verbes pronominaux se forment avec un pronom personnel : me, te, se, nous, vous, se en plus du pronom sujet.",
+        "bodyVi": "Động từ phản thân đi kèm với một đại từ phản thân (me, te, se, nous, vous, se) trùng ngôi với chủ ngữ.",
+        "titleFr": "Formation des verbes pronominaux",
+        "titleVi": "Cấu tạo động từ phản thân",
+        "examples": [
+          {
+            "fr": "Je me lave.",
+            "vi": "Tôi tự rửa mặt/tắm rửa.",
+            "highlight": "me"
+          }
+        ]
+      },
+      {
+        "id": "a2_u19_rule_02",
+        "kind": "rule",
+        "bodyFr": "Les verbes pronominaux peuvent être réfléchis, réciproques ou sans relation de réciprocité.",
+        "bodyVi": "Động từ phản thân có thể mang nghĩa phản thân (tự làm cho mình), tương hỗ (làm cho nhau) hoặc không mang tính tương hỗ.",
+        "titleFr": "Sens des verbes pronominaux",
+        "titleVi": "Ý nghĩa của động từ phản thân",
+        "examples": [
+          {
+            "fr": "Elle se coiffe.",
+            "vi": "Cô ấy tự chải tóc cho mình.",
+            "highlight": "se"
+          },
+          {
+            "fr": "Elles se regardent.",
+            "vi": "Họ nhìn lẫn nhau.",
+            "highlight": "se"
+          }
+        ]
+      },
+      {
+        "id": "a2_u19_rule_03",
+        "kind": "tip_vi",
+        "bodyFr": "N'oubliez pas d'accorder le participe passé avec le sujet dans le passé composé des verbes pronominaux (ex: elle s'est levée).",
+        "bodyVi": "Trong tiếng Pháp, các động từ phản thân luôn dùng trợ động từ 'être' ở quá khứ kép và phân từ quá khứ phải hợp về giống và số với chủ ngữ.",
+        "titleFr": "Astuce pour les apprenants vietnamiens",
+        "titleVi": "Mẹo ghi nhớ cho người Việt",
+        "examples": [
+          {
+            "fr": "Elle s'est levée.",
+            "vi": "Cô ấy đã thức dậy.",
+            "highlight": "levée"
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u19_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Indique si les verbes pronominaux suivants sont réfléchis (RÉFL.) ou réciproques (RÉC.).",
+      "instructionVi": "Chỉ rõ các động từ phản thân sau đây là phản thân (tự làm) hay tương hỗ (lẫn nhau).",
+      "sourcePage": 45,
+      "grammarTag": "reflexive_vs_reciprocal",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u19_ex01_i01",
+            "template": "1 Je me lave ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "RÉFL",
+                  "RÉFL."
+                ]
+              }
+            ],
+            "explanationVi": "Hành động 'tự rửa' tác động lên chính chủ ngữ -> RÉFL."
+          },
+          {
+            "id": "a2_u19_ex01_i02",
+            "template": "2 Nous nous promenons ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "RÉFL",
+                  "RÉFL."
+                ]
+              }
+            ],
+            "explanationVi": "Hành động tự đi dạo -> RÉFL."
+          },
+          {
+            "id": "a2_u19_ex01_i03",
+            "template": "3 Tu te réveilles ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "RÉFL",
+                  "RÉFL."
+                ]
+              }
+            ],
+            "explanationVi": "Tự thức dậy -> RÉFL."
+          },
+          {
+            "id": "a2_u19_ex01_i04",
+            "template": "4 Je m'appelle ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "RÉFL",
+                  "RÉFL."
+                ]
+              }
+            ],
+            "explanationVi": "Mang tính chất tự xưng -> RÉFL."
+          },
+          {
+            "id": "a2_u19_ex01_i05",
+            "template": "5 Nous nous couchons ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "RÉFL",
+                  "RÉFL."
+                ]
+              }
+            ],
+            "explanationVi": "Tự đi ngủ -> RÉFL."
+          },
+          {
+            "id": "a2_u19_ex01_i06",
+            "template": "6 Nous nous regardons ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "RÉC",
+                  "RÉC."
+                ]
+              }
+            ],
+            "explanationVi": "Nhìn lẫn nhau (tương hỗ) -> RÉC."
+          },
+          {
+            "id": "a2_u19_ex01_i07",
+            "template": "7 Nous nous levons ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "RÉFL",
+                  "RÉFL."
+                ]
+              }
+            ],
+            "explanationVi": "Tự đứng dậy -> RÉFL."
+          },
+          {
+            "id": "a2_u19_ex01_i08",
+            "template": "8 Nous nous parlons ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "RÉC",
+                  "RÉC."
+                ]
+              }
+            ],
+            "explanationVi": "Nói chuyện qua lại với nhau -> RÉC."
+          },
+          {
+            "id": "a2_u19_ex01_i09",
+            "template": "9 Nous nous rencontrons ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "RÉC",
+                  "RÉC."
+                ]
+              }
+            ],
+            "explanationVi": "Gặp gỡ lẫn nhau -> RÉC."
+          },
+          {
+            "id": "a2_u19_ex01_i10",
+            "template": "10 Vous vous téléphonez ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "RÉC",
+                  "RÉC."
+                ]
+              }
+            ],
+            "explanationVi": "Gọi điện cho nhau -> RÉC."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a2_u19_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Conjugue au présent les verbes pronominaux entre parenthèses.",
+      "instructionVi": "Chia các động từ phản thân trong ngoặc ở thì hiện tại.",
+      "sourcePage": 45,
+      "grammarTag": "present_tense",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u19_ex02_i01",
+            "template": "1 Je ___ (se laver) souvent les mains.",
+            "blanks": [
+              {
+                "accepted": [
+                  "me lave"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Je' đi với đại từ 'me' và động từ 'laver' chia là 'lave'."
+          },
+          {
+            "id": "a2_u19_ex02_i02",
+            "template": "2 Nous ___ (se retrouver) chez toi.",
+            "blanks": [
+              {
+                "accepted": [
+                  "nous retrouvons"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Nous' đi với 'nous' và động từ 'retrouvons'."
+          },
+          {
+            "id": "a2_u19_ex02_i03",
+            "template": "3 Tu ___ (s'habiller) comment pour la soirée chez Marc ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "t'habilles",
+                  "t’habilles"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Tu' đi với 't'' và 'habilles'."
+          },
+          {
+            "id": "a2_u19_ex02_i04",
+            "template": "4 Je ___ (se reposer) un peu avant de repartir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "me repose"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Je' đi với 'me repose'."
+          },
+          {
+            "id": "a2_u19_ex02_i05",
+            "template": "5 On ___ (s'arrêter) ici pour pique-niquer ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "s'arrête",
+                  "s’arrête"
+                ]
+              }
+            ],
+            "explanationVi": "Đại từ 'On' chia giống 'il/elle' -> 's'arrête'."
+          },
+          {
+            "id": "a2_u19_ex02_i06",
+            "template": "6 Les garçons ___ (se préparer) encore.",
+            "blanks": [
+              {
+                "accepted": [
+                  "se préparent"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ số nhiều 'Les garçons' đi với 'se préparent'."
+          },
+          {
+            "id": "a2_u19_ex02_i07",
+            "template": "7 Luc ___ (s'amuser) comme un fou.",
+            "blanks": [
+              {
+                "accepted": [
+                  "s'amuse",
+                  "s’amuse"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Luc' (il) đi với 's'amuse'."
+          },
+          {
+            "id": "a2_u19_ex02_i08",
+            "template": "8 Tu ne ___ (se coucher) pas maintenant ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "te couches"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Tu' đi với 'te couches'."
+          },
+          {
+            "id": "a2_u19_ex02_i09",
+            "template": "9 Les Dulac ___ (se promener) en famille.",
+            "blanks": [
+              {
+                "accepted": [
+                  "se promènent"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Les Dulac' (ils) đi với 'se promènent' (đổi trọng âm è)."
+          },
+          {
+            "id": "a2_u19_ex02_i10",
+            "template": "10 Elles ___ (se téléphoner) tous les jeudis.",
+            "blanks": [
+              {
+                "accepted": [
+                  "se téléphonent"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Elles' đi với 'se téléphonent'."
+          },
+          {
+            "id": "a2_u19_ex02_i11",
+            "template": "11 Nicolas et Marie ___ (se revoir) souvent.",
+            "blanks": [
+              {
+                "accepted": [
+                  "se revoient"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ số nhiều đi với 'se revoient'."
+          },
+          {
+            "id": "a2_u19_ex02_i12",
+            "template": "12 Vous ___ (se parler) en français ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "vous parlez"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Vous' đi với 'vous parlez'."
+          }
+        ]
+      },
+      "points": 12,
+      "example": {
+        "promptFr": "Je ___ (se laver)",
+        "answerFr": "me lave",
+        "noteVi": "Ví dụ mẫu"
+      }
+    },
+    {
+      "id": "a2_u19_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Mets au passé composé les phrases de l'exercice 2.",
+      "instructionVi": "Chia các câu ở bài tập 2 sang thì quá khứ kép (passé composé).",
+      "sourcePage": 45,
+      "grammarTag": "passe_compose",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u19_ex03_i01",
+            "template": "1 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Je me suis lavé souvent les mains.",
+                  "Je me suis lavé(e) souvent les mains."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng trợ động từ être: Je me suis lavé."
+          },
+          {
+            "id": "a2_u19_ex03_i02",
+            "template": "2 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous nous sommes retrouvés chez toi.",
+                  "Nous nous sommes retrouvés"
+                ]
+              }
+            ],
+            "explanationVi": "Nous nous sommes retrouvés (hợp giống số nhiều)."
+          },
+          {
+            "id": "a2_u19_ex03_i03",
+            "template": "3 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu t’es habillé comment pour la soirée chez Marc ?",
+                  "Tu t'es habillé comment pour la soirée chez Marc ?"
+                ]
+              }
+            ],
+            "explanationVi": "Tu t'es habillé."
+          },
+          {
+            "id": "a2_u19_ex03_i04",
+            "template": "4 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Je me suis reposé un peu avant de repartir."
+                ]
+              }
+            ],
+            "explanationVi": "Je me suis reposé."
+          },
+          {
+            "id": "a2_u19_ex03_i05",
+            "template": "5 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "On s’est arrêté ici pour pique-niquer ?",
+                  "On s'est arrêté ici pour pique-niquer ?"
+                ]
+              }
+            ],
+            "explanationVi": "On s'est arrêté."
+          },
+          {
+            "id": "a2_u19_ex03_i06",
+            "template": "6 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les garçons se sont préparés.",
+                  "Les garçons se sont préparé."
+                ]
+              }
+            ],
+            "explanationVi": "Les garçons se sont préparés."
+          },
+          {
+            "id": "a2_u19_ex03_i07",
+            "template": "7 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Luc s’est amusé comme un fou.",
+                  "Luc s'est amusé comme un fou."
+                ]
+              }
+            ],
+            "explanationVi": "Luc s'est amusé."
+          },
+          {
+            "id": "a2_u19_ex03_i08",
+            "template": "8 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu ne t’es pas couché maintenant ?",
+                  "Tu ne t'es pas couché maintenant ?"
+                ]
+              }
+            ],
+            "explanationVi": "Thể phủ định: Tu ne t'es pas couché."
+          },
+          {
+            "id": "a2_u19_ex03_i09",
+            "template": "9 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les Dulac se sont promenés en famille.",
+                  "Les Dulac se sont promené en famille."
+                ]
+              }
+            ],
+            "explanationVi": "Les Dulac se sont promenés."
+          },
+          {
+            "id": "a2_u19_ex03_i10",
+            "template": "10 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elles se sont téléphoné tous les jeudis."
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'téléphoner' có bổ ngữ gián tiếp nên phân từ không hợp giống số: se sont téléphoné."
+          },
+          {
+            "id": "a2_u19_ex03_i11",
+            "template": "11 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nicolas et Marie se sont revus souvent."
+                ]
+              }
+            ],
+            "explanationVi": "Nicolas et Marie se sont revus."
+          },
+          {
+            "id": "a2_u19_ex03_i12",
+            "template": "12 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous vous êtes parlé en français ?",
+                  "Vous vous êtes parlés en français ?"
+                ]
+              }
+            ],
+            "explanationVi": "Vous vous êtes parlé."
+          }
+        ]
+      },
+      "points": 12
+    },
+    {
+      "id": "a2_u19_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Transforme ces phrases affirmatives en les mettant à l'impératif.",
+      "instructionVi": "Chuyển các câu khẳng định sau sang thể mệnh lệnh.",
+      "sourcePage": 46,
+      "grammarTag": "imperative",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u19_ex04_i01",
+            "template": "1 Tu te laves. -> ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Lave-toi"
+                ]
+              }
+            ],
+            "explanationVi": "Ngôi tu bỏ s ở thể mệnh lệnh nhóm 1: Lave-toi !"
+          },
+          {
+            "id": "a2_u19_ex04_i02",
+            "template": "2 Tu t'habilles. -> ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Habille-toi"
+                ]
+              }
+            ],
+            "explanationVi": "Habille-toi !"
+          },
+          {
+            "id": "a2_u19_ex04_i03",
+            "template": "3 Nous nous lavons. -> ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Lavons-nous"
+                ]
+              }
+            ],
+            "explanationVi": "Lavons-nous !"
+          },
+          {
+            "id": "a2_u19_ex04_i04",
+            "template": "4 Tu te regardes. -> ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Regarde-toi"
+                ]
+              }
+            ],
+            "explanationVi": "Regarde-toi !"
+          },
+          {
+            "id": "a2_u19_ex04_i05",
+            "template": "5 Vous vous installez. -> ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Installez-vous"
+                ]
+              }
+            ],
+            "explanationVi": "Installez-vous !"
+          },
+          {
+            "id": "a2_u19_ex04_i06",
+            "template": "6 Nous nous préparons. -> ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Préparons-nous"
+                ]
+              }
+            ],
+            "explanationVi": "Préparons-nous !"
+          },
+          {
+            "id": "a2_u19_ex04_i07",
+            "template": "7 Tu te montres. -> ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Montre-toi"
+                ]
+              }
+            ],
+            "explanationVi": "Montre-toi !"
+          },
+          {
+            "id": "a2_u19_ex04_i08",
+            "template": "8 Tu te reposes. -> ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Repose-toi"
+                ]
+              }
+            ],
+            "explanationVi": "Repose-toi !"
+          },
+          {
+            "id": "a2_u19_ex04_i09",
+            "template": "9 Nous nous arrêtons. -> ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Arrêtons-nous"
+                ]
+              }
+            ],
+            "explanationVi": "Arrêtons-nous !"
+          },
+          {
+            "id": "a2_u19_ex04_i10",
+            "template": "10 Tu te tais. -> ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tais-toi"
+                ]
+              }
+            ],
+            "explanationVi": "Tais-toi !"
+          }
+        ]
+      },
+      "points": 10,
+      "example": {
+        "promptFr": "Tu te laves.",
+        "answerFr": "Lave-toi !",
+        "noteVi": "Mệnh lệnh thức khẳng định đổi đại từ ra sau động từ."
+      }
+    },
+    {
+      "id": "a2_u19_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Conjugue les verbes suivants selon le modèle.",
+      "instructionVi": "Chia các động từ sau theo mẫu (so sánh quá khứ và hiện tại phủ định).",
+      "sourcePage": 46,
+      "grammarTag": "passe_compose_vs_present",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u19_ex05_i01",
+            "template": "1 Hier, nous nous sommes parlés. Aujourd’hui, nous ne ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "nous parlons plus."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển từ passé composé sang présent với ne...plus."
+          },
+          {
+            "id": "a2_u19_ex05_i02",
+            "template": "2 Hier, nous nous sommes rencontrés. Aujourd’hui, nous ne ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "nous rencontrons plus."
+                ]
+              }
+            ],
+            "explanationVi": "nous rencontrons plus."
+          },
+          {
+            "id": "a2_u19_ex05_i03",
+            "template": "3 Hier, nous nous sommes aimés. Aujourd’hui, nous ne ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "nous aimons plus."
+                ]
+              }
+            ],
+            "explanationVi": "nous aimons plus."
+          },
+          {
+            "id": "a2_u19_ex05_i04",
+            "template": "4 Hier, nous nous sommes compris. Aujourd’hui, nous ne ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "nous comprenons plus."
+                ]
+              }
+            ],
+            "explanationVi": "nous comprenons plus."
+          },
+          {
+            "id": "a2_u19_ex05_i05",
+            "template": "5 Hier, nous nous sommes énervés. Aujourd’hui, nous ne ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "nous énervons plus."
+                ]
+              }
+            ],
+            "explanationVi": "nous énervons plus."
+          },
+          {
+            "id": "a2_u19_ex05_i06",
+            "template": "6 Hier, nous nous sommes promenés. Aujourd’hui, nous ne ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "nous promenons plus."
+                ]
+              }
+            ],
+            "explanationVi": "nous promenons plus."
+          },
+          {
+            "id": "a2_u19_ex05_i07",
+            "template": "7 Hier, nous nous sommes téléphonés. Aujourd’hui, nous ne ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "nous téléphonons plus."
+                ]
+              }
+            ],
+            "explanationVi": "nous téléphonons plus."
+          },
+          {
+            "id": "a2_u19_ex05_i08",
+            "template": "8 Hier, nous nous sommes détendus. Aujourd’hui, nous ne ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "nous détendons plus."
+                ]
+              }
+            ],
+            "explanationVi": "nous détendons plus."
+          }
+        ]
+      },
+      "points": 8,
+      "example": {
+        "promptFr": "Hier, nous nous sommes reposés. Aujourd’hui, nous ne nous reposons plus.",
+        "noteVi": "Mẫu câu chuyển đổi từ quá khứ sang hiện tại phủ định."
+      }
+    },
+    {
+      "id": "a2_u19_ex06",
+      "exerciseNumber": 6,
+      "type": "fill_in_blank",
+      "instructionFr": "Écoute le CD, puis écris les verbes pronominaux que tu entends. Ensuite associe chaque photo à la bonne phrase.",
+      "instructionVi": "Nghe CD, điền các động từ phản thân còn thiếu và nối câu với bức tranh phù hợp.",
+      "sourcePage": 46,
+      "grammarTag": "listening_passe_compose",
+      "difficulty": 3,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u19_ex06_i01",
+            "template": "1 Sophie ___ tard hier soir ? Et elle ___ à quelle heure ce matin ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "s'est couchée",
+                  "s’est couchée"
+                ]
+              },
+              {
+                "accepted": [
+                  "s'est levée",
+                  "s’est levée"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền thì quá khứ của se coucher và se lever.",
+            "audioTranscriptFr": "Sophie s'est couchée tard hier soir ? Et elle s'est levée à quelle heure ce matin ?",
+            "visualCue": "📷",
+            "visualCaptionVi": "Minh họa câu 1 (A)",
+            "audioStartSec": 9.24,
+            "audioEndSec": 18.82
+          },
+          {
+            "id": "a2_u19_ex06_i02",
+            "template": "2 Les enfants ___ comme il faut ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "se sont habillés"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền se sont habillés.",
+            "audioTranscriptFr": "Les enfants se sont habillés comme il faut ?",
+            "visualCue": "📷",
+            "visualCaptionVi": "Minh họa câu 2 (B)",
+            "audioStartSec": 25.42,
+            "audioEndSec": 29.82
+          },
+          {
+            "id": "a2_u19_ex06_i03",
+            "template": "3 Elle ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "s'est reposée",
+                  "s’est reposée"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền s'est reposée.",
+            "audioTranscriptFr": "Elle s'est reposée.",
+            "visualCue": "📷",
+            "visualCaptionVi": "Minh họa câu 3 (D)",
+            "audioStartSec": 37.3,
+            "audioEndSec": 39.84
+          },
+          {
+            "id": "a2_u19_ex06_i04",
+            "template": "4 Nous ___ toute la journée à la campagne.",
+            "blanks": [
+              {
+                "accepted": [
+                  "nous sommes promenés"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền nous sommes promenés.",
+            "audioTranscriptFr": "Nous nous sommes promenés toute la journée à la campagne.",
+            "visualCue": "📷",
+            "visualCaptionVi": "Minh họa câu 4 (F)",
+            "audioStartSec": 47.78,
+            "audioEndSec": 49.92
+          },
+          {
+            "id": "a2_u19_ex06_i05",
+            "template": "5 Manon ___ à 20 ans.",
+            "blanks": [
+              {
+                "accepted": [
+                  "s'est mariée",
+                  "s’est mariée"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền s'est mariée.",
+            "audioTranscriptFr": "Manon s'est mariée à 20 ans.",
+            "visualCue": "📷",
+            "visualCaptionVi": "Minh họa câu 5 (E)",
+            "audioStartSec": 61.4,
+            "audioEndSec": 63.6
+          },
+          {
+            "id": "a2_u19_ex06_i06",
+            "template": "6 Mes grands-parents ___ en plein air.",
+            "blanks": [
+              {
+                "accepted": [
+                  "se sont promenés"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền se sont promenés.",
+            "audioTranscriptFr": "Mes grands-parents se sont promenés en plein air.",
+            "visualCue": "📷",
+            "visualCaptionVi": "Minh họa câu 6 (F)",
+            "audioStartSec": 73.12,
+            "audioEndSec": 74.6
+          },
+          {
+            "id": "a2_u19_ex06_i07",
+            "template": "7 Les filles ___ à toute vitesse.",
+            "blanks": [
+              {
+                "accepted": [
+                  "se sont déplacées"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền se sont déplacées.",
+            "audioTranscriptFr": "Les filles se sont déplacées à toute vitesse.",
+            "visualCue": "📷",
+            "visualCaptionVi": "Minh họa câu 7",
+            "audioStartSec": 87.8,
+            "audioEndSec": 91.04
+          },
+          {
+            "id": "a2_u19_ex06_i08",
+            "template": "8 Mes amies ___ après le match de basket.",
+            "blanks": [
+              {
+                "accepted": [
+                  "se sont douchées"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền se sont douchées.",
+            "audioTranscriptFr": "Mes amies se sont douchées après le match de basket.",
+            "visualCue": "📷",
+            "visualCaptionVi": "Minh họa câu 8 (C)",
+            "audioStartSec": 100.36,
+            "audioEndSec": 103.74
+          },
+          {
+            "id": "a2_u19_ex06_i09",
+            "template": "9 Les Durant ___ pour recevoir toute la famille.",
+            "blanks": [
+              {
+                "accepted": [
+                  "se sont préparés"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền se sont préparés.",
+            "audioTranscriptFr": "Les Durant se sont préparés pour recevoir toute la famille.",
+            "visualCue": "📷",
+            "visualCaptionVi": "Minh họa câu 9 (A)",
+            "audioStartSec": 115.38,
+            "audioEndSec": 119.78
+          },
+          {
+            "id": "a2_u19_ex06_i10",
+            "template": "10 Les garçons, vous ___ avec le professeur de gymnastique ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "vous êtes entraînés",
+                  "vous êtes entrainés"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền vous êtes entraînés.",
+            "audioTranscriptFr": "Les garçons, vous vous êtes entraînés avec le professeur de gymnastique ?",
+            "visualCue": "📷",
+            "visualCaptionVi": "Minh họa câu 10 (C)",
+            "audioStartSec": 130.26,
+            "audioEndSec": 134.54
+          }
+        ]
+      },
+      "points": 10,
+      "cdTrackNumber": 24,
+      "audioFile": "a2_cd_24.mp3"
+    }
+  ]
+}

@@ -260,8 +260,29 @@ struct UnitDetailView: View {
             || h.contains("tieng viet")
             || h.contains("vietnamese")
             || h.contains("ghi chu")
+            || h.contains("sac thai")
+            || h.contains("thanh phan")
+            || h.contains("thu tu")
+            || h.contains("chu so")
+            || h.contains("giong / so")
             || h == "dich"
             || h == "registre"
+            || h == "loai"
+            || h == "gio"
+            || h == "so"
+            || h == "duoi"
+    }
+
+    private func isNonSpokenMetadataColumn(header: String) -> Bool {
+        let h = normalizedHeader(header)
+        return h == "structure"
+            || h.contains("formule")
+            || h == "cas"
+            || h == "personne"
+            || h == "terminaison"
+            || h == "pourcentage"
+            || h == "categorie"
+            || h == "elements"
     }
 
     private func isRowLabelColumn(header: String, colIdx: Int) -> Bool {
@@ -277,7 +298,8 @@ struct UnitDetailView: View {
     }
 
     private func spokenTextForTableCell(_ cell: String, header: String) -> String? {
-        guard !isVietnameseColumn(header: header) else { return nil }
+        guard !isVietnameseColumn(header: header),
+              !isNonSpokenMetadataColumn(header: header) else { return nil }
         var cleaned = cell.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !cleaned.isEmpty else { return nil }
 
@@ -292,6 +314,7 @@ struct UnitDetailView: View {
         }
 
         cleaned = cleaned
+            .replacingOccurrences(of: "‿", with: " ")
             .replacingOccurrences(of: "pers.", with: "personne")
             .replacingOccurrences(of: "/", with: ", ")
             .trimmingCharacters(in: .whitespacesAndNewlines)
@@ -484,7 +507,8 @@ struct UnitDetailView: View {
                         }
                         Spacer()
                         IconActionButton(systemName: "speaker.wave.2", label: "Listen to example", size: 32) {
-                            speech.speakFrench(ex.fr, slow: settings.slowSpeechDefault)
+                            let spoken = ex.fr.replacingOccurrences(of: "‿", with: " ")
+                            speech.speakFrench(spoken, slow: settings.slowSpeechDefault)
                         }
                     }
                 }

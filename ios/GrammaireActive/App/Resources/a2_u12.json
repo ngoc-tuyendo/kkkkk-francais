@@ -1,0 +1,720 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u12",
+  "unitNumber": 12,
+  "moduleId": "a2_m02",
+  "titleFr": "Le participe présent et le gérondif",
+  "titleVi": "Hiện tại phân từ và Gérondif (en + V-ant)",
+  "subtitleVi": "Học cách sử dụng hiện tại phân từ (participe présent) và gérondif (en + V-ant) để rút gọn mệnh đề và diễn tả sự đồng thời, nguyên nhân, cách thức.",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    28,
+    29,
+    93
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_tenses",
+    "concept_sentences"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u08",
+    "a1_u22",
+    "a2_u04"
+  ],
+  "nextInSpiralUnitIds": [
+    "b2_u04"
+  ],
+  "autoEvaluationIds": [
+    "a2_ae_19"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Unit này giới thiệu cách thành lập và sử dụng hiện tại phân từ (thay thế mệnh đề quan hệ 'qui' hoặc chỉ nguyên nhân) và gérondif (en + participe présent chỉ sự đồng thời, nguyên nhân, cách thức).",
+    "tables": [],
+    "rules": [
+      {
+        "id": "a2_u12_rule_01",
+        "kind": "rule",
+        "bodyFr": "Le participe présent se forme à partir du radical de la 1ère personne du pluriel de l'indicatif (nous) + -ant.",
+        "bodyVi": "Hiện tại phân từ được thành lập bằng cách lấy gốc của ngôi thứ nhất số nhiều (nous) ở thì hiện tại + đuôi -ant.",
+        "titleFr": "Le participe présent",
+        "titleVi": "Hiện tại phân từ",
+        "examples": [
+          {
+            "fr": "Nous jouons → jou-ant",
+            "vi": "Chúng ta chơi → đang chơi",
+            "highlight": "jouant"
+          }
+        ]
+      },
+      {
+        "id": "a2_u12_rule_02",
+        "kind": "attention",
+        "bodyFr": "Certains verbes ont un participe présent irrégulier : être → étant, avoir → ayant, savoir → sachant.",
+        "bodyVi": "Một số động từ có hiện tại phân từ bất quy tắc cần ghi nhớ.",
+        "titleFr": "Attention !",
+        "titleVi": "Chú ý các bất quy tắc",
+        "examples": [
+          {
+            "fr": "être → étant",
+            "vi": "thì/là/ở → đang là"
+          },
+          {
+            "fr": "avoir → ayant",
+            "vi": "có → đang có"
+          },
+          {
+            "fr": "savoir → sachant",
+            "vi": "biết → đang biết"
+          }
+        ]
+      },
+      {
+        "id": "a2_u12_rule_03",
+        "kind": "rule",
+        "bodyFr": "Il sert à remplacer une relative avec 'qui' ou à exprimer la cause.",
+        "bodyVi": "Dùng để thay thế mệnh đề quan hệ bắt đầu bằng 'qui' hoặc dùng để diễn tả nguyên nhân.",
+        "titleFr": "Emplois du participe présent",
+        "titleVi": "Cách dùng của hiện tại phân từ",
+        "examples": [
+          {
+            "fr": "C'est un ami qui fait beaucoup de sport. → C'est un ami faisant beaucoup de sport.",
+            "vi": "Đó là một người bạn chơi rất nhiều thể thao."
+          },
+          {
+            "fr": "Le temps étant mauvais, nous annulons la sortie.",
+            "vi": "Vì thời tiết xấu, chúng tôi hủy buổi đi chơi.",
+            "highlight": "étant"
+          }
+        ]
+      },
+      {
+        "id": "a2_u12_rule_04",
+        "kind": "rule",
+        "bodyFr": "Le gérondif se forme avec en + participe présent et peut indiquer deux actions simultanées, la cause, la manière ou le moyen.",
+        "bodyVi": "Gérondif được tạo thành bằng 'en' + hiện tại phân từ, dùng để chỉ hai hành động xảy ra đồng thời, nguyên nhân, cách thức hoặc phương tiện.",
+        "titleFr": "Le gérondif",
+        "titleVi": "Thể Gérondif (en + participe présent)",
+        "examples": [
+          {
+            "fr": "Elle prend son café en écoutant la radio.",
+            "vi": "Cô ấy uống cà phê vừa nghe radio.",
+            "highlight": "en écoutant"
+          },
+          {
+            "fr": "Il s'est cassé la jambe en skiant.",
+            "vi": "Anh ấy bị gãy chân khi trượt tuyết.",
+            "highlight": "en skiant"
+          }
+        ]
+      },
+      {
+        "id": "a2_u12_rule_05",
+        "kind": "tip_vi",
+        "bodyFr": "Ne confondez pas le gérondif (toujours avec 'en') et le participe présent simple. Le sujet du gérondif doit obligatoirement être le même que celui du verbe principal.",
+        "bodyVi": "Hãy nhớ rằng gérondif luôn bắt đầu bằng giới từ 'en'. Chủ ngữ của gérondif phải trùng với chủ ngữ của mệnh đề chính.",
+        "titleFr": "Mẹo cho học viên Việt Nam",
+        "titleVi": "Lưu ý quan trọng"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u12_ex01",
+      "exerciseNumber": 1,
+      "type": "categorize",
+      "instructionFr": "Indique dans les phrases suivantes si le gérondif indique : la simultanéité (S), la cause (C), le moyen/la manière (M). On peut parfois accepter deux réponses.",
+      "instructionVi": "Xác định xem gérondif trong các câu sau chỉ: sự đồng thời (S), nguyên nhân (C), hay phương tiện/cách thức (M).",
+      "sourcePage": 28,
+      "grammarTag": "gerondif_sens",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "categories": [
+          {
+            "id": "cat_S",
+            "titleFr": "Simultanéité (S)",
+            "subtitleVi": "Đồng thời"
+          },
+          {
+            "id": "cat_C",
+            "titleFr": "Cause (C)",
+            "subtitleVi": "Nguyên nhân"
+          },
+          {
+            "id": "cat_M",
+            "titleFr": "Moyen / Manière (M)",
+            "subtitleVi": "Cách thức / Phương tiện"
+          }
+        ],
+        "items": [
+          {
+            "id": "a2_u12_ex01_i01",
+            "text": "1 Il est tombé en marchant sur le mur.",
+            "categoryId": "cat_S",
+            "explanationVi": "Hành động ngã và đi xảy ra đồng thời."
+          },
+          {
+            "id": "a2_u12_ex01_i02",
+            "text": "2 Elle marche en regardant les étoiles.",
+            "categoryId": "cat_S",
+            "explanationVi": "Vừa đi vừa ngắm sao (đồng thời)."
+          },
+          {
+            "id": "a2_u12_ex01_i03",
+            "text": "3 En étudiant tu vas faire des progrès.",
+            "categoryId": "cat_M",
+            "explanationVi": "Bằng cách học tập, bạn sẽ tiến bộ."
+          },
+          {
+            "id": "a2_u12_ex01_i04",
+            "text": "4 Il la regarde en souriant.",
+            "categoryId": "cat_S",
+            "explanationVi": "Vừa nhìn vừa cười (đồng thời)."
+          },
+          {
+            "id": "a2_u12_ex01_i05",
+            "text": "5 En sortant souvent, elle a raté ses examens.",
+            "categoryId": "cat_C",
+            "explanationVi": "Vì hay đi chơi nên trượt kỳ thi (nguyên nhân)."
+          },
+          {
+            "id": "a2_u12_ex01_i06",
+            "text": "6 En parlant plusieurs langues, il a trouvé un excellent travail.",
+            "categoryId": "cat_M",
+            "explanationVi": "Nhờ nói được nhiều ngoại ngữ (phương tiện)."
+          },
+          {
+            "id": "a2_u12_ex01_i07",
+            "text": "7 Il leur a parlé en sachant qu'ils l'écoutent attentivement.",
+            "categoryId": "cat_S",
+            "explanationVi": "Vừa nói vừa biết rằng họ đang nghe (hoặc có thể hiểu là nguyên nhân)."
+          },
+          {
+            "id": "a2_u12_ex01_i08",
+            "text": "8 Il a gagné la compétition de natation en nageant tous les jours.",
+            "categoryId": "cat_M",
+            "explanationVi": "Bằng cách bơi lội mỗi ngày (phương tiện/cách thức)."
+          }
+        ]
+      },
+      "points": 8
+    },
+    {
+      "id": "a2_u12_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Souligne le gérondif et trouve le verbe à l'infinitif.",
+      "instructionVi": "Gạch chân gérondif và tìm động từ nguyên thể tương ứng.",
+      "sourcePage": 28,
+      "grammarTag": "gerondif_infinitif",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u12_ex02_i01",
+            "template": "1 En allant à l'école j'ai rencontré ton cousin.\nVerbe infinitif : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Aller",
+                  "aller"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ gốc của 'en allant' là 'aller'."
+          },
+          {
+            "id": "a2_u12_ex02_i02",
+            "template": "2 Nous avons vu tes copains en rentrant.\nVerbe infinitif : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Rentrer",
+                  "rentrer"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ gốc của 'en rentrant' là 'rentrer'."
+          },
+          {
+            "id": "a2_u12_ex02_i03",
+            "template": "3 Elle écoute de la musique en faisant ses devoirs.\nVerbe infinitif : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Faire",
+                  "faire"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ gốc của 'en faisant' là 'faire'."
+          },
+          {
+            "id": "a2_u12_ex02_i04",
+            "template": "4 En ayant peu d'amis, il passe plus de temps tout seul.\nVerbe infinitif : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Avoir",
+                  "avoir"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ gốc của 'en ayant' là 'avoir'."
+          },
+          {
+            "id": "a2_u12_ex02_i05",
+            "template": "5 La maman chante en berçant l'enfant.\nVerbe infinitif : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Bercer",
+                  "bercer"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ gốc của 'en berçant' là 'bercer'."
+          },
+          {
+            "id": "a2_u12_ex02_i06",
+            "template": "6 Il s'amusent en jouant aux cartes.\nVerbe infinitif : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Jouer",
+                  "jouer"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ gốc của 'en jouant' là 'jouer'."
+          },
+          {
+            "id": "a2_u12_ex02_i07",
+            "template": "7 Il s'est cassé un bras en travaillant.\nVerbe infinitif : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Travailler",
+                  "travailler"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ gốc của 'en travaillant' là 'travailler'."
+          },
+          {
+            "id": "a2_u12_ex02_i08",
+            "template": "8 Sachant parler français, il a trouvé facilement du travail.\nVerbe infinitif : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Savoir",
+                  "savoir"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ gốc của 'sachant' là 'savoir'."
+          }
+        ]
+      },
+      "points": 8,
+      "example": {
+        "promptFr": "En allant à l'école j'ai rencontré ton cousin.",
+        "answerFr": "Aller",
+        "noteVi": "Ví dụ mẫu trong sách."
+      }
+    },
+    {
+      "id": "a2_u12_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Remplace les phrases relatives par un participe présent.",
+      "instructionVi": "Thay thế các mệnh đề quan hệ bằng hiện tại phân từ.",
+      "sourcePage": 29,
+      "grammarTag": "participe_present_substitution",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u12_ex03_i01",
+            "template": "1 Ce sont des chambres qui donnent sur la mer. → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ce sont des chambres donnant sur la mer."
+                ]
+              }
+            ],
+            "explanationVi": "Rút gọn 'qui donnent' thành 'donnant'."
+          },
+          {
+            "id": "a2_u12_ex03_i02",
+            "template": "2 Il y a des enfants qui jouent dans la cour. → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il y a des enfants jouant dans la cour."
+                ]
+              }
+            ],
+            "explanationVi": "Rút gọn 'qui jouent' thành 'jouant'."
+          },
+          {
+            "id": "a2_u12_ex03_i03",
+            "template": "3 J'ai des amis qui ont beaucoup de chance. → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "J’ai des amis ayant beaucoup de chance.",
+                  "J'ai des amis ayant beaucoup de chance."
+                ]
+              }
+            ],
+            "explanationVi": "Rút gọn 'qui ont' thành 'ayant'."
+          },
+          {
+            "id": "a2_u12_ex03_i04",
+            "template": "4 Le ski est un sport qui demande beaucoup d'efforts. → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Le ski est un sport demandant beaucoup d’efforts.",
+                  "Le ski est un sport demandant beaucoup d'efforts."
+                ]
+              }
+            ],
+            "explanationVi": "Rút gọn 'qui demande' thành 'demandant'."
+          },
+          {
+            "id": "a2_u12_ex03_i05",
+            "template": "5 C'est un régime qui permet de perdre du poids. → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "C’est un régime permettant de perdre du poids.",
+                  "C'est un régime permettant de perdre du poids."
+                ]
+              }
+            ],
+            "explanationVi": "Rút gọn 'qui permet' thành 'permettant'."
+          },
+          {
+            "id": "a2_u12_ex03_i06",
+            "template": "6 C'est une activité qui demande de la concentration. → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "C’est une activité demandant de la concentration.",
+                  "C'est une activité demandant de la concentration."
+                ]
+              }
+            ],
+            "explanationVi": "Rút gọn 'qui demande' thành 'demandant'."
+          },
+          {
+            "id": "a2_u12_ex03_i07",
+            "template": "7 Il y a deux hommes qui courent vers la sortie. → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il y a deux hommes courant vers la sortie."
+                ]
+              }
+            ],
+            "explanationVi": "Rút gọn 'qui courent' thành 'courant'."
+          },
+          {
+            "id": "a2_u12_ex03_i08",
+            "template": "8 C'est un guide qui connaît bien la région. → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "C’est un guide connaissant bien la région.",
+                  "C'est un guide connaissant bien la région."
+                ]
+              }
+            ],
+            "explanationVi": "Rút gọn 'qui connaît' thành 'connaissant'."
+          },
+          {
+            "id": "a2_u12_ex03_i09",
+            "template": "9 Ils ont signé un contrat qui les oblige à voyager. → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils ont signé un contrat les obligeant à voyager",
+                  "Ils ont signé un contrat les obligeant a voyager"
+                ]
+              }
+            ],
+            "explanationVi": "Rút gọn mệnh đề quan hệ bằng hiện tại phân từ 'obligeant'."
+          },
+          {
+            "id": "a2_u12_ex03_i10",
+            "template": "10 Les personnes qui aceptent ces conditions sont avantagées. → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les personnes acceptant ces conditions sont avantagées."
+                ]
+              }
+            ],
+            "explanationVi": "Rút gọn 'qui acceptent' thành 'acceptant'."
+          },
+          {
+            "id": "a2_u12_ex03_i11",
+            "template": "11 Ce sont des travailleurs qui aiment leur travail. → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ce sont des travailleurs aimant leur travail."
+                ]
+              }
+            ],
+            "explanationVi": "Rút gọn 'qui aiment' thành 'aimant'."
+          },
+          {
+            "id": "a2_u12_ex03_i12",
+            "template": "12 Ce sont des élèves qui font le maximum pour réussir. → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ce sont des élèves faisant le maximum pour réussir."
+                ]
+              }
+            ],
+            "explanationVi": "Rút gọn 'qui font' thành 'faisant'."
+          }
+        ]
+      },
+      "points": 12,
+      "example": {
+        "promptFr": "Ce sont des chambres qui donnent sur la mer.",
+        "answerFr": "Ce sont des chambres donnant sur la mer.",
+        "noteVi": "Ví dụ mẫu."
+      }
+    },
+    {
+      "id": "a2_u12_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Transforme ces phrases en remplaçant la partie soulignée par un gérondif.",
+      "instructionVi": "Biến đổi các câu sau bằng cách thay thế phần gạch chân bằng gérondif.",
+      "sourcePage": 29,
+      "grammarTag": "sentence_transform_gerondif",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u12_ex04_i01",
+            "template": "1 Si vous lui dites ça, vous allez l'encourager. → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "En lui disant ça, vous allez l'encourager."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển mệnh đề điều kiện 'Si vous lui dites ça' thành 'En lui disant ça'."
+          },
+          {
+            "id": "a2_u12_ex04_i02",
+            "template": "2 Si vous m'accompagnez au supermarché, vous me rendez service. → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "En m’accompagnant au supermarché, vous me rendez service.",
+                  "En m'accompagnant au supermarché, vous me rendez service."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển thành 'En m'accompagnant'."
+          },
+          {
+            "id": "a2_u12_ex04_i03",
+            "template": "3 Si tu voyages un peu, tu vas découvrir d'autres villes magnifiques. → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "En voyageant un peu, tu vas découvrir d’autres villes magnifiques.",
+                  "En voyageant un peu, tu vas découvrir d'autres villes magnifiques."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển thành 'En voyageant un peu'."
+          },
+          {
+            "id": "a2_u12_ex04_i04",
+            "template": "4 Si tu prends le RER, tu arrives plus rapidement. → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "En prenant le RER, tu arrives plus rapidement."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển thành 'En prenant'."
+          },
+          {
+            "id": "a2_u12_ex04_i05",
+            "template": "5 Si vous prenez cette rue, vous allez arrivez plus vite. → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "En prenant cette rue, vous allez arriver plus vite."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển thành 'En prenant'."
+          },
+          {
+            "id": "a2_u12_ex04_i06",
+            "template": "6 Si vous lui posez cette question, vous risquez de l'énerver. → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "En lui posant cette question, vous risquez de l’énerver.",
+                  "En lui posant cette question, vous risquez de l'énerver."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển thành 'En lui posant'."
+          },
+          {
+            "id": "a2_u12_ex04_i07",
+            "template": "7 Il joue au tennis mais il pense à autre chose. → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "En pensant à autre chose, il joue au tennis.",
+                  "Il joue au tennis en pensant à autre chose."
+                ]
+              }
+            ],
+            "explanationVi": "Diễn tả hành động đi kèm bằng 'en pensant'."
+          },
+          {
+            "id": "a2_u12_ex04_i08",
+            "template": "8 Je lui ai parlé parce que je sais qu'elle est triste. → ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "En sachant qu'elle est triste, je lui ai parlé.",
+                  "Je lui ai parlé en sachant qu'elle est triste."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển nguyên nhân sang gérondif 'en sachant'."
+          }
+        ]
+      },
+      "points": 8,
+      "example": {
+        "promptFr": "Si vous lui dites ça, vous allez l'encourager.",
+        "answerFr": "En lui disant ça, vous allez l'encourager.",
+        "noteVi": "Ví dụ mẫu."
+      }
+    },
+    {
+      "id": "a2_u12_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Gérondif ou participe présent ? Complète le texte, puis écoute le CD pour vérifier.",
+      "instructionVi": "Gérondif hay hiện tại phân từ? Hoàn thành văn bản, sau đó nghe CD để kiểm tra.",
+      "sourcePage": 29,
+      "grammarTag": "texte_synthese_participe_gerondif",
+      "difficulty": 4,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u12_ex05_i01",
+            "template": "Notre tante 1 (être) ___ française, nous allons tous les ans en vacances chez elle pendant l'été. 2 (être) ___ elle aussi en vacances et 3 (avoir) ___ du temps libre, nous faisons tous les matins un petit cours de français. Les vacances 4 (durer) ___ deux semaines, nous progressons sans effort 5 (écouter) ___ des CD, 6 (regarder) ___ la télévision, 7 (parler) ___ avec les gens. 8 (revenir) ___ chez nous, nous sommes heureux de retrouver nos habitudes, tout 9 (être) ___ tristes de quitter nos cousins et 10 (savoir) ___ qu'il faut attendre les prochaines vacances pour les revoir. Pendant l'année nous écrivons des lettres ou des mails 11 (donner) ___ des nouvelles. À Noël et Pâques, nous envoyons toujours un mail 12 (souhaitant) ___ les vœux et parfois, les dimanches quand il pleut, nous restons à la maison et écrivons de longues lettres 13 (raconter) ___ ce que nous avons fait pendant la semaine.",
+            "blanks": [
+              {
+                "accepted": [
+                  "étant",
+                  "Etant"
+                ]
+              },
+              {
+                "accepted": [
+                  "Étant",
+                  "étant"
+                ]
+              },
+              {
+                "accepted": [
+                  "ayant"
+                ]
+              },
+              {
+                "accepted": [
+                  "durant"
+                ]
+              },
+              {
+                "accepted": [
+                  "en écoutant"
+                ]
+              },
+              {
+                "accepted": [
+                  "en regardant"
+                ]
+              },
+              {
+                "accepted": [
+                  "en parlant"
+                ]
+              },
+              {
+                "accepted": [
+                  "En revenant",
+                  "en revenant"
+                ]
+              },
+              {
+                "accepted": [
+                  "en étant"
+                ]
+              },
+              {
+                "accepted": [
+                  "en sachant"
+                ]
+              },
+              {
+                "accepted": [
+                  "donnant"
+                ]
+              },
+              {
+                "accepted": [
+                  "souhaitant"
+                ]
+              },
+              {
+                "accepted": [
+                  "racontant"
+                ]
+              }
+            ],
+            "explanationVi": "Kết hợp linh hoạt giữa hiện tại phân từ (chỉ nguyên nhân, mệnh đề quan hệ rút gọn) và gérondif (en + participe présent chỉ cách thức, đồng thời) dựa theo ngữ cảnh bài đọc.",
+            "audioTranscriptFr": "Notre tante étant française, nous allons tous les ans en vacances chez elle pendant l'été. Étant elle aussi en vacances et ayant du temps libre, nous faisons tous les matins un petit cours de français. Les vacances durant deux semaines, nous progressons sans effort en écoutant des CD, en regardant la télévision, en parlant avec les gens. En revenant chez nous, nous sommes heureux de retrouver nos habitudes, tout en étant tristes de quitter nos cousins et en sachant qu'il faut attendre les prochaines vacances pour les revoir. Pendant l'année nous écrivons des lettres ou des mails donnant des nouvelles. À Noël et Pâques, nous envoyons toujours un mail souhaitant les vœux et parfois, les dimanches quand il pleut, nous restons à la maison et écrivons de longues lettres racontant ce que nous avons fait pendant la semaine.",
+            "visualCue": "📸",
+            "visualCaptionVi": "Hai bạn trẻ đang chụp ảnh selfie trước nhà thờ Đức Bà Paris.",
+            "audioStartSec": 7.02,
+            "audioEndSec": 29.92
+          }
+        ]
+      },
+      "points": 13,
+      "cdTrackNumber": 19,
+      "audioFile": "a2_cd_19.mp3"
+    }
+  ]
+}

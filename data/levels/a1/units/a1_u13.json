@@ -70,25 +70,55 @@
         "titleFr": "Saluer et congédier",
         "titleVi": "Bảng công thức chào hỏi và tạm biệt theo ngữ cảnh",
         "headers": [
-          "Situation",
-          "Registre courant / formel",
-          "Registre informel"
+          "Tiếng Pháp",
+          "Sắc thái",
+          "Nghĩa tiếng Việt"
         ],
         "rows": [
           [
-            "Saluer le jour (Chào ban ngày)",
             "Bonjour",
-            "Salut !"
+            "Lịch sự / chuẩn",
+            "Xin chào (ban ngày)"
           ],
           [
-            "Saluer le soir (Chào buổi tối)",
             "Bonsoir",
-            "Salut !"
+            "Lịch sự / chuẩn",
+            "Xin chào (buổi tối)"
           ],
           [
-            "Prendre congé / Congédier (Tạm biệt)",
-            "Au revoir / Bonne journée / Bonne soirée / À bientôt / À tout à l'heure",
-            "Salut ! / À plus ! / À tout à l'heure"
+            "Salut !",
+            "Thân mật",
+            "Chào nhé! / Tạm biệt nhé!"
+          ],
+          [
+            "Au revoir",
+            "Lịch sự / chuẩn",
+            "Tạm biệt"
+          ],
+          [
+            "Bonne journée",
+            "Lịch sự / chuẩn",
+            "Chúc một ngày tốt lành"
+          ],
+          [
+            "Bonne soirée",
+            "Lịch sự / chuẩn",
+            "Chúc buổi tối vui vẻ"
+          ],
+          [
+            "À bientôt",
+            "Thông dụng",
+            "Hẹn sớm gặp lại"
+          ],
+          [
+            "À tout à l'heure",
+            "Thông dụng / thân mật",
+            "Lát nữa gặp lại nhé"
+          ],
+          [
+            "À plus !",
+            "Thân mật",
+            "Gặp lại sau nhé!"
           ]
         ]
       }

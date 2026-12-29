@@ -32,33 +32,45 @@
         "titleFr": "FINIR",
         "titleVi": "Chia động từ FINIR (nhóm 2)",
         "headers": [
-          "Pronom",
-          "Forme"
+          "Tiếng Pháp",
+          "Nghĩa tiếng Việt"
         ],
         "rows": [
           [
-            "Je",
-            "finis"
+            "Je finis",
+            "Tôi kết thúc / hoàn thành"
           ],
           [
-            "Tu",
-            "finis"
+            "Tu finis",
+            "Bạn kết thúc / hoàn thành"
           ],
           [
-            "Il / Elle / On",
-            "finit"
+            "Il finit",
+            "Anh ấy kết thúc / hoàn thành"
           ],
           [
-            "Nous",
-            "finissons"
+            "Elle finit",
+            "Cô ấy kết thúc / hoàn thành"
           ],
           [
-            "Vous",
-            "finissez"
+            "On finit",
+            "Chúng ta / Người ta kết thúc / hoàn thành"
           ],
           [
-            "Ils / Elles",
-            "finissent"
+            "Nous finissons",
+            "Chúng tôi kết thúc / hoàn thành"
+          ],
+          [
+            "Vous finissez",
+            "Các bạn / Ngài kết thúc / hoàn thành"
+          ],
+          [
+            "Ils finissent",
+            "Họ (nam) kết thúc / hoàn thành"
+          ],
+          [
+            "Elles finissent",
+            "Họ (nữ) kết thúc / hoàn thành"
           ]
         ]
       }

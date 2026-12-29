@@ -1,0 +1,794 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u02",
+  "unitNumber": 2,
+  "moduleId": "a2_m01",
+  "titleFr": "Les adjectifs et les pronoms interrogatifs",
+  "titleVi": "Tính từ và đại từ nghi vấn (quel, lequel...)",
+  "subtitleVi": "Học cách sử dụng tính từ và đại từ nghi vấn (quel, laquelle, v.v.) để đặt câu hỏi về danh từ.",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    5,
+    6,
+    91
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_pronouns",
+    "concept_articles",
+    "concept_sentences"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u10",
+    "a1_u03",
+    "a1_u04"
+  ],
+  "nextInSpiralUnitIds": [
+    "a2_u18",
+    "b2_u03"
+  ],
+  "autoEvaluationIds": [
+    "a2_ae_14"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Unit này giới thiệu cách dùng tính từ nghi vấn (quel, quelle, quels, quelles) để bổ nghĩa cho danh từ và đại từ nghi vấn (lequel, laquelle, lesquels, lesquelles) để thay thế danh từ.",
+    "tables": [
+      {
+        "id": "a2_u02_tbl_01",
+        "titleFr": "Les adjectifs et les pronoms interrogatifs",
+        "titleVi": "Tính từ và đại từ nghi vấn",
+        "headers": [
+          "Tính từ nghi vấn",
+          "Đại từ nghi vấn",
+          "Nghĩa & Giống/Số"
+        ],
+        "rows": [
+          [
+            "Quel pull tu veux ?",
+            "Lequel tu veux ?",
+            "Đực số ít · Bạn muốn áo len nào? → Cái nào?"
+          ],
+          [
+            "Quelle revue tu lis ?",
+            "Laquelle tu lis ?",
+            "Cái số ít · Bạn đọc tạp chí nào? → Cuốn nào?"
+          ],
+          [
+            "Quels plats manges-tu ?",
+            "Lesquels manges-tu ?",
+            "Đực số nhiều · Bạn ăn những món nào? → Những món nào?"
+          ],
+          [
+            "Quelles copines appelles-tu ?",
+            "Lesquelles appelles-tu ?",
+            "Cái số nhiều · Bạn gọi những cô bạn nào? → Những ai?"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a2_u02_rule_01",
+        "kind": "rule",
+        "bodyFr": "L'adjectif interrogatif permet d'interroger sur l'identité d'une personne ou d'un objet.",
+        "bodyVi": "Tính từ nghi vấn dùng để hỏi về danh tính của một người hoặc một vật (đi kèm ngay trước danh từ).",
+        "titleFr": "L'adjectif interrogatif",
+        "titleVi": "Tính từ nghi vấn",
+        "examples": [
+          {
+            "fr": "Quel stylo ?",
+            "vi": "Cái bút nào?",
+            "highlight": "Quel"
+          }
+        ]
+      },
+      {
+        "id": "a2_u02_rule_02",
+        "kind": "rule",
+        "bodyFr": "Le pronom interrogatif permet d'éviter la répétition du nom.",
+        "bodyVi": "Đại từ nghi vấn dùng để thay thế danh từ đã nhắc đến trước đó nhằm tránh lặp từ.",
+        "titleFr": "Le pronom interrogatif",
+        "titleVi": "Đại từ nghi vấn",
+        "examples": [
+          {
+            "fr": "Lequel ?",
+            "vi": "Cái nào?",
+            "highlight": "Lequel"
+          }
+        ]
+      },
+      {
+        "id": "a2_u02_rule_03",
+        "kind": "attention",
+        "bodyFr": "L'adjectif et le pronom interrogatifs s'accordent avec le nom qu'ils désignent.",
+        "bodyVi": "Cả tính từ và đại từ nghi vấn đều phải chia giống (đực/cái) và số (ít/nhiều) theo danh từ mà chúng thay thế hoặc bổ nghĩa.",
+        "titleFr": "Attention",
+        "titleVi": "Lưu ý"
+      },
+      {
+        "id": "a2_u02_rule_04",
+        "kind": "tip_vi",
+        "bodyFr": "Faites attention à l'accord en genre et en nombre avec le nom en français, contrairement au vietnamien.",
+        "bodyVi": "Khác với tiếng Việt (dùng từ 'nào' giữ nguyên), tiếng Pháp thay đổi hình thức của quel/lequel tùy theo danh từ giống đực, giống cái, số ít hay số nhiều.",
+        "titleFr": "Mẹo cho người Việt",
+        "titleVi": "Mẹo cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u02_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec les adjectives quel, quels quelle ou quelles.",
+      "instructionVi": "Điền tính từ nghi vấn quel, quels, quelle hoặc quelles phù hợp.",
+      "sourcePage": 5,
+      "grammarTag": "interrogative_adjective",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u02_ex01_i01",
+            "template": "1 ___ jour sommes-nous ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Quel"
+                ]
+              }
+            ],
+            "explanationVi": "'jour' là danh từ giống đực số ít nên dùng 'Quel'."
+          },
+          {
+            "id": "a2_u02_ex01_i02",
+            "template": "2 ___ heure est-il ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Quelle"
+                ]
+              }
+            ],
+            "explanationVi": "'heure' là danh từ giống cái số ít nên dùng 'Quelle'."
+          },
+          {
+            "id": "a2_u02_ex01_i03",
+            "template": "3 ___ est ta nationalité ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Quelle"
+                ]
+              }
+            ],
+            "explanationVi": "'nationalité' là danh từ giống cái số ít nên dùng 'Quelle'."
+          },
+          {
+            "id": "a2_u02_ex01_i04",
+            "template": "4 ___ sont tes émissions préférées ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Quelles"
+                ]
+              }
+            ],
+            "explanationVi": "'émissions' là danh từ giống cái số nhiều nên dùng 'Quelles'."
+          },
+          {
+            "id": "a2_u02_ex01_i05",
+            "template": "5 ___ amis invites-tu ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Quels"
+                ]
+              }
+            ],
+            "explanationVi": "'amis' là danh từ giống đực số nhiều nên dùng 'Quels'."
+          },
+          {
+            "id": "a2_u02_ex01_i06",
+            "template": "6 Dans ___ magasin vas-tu ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "quel"
+                ]
+              }
+            ],
+            "explanationVi": "'magasin' là danh từ giống đực số ít nên dùng 'quel'."
+          },
+          {
+            "id": "a2_u02_ex01_i07",
+            "template": "7 Pour ___ journal travaille-t-il ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "quel"
+                ]
+              }
+            ],
+            "explanationVi": "'journal' là danh từ giống đực số ít nên dùng 'quel'."
+          },
+          {
+            "id": "a2_u02_ex01_i08",
+            "template": "8 ___ match regardent-ils ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Quel"
+                ]
+              }
+            ],
+            "explanationVi": "'match' là danh từ giống đực số ít nên dùng 'Quel'."
+          },
+          {
+            "id": "a2_u02_ex01_i09",
+            "template": "9 ___ livres as-tu ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Quels"
+                ]
+              }
+            ],
+            "explanationVi": "'livres' là danh từ giống đực số nhiều nên dùng 'Quels'."
+          },
+          {
+            "id": "a2_u02_ex01_i10",
+            "template": "10 ___ adresses veux-tu ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Quelles"
+                ]
+              }
+            ],
+            "explanationVi": "'adresses' là danh từ giống cái số nhiều nên dùng 'Quelles'."
+          },
+          {
+            "id": "a2_u02_ex01_i11",
+            "template": "11 ___ photos préfères-tu ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Quelles"
+                ]
+              }
+            ],
+            "explanationVi": "'photos' là danh từ giống cái số nhiều nên dùng 'Quelles'."
+          },
+          {
+            "id": "a2_u02_ex01_i12",
+            "template": "12 ___ jeux apportez-vous ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Quels"
+                ]
+              }
+            ],
+            "explanationVi": "'jeux' là danh từ giống đực số nhiều nên dùng 'Quels'."
+          }
+        ]
+      },
+      "points": 12
+    },
+    {
+      "id": "a2_u02_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec un pronom interrogatif.",
+      "instructionVi": "Điền đại từ nghi vấn thích hợp (lequel, laquelle, lesquels, lesquelles).",
+      "sourcePage": 5,
+      "grammarTag": "interrogative_pronoun",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u02_ex02_i01",
+            "template": "1 Il y a une excursion à la montagne et une autre à la mer. ___ choisissez-vous ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Laquelle"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'une excursion' (giống cái số ít)."
+          },
+          {
+            "id": "a2_u02_ex02_i02",
+            "template": "2 Tu lis des livres d'aventure et des livres de science-fiction. ___ préférez-tu ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Lesquels"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'des livres' (giống đực số nhiều)."
+          },
+          {
+            "id": "a2_u02_ex02_i03",
+            "template": "3 J'ai acheté une jupe longue et une jupe courte. ___ tu préfères ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Laquelle"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'une jupe' (giống cái số ít)."
+          },
+          {
+            "id": "a2_u02_ex02_i04",
+            "template": "4 Ce soir, il y a un film avec Juliette Binoche et un autre avec Daniel Auteuil. ___ veux-tu regarder ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Lequel"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'un film' (giống đực số ít)."
+          },
+          {
+            "id": "a2_u02_ex02_i05",
+            "template": "5 Il faut acheter une nouvelle voiture. ___ veux-tu ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Laquelle"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'une nouvelle voiture' (giống cái số ít)."
+          },
+          {
+            "id": "a2_u02_ex02_i06",
+            "template": "6 J'ai du jambon fumé et du jambon cuit. ___ voulez-vous ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Lequel"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'du jambon' (giống đực số ít)."
+          },
+          {
+            "id": "a2_u02_ex02_i07",
+            "template": "7 J'aime bien ces deux filles. Et toi, ___ préféres-tu ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Laquelle"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'ces deux filles' khi hỏi chung (hoặc một trong hai cô, dùng giống cái số ít)."
+          },
+          {
+            "id": "a2_u02_ex02_i08",
+            "template": "8 Il faut choisir des photos pour le journal de classe. ___ prenons-nous ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Lesquelles"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'des photos' (giống cái số nhiều)."
+          },
+          {
+            "id": "a2_u02_ex02_i09",
+            "template": "9 Nous devons acheter des fleurs. ___ prenons-nous ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Lesquelles"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'des fleurs' (giống cái số nhiều)."
+          },
+          {
+            "id": "a2_u02_ex02_i10",
+            "template": "10 J'aime ce pull rouge mais j'aime aussi le bleu. ___ est-ce que je dois prendre ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Lequel"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'le pull bleu' (giống đực số ít)."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a2_u02_ex03",
+      "exerciseNumber": 3,
+      "type": "inline_choice",
+      "instructionFr": "Complète avec la bonne réponse parmi les suggestions.",
+      "instructionVi": "Chọn đáp án đúng nhất trong các gợi ý cho sẵn.",
+      "sourcePage": 5,
+      "grammarTag": "interrogative_options",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u02_ex03_i01",
+            "beforeBlank": "",
+            "options": [
+              "Laquelle",
+              "Quelle",
+              "Quelles"
+            ],
+            "correctOption": "Quelle",
+            "afterBlank": "est votre couleur préférée pour repeindre la chambre de Jeanne ?",
+            "explanationVi": "'couleur' là danh từ giống cái số ít, theo sau là động từ 'est', nên dùng tính từ nghi vấn 'Quelle'."
+          },
+          {
+            "id": "a2_u02_ex03_i02",
+            "beforeBlank": "",
+            "options": [
+              "A",
+              "B",
+              "C"
+            ],
+            "correctOption": "A",
+            "afterBlank": "de mes camarades de classe préféres-tu ?",
+            "explanationVi": "Theo Official Corrigés, đáp án cho câu 2 là A (Quel)."
+          },
+          {
+            "id": "a2_u02_ex03_i03",
+            "beforeBlank": "Avez-vous des pommes ? Oui, des jaunes et des rouges,",
+            "options": [
+              "lesquelles",
+              "lesquels",
+              "laquelle"
+            ],
+            "correctOption": "lesquelles",
+            "afterBlank": "voulez-vous ?",
+            "explanationVi": "Thay thế cho 'des pommes' (giống cái số nhiều) -> 'lesquelles'."
+          },
+          {
+            "id": "a2_u02_ex03_i04",
+            "beforeBlank": "Je ne sais jamais",
+            "options": [
+              "lequel",
+              "lesquels",
+              "quel"
+            ],
+            "correctOption": "quel",
+            "afterBlank": "bus prendre pour aller à l'hôpital, pouvez-vous me renseigner ?",
+            "explanationVi": "Theo sau là danh từ 'bus', cần tính từ nghi vấn giống đực số ít -> 'quel'."
+          },
+          {
+            "id": "a2_u02_ex03_i05",
+            "beforeBlank": "J'ai rendez-vous avec mes amis samedi soir,",
+            "options": [
+              "quel",
+              "quelles",
+              "quelle"
+            ],
+            "correctOption": "quelle",
+            "afterBlank": "robe je mets ?",
+            "explanationVi": "Theo sau là danh từ 'robe' (giống cái số ít) -> 'quelle'."
+          },
+          {
+            "id": "a2_u02_ex03_i06",
+            "beforeBlank": "Téléphone au cinéma pour savoir",
+            "options": [
+              "aquels",
+              "quels",
+              "quelle"
+            ],
+            "correctOption": "quels",
+            "afterBlank": "films passent en ce moment.",
+            "explanationVi": "Theo sau là danh từ 'films' (giống đực số nhiều) -> 'quels'."
+          },
+          {
+            "id": "a2_u02_ex03_i07",
+            "beforeBlank": "Dis-moi",
+            "options": [
+              "aquelle",
+              "quelles",
+              "lesquelles"
+            ],
+            "correctOption": "quelles",
+            "afterBlank": "fleurs tu préfères pour offrir à Marie.",
+            "explanationVi": "Theo sau là danh từ 'fleurs' (giống cái số nhiều) -> 'quelles'."
+          },
+          {
+            "id": "a2_u02_ex03_i08",
+            "beforeBlank": "Il m'a dit de prendre des journaux mais il ne m'a pas dit",
+            "options": [
+              "lesquels",
+              "lesquelles",
+              "lequel"
+            ],
+            "correctOption": "lesquels",
+            "afterBlank": ".",
+            "explanationVi": "Thay thế cho 'des journaux' (giống đực số nhiều) -> 'lesquels'."
+          }
+        ]
+      },
+      "points": 8
+    },
+    {
+      "id": "a2_u02_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec un adjectif ou un pronom interrogatif, puis écoute le CD pour vérifier tes réponses.",
+      "instructionVi": "Điền tính từ hoặc đại từ nghi vấn, sau đó nghe băng để kiểm tra đáp án.",
+      "sourcePage": 6,
+      "grammarTag": "interrogative_mixed_audio",
+      "difficulty": 3,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u02_ex04_i01",
+            "template": "1 Jean : ___ viande prends-tu pour faire le curry ?\nPaul : De la viande blanche.\nJean : Oui, mais ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Quelle"
+                ]
+              },
+              {
+                "accepted": [
+                  "laquelle"
+                ]
+              }
+            ],
+            "explanationVi": "'viande' là danh từ giống cái số ít dùng 'Quelle'; câu sau thay thế 'viande' dùng đại từ 'laquelle'.",
+            "audioTranscriptFr": "Quelle viande prends-tu pour faire le curry ?\nDe la viande blanche.\nOui, mais laquelle ?",
+            "audioStartSec": 8.52,
+            "audioEndSec": 15.06
+          },
+          {
+            "id": "a2_u02_ex04_i02",
+            "template": "2 Claire : ___ est le plus intéressant ? Celui-ci ou celui-là ?\nLa vendeuse : Je ne sais pas ___ genre de livres vous lisez d'habitude.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Lequel"
+                ]
+              },
+              {
+                "accepted": [
+                  "quel"
+                ]
+              }
+            ],
+            "explanationVi": "Đại từ chỉ vật (đực số ít) dùng 'Lequel'; 'genre' là danh từ đực số ít dùng 'quel'.",
+            "audioTranscriptFr": "Lequel est le plus intéressant ? Celui-ci ou celui-là ?\nJe ne sais pas quel genre de livres vous lisez d'habitude.",
+            "audioStartSec": 19.36,
+            "audioEndSec": 27.12
+          },
+          {
+            "id": "a2_u02_ex04_i03",
+            "template": "3 Marie : Tu as vu le garçon, là-bas ?\nLucie : ___ ?\nMarie : Le blond !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Lequel"
+                ]
+              }
+            ],
+            "explanationVi": "Hỏi lại về 'le garçon' (đực số ít) dùng đại từ 'Lequel'.",
+            "audioTranscriptFr": "Tu as vu le garçon, là-bas ?\nLequel ?\nLe blond !",
+            "audioStartSec": 32.06,
+            "audioEndSec": 35.92
+          },
+          {
+            "id": "a2_u02_ex04_i04",
+            "template": "4 Mme Durand : Elle a rendez-vous avec un ami.\nM. Durand : Ah, oui ! ___ ?\nMme Durand : Je ne sais pas ___ amis elle fréquente !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Lequel"
+                ]
+              },
+              {
+                "accepted": [
+                  "quels"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế 'un ami' dùng 'Lequel'; bổ nghĩa cho 'amis' (đực số nhiều) dùng 'quels'.",
+            "audioTranscriptFr": "Elle a rendez-vous avec un ami.\nAh, oui ! Lequel ?\nJe ne sais pas quels amis elle fréquente !",
+            "audioStartSec": 40.84,
+            "audioEndSec": 47.92
+          },
+          {
+            "id": "a2_u02_ex04_i05",
+            "template": "5 Pauline : ___ chanson écoutes-tu ?\nNicolas : Une du dernier album de ZAZ.\nPauline : Oui, mais ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Quelle"
+                ]
+              },
+              {
+                "accepted": [
+                  "laquelle"
+                ]
+              }
+            ],
+            "explanationVi": "'chanson' (cái số ít) dùng 'Quelle'; câu sau thay thế dùng đại từ 'laquelle'.",
+            "audioTranscriptFr": "Quelle chanson écoutes-tu ?\nUne du dernier album de ZAZ.\nOui, mais laquelle ?",
+            "audioStartSec": 52.98,
+            "audioEndSec": 58.48
+          }
+        ]
+      },
+      "points": 10,
+      "cdTrackNumber": 3,
+      "audioFile": "a2_cd_03.mp3"
+    },
+    {
+      "id": "a2_u02_ex05",
+      "exerciseNumber": 5,
+      "type": "word_order",
+      "instructionFr": "Remets les mots dans le bon ordre puis écoute le CD pour vérifier.",
+      "instructionVi": "Sắp xếp lại các từ cho đúng trật tự câu hỏi nghi vấn, sau đó nghe băng để kiểm tra.",
+      "sourcePage": 6,
+      "grammarTag": "interrogative_word_order",
+      "difficulty": 3,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u02_ex05_i01",
+            "tokens": [
+              "sa",
+              "est",
+              "quelle",
+              "profession"
+            ],
+            "acceptedSentences": [
+              "Quelle est sa profession ?"
+            ],
+            "explanationVi": "Trật tự chuẩn: Tính từ nghi vấn (Quelle) + động từ (est) + chủ ngữ (sa profession).",
+            "audioTranscriptFr": "Quelle est sa profession ?",
+            "audioStartSec": 8.74,
+            "audioEndSec": 10.04
+          },
+          {
+            "id": "a2_u02_ex05_i02",
+            "tokens": [
+              "Sandra",
+              "quel",
+              "dans",
+              "travaille",
+              "bureau"
+            ],
+            "acceptedSentences": [
+              "Dans quel bureau travaille Sandra ?"
+            ],
+            "explanationVi": "Trật tự chuẩn: Giới từ (Dans) + tính từ (quel) + danh từ (bureau) + động từ (travaille) + chủ ngữ (Sandra).",
+            "audioTranscriptFr": "Dans quel bureau travaille Sandra ?",
+            "audioStartSec": 13.82,
+            "audioEndSec": 15.96
+          },
+          {
+            "id": "a2_u02_ex05_i03",
+            "tokens": [
+              "tu",
+              "soir",
+              "lequel",
+              "ce",
+              "mets"
+            ],
+            "acceptedSentences": [
+              "Lequel mets-tu ce soir ?"
+            ],
+            "explanationVi": "Trật tự chuẩn: Đại từ nghi vấn (Lequel) + động từ + đại từ (mets-tu) + trạng ngữ thời gian (ce soir).",
+            "audioTranscriptFr": "Lequel mets-tu ce soir ?",
+            "audioStartSec": 19.96,
+            "audioEndSec": 21.36
+          },
+          {
+            "id": "a2_u02_ex05_i04",
+            "tokens": [
+              "jeux",
+              "tu",
+              "de",
+              "as",
+              "beaucoup",
+              "tu",
+              "lequel",
+              "préfères"
+            ],
+            "acceptedSentences": [
+              "Tu as beaucoup de jeux, lequel préfères-tu ?"
+            ],
+            "explanationVi": "Mệnh đề đầu tiên nêu bối cảnh, mệnh đề sau dùng đại từ nghi vấn 'lequel' làm tân ngữ cho 'préfères-tu'.",
+            "audioTranscriptFr": "Tu as beaucoup de jeux, lequel préfères-tu ?",
+            "audioStartSec": 25.76,
+            "audioEndSec": 28.74
+          },
+          {
+            "id": "a2_u02_ex05_i05",
+            "tokens": [
+              "vous",
+              "quels",
+              "pratiquez",
+              "sports"
+            ],
+            "acceptedSentences": [
+              "Quels sports pratiquez-vous ?"
+            ],
+            "explanationVi": "Trật tự chuẩn: Tính từ nghi vấn (Quels) + danh từ (sports) + động từ đảo ngữ (pratiquez-vous).",
+            "audioTranscriptFr": "Quels sports pratiquez-vous ?",
+            "audioStartSec": 32.86,
+            "audioEndSec": 34.58
+          },
+          {
+            "id": "a2_u02_ex05_i06",
+            "tokens": [
+              "veut",
+              "lesquelles",
+              "elle"
+            ],
+            "acceptedSentences": [
+              "Lesquelles veut-elle ?"
+            ],
+            "explanationVi": "Trật tự chuẩn: Đại từ nghi vấn (Lesquelles) + động từ đảo ngữ (veut-elle).",
+            "audioTranscriptFr": "Lesquelles veut-elle ?",
+            "audioStartSec": 38.44,
+            "audioEndSec": 39.74
+          },
+          {
+            "id": "a2_u02_ex05_i07",
+            "tokens": [
+              "tu",
+              "dans",
+              "quartier",
+              "habites",
+              "quel"
+            ],
+            "acceptedSentences": [
+              "Dans quel quartier habites-tu ?"
+            ],
+            "explanationVi": "Trật tự chuẩn: Giới từ (Dans) + tính từ (quel) + danh từ (quartier) + động từ đảo ngữ (habites-tu).",
+            "audioTranscriptFr": "Dans quel quartier habites-tu ?",
+            "audioStartSec": 43.76,
+            "audioEndSec": 45.5
+          },
+          {
+            "id": "a2_u02_ex05_i08",
+            "tokens": [
+              "quelle",
+              "il",
+              "dans",
+              "habite",
+              "rue"
+            ],
+            "acceptedSentences": [
+              "Dans quelle rue habite-t-il ?"
+            ],
+            "explanationVi": "Trật tự chuẩn: Giới từ (Dans) + tính từ (quelle) + danh từ (rue) + động từ đảo ngữ (habite-t-il).",
+            "audioTranscriptFr": "Dans quelle rue habite-t-il ?",
+            "audioStartSec": 49.46,
+            "audioEndSec": 51.1
+          }
+        ]
+      },
+      "points": 8,
+      "cdTrackNumber": 4,
+      "audioFile": "a2_cd_04.mp3"
+    }
+  ]
+}

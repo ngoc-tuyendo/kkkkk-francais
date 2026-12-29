@@ -31,33 +31,45 @@
         "titleFr": "COMMENCER",
         "titleVi": "Bắt đầu",
         "headers": [
-          "Pronom",
-          "Forme"
+          "Tiếng Pháp",
+          "Nghĩa tiếng Việt"
         ],
         "rows": [
           [
-            "Je",
-            "commence"
+            "Je commence",
+            "Tôi bắt đầu"
           ],
           [
-            "Tu",
-            "commences"
+            "Tu commences",
+            "Bạn bắt đầu"
           ],
           [
-            "Il/Elle/On",
-            "commence"
+            "Il commence",
+            "Anh ấy bắt đầu"
           ],
           [
-            "Vous",
-            "commencez"
+            "Elle commence",
+            "Cô ấy bắt đầu"
           ],
           [
-            "Nous",
-            "commençons"
+            "On commence",
+            "Chúng ta / Người ta bắt đầu"
           ],
           [
-            "Ils/Elles",
-            "commencent"
+            "Nous commençons",
+            "Chúng tôi bắt đầu"
+          ],
+          [
+            "Vous commencez",
+            "Các bạn / Ngài bắt đầu"
+          ],
+          [
+            "Ils commencent",
+            "Họ (nam) bắt đầu"
+          ],
+          [
+            "Elles commencent",
+            "Họ (nữ) bắt đầu"
           ]
         ]
       },
@@ -66,33 +78,45 @@
         "titleFr": "NAGER",
         "titleVi": "Bơi",
         "headers": [
-          "Pronom",
-          "Forme"
+          "Tiếng Pháp",
+          "Nghĩa tiếng Việt"
         ],
         "rows": [
           [
-            "Je",
-            "nage"
+            "Je nage",
+            "Tôi bơi"
           ],
           [
-            "Tu",
-            "nages"
+            "Tu nages",
+            "Bạn bơi"
           ],
           [
-            "Il/Elle/On",
-            "nage"
+            "Il nage",
+            "Anh ấy bơi"
           ],
           [
-            "Nous",
-            "nageons"
+            "Elle nage",
+            "Cô ấy bơi"
           ],
           [
-            "Vous",
-            "nagez"
+            "On nage",
+            "Chúng ta / Người ta bơi"
           ],
           [
-            "Ils/Elles",
-            "nagent"
+            "Nous nageons",
+            "Chúng tôi bơi"
+          ],
+          [
+            "Vous nagez",
+            "Các bạn / Ngài bơi"
+          ],
+          [
+            "Ils nagent",
+            "Họ (nam) bơi"
+          ],
+          [
+            "Elles nagent",
+            "Họ (nữ) bơi"
           ]
         ]
       },

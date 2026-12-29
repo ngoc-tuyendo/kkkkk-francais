@@ -1,0 +1,1454 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u13",
+  "unitNumber": 13,
+  "moduleId": "a2_m03",
+  "titleFr": "La négation (ne... pas, plus, guère, jamais, personne, rien)",
+  "titleVi": "Các cấu trúc phủ định nâng cao",
+  "subtitleVi": "Học về các cấu trúc phủ định trong tiếng Pháp như ne... pas, plus, jamais, rien, personne và các quy tắc vị trí.",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    30,
+    31,
+    32,
+    93
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_sentences"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u11",
+    "a1_u12"
+  ],
+  "nextInSpiralUnitIds": [
+    "a2_u16",
+    "b2_u04"
+  ],
+  "autoEvaluationIds": [
+    "a2_ae_08",
+    "a2_ae_15"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Bài học giúp bạn nắm vững cách sử dụng các thể phủ định cơ bản và nâng cao trong tiếng Pháp, thay thế cho 'ne... pas'.",
+    "tables": [
+      {
+        "id": "a2_u13_tbl_01",
+        "titleFr": "FORMES NÉGATIVES",
+        "titleVi": "Các dạng phủ định",
+        "headers": [
+          "FORME AFFIRMATIVE",
+          "FORME NÉGATIVE"
+        ],
+        "rows": [
+          [
+            "Il aime les voyages.",
+            "Il n'aime pas les voyages."
+          ],
+          [
+            "Il est encore malade.",
+            "Il n'est plus malade."
+          ],
+          [
+            "Il vient toujours ici.",
+            "Il ne vient jamais ici."
+          ],
+          [
+            "Il aime beaucoup l'école.",
+            "Il n'aime guère l'école."
+          ],
+          [
+            "Je mange quelque chose.",
+            "Je ne mange rien."
+          ],
+          [
+            "J'entends quelqu'un.",
+            "Je n'entends personne."
+          ],
+          [
+            "Il parle avec tout le monde.",
+            "Il ne parle avec personne."
+          ],
+          [
+            "Il a déjà fini.",
+            "Il n'a pas encore fini."
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a2_u13_rule_01",
+        "kind": "rule",
+        "bodyFr": "La phrase négative se forme en ajoutant « ne pas » autour du verbe (temps simple), autour de l'auxiliaire (temps composé), ou avant le verbe à l'infinitif.",
+        "bodyVi": "Câu phủ định được cấu tạo bằng cách thêm « ne pas » bao quanh động từ (thời đơn), trợ động từ (thời ghép), hoặc đứng trước động từ nguyên thể.",
+        "titleFr": "La phrase négative",
+        "titleVi": "Câu phủ định cơ bản",
+        "examples": [
+          {
+            "fr": "Je ne parle pas au chauffeur.",
+            "vi": "Tôi không nói chuyện với tài xế.",
+            "highlight": "ne... pas"
+          }
+        ]
+      },
+      {
+        "id": "a2_u13_rule_02",
+        "kind": "attention",
+        "bodyFr": "« pas » peut être remplacé par d'autres expressions : plus, jamais, guère, rien, personne, pas encore.",
+        "bodyVi": "Từ « pas » có thể được thay thế bởi các biểu thức khác như plus (không còn nữa), jamais (không bao giờ), guère (hầu như không), rien (không gì cả), personne (không ai), pas encore (vẫn chưa).",
+        "titleFr": "Attention !",
+        "titleVi": "Chú ý !"
+      },
+      {
+        "id": "a2_u13_rule_03",
+        "kind": "tip_vi",
+        "bodyFr": "Attention à la place de la négation : avec les pronoms compléments, 'ne' se place toujours avant le pronom.",
+        "bodyVi": "Hãy chú ý vị trí của từ phủ định: trong tiếng Pháp, 'ne' luôn đứng trước đại từ bổ ngữ và động từ, không giống như cách đặt từ phủ định trong tiếng Việt.",
+        "titleFr": "Mẹo cho người Việt",
+        "titleVi": "Mẹo ghi nhớ"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u13_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Mets les phrases suivantes à la forme négative.",
+      "instructionVi": "Chuyển các câu sau sang thể phủ định.",
+      "sourcePage": 30,
+      "grammarTag": "ne_pas_present",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u13_ex01_i01",
+            "template": "Paul ___ arrive ___ vers huit heures.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'",
+                  "n’",
+                  "ne"
+                ]
+              },
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Thêm 'n'' trước nguyên âm và 'pas' sau động từ."
+          },
+          {
+            "id": "a2_u13_ex01_i02",
+            "template": "Nous ___ continuons ___ notre excursion.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ne"
+                ]
+              },
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'ne... pas' bao quanh động từ 'continuons'."
+          },
+          {
+            "id": "a2_u13_ex01_i03",
+            "template": "Je ___ joue ___ au tennis.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ne"
+                ]
+              },
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ bắt đầu bằng phụ âm nên dùng 'ne'."
+          },
+          {
+            "id": "a2_u13_ex01_i04",
+            "template": "Ils ___ habitent ___ en France.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'",
+                  "n’",
+                  "ne"
+                ]
+              },
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'habitent' bắt đầu bằng nguyên âm nên dùng 'n''."
+          },
+          {
+            "id": "a2_u13_ex01_i05",
+            "template": "Les enfants ___ font ___ leurs devoirs.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ne"
+                ]
+              },
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Cấu trúc phủ định chuẩn với 'font'."
+          },
+          {
+            "id": "a2_u13_ex01_i06",
+            "template": "Elle ___ téléphone ___ à ses amies.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ne"
+                ]
+              },
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Cấu trúc phủ định chuẩn với 'téléphone'."
+          },
+          {
+            "id": "a2_u13_ex01_i07",
+            "template": "Jean ___ efface ___ le tableau.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'",
+                  "n’",
+                  "ne"
+                ]
+              },
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'n'' trước động từ bắt đầu bằng nguyên âm 'efface'."
+          },
+          {
+            "id": "a2_u13_ex01_i08",
+            "template": "Tu ___ parles ___ français.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ne"
+                ]
+              },
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Cấu trúc phủ định với 'parles'."
+          },
+          {
+            "id": "a2_u13_ex01_i09",
+            "template": "Nous ___ travaillons ___ samedi.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ne"
+                ]
+              },
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Cấu trúc phủ định với 'travaillons'."
+          },
+          {
+            "id": "a2_u13_ex01_i10",
+            "template": "Elles ___ répondent ___ au téléphone.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ne"
+                ]
+              },
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Cấu trúc phủ định với 'répondent'."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a2_u13_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Mets les phrases suivantes à la forme négative.",
+      "instructionVi": "Chuyển các câu sau sang thể phủ định (thì quá khứ ghép).",
+      "sourcePage": 30,
+      "grammarTag": "ne_pas_passe_compose",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u13_ex02_i01",
+            "template": "Ils ___ sont ___ allés au cinéma.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ne"
+                ]
+              },
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Ở thì quá khứ ghép, 'ne... pas' đặt bao quanh trợ động từ 'sont'."
+          },
+          {
+            "id": "a2_u13_ex02_i02",
+            "template": "Marie ___ a ___ regardé ce film.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'",
+                  "n’",
+                  "ne"
+                ]
+              },
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Trợ động từ 'a' bắt đầu bằng nguyên âm nên dùng 'n''."
+          },
+          {
+            "id": "a2_u13_ex02_i03",
+            "template": "Nous ___ sommes ___ arrivés en voiture.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ne"
+                ]
+              },
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định bao quanh trợ động từ 'sommes'."
+          },
+          {
+            "id": "a2_u13_ex02_i04",
+            "template": "Pierre ___ a ___ cherché ses clés.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'",
+                  "n’",
+                  "ne"
+                ]
+              },
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'n'' trước trợ động từ 'a'."
+          },
+          {
+            "id": "a2_u13_ex02_i05",
+            "template": "Les enfants ___ ont ___ parlé avec lui.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'",
+                  "n’",
+                  "ne"
+                ]
+              },
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'n'' trước trợ động từ 'ont'."
+          },
+          {
+            "id": "a2_u13_ex02_i06",
+            "template": "Les animateurs ___ ont ___ proposé de sortir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'",
+                  "n’",
+                  "ne"
+                ]
+              },
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'n'' trước 'ont'."
+          },
+          {
+            "id": "a2_u13_ex02_i07",
+            "template": "Il ___ a ___ écrit ce livre.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'",
+                  "n’",
+                  "ne"
+                ]
+              },
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'n'' trước 'a'."
+          },
+          {
+            "id": "a2_u13_ex02_i08",
+            "template": "Ses cousines ___ ont ___ travaillé pendant tout l’été.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'",
+                  "n’",
+                  "ne"
+                ]
+              },
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'n'' trước 'ont'."
+          },
+          {
+            "id": "a2_u13_ex02_i09",
+            "template": "Vous ___ avez ___ vu Sophie Marceau.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'",
+                  "n’",
+                  "ne"
+                ]
+              },
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'n'' trước 'avez'."
+          },
+          {
+            "id": "a2_u13_ex02_i10",
+            "template": "Ils ___ ont ___ attendu le bus.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'",
+                  "n’",
+                  "ne"
+                ]
+              },
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'n'' trước 'ont'."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a2_u13_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Transforme les phrases selon le modèle.",
+      "instructionVi": "Biến đổi các câu theo mẫu (câu mệnh lệnh phủ định với nguyên thể).",
+      "sourcePage": 31,
+      "grammarTag": "imperatif_negatif",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u13_ex03_i01",
+            "template": "Ne ___ parler au chauffeur.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Mẫu câu cấm đoán dùng 'Ne pas' đứng trước động từ nguyên thể."
+          },
+          {
+            "id": "a2_u13_ex03_i02",
+            "template": "Ne ___ se pencher.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Ne pas đứng trước động từ phản thân nguyên thể."
+          },
+          {
+            "id": "a2_u13_ex03_i03",
+            "template": "Ne ___ jeter des objets par la fenêtre.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Ne pas jeter."
+          },
+          {
+            "id": "a2_u13_ex03_i04",
+            "template": "Ne ___ déranger.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Ne pas déranger."
+          },
+          {
+            "id": "a2_u13_ex03_i05",
+            "template": "Ne ___ entrer avant la fin du film.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Ne pas entrer."
+          },
+          {
+            "id": "a2_u13_ex03_i06",
+            "template": "Ne ___ fumer.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Ne pas fumer."
+          },
+          {
+            "id": "a2_u13_ex03_i07",
+            "template": "Ne ___ voyager sans son passeport.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Ne pas voyager."
+          },
+          {
+            "id": "a2_u13_ex03_i08",
+            "template": "Ne ___ écrire sur les murs.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Ne pas écrire."
+          },
+          {
+            "id": "a2_u13_ex03_i09",
+            "template": "Ne ___ appeler après 23h00.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Ne pas appeler."
+          },
+          {
+            "id": "a2_u13_ex03_i10",
+            "template": "Ne ___ sortir sans avertir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Ne pas sortir."
+          },
+          {
+            "id": "a2_u13_ex03_i11",
+            "template": "Ne ___ monter dans les chambres.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Ne pas monter."
+          },
+          {
+            "id": "a2_u13_ex03_i12",
+            "template": "Ne ___ marcher sur l’herbe.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pas"
+                ]
+              }
+            ],
+            "explanationVi": "Ne pas marcher."
+          }
+        ]
+      },
+      "points": 12,
+      "example": {
+        "promptFr": "Il ne faut pas parler au chauffeur.",
+        "answerFr": "Ne pas parler au chauffeur.",
+        "noteVi": "Dùng cấu trúc Ne pas + động từ nguyên thể."
+      }
+    },
+    {
+      "id": "a2_u13_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Réponds à la forme négative.",
+      "instructionVi": "Trả lời ở thể phủ định.",
+      "sourcePage": 31,
+      "grammarTag": "advanced_negation_responses",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u13_ex04_i01",
+            "template": "Non, je ___ ai rien entendu.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'",
+                  "n’",
+                  "ne"
+                ]
+              }
+            ],
+            "explanationVi": "Quelque chose chuyển thành rien."
+          },
+          {
+            "id": "a2_u13_ex04_i02",
+            "template": "Non, je ___ ai rien vu.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'",
+                  "n’",
+                  "ne"
+                ]
+              }
+            ],
+            "explanationVi": "Quelque chose chuyển thành rien."
+          },
+          {
+            "id": "a2_u13_ex04_i03",
+            "template": "Non, je ___ connais personne.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ne",
+                  "n'",
+                  "n’"
+                ]
+              }
+            ],
+            "explanationVi": "Quelqu'un chuyển thành personne."
+          },
+          {
+            "id": "a2_u13_ex04_i04",
+            "template": "Non, il ___ est jamais absent.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'",
+                  "n’",
+                  "ne"
+                ]
+              }
+            ],
+            "explanationVi": "Toujours chuyển thành jamais."
+          },
+          {
+            "id": "a2_u13_ex04_i05",
+            "template": "Non, nous ___ avons plus de devoirs.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'",
+                  "n’",
+                  "ne"
+                ]
+              }
+            ],
+            "explanationVi": "Encore chuyển thành plus."
+          },
+          {
+            "id": "a2_u13_ex04_i06",
+            "template": "Non, je ___ ai rien oublié.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'",
+                  "n’",
+                  "ne"
+                ]
+              }
+            ],
+            "explanationVi": "Quelque chose chuyển thành rien."
+          },
+          {
+            "id": "a2_u13_ex04_i07",
+            "template": "Non, je ___ viens pas avec vous.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ne",
+                  "n'",
+                  "n’"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng phủ định thông thường ne... pas."
+          },
+          {
+            "id": "a2_u13_ex04_i08",
+            "template": "Non, vous ___ commandez rien.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ne",
+                  "n'",
+                  "n’"
+                ]
+              }
+            ],
+            "explanationVi": "Quelque chose chuyển thành rien."
+          },
+          {
+            "id": "a2_u13_ex04_i09",
+            "template": "Non, nous ___ attendons plus personne.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'",
+                  "n’",
+                  "ne"
+                ]
+              }
+            ],
+            "explanationVi": "Encore quelqu'un chuyển thành plus personne."
+          },
+          {
+            "id": "a2_u13_ex04_i10",
+            "template": "Non, nous ___ avons pas encore répondu.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'",
+                  "n’",
+                  "ne"
+                ]
+              }
+            ],
+            "explanationVi": "Déjà chuyển thành pas encore."
+          },
+          {
+            "id": "a2_u13_ex04_i11",
+            "template": "Non, je ___ prends rien.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ne",
+                  "n'",
+                  "n’"
+                ]
+              }
+            ],
+            "explanationVi": "Quelque chose chuyển thành rien."
+          },
+          {
+            "id": "a2_u13_ex04_i12",
+            "template": "Non, il ___ a pas visité les musées de la ville.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'",
+                  "n’",
+                  "ne"
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định thông thường với pas."
+          },
+          {
+            "id": "a2_u13_ex04_i13",
+            "template": "Non, nous ___ avons rien entendu.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'",
+                  "n’",
+                  "ne"
+                ]
+              }
+            ],
+            "explanationVi": "Quelque chose chuyển thành rien."
+          },
+          {
+            "id": "a2_u13_ex04_i14",
+            "template": "Non, nous ___ parlons pas avec Marc.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ne",
+                  "n'",
+                  "n’"
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định thông thường với pas."
+          },
+          {
+            "id": "a2_u13_ex04_i15",
+            "template": "Non, nous ___ invitons personne.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'",
+                  "n’",
+                  "ne"
+                ]
+              }
+            ],
+            "explanationVi": "Quelqu'un chuyển thành personne."
+          },
+          {
+            "id": "a2_u13_ex04_i16",
+            "template": "Non, je ___ ai rien dans mes mains.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'",
+                  "n’",
+                  "ne"
+                ]
+              }
+            ],
+            "explanationVi": "Quelque chose chuyển thành rien."
+          }
+        ]
+      },
+      "points": 16,
+      "example": {
+        "promptFr": "Tu as entendu quelque chose ?",
+        "answerFr": "Non, je n’ai rien entendu.",
+        "noteVi": "Quelque chose chuyển thành rien trong câu phủ định."
+      }
+    },
+    {
+      "id": "a2_u13_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases avec quelqu'un, quelque chose, rien, personne.",
+      "instructionVi": "Điền vào câu các từ quelqu'un, quelque chose, rien, personne.",
+      "sourcePage": 31,
+      "grammarTag": "indefinite_pronouns",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u13_ex05_i01",
+            "template": "___ a appelé ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Quelqu’un",
+                  "Quelqu'un"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ chỉ người trong câu hỏi khẳng định dùng 'quelqu'un'."
+          },
+          {
+            "id": "a2_u13_ex05_i02",
+            "template": "Il y a ___ que je ne comprends pas.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelque chose"
+                ]
+              }
+            ],
+            "explanationVi": "Bổ ngữ chỉ vật dùng 'quelque chose'."
+          },
+          {
+            "id": "a2_u13_ex05_i03",
+            "template": "Nous n’avons ___ à dire.",
+            "blanks": [
+              {
+                "accepted": [
+                  "rien"
+                ]
+              }
+            ],
+            "explanationVi": "Trong câu phủ định, bổ ngữ chỉ vật đi với 'ne' là 'rien'."
+          },
+          {
+            "id": "a2_u13_ex05_i04",
+            "template": "___ ne pouvait me faire plus plaisir que ce livre.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Rien"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ chỉ vật mang nghĩa phủ định dùng 'Rien'."
+          },
+          {
+            "id": "a2_u13_ex05_i05",
+            "template": "J’ai ___ de drôle à vous raconter.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelque chose"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'quelque chose de + tính từ'."
+          },
+          {
+            "id": "a2_u13_ex05_i06",
+            "template": "Je n’ai raconté cette histoire à ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "personne"
+                ]
+              }
+            ],
+            "explanationVi": "Bổ ngữ chỉ người trong câu phủ định dùng 'personne'."
+          },
+          {
+            "id": "a2_u13_ex05_i07",
+            "template": "Il ne m’a ___ demandé.",
+            "blanks": [
+              {
+                "accepted": [
+                  "rien"
+                ]
+              }
+            ],
+            "explanationVi": "Bổ ngữ chỉ vật ở thể phủ định dùng 'rien'."
+          },
+          {
+            "id": "a2_u13_ex05_i08",
+            "template": "Est-ce que ___ peut m’expliquer ce qui se passe ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelqu’un",
+                  "quelqu'un"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ chỉ người trong câu hỏi dùng 'quelqu'un'."
+          },
+          {
+            "id": "a2_u13_ex05_i09",
+            "template": "Je dois voir ___ à 15.00.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelqu’un",
+                  "quelqu'un"
+                ]
+              }
+            ],
+            "explanationVi": "Bổ ngữ chỉ người xác định dùng 'quelqu'un'."
+          },
+          {
+            "id": "a2_u13_ex05_i10",
+            "template": "Tu veux boire ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelque chose"
+                ]
+              }
+            ],
+            "explanationVi": "Bổ ngữ chỉ vật trong câu hỏi dùng 'quelque chose'."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a2_u13_ex06",
+      "exerciseNumber": 6,
+      "type": "fill_in_blank",
+      "instructionFr": "Mets à la forme négative.",
+      "instructionVi": "Chuyển sang thể phủ định (với tout le monde).",
+      "sourcePage": 32,
+      "grammarTag": "tout_le_monde_negative",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u13_ex06_i01",
+            "template": "___ le sait.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Personne ne"
+                ]
+              }
+            ],
+            "explanationVi": "'Tout le monde' làm chủ ngữ chuyển thành 'Personne ne'."
+          },
+          {
+            "id": "a2_u13_ex06_i02",
+            "template": "Je n’ai parlé à ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "personne"
+                ]
+              }
+            ],
+            "explanationVi": "'Tout le monde' làm tân ngữ chỉ người chuyển thành 'personne'."
+          },
+          {
+            "id": "a2_u13_ex06_i03",
+            "template": "Il ne le dit à ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "personne"
+                ]
+              }
+            ],
+            "explanationVi": "'Tout le monde' sau giới từ chuyển thành 'personne'."
+          },
+          {
+            "id": "a2_u13_ex06_i04",
+            "template": "Marc ne donne son numéro à ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "personne"
+                ]
+              }
+            ],
+            "explanationVi": "'Tout le monde' chuyển thành 'personne'."
+          },
+          {
+            "id": "a2_u13_ex06_i05",
+            "template": "Elisabeth n’a invité ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "personne"
+                ]
+              }
+            ],
+            "explanationVi": "'Tout le monde' chuyển thành 'personne'."
+          },
+          {
+            "id": "a2_u13_ex06_i06",
+            "template": "___ n’en parle.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Personne"
+                ]
+              }
+            ],
+            "explanationVi": "'Tout le monde' làm chủ ngữ chuyển thành 'Personne'."
+          }
+        ]
+      },
+      "points": 6
+    },
+    {
+      "id": "a2_u13_ex07",
+      "exerciseNumber": 7,
+      "type": "fill_in_blank",
+      "instructionFr": "Trouve la question.",
+      "instructionVi": "Tìm câu hỏi tương ứng cho các câu trả lời.",
+      "sourcePage": 32,
+      "grammarTag": "finding_questions_negative",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u13_ex07_i01",
+            "template": "Tu as vu ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelqu'un",
+                  "quelqu’un"
+                ]
+              }
+            ],
+            "explanationVi": "Trả lời 'personne' tương ứng với câu hỏi có 'quelqu'un'."
+          },
+          {
+            "id": "a2_u13_ex07_i02",
+            "template": "Il y a ___ à ajouter ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelque chose"
+                ]
+              }
+            ],
+            "explanationVi": "Trả lời 'rien' tương ứng với câu hỏi có 'quelque chose'."
+          },
+          {
+            "id": "a2_u13_ex07_i03",
+            "template": "___ a ri ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Quelqu'un",
+                  "Quelqu’un"
+                ]
+              }
+            ],
+            "explanationVi": "Trả lời 'personne n'a ri' ứng với câu hỏi 'quelqu'un a ri'."
+          },
+          {
+            "id": "a2_u13_ex07_i04",
+            "template": "Tu veux boire ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelque chose"
+                ]
+              }
+            ],
+            "explanationVi": "Trả lời 'rien' ứng với câu hỏi uống 'quelque chose'."
+          },
+          {
+            "id": "a2_u13_ex07_i05",
+            "template": "Il y a ___ qui l’inquiète ? / Quelque chose l'inquiète ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelque chose"
+                ]
+              }
+            ],
+            "explanationVi": "Trả lời 'rien ne l'inquiète' ứng với 'quelque chose'."
+          },
+          {
+            "id": "a2_u13_ex07_i06",
+            "template": "___ est resté jusqu’à la fin de la fête ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Quelqu'un",
+                  "Quelqu’un"
+                ]
+              }
+            ],
+            "explanationVi": "Trả lời 'personne n'est resté' ứng với 'quelqu'un'."
+          },
+          {
+            "id": "a2_u13_ex07_i07",
+            "template": "___ a demandé quelque chose ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Quelqu'un",
+                  "Quelqu’un"
+                ]
+              }
+            ],
+            "explanationVi": "Trả lời 'personne n'a rien demandé'."
+          },
+          {
+            "id": "a2_u13_ex07_i08",
+            "template": "Cela sert à ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelque chose"
+                ]
+              }
+            ],
+            "explanationVi": "Trả lời 'cela ne sert à rien'."
+          }
+        ]
+      },
+      "points": 8
+    },
+    {
+      "id": "a2_u13_ex08",
+      "exerciseNumber": 8,
+      "type": "fill_in_blank",
+      "instructionFr": "Écoute le CD, puis complétez le dialogue.",
+      "instructionVi": "Nghe băng CD và hoàn thành đoạn hội thoại.",
+      "sourcePage": 32,
+      "grammarTag": "listening_dialogue_negation",
+      "difficulty": 3,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u13_ex08_i01",
+            "template": "Commissaire : Monsieur Duval, vous êtes le seul témoin. Avez-vous entendu ___ samedi soir dans votre immeuble ou dans la rue ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelque chose"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được từ 'quelque chose'.",
+            "audioTranscriptFr": "Commissaire : Monsieur Duval, vous êtes le seul témoin. Avez-vous entendu quelque chose samedi soir dans votre immeuble ou dans la rue ?",
+            "audioStartSec": 6.64,
+            "audioEndSec": 14.56
+          },
+          {
+            "id": "a2_u13_ex08_i02",
+            "template": "M. Duval : Non, je n’ai ___ entendu et je n’ai vu ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "rien"
+                ]
+              },
+              {
+                "accepted": [
+                  "personne"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được 'rien' và 'personne'.",
+            "audioTranscriptFr": "M. Duval : Non, je n'ai rien entendu et je n'ai vu personne.",
+            "audioStartSec": 14.84,
+            "audioEndSec": 19.3
+          },
+          {
+            "id": "a2_u13_ex08_i03",
+            "template": "Commissaire : Quand vous êtes rentré, il y avait ___ devant l’immeuble ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelqu'un",
+                  "quelqu’un"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được 'quelqu'un'.",
+            "audioTranscriptFr": "Commissaire : Quand vous êtes rentré, il y avait quelqu'un devant l'immeuble ?",
+            "audioStartSec": 20.08,
+            "audioEndSec": 23.74
+          },
+          {
+            "id": "a2_u13_ex08_i04",
+            "template": "M. Duval : Oui, j’ai vu un homme mais ce n’est pas ___ que je connais.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelqu'un",
+                  "quelqu’un"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được 'quelqu'un'.",
+            "audioTranscriptFr": "M. Duval : Oui, j’ai vu un homme mais ce n’est pas quelqu'un que je connais.",
+            "audioStartSec": 24.22,
+            "audioEndSec": 27.98
+          },
+          {
+            "id": "a2_u13_ex08_i05",
+            "template": "Commissaire : Faisait-il encore jour ?\nM. Duval : Non, il ne faisait ___ jour et je n’ai pas bien vu.",
+            "blanks": [
+              {
+                "accepted": [
+                  "plus"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được 'plus'.",
+            "audioTranscriptFr": "M. Duval : Non, il ne faisait plus jour et je n'ai pas bien vu.",
+            "audioStartSec": 28.36,
+            "audioEndSec": 29.68
+          },
+          {
+            "id": "a2_u13_ex08_i06",
+            "template": "Commissaire : Il avait ___ dans les mains ?\nM. Duval : Non, ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelque chose"
+                ]
+              },
+              {
+                "accepted": [
+                  "rien"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được 'quelque chose' và 'rien'.",
+            "audioTranscriptFr": "Commissaire : Il avait quelque chose dans les mains ? M. Duval : Non, rien.",
+            "audioStartSec": 30.14,
+            "audioEndSec": 32.92
+          },
+          {
+            "id": "a2_u13_ex08_i07",
+            "template": "Commissaire : Il y avait ___ avec lui ?\nM. Duval : Non, ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelqu'un",
+                  "quelqu’un"
+                ]
+              },
+              {
+                "accepted": [
+                  "personne"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được 'quelqu'un' và 'personne'.",
+            "audioTranscriptFr": "Commissaire : Il y avait quelqu'un avec lui ? M. Duval : Non, personne.",
+            "audioStartSec": 33.66,
+            "audioEndSec": 35.56
+          },
+          {
+            "id": "a2_u13_ex08_i08",
+            "template": "Commissaire : Rentrez-vous ___ chez vous à la même heure ?\nM. Duval : Non, ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toujours"
+                ]
+              },
+              {
+                "accepted": [
+                  "jamais"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được 'toujours' và 'jamais'.",
+            "audioTranscriptFr": "Commissaire : Rentrez-vous toujours chez vous à la même heure ? M. Duval : Non, jamais.",
+            "audioStartSec": 35.96,
+            "audioEndSec": 36.92
+          },
+          {
+            "id": "a2_u13_ex08_i09",
+            "template": "Commissaire : Avez-vous invité ___ chez vous ce soir-là ou fait ___ de spécial ?\nM. Duval : Non, je n’ai invité ___ et je n’ai ___ fait !",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelqu'un",
+                  "quelqu’un"
+                ]
+              },
+              {
+                "accepted": [
+                  "quelque chose"
+                ]
+              },
+              {
+                "accepted": [
+                  "personne"
+                ]
+              },
+              {
+                "accepted": [
+                  "rien"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được các đại từ bất định trong đoạn cuối.",
+            "audioTranscriptFr": "Commissaire : Avez-vous invité quelqu'un chez vous ce soir là ou fait quelque chose de spécial ? M. Duval : Non, je n'ai invité personne et je n'ai rien fait !",
+            "audioStartSec": 37.32,
+            "audioEndSec": 38.86
+          }
+        ]
+      },
+      "points": 16,
+      "cdTrackNumber": 20,
+      "audioFile": "a2_cd_20.mp3"
+    }
+  ]
+}

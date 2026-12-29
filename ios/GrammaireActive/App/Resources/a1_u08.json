@@ -38,47 +38,65 @@
         "titleFr": "Le présent des verbes en -er : PARLER & AIMER",
         "titleVi": "Bảng chia động từ nhóm 1 (-er) ở thì hiện tại",
         "headers": [
-          "Personne",
-          "Terminaison",
-          "PARLER",
-          "AIMER"
+          "Nghĩa ngôi",
+          "Đuôi",
+          "PARLER (nói)",
+          "AIMER (thích)"
         ],
         "rows": [
           [
-            "Je / J'",
+            "Tôi",
             "-e",
             "Je parle",
             "J'aime"
           ],
           [
-            "Tu",
+            "Bạn",
             "-es",
             "Tu parles",
             "Tu aimes"
           ],
           [
-            "Il / Elle / On",
+            "Anh ấy",
             "-e",
-            "Il/Elle/On parle",
-            "Il/Elle/On aime"
+            "Il parle",
+            "Il aime"
           ],
           [
-            "Nous",
+            "Cô ấy",
+            "-e",
+            "Elle parle",
+            "Elle aime"
+          ],
+          [
+            "Chúng ta / Người ta",
+            "-e",
+            "On parle",
+            "On aime"
+          ],
+          [
+            "Chúng tôi",
             "-ons",
             "Nous parlons",
             "Nous aimons"
           ],
           [
-            "Vous",
+            "Các bạn / Ngài",
             "-ez",
             "Vous parlez",
             "Vous aimez"
           ],
           [
-            "Ils / Elles",
+            "Họ (nam)",
             "-ent",
-            "Ils/Elles parlent",
-            "Ils/Elles aiment"
+            "Ils parlent",
+            "Ils aiment"
+          ],
+          [
+            "Họ (nữ)",
+            "-ent",
+            "Elles parlent",
+            "Elles aiment"
           ]
         ]
       }
@@ -113,13 +131,33 @@
         "bodyVi": "Các đuôi -e, -es và -ent KHÔNG phát âm! Trước động từ bắt đầu bằng nguyên âm (a, e, i, o, u, y) hoặc chữ h câm, bắt buộc lược âm 'je' thành 'j'' (J'aime, J'habite).",
         "examples": [
           {
-            "fr": "J'aime le chocolat. / J'habite à Paris.",
-            "vi": "Tôi thích sô-cô-la. / Tôi sống ở Paris.",
+            "fr": "J'aime le chocolat.",
+            "vi": "Tôi thích sô-cô-la.",
             "highlight": "J'"
           },
           {
-            "fr": "Je parle / Tu parles / Il parle / Ils parlent → [paʁl]",
-            "vi": "Cả 4 dạng đều đọc giống hệt nhau là [paʁl] (không đọc -ent).",
+            "fr": "J'habite à Paris.",
+            "vi": "Tôi sống ở Paris.",
+            "highlight": "J'"
+          },
+          {
+            "fr": "Je parle",
+            "vi": "Tôi nói — phát âm [paʁl]",
+            "highlight": "parle"
+          },
+          {
+            "fr": "Tu parles",
+            "vi": "Bạn nói — phát âm giống hệt [paʁl]",
+            "highlight": "parles"
+          },
+          {
+            "fr": "Il parle",
+            "vi": "Anh ấy nói — phát âm giống hệt [paʁl]",
+            "highlight": "parle"
+          },
+          {
+            "fr": "Ils parlent",
+            "vi": "Họ nói — phát âm vẫn là [paʁl] (không đọc -ent)",
             "highlight": "parlent"
           }
         ]
@@ -133,14 +171,34 @@
         "bodyVi": "Với động từ bắt đầu bằng nguyên âm hoặc chữ h câm (aimer, habiter...), bắt buộc nối âm [z] từ chữ -s của đại từ số nhiều sang động từ: Nous‿aimons, Vous‿aimez, Ils/Elles‿aiment, Nous‿habitons, Vous‿habitez, Ils/Elles‿habitent, và nối âm [n] với « on »: On‿aime [ɔ̃.nɛm], On‿habite [ɔ̃.na.bit]. (Lưu ý: trước h bật hơi / h aspiré thì không lược âm và không nối âm.)",
         "examples": [
           {
-            "fr": "Nous‿aimons / Vous‿aimez / Ils‿aiment",
-            "vi": "Đọc nối âm [z]: [nu.zɛ.mɔ̃] / [vu.zɛ.me] / [il.zɛm]",
-            "highlight": "‿"
+            "fr": "Nous aimons",
+            "vi": "Chúng tôi thích — nối âm [z]: [nu.zɛ.mɔ̃]",
+            "highlight": "Nous aimons"
           },
           {
-            "fr": "Nous‿habitons / Vous‿habitez / Elles‿habitent",
-            "vi": "Đọc nối âm [z] qua chữ h câm: [nu.za.bi.tɔ̃] / [vu.za.bi.te] / [ɛl.za.bit]",
-            "highlight": "‿"
+            "fr": "Vous aimez",
+            "vi": "Các bạn thích — nối âm [z]: [vu.zɛ.me]",
+            "highlight": "Vous aimez"
+          },
+          {
+            "fr": "Ils aiment",
+            "vi": "Họ (nam) thích — nối âm [z]: [il.zɛm]",
+            "highlight": "Ils aiment"
+          },
+          {
+            "fr": "Nous habitons",
+            "vi": "Chúng tôi sống — nối âm [z] qua h câm: [nu.za.bi.tɔ̃]",
+            "highlight": "Nous habitons"
+          },
+          {
+            "fr": "Vous habitez",
+            "vi": "Các bạn sống — nối âm [z] qua h câm: [vu.za.bi.te]",
+            "highlight": "Vous habitez"
+          },
+          {
+            "fr": "Elles habitent",
+            "vi": "Họ (nữ) sống — nối âm [z] qua h câm: [ɛl.za.bit]",
+            "highlight": "Elles habitent"
           }
         ]
       },

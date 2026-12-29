@@ -1,0 +1,886 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u11",
+  "unitNumber": 11,
+  "moduleId": "a2_m02",
+  "titleFr": "Les pronoms relatifs simples : qui, que, où, dont",
+  "titleVi": "Đại từ quan hệ đơn: qui, que, où, dont",
+  "subtitleVi": "Học cách sử dụng các đại từ quan hệ đơn: qui, que, où, dont trong tiếng Pháp.",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    25,
+    26,
+    27,
+    93
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_pronouns",
+    "concept_sentences"
+  ],
+  "prerequisiteUnitIds": [
+    "a2_u03",
+    "a2_u07"
+  ],
+  "nextInSpiralUnitIds": [
+    "b1_u04",
+    "b2_u03"
+  ],
+  "autoEvaluationIds": [
+    "a2_ae_01",
+    "a2_ae_02",
+    "a2_ae_04",
+    "a2_ae_05"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Unit này giới thiệu 4 đại từ quan hệ đơn chính trong tiếng Pháp: qui (chủ ngữ), que (tân ngữ trực tiếp), où (địa điểm hoặc thời gian), và dont (thay thế cho cụm từ có giới từ de).",
+    "tables": [],
+    "rules": [
+      {
+        "id": "a2_u11_rule_01",
+        "kind": "rule",
+        "bodyFr": "Qui a la valeur d'un sujet. Il ne s'apostrophe jamais.",
+        "bodyVi": "Qui đóng vai trò là chủ ngữ trong mệnh đề quan hệ. Qui không bao giờ bị lược âm (không thành qu').",
+        "titleFr": "Qui",
+        "titleVi": "Đại từ quan hệ qui",
+        "examples": [
+          {
+            "fr": "La personne qui parle est le directeur.",
+            "vi": "Người đang nói là giám đốc.",
+            "highlight": "qui"
+          }
+        ]
+      },
+      {
+        "id": "a2_u11_rule_02",
+        "kind": "rule",
+        "bodyFr": "Que a la valeur d'un complément d'objet direct. On peut l'apostropher devant une voyelle ou un h muet.",
+        "bodyVi": "Que đóng vai trò là tân ngữ trực tiếp. Có thể lược thành qu' trước nguyên âm hoặc h câm.",
+        "titleFr": "Que",
+        "titleVi": "Đại từ quan hệ que",
+        "examples": [
+          {
+            "fr": "La personne que tu entends est le directeur.",
+            "vi": "Người mà bạn nghe thấy là giám đốc.",
+            "highlight": "que"
+          },
+          {
+            "fr": "La personne qu'elle entend est le directeur.",
+            "vi": "Người mà cô ấy nghe thấy là giám đốc.",
+            "highlight": "qu'"
+          }
+        ]
+      },
+      {
+        "id": "a2_u11_rule_03",
+        "kind": "rule",
+        "bodyFr": "Où est utilisé comme complément de lieu ou de temps.",
+        "bodyVi": "Où được dùng làm trạng ngữ chỉ địa điểm hoặc thời gian.",
+        "titleFr": "Où",
+        "titleVi": "Đại từ quan hệ où",
+        "examples": [
+          {
+            "fr": "La ville où j'habite est grande.",
+            "vi": "Thành phố nơi tôi sống thì lớn.",
+            "highlight": "où"
+          },
+          {
+            "fr": "Le jour où je suis allé chez toi, il a plu.",
+            "vi": "Ngày mà tôi đến nhà bạn, trời đã mưa.",
+            "highlight": "où"
+          }
+        ]
+      },
+      {
+        "id": "a2_u11_rule_04",
+        "kind": "rule",
+        "bodyFr": "Dont est utilisé comme complément introduit par de.",
+        "bodyVi": "Dont được dùng để thay thế cho danh từ/cụm từ đi kèm giới từ de.",
+        "titleFr": "Dont",
+        "titleVi": "Đại từ quan hệ dont",
+        "examples": [
+          {
+            "fr": "C'est le directeur dont je te parle.",
+            "vi": "Đó là vị giám đốc mà tôi đang nói với bạn.",
+            "highlight": "dont"
+          }
+        ]
+      },
+      {
+        "id": "a2_u11_rule_05",
+        "kind": "tip_vi",
+        "bodyFr": "Faites attention à la fonction grammaticale : 'qui' remplace le sujet (không được bỏ), 'que' remplace l'objet direct, 'où' indique le lieu/temps, et 'dont' remplace un complèment avec 'de'.",
+        "bodyVi": "Hãy luôn xác định rõ vị trí của từ thay thế trong câu gốc (chủ ngữ hay tân ngữ, có giới từ 'de' hay chỉ địa điểm/thời gian) để chọn đúng đại từ quan hệ.",
+        "titleFr": "Astuce pour les Vietnamiens",
+        "titleVi": "Mẹo ghi nhớ cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u11_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Construis une seule phrase en utilisant le pronom relatif qui.",
+      "instructionVi": "Nối thành một câu duy nhất sử dụng đại từ quan hệ qui.",
+      "sourcePage": 25,
+      "grammarTag": "relatif_qui",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u11_ex01_i01",
+            "template": "Tu as préparé un gâteau ___ est excellent.",
+            "blanks": [
+              {
+                "accepted": [
+                  "qui"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'qui' làm chủ ngữ thay thế cho 'Le gâteau'."
+          },
+          {
+            "id": "a2_u11_ex01_i02",
+            "template": "Nous avons acheté une télé ___ est moderne.",
+            "blanks": [
+              {
+                "accepted": [
+                  "qui"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'qui' làm chủ ngữ thay thế cho 'Cette télé'."
+          },
+          {
+            "id": "a2_u11_ex01_i03",
+            "template": "Elle m'a donné un pull ___ est tout neuf.",
+            "blanks": [
+              {
+                "accepted": [
+                  "qui"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'qui' làm chủ ngữ thay thế cho 'Il'."
+          },
+          {
+            "id": "a2_u11_ex01_i04",
+            "template": "Je bois un bon jus de fruits ___ est rafraîchissant.",
+            "blanks": [
+              {
+                "accepted": [
+                  "qui"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'qui' làm chủ ngữ thay thế cho 'Il'."
+          },
+          {
+            "id": "a2_u11_ex01_i05",
+            "template": "Je cherche une voiture ___ est rouge.",
+            "blanks": [
+              {
+                "accepted": [
+                  "qui"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'qui' làm chủ ngữ thay thế cho 'La voiture'."
+          },
+          {
+            "id": "a2_u11_ex01_i06",
+            "template": "J'ai vu un film ___ va te plaire.",
+            "blanks": [
+              {
+                "accepted": [
+                  "qui"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'qui' làm chủ ngữ thay thế cho 'Ce film'."
+          },
+          {
+            "id": "a2_u11_ex01_i07",
+            "template": "J'ai acheté un chien ___ est trop mignon.",
+            "blanks": [
+              {
+                "accepted": [
+                  "qui"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'qui' làm chủ ngữ thay thế cho 'Ce chien'."
+          },
+          {
+            "id": "a2_u11_ex01_i08",
+            "template": "J'ai rempli une fiche ___ est simple.",
+            "blanks": [
+              {
+                "accepted": [
+                  "qui"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'qui' làm chủ ngữ thay thế cho 'La fiche'."
+          },
+          {
+            "id": "a2_u11_ex01_i09",
+            "template": "Il m'a présenté un programme ___ est très précis.",
+            "blanks": [
+              {
+                "accepted": [
+                  "qui"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'qui' làm chủ ngữ thay thế cho 'Le programme'."
+          },
+          {
+            "id": "a2_u11_ex01_i10",
+            "template": "Il habite avec une amie ___ parle anglais.",
+            "blanks": [
+              {
+                "accepted": [
+                  "qui"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'qui' làm chủ ngữ thay thế cho 'Cette amie'."
+          }
+        ]
+      },
+      "points": 10,
+      "example": {
+        "promptFr": "Tu as préparé un gâteau. Le gâteau est excellent.",
+        "answerFr": "Tu as préparé un gâteau qui est excellent.",
+        "noteVi": "Ví dụ mẫu trong sách."
+      }
+    },
+    {
+      "id": "a2_u11_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec le pronom relatif qui ou que.",
+      "instructionVi": "Điền đại từ quan hệ qui hoặc que vào chỗ trống.",
+      "sourcePage": 25,
+      "grammarTag": "relatif_qui_que",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u11_ex02_i01",
+            "template": "Le livre ___ tu lis appartient au professeur.",
+            "blanks": [
+              {
+                "accepted": [
+                  "que",
+                  "qu'",
+                  "qu’"
+                ]
+              }
+            ],
+            "explanationVi": "'tu' là chủ ngữ, động từ 'lis' cần tân ngữ trực tiếp nên dùng 'que' (hoặc 'qu'')."
+          },
+          {
+            "id": "a2_u11_ex02_i02",
+            "template": "Les pages ___ nous devons étudier sont très faciles.",
+            "blanks": [
+              {
+                "accepted": [
+                  "que",
+                  "qu'",
+                  "qu’"
+                ]
+              }
+            ],
+            "explanationVi": "'nous' là chủ ngữ, động từ 'devons étudier' cần tân ngữ trực tiếp nên dùng 'que'."
+          },
+          {
+            "id": "a2_u11_ex02_i03",
+            "template": "L'avion ___ vient d'arriver repart dans une heure.",
+            "blanks": [
+              {
+                "accepted": [
+                  "qui"
+                ]
+              }
+            ],
+            "explanationVi": "Đại từ thay thế làm chủ ngữ cho động từ 'vient d'arriver', dùng 'qui'."
+          },
+          {
+            "id": "a2_u11_ex02_i04",
+            "template": "Le travail ___ tu me demandes est difficile.",
+            "blanks": [
+              {
+                "accepted": [
+                  "que",
+                  "qu'",
+                  "qu’"
+                ]
+              }
+            ],
+            "explanationVi": "'tu' là chủ ngữ, động từ 'demandes' cần tân ngữ trực tiếp nên dùng 'que'."
+          },
+          {
+            "id": "a2_u11_ex02_i05",
+            "template": "Le bus ___ passe dans dix minutes est le tien.",
+            "blanks": [
+              {
+                "accepted": [
+                  "qui"
+                ]
+              }
+            ],
+            "explanationVi": "Đại từ thay thế làm chủ ngữ cho động từ 'passe', dùng 'qui'."
+          },
+          {
+            "id": "a2_u11_ex02_i06",
+            "template": "L'acteur ___ joue dans ce film n'est pas très célèbre.",
+            "blanks": [
+              {
+                "accepted": [
+                  "qui"
+                ]
+              }
+            ],
+            "explanationVi": "Đại từ thay thế làm chủ ngữ cho động từ 'joue', dùng 'qui'."
+          },
+          {
+            "id": "a2_u11_ex02_i07",
+            "template": "L'homme ___ nous saluons s'appelle René.",
+            "blanks": [
+              {
+                "accepted": [
+                  "que",
+                  "qu'",
+                  "qu’"
+                ]
+              }
+            ],
+            "explanationVi": "'nous' là chủ ngữ, động từ 'saluons' cần tân ngữ trực tiếp nên dùng 'que'."
+          },
+          {
+            "id": "a2_u11_ex02_i08",
+            "template": "La boulangerie ___ tu cherches se trouve au coin de la rue.",
+            "blanks": [
+              {
+                "accepted": [
+                  "que",
+                  "qu'",
+                  "qu’"
+                ]
+              }
+            ],
+            "explanationVi": "'tu' là chủ ngữ, động từ 'cherches' cần tân ngữ trực tiếp nên dùng 'que'."
+          },
+          {
+            "id": "a2_u11_ex02_i09",
+            "template": "La maison ___ est devant toi est à vendre.",
+            "blanks": [
+              {
+                "accepted": [
+                  "qui"
+                ]
+              }
+            ],
+            "explanationVi": "Đại từ thay thế làm chủ ngữ cho động từ 'est', dùng 'qui'."
+          },
+          {
+            "id": "a2_u11_ex02_i10",
+            "template": "Les gens ___ attendent ne sont pas contents.",
+            "blanks": [
+              {
+                "accepted": [
+                  "qui"
+                ]
+              }
+            ],
+            "explanationVi": "Đại từ thay thế làm chủ ngữ cho động từ 'attendent', dùng 'qui'."
+          },
+          {
+            "id": "a2_u11_ex02_i11",
+            "template": "Les nuages ___ passent dans le ciel annoncent un gros orage.",
+            "blanks": [
+              {
+                "accepted": [
+                  "qui"
+                ]
+              }
+            ],
+            "explanationVi": "Đại từ thay thế làm chủ ngữ cho động từ 'passent', dùng 'qui'."
+          },
+          {
+            "id": "a2_u11_ex02_i12",
+            "template": "La peinture ___ il utilise est très spéciale et coûte cher.",
+            "blanks": [
+              {
+                "accepted": [
+                  "que",
+                  "qu'",
+                  "qu’"
+                ]
+              }
+            ],
+            "explanationVi": "'il' là chủ ngữ, động từ 'utilise' cần tân ngữ trực tiếp nên dùng 'qu''."
+          }
+        ]
+      },
+      "points": 12
+    },
+    {
+      "id": "a2_u11_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases avec qui, que, dont, où.",
+      "instructionVi": "Hoàn thành các câu với qui, que, dont, où.",
+      "sourcePage": 26,
+      "grammarTag": "relatif_tous",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u11_ex03_i01",
+            "template": "Les journaux ___ tu cherches sont sur la table.",
+            "blanks": [
+              {
+                "accepted": [
+                  "que",
+                  "qu'",
+                  "qu’"
+                ]
+              }
+            ],
+            "explanationVi": "Tân ngữ trực tiếp của 'cherches', dùng 'que'."
+          },
+          {
+            "id": "a2_u11_ex03_i02",
+            "template": "Les gens ___ se promènent ont l'air heureux.",
+            "blanks": [
+              {
+                "accepted": [
+                  "qui"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ của 'se promènent', dùng 'qui'."
+          },
+          {
+            "id": "a2_u11_ex03_i03",
+            "template": "Tu peux m'indiquer la ville ___ tu es né ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "où"
+                ]
+              }
+            ],
+            "explanationVi": "Trạng ngữ chỉ nơi chốn (tu es né à la ville), dùng 'où'."
+          },
+          {
+            "id": "a2_u11_ex03_i04",
+            "template": "Elle doit commander le matériel ___ elle a besoin.",
+            "blanks": [
+              {
+                "accepted": [
+                  "dont"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'avoir besoin de' đi với giới từ 'de', nên dùng 'dont'."
+          },
+          {
+            "id": "a2_u11_ex03_i05",
+            "template": "Les élèves ___ les noms sont sur les listes doivent venir lundi.",
+            "blanks": [
+              {
+                "accepted": [
+                  "dont"
+                ]
+              }
+            ],
+            "explanationVi": "Biểu thị sự sở hữu (les noms des élèves), dùng 'dont'."
+          },
+          {
+            "id": "a2_u11_ex03_i06",
+            "template": "L'hôtel ___ ils logent est très chic.",
+            "blanks": [
+              {
+                "accepted": [
+                  "où"
+                ]
+              }
+            ],
+            "explanationVi": "Trạng ngữ chỉ nơi chốn (ils logent à l'hôtel), dùng 'où'."
+          },
+          {
+            "id": "a2_u11_ex03_i07",
+            "template": "Les personnes ___ ont voyagé sont passionnantes.",
+            "blanks": [
+              {
+                "accepted": [
+                  "qui"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ của 'ont voyagé', dùng 'qui'."
+          },
+          {
+            "id": "a2_u11_ex03_i08",
+            "template": "On n'attend pas les passagers ___ ne se présentent pas à l'heure.",
+            "blanks": [
+              {
+                "accepted": [
+                  "qui"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ của 'ne se présentent pas', dùng 'qui'."
+          },
+          {
+            "id": "a2_u11_ex03_i09",
+            "template": "C'est un quartier ___ j'aimerais bien vivre.",
+            "blanks": [
+              {
+                "accepted": [
+                  "où"
+                ]
+              }
+            ],
+            "explanationVi": "Trạng ngữ chỉ nơi chốn (vivre dans un quartier), dùng 'où'."
+          },
+          {
+            "id": "a2_u11_ex03_i10",
+            "template": "C'est une histoire ___ tu racontes à ton fils.",
+            "blanks": [
+              {
+                "accepted": [
+                  "que",
+                  "qu'",
+                  "qu’"
+                ]
+              }
+            ],
+            "explanationVi": "Tân ngữ trực tiếp của 'racontes', dùng 'que'."
+          },
+          {
+            "id": "a2_u11_ex03_i11",
+            "template": "Dans la rue ___ nous habitons il n'y a pas de magasins.",
+            "blanks": [
+              {
+                "accepted": [
+                  "où"
+                ]
+              }
+            ],
+            "explanationVi": "Trạng ngữ chỉ nơi chốn, dùng 'où'."
+          },
+          {
+            "id": "a2_u11_ex03_i12",
+            "template": "La robe ___ je préfère c'est la rouge.",
+            "blanks": [
+              {
+                "accepted": [
+                  "que",
+                  "qu'",
+                  "qu’"
+                ]
+              }
+            ],
+            "explanationVi": "Tân ngữ trực tiếp của 'préfère', dùng 'que'."
+          },
+          {
+            "id": "a2_u11_ex03_i13",
+            "template": "Le devoir ___ nous parlons n'était pas bon.",
+            "blanks": [
+              {
+                "accepted": [
+                  "dont"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'parler de' đi với 'de', dùng 'dont'."
+          },
+          {
+            "id": "a2_u11_ex03_i14",
+            "template": "Le village ___ je vais en vacances est loin de la mer.",
+            "blanks": [
+              {
+                "accepted": [
+                  "où"
+                ]
+              }
+            ],
+            "explanationVi": "Trạng ngữ chỉ nơi chốn, dùng 'où'."
+          },
+          {
+            "id": "a2_u11_ex03_i15",
+            "template": "Le cadeau ___ je t'ai parlé.",
+            "blanks": [
+              {
+                "accepted": [
+                  "dont"
+                ]
+              }
+            ],
+            "explanationVi": "Cụm 'parler de' dùng 'dont'."
+          },
+          {
+            "id": "a2_u11_ex03_i16",
+            "template": "Les jeux ___ m'intéressent sont les jeux de société.",
+            "blanks": [
+              {
+                "accepted": [
+                  "qui"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ của 'm'intéressent', dùng 'qui'."
+          },
+          {
+            "id": "a2_u11_ex03_i17",
+            "template": "Les voisins ___ font du bruit sont partis en vacances.",
+            "blanks": [
+              {
+                "accepted": [
+                  "qui"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ của 'font', dùng 'qui'."
+          },
+          {
+            "id": "a2_u11_ex03_i18",
+            "template": "Les enfants ___ tu gardes sont adorables.",
+            "blanks": [
+              {
+                "accepted": [
+                  "que",
+                  "qu'",
+                  "qu’"
+                ]
+              }
+            ],
+            "explanationVi": "Tân ngữ trực tiếp của 'gardes', dùng 'que'."
+          }
+        ]
+      },
+      "points": 18
+    },
+    {
+      "id": "a2_u11_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète librement les phrases suivantes.",
+      "instructionVi": "Hoàn thành các câu sau một cách tự do theo ý muốn.",
+      "sourcePage": 26,
+      "grammarTag": "production_libre",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u11_ex04_i01",
+            "template": "C'est une maison qui ___\nque ___\noù ___\ndont ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "est grande"
+                ]
+              },
+              {
+                "accepted": [
+                  "j'ai visitée"
+                ]
+              },
+              {
+                "accepted": [
+                  "j'habite"
+                ]
+              },
+              {
+                "accepted": [
+                  "le toit est rouge"
+                ]
+              }
+            ],
+            "explanationVi": "Bài tập tự do luyện tập các đại từ quan hệ qui, que, où, dont."
+          }
+        ]
+      },
+      "points": 24
+    },
+    {
+      "id": "a2_u11_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète le texte et trouve le métier dont on parle. Écoute le CD pour vérifier.",
+      "instructionVi": "Điền vào đoạn văn và tìm nghề nghiệp được nhắc đến. Nghe CD để kiểm tra.",
+      "sourcePage": 27,
+      "grammarTag": "comprehension_orale",
+      "difficulty": 4,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u11_ex05_i01",
+            "template": "1 C'est un métier ___ les Français aiment beaucoup et ___ est assez difficile mais ___ les satisfactions ne manquent pas. Le magasin ___ se pratique ce métier sent bon. La dame ___ y travaille est souvent la femme du propriétaire. C'est elle ___ s'occupe de vendre ce ___ son mari a produit. Ce sont des produits ___ sont toujours frais.\nMétier : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "que"
+                ]
+              },
+              {
+                "accepted": [
+                  "qui"
+                ]
+              },
+              {
+                "accepted": [
+                  "dont"
+                ]
+              },
+              {
+                "accepted": [
+                  "où"
+                ]
+              },
+              {
+                "accepted": [
+                  "qui"
+                ]
+              },
+              {
+                "accepted": [
+                  "qui"
+                ]
+              },
+              {
+                "accepted": [
+                  "que"
+                ]
+              },
+              {
+                "accepted": [
+                  "qui"
+                ]
+              },
+              {
+                "accepted": [
+                  "boulanger",
+                  "le boulanger",
+                  "le métier de boulanger"
+                ]
+              }
+            ],
+            "explanationVi": "Các đại từ quan hệ lần lượt: que (COD của aiment), qui (chủ ngữ của est), dont (bổ ngữ của manquent de), où (nơi chốn), qui (chủ ngữ), qui (chủ ngữ), que (COD của a produit), qui (chủ ngữ). Nghề: boulanger (thợ làm bánh).",
+            "audioStartSec": 8.74,
+            "audioEndSec": 39.94,
+            "audioTranscriptFr": "C'est un métier que les Français aiment beaucoup et qui est assez difficile mais dont les satisfactions ne manquent pas. Le magasin où se pratique ce métier sent bon. La dame qui y travaille est souvent la femme du propriétaire. C'est elle qui s'occupe de vendre ce que son mari a produit. Ce sont des produits qui sont toujours frais.\nC'est le métier de boulanger"
+          },
+          {
+            "id": "a2_u11_ex05_i02",
+            "template": "2 C'est un métier ___ est très important pour les enfants, surtout dans les petits villages ___ il n'y a pas beaucoup de distractions. Les enfants aiment la personne ___ fait ce métier car elle leur fait découvrir une multitude de choses et elle les intéresse à tout ce ___ a un rapport avec la nature. La personne ___ a cette profession doit vraiment aimer les enfants et vouloir leur apprendre à apprendre.\nMétier : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "qui"
+                ]
+              },
+              {
+                "accepted": [
+                  "où"
+                ]
+              },
+              {
+                "accepted": [
+                  "qui"
+                ]
+              },
+              {
+                "accepted": [
+                  "qui"
+                ]
+              },
+              {
+                "accepted": [
+                  "qui"
+                ]
+              },
+              {
+                "accepted": [
+                  "instituteur",
+                  "enseignant",
+                  "professeur",
+                  "l'instituteur",
+                  "le professeur",
+                  "institutrice",
+                  "enseignante"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'qui' làm chủ ngữ trước động từ (est, fait, a) và 'où' chỉ nơi chốn (dans les petits villages). Nghề: instituteur / enseignant / professeur (giáo viên).",
+            "audioStartSec": 44.56,
+            "audioEndSec": 79.1,
+            "audioTranscriptFr": "C'est un métier qui est très important pour les enfants, surtout dans les petits villages où il n'y a pas beaucoup de distractions. Les enfants aiment la personne qui fait ce métier car elle leur fait découvrir une multitude de choses et elle les intéresse à tout ce qui a un rapport avec la nature. La personne qui a cette profession doit vraiment aimer les enfants et vouloir leur apprendre à apprendre.\nC'est le métier d'instituteur / d'enseignant ou de professeur."
+          },
+          {
+            "id": "a2_u11_ex05_i03",
+            "template": "3 C'est un métier ___ tous les petits garçons rêvent de faire et ___ les attire. Les hommes ___ l'exercent sont les héros des temps modernes. Ils sont très courageux et n'ont peur ni de l'eau ni du feu. Ils travaillent avec un gros camion rouge ___ ils ont tout leur matériel. Ils vendent un calendrier ___ leur permet de récolter un peu d'argent et ___ on explique tout ce qu'ils font.\nMétier : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "que"
+                ]
+              },
+              {
+                "accepted": [
+                  "qui"
+                ]
+              },
+              {
+                "accepted": [
+                  "qui"
+                ]
+              },
+              {
+                "accepted": [
+                  "où"
+                ]
+              },
+              {
+                "accepted": [
+                  "qui"
+                ]
+              },
+              {
+                "accepted": [
+                  "où"
+                ]
+              },
+              {
+                "accepted": [
+                  "pompier",
+                  "le pompier",
+                  "sapeur-pompier",
+                  "le métier de pompier"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'que' (COD của faire), 'qui' (chủ ngữ của attire, exercent, permet), và 'où' (trong xe cứu hỏa / trong cuốn lịch). Nghề: pompier (lính cứu hỏa).",
+            "audioStartSec": 83.9,
+            "audioEndSec": 122.24,
+            "audioTranscriptFr": "C'est un métier que tous les petits garçons rêvent de faire et qui les attire. Les hommes qui l'exercent sont les héros des temps modernes. Ils sont très courageux et n'ont peur ni de l'eau ni du feu. Ils travaillent avec un gros camion rouge où ils ont tout leur matériel. Ils vendent un calendrier qui leur permet de récolter un peu d'argent et où on explique tout ce qu'ils font.\nC'est le métier de pompier"
+          }
+        ]
+      },
+      "points": 23,
+      "cdTrackNumber": 18,
+      "audioFile": "a2_cd_18.mp3"
+    }
+  ]
+}

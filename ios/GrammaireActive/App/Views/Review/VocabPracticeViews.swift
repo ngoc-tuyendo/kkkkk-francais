@@ -484,7 +484,7 @@ struct VocabQuickQuizView: View {
     }
 }
 
-// MARK: - 2. Active Recall & Typing Mode (3 Directions + Accent Grading + SM-2)
+// MARK: - 2. Active Recall & Typing Mode (2 Directions + Accent Grading + SM-2)
 
 struct VocabActiveRecallView: View {
     let words: [SavedVocabWord]
@@ -497,7 +497,6 @@ struct VocabActiveRecallView: View {
 
     private enum RecallDirection: String, CaseIterable, Identifiable, Hashable {
         case frToVi
-        case viToFr
         case listenType
 
         var id: String { rawValue }
@@ -505,13 +504,12 @@ struct VocabActiveRecallView: View {
         var label: String {
             switch self {
             case .frToVi: return "Fr → Vi"
-            case .viToFr: return "Vi → Fr"
             case .listenType: return "Listen → Type"
             }
         }
     }
 
-    @State private var direction: RecallDirection = .viToFr
+    @State private var direction: RecallDirection = .frToVi
     @State private var queue: [SavedVocabWord] = []
     @State private var index: Int = 0
     @State private var typedAnswer: String = ""
@@ -675,23 +673,14 @@ struct VocabActiveRecallView: View {
                     }
                 }
 
-            case .viToFr, .listenType:
+            case .listenType:
                 VStack(spacing: 10) {
-                    if direction == .viToFr {
-                        Text(word.meaningVi)
-                            .font(.system(size: 20, weight: .bold))
-                            .foregroundStyle(AppTheme.textPrimary)
-                            .multilineTextAlignment(.center)
-                            .frame(maxWidth: .infinity)
-                            .padding(.vertical, 4)
-                    } else {
-                        HStack(spacing: 8) {
-                            PrimaryCTAButton(title: "Listen", icon: "speaker.wave.2.fill", compact: true) {
-                                speech.speakFrench(word.displayFrench, slow: false)
-                            }
-                            OutlineButton(title: "0.75×", icon: "tortoise.fill", compact: true) {
-                                speech.speakFrench(word.displayFrench, slow: true)
-                            }
+                    HStack(spacing: 8) {
+                        PrimaryCTAButton(title: "Listen", icon: "speaker.wave.2.fill", compact: true) {
+                            speech.speakFrench(word.displayFrench, slow: false)
+                        }
+                        OutlineButton(title: "0.75×", icon: "tortoise.fill", compact: true) {
+                            speech.speakFrench(word.displayFrench, slow: true)
                         }
                     }
 

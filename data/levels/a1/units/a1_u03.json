@@ -34,80 +34,126 @@
       {
         "id": "a1_u03_tbl_01",
         "titleFr": "Règle générale",
-        "titleVi": "Quy tắc chung",
+        "titleVi": "Quy tắc chung (thêm -e ở giống cái)",
         "headers": [
-          "Adjectifs (M)",
-          "Adjectifs (F)",
-          "Noms (M)",
-          "Noms (F)"
+          "Giống đực (M)",
+          "Giống cái (F)",
+          "Nghĩa tiếng Việt"
         ],
         "rows": [
           [
-            "grand + -e",
+            "grand",
             "grande",
-            "un cousin + -e",
-            "une cousine"
+            "cao / lớn (tính từ)"
+          ],
+          [
+            "un cousin",
+            "une cousine",
+            "anh/em họ nam → chị/em họ nữ (danh từ)"
           ]
         ]
       },
       {
         "id": "a1_u03_tbl_02",
-        "titleFr": "Particularités",
-        "titleVi": "Các trường hợp đặc biệt",
+        "titleFr": "Particularités — Adjectifs",
+        "titleVi": "Các trường hợp đặc biệt (Tính từ)",
         "headers": [
-          "Adjectifs (M)",
-          "Adjectifs (F)",
-          "Noms (M)",
-          "Noms (F)"
+          "Giống đực (M)",
+          "Giống cái (F)",
+          "Nghĩa & Quy tắc"
         ],
         "rows": [
           [
             "jeune",
             "jeune",
-            "un journaliste",
-            "une journaliste"
+            "trẻ (tận cùng -e giữ nguyên)"
           ],
           [
-            "italien /enne",
+            "italien",
             "italienne",
-            "un Italien",
-            "une Italienne"
+            "người Ý (-ien → -ienne)"
           ],
           [
-            "mignon /onne",
+            "mignon",
             "mignonne",
-            "un champion",
-            "une championne"
+            "dễ thương (-on → -onne)"
           ],
           [
-            "intellectuel /elle",
+            "intellectuel",
             "intellectuelle",
-            "un intellectuel",
-            "une intellectuelle"
+            "trí thức (-el → -elle)"
           ],
           [
-            "premier /ère",
+            "premier",
             "première",
-            "un boulanger",
-            "une boulangère"
+            "thứ nhất (-er → -ère)"
           ],
           [
-            "heureux /euse",
+            "heureux",
             "heureuse",
-            "un peureux",
-            "une peureuse"
+            "hạnh phúc (-eux → -euse)"
           ],
           [
-            "menteur /euse",
+            "menteur",
             "menteuse",
-            "un danseur",
-            "une danseuse"
+            "nói dối (-eur → -euse)"
           ],
           [
-            "vif /ve",
+            "vif",
             "vive",
+            "nhanh nhẹn (-f → -ve)"
+          ]
+        ]
+      },
+      {
+        "id": "a1_u03_tbl_03",
+        "titleFr": "Particularités — Noms",
+        "titleVi": "Các trường hợp đặc biệt (Danh từ chỉ người)",
+        "headers": [
+          "Giống đực (M)",
+          "Giống cái (F)",
+          "Nghĩa tiếng Việt"
+        ],
+        "rows": [
+          [
+            "un journaliste",
+            "une journaliste",
+            "nhà báo"
+          ],
+          [
+            "un Italien",
+            "une Italienne",
+            "người Ý"
+          ],
+          [
+            "un champion",
+            "une championne",
+            "nhà vô địch"
+          ],
+          [
+            "un intellectuel",
+            "une intellectuelle",
+            "người trí thức"
+          ],
+          [
+            "un boulanger",
+            "une boulangère",
+            "thợ làm bánh mì"
+          ],
+          [
+            "un peureux",
+            "une peureuse",
+            "người nhút nhát"
+          ],
+          [
+            "un danseur",
+            "une danseuse",
+            "vũ công"
+          ],
+          [
             "un veuf",
-            "une veuve"
+            "une veuve",
+            "người góa vợ / góa chồng"
           ]
         ]
       }

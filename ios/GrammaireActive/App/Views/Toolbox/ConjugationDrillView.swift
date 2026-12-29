@@ -167,10 +167,10 @@ struct ConjugationDrillView: View {
                     Text("TENSE (THÌ)")
                         .font(AppTheme.FontStyle.microHeader)
                         .foregroundStyle(AppTheme.textMuted)
-                    SegmentedPillControl(
+                    FilterPillStrip(
                         selection: $selectedTense,
-                        options: DrillTense.allCases.map {
-                            SegmentedPillOption(value: $0, title: $0.labelFr)
+                        items: DrillTense.allCases.map {
+                            FilterPillItem(value: $0, label: $0.labelFr)
                         }
                     )
                 }
@@ -340,8 +340,17 @@ struct ConjugationDrillView: View {
                 VStack(spacing: 16) {
                     // Tense + Unit Pill
                     HStack {
-                        let tensePalette: DomainPalette = q.tense == .imperatif ? .violet : .blue
-                        Text(q.tense == .imperatif ? "IMPÉRATIF" : "PRÉSENT")
+                        let tensePalette: DomainPalette = {
+                            switch q.tense {
+                            case .present: return .blue
+                            case .passeCompose: return .emerald
+                            case .imparfait: return .amber
+                            case .futur: return .indigo
+                            case .imperatif: return .violet
+                            case .mixed, .mixedA2: return .blue
+                            }
+                        }()
+                        Text(q.tense.badgeLabel)
                             .font(.system(size: 10.5, weight: .heavy))
                             .foregroundStyle(tensePalette.text)
                             .padding(.horizontal, 8)

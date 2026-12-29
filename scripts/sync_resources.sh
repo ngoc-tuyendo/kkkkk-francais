@@ -18,6 +18,9 @@ for lvl_dir in "$ROOT/data/levels/"*; do
     if [[ -f "$lvl_dir/cd_transcripts.json" ]]; then
       cp "$lvl_dir/cd_transcripts.json" "$DEST/cd_transcripts_${lvl_id}.json"
     fi
+    if [[ -f "$lvl_dir/bilan.json" ]]; then
+      cp "$lvl_dir/bilan.json" "$DEST/bilan_${lvl_id}.json"
+    fi
     # Copy all available unit JSONs for this level
     if [[ -d "$lvl_dir/units" ]]; then
       for ufile in "$lvl_dir/units/"*.json(N); do

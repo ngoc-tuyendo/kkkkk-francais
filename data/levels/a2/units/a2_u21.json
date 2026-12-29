@@ -1,0 +1,1088 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u21",
+  "unitNumber": 21,
+  "moduleId": "a2_m04",
+  "titleFr": "Situer dans le temps (il y a, depuis, dans, pendant, en, pour)",
+  "titleVi": "Định vị thời gian (il y a, depuis, dans, pendant, en, pour)",
+  "subtitleVi": "Học cách sử dụng các từ chỉ thời gian trong tiếng Pháp như il y a, depuis, dans, pendant, en và pour.",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    49,
+    50,
+    51
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_prepositions"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u18",
+    "a2_u09"
+  ],
+  "nextInSpiralUnitIds": [
+    "a2_u26",
+    "b2_u01"
+  ],
+  "autoEvaluationIds": [
+    "a2_ae_17"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Đơn vị này hướng dẫn cách xác định thời gian trong quá khứ, hiện tại và tương lai thông qua các giới từ và cụm từ chỉ thời gian.",
+    "tables": [],
+    "rules": [
+      {
+        "id": "a2_u21_rule_01",
+        "kind": "rule",
+        "bodyFr": "Il y a indique un point dans le passé où a eu lieu l’action. En début de phrase il y a ... que indique une durée qui a commencée dans le passé et continue dans le présent.",
+        "bodyVi": "Dùng 'il y a' để chỉ một thời điểm trong quá khứ. Cấu trúc 'il y a ... que' ở đầu câu chỉ khoảng thời gian bắt đầu trong quá khứ và kéo dài đến hiện tại.",
+        "titleFr": "Il y a",
+        "titleVi": "Il y a",
+        "examples": [
+          {
+            "fr": "J'ai vu Marc il y a 3 jours.",
+            "vi": "Tôi đã gặp Marc cách đây 3 ngày.",
+            "highlight": "il y a"
+          },
+          {
+            "fr": "Il y a douze ans que j'habite ici.",
+            "vi": "Tôi đã sống ở đây được 12 năm rồi.",
+            "highlight": "Il y a ... que"
+          }
+        ]
+      },
+      {
+        "id": "a2_u21_rule_02",
+        "kind": "rule",
+        "bodyFr": "Depuis indique une durée qui a commencé dans le passé et continue dans le présent.",
+        "bodyVi": "Dùng 'depuis' để chỉ hành động bắt đầu trong quá khứ và vẫn đang tiếp diễn ở hiện tại.",
+        "titleFr": "Depuis",
+        "titleVi": "Depuis",
+        "examples": [
+          {
+            "fr": "J'habite ici depuis douze ans.",
+            "vi": "Tôi sống ở đây từ 12 năm nay.",
+            "highlight": "depuis"
+          }
+        ]
+      },
+      {
+        "id": "a2_u21_rule_03",
+        "kind": "rule",
+        "bodyFr": "Dans indique un point dans l’avenir.",
+        "bodyVi": "Dùng 'dans' để chỉ một thời điểm trong tương lai.",
+        "titleFr": "Dans",
+        "titleVi": "Dans",
+        "examples": [
+          {
+            "fr": "Je vais au Canada dans un mois.",
+            "vi": "Tôi sẽ đi Canada trong một tháng nữa.",
+            "highlight": "dans"
+          }
+        ]
+      },
+      {
+        "id": "a2_u21_rule_04",
+        "kind": "rule",
+        "bodyFr": "Pendant indique une durée, le temps qui s’écoule.",
+        "bodyVi": "Dùng 'pendant' để chỉ khoảng thời gian diễn ra và hoàn tất một hành động.",
+        "titleFr": "Pendant",
+        "titleVi": "Pendant",
+        "examples": [
+          {
+            "fr": "Elle a parlé pendant une heure.",
+            "vi": "Cô ấy đã nói chuyện trong suốt một tiếng.",
+            "highlight": "pendant"
+          }
+        ]
+      },
+      {
+        "id": "a2_u21_rule_05",
+        "kind": "rule",
+        "bodyFr": "En indique la durée nécessaire à la réalisation d’une action.",
+        "bodyVi": "Dùng 'en' để chỉ thời gian cần thiết để hoàn thành một hành động.",
+        "titleFr": "En",
+        "titleVi": "En",
+        "examples": [
+          {
+            "fr": "Je fais mes devoirs en une heure.",
+            "vi": "Tôi làm bài tập trong vòng một tiếng.",
+            "highlight": "en"
+          }
+        ]
+      },
+      {
+        "id": "a2_u21_rule_06",
+        "kind": "rule",
+        "bodyFr": "Pour indique une durée dans l’intention (le projet).",
+        "bodyVi": "Dùng 'pour' để chỉ khoảng thời gian dự kiến cho một kế hoạch, dự định.",
+        "titleFr": "Pour",
+        "titleVi": "Pour",
+        "examples": [
+          {
+            "fr": "Il vient en vacances chez nous pour quinze jours.",
+            "vi": "Anh ấy đến nhà chúng tôi nghỉ mát trong 15 ngày.",
+            "highlight": "pour"
+          }
+        ]
+      },
+      {
+        "id": "a2_u21_rule_07",
+        "kind": "attention",
+        "bodyFr": "Il y a ... que peut être remplacé par Ça fait ... que.",
+        "bodyVi": "Cấu trúc 'il y a ... que' có thể thay thế bằng 'Ça fait ... que'.",
+        "titleFr": "Attention",
+        "titleVi": "Chú ý",
+        "examples": [
+          {
+            "fr": "Il y a douze ans que j'habite ici. = Ça fait douze ans que j'habite ici.",
+            "vi": "Tôi đã sống ở đây 12 năm."
+          }
+        ]
+      },
+      {
+        "id": "a2_u21_rule_08",
+        "kind": "tip_vi",
+        "bodyFr": "Faites attention à la distinction entre 'dans' (futur) et 'en' (durée nécessaire). En vietnamien, les deux peuvent parfois se traduire de manière similaire, mais leur fonction grammaticale en français est différente.",
+        "bodyVi": "Cần phân biệt rõ 'dans' (dùng cho tương lai: trong vòng bao lâu nữa) và 'en' (thời gian cần thiết để làm xong việc gì), tránh nhầm lẫn với cách dùng từ 'trong' của tiếng Việt.",
+        "titleFr": "Mẹo cho người Việt",
+        "titleVi": "Mẹo cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u21_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec il y a ou dans.",
+      "instructionVi": "Điền il y a hoặc dans vào chỗ trống.",
+      "sourcePage": 49,
+      "grammarTag": "il_y_a_vs_dans",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u21_ex01_i01",
+            "template": "1 Il est arrivé ___ une semaine et il repart ___ deux jours.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il y a"
+                ]
+              },
+              {
+                "accepted": [
+                  "dans"
+                ]
+              }
+            ],
+            "explanationVi": "Khoảng thời gian trong quá khứ dùng 'il y a', thời điểm trong tương lai dùng 'dans'."
+          },
+          {
+            "id": "a2_u21_ex01_i02",
+            "template": "2 Je reçois ma nouvelle bicyclette ___ un mois.",
+            "blanks": [
+              {
+                "accepted": [
+                  "dans"
+                ]
+              }
+            ],
+            "explanationVi": "Nhận xe đạp trong tương lai nên dùng 'dans'."
+          },
+          {
+            "id": "a2_u21_ex01_i03",
+            "template": "3 Ils se sont appelés ___ deux heures.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il y a"
+                ]
+              }
+            ],
+            "explanationVi": "Hành động gọi điện đã xảy ra trong quá khứ nên dùng 'il y a'."
+          },
+          {
+            "id": "a2_u21_ex01_i04",
+            "template": "4 Elle rentre du travail ___ une demi-heure.",
+            "blanks": [
+              {
+                "accepted": [
+                  "dans"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ thời điểm trong tương lai gần dùng 'dans'."
+          },
+          {
+            "id": "a2_u21_ex01_i05",
+            "template": "5 Il va arriver ___ deux minutes.",
+            "blanks": [
+              {
+                "accepted": [
+                  "dans"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ tương lai gần dùng 'dans'."
+          },
+          {
+            "id": "a2_u21_ex01_i06",
+            "template": "6 Elle s'est endormie ___ un quart d'heure.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il y a"
+                ]
+              }
+            ],
+            "explanationVi": "Quá khứ gần dùng 'il y a'."
+          },
+          {
+            "id": "a2_u21_ex01_i07",
+            "template": "7 Ils ont mangé une glace ___ une heure.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il y a"
+                ]
+              }
+            ],
+            "explanationVi": "Quá khứ gần dùng 'il y a'."
+          },
+          {
+            "id": "a2_u21_ex01_i08",
+            "template": "8 J'ai reçu cette lettre ___ deux jours.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il y a"
+                ]
+              }
+            ],
+            "explanationVi": "Hành động nhận thư đã xảy ra trong quá khứ."
+          },
+          {
+            "id": "a2_u21_ex01_i09",
+            "template": "9 Marion m'a donné ce cadeau ___ une heure.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il y a"
+                ]
+              }
+            ],
+            "explanationVi": "Hành động trong quá khứ dùng 'il y a'."
+          },
+          {
+            "id": "a2_u21_ex01_i10",
+            "template": "10 Elle va recevoir son paquet ___ deux jours.",
+            "blanks": [
+              {
+                "accepted": [
+                  "dans"
+                ]
+              }
+            ],
+            "explanationVi": "Tương lai dùng 'dans'."
+          }
+        ]
+      },
+      "points": 10,
+      "example": {
+        "promptFr": "Il est arrivé ___ une semaine et il repart ___ deux jours.",
+        "answerFr": "Il est arrivé il y a une semaine et il repart dans deux jours.",
+        "noteVi": "Il y a chỉ quá khứ, dans chỉ tương lai."
+      }
+    },
+    {
+      "id": "a2_u21_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec pendant ou depuis.",
+      "instructionVi": "Điền pendant hoặc depuis vào chỗ trống.",
+      "sourcePage": 49,
+      "grammarTag": "pendant_vs_depuis",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u21_ex02_i01",
+            "template": "1 Il a téléphoné ___ une heure.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pendant"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ khoảng thời gian diễn ra hành động trong quá khứ."
+          },
+          {
+            "id": "a2_u21_ex02_i02",
+            "template": "2 Elle est mariée ___ 10 ans.",
+            "blanks": [
+              {
+                "accepted": [
+                  "depuis"
+                ]
+              }
+            ],
+            "explanationVi": "Hành động kết hôn kéo dài từ quá khứ đến hiện tại."
+          },
+          {
+            "id": "a2_u21_ex02_i03",
+            "template": "3 Ils dansent ___ le début de la soirée.",
+            "blanks": [
+              {
+                "accepted": [
+                  "depuis"
+                ]
+              }
+            ],
+            "explanationVi": "Bắt đầu từ thời điểm trong quá khứ và vẫn tiếp tục."
+          },
+          {
+            "id": "a2_u21_ex02_i04",
+            "template": "4 Hier, il a plu ___ toute la journée.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pendant"
+                ]
+              }
+            ],
+            "explanationVi": "Toàn bộ thời gian diễn ra sự việc đã qua dùng 'pendant'."
+          },
+          {
+            "id": "a2_u21_ex02_i05",
+            "template": "5 Je l'attends ___ trois quarts d'heure et il n'est toujours pas là.",
+            "blanks": [
+              {
+                "accepted": [
+                  "depuis"
+                ]
+              }
+            ],
+            "explanationVi": "Hành động chờ đợi bắt đầu từ quá khứ và vẫn tiếp tục."
+          },
+          {
+            "id": "a2_u21_ex02_i06",
+            "template": "6 Je ne le vois plus ___ des mois.",
+            "blanks": [
+              {
+                "accepted": [
+                  "depuis"
+                ]
+              }
+            ],
+            "explanationVi": "Trạng thái kéo dài đến hiện tại dùng 'depuis'."
+          },
+          {
+            "id": "a2_u21_ex02_i07",
+            "template": "7 Il ne pleut pas ___ des semaines.",
+            "blanks": [
+              {
+                "accepted": [
+                  "depuis"
+                ]
+              }
+            ],
+            "explanationVi": "Trạng thái kéo dài liên tục từ quá khứ."
+          },
+          {
+            "id": "a2_u21_ex02_i08",
+            "template": "8 Elle pleure ___ le début du film.",
+            "blanks": [
+              {
+                "accepted": [
+                  "depuis"
+                ]
+              }
+            ],
+            "explanationVi": "Bắt đầu từ một mốc trong quá khứ đến hiện tại."
+          },
+          {
+            "id": "a2_u21_ex02_i09",
+            "template": "9 Nous avons dansé ___ toute la soirée.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pendant"
+                ]
+              }
+            ],
+            "explanationVi": "Khoảng thời gian trọn vẹn của hành động đã hoàn tất."
+          },
+          {
+            "id": "a2_u21_ex02_i10",
+            "template": "10 Je l'ai attendu ___ plus de trois heures et il n'est pas venu.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pendant"
+                ]
+              }
+            ],
+            "explanationVi": "Khoảng thời gian đã kết thúc trong quá khứ dùng 'pendant'."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a2_u21_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec il y a ou depuis.",
+      "instructionVi": "Điền il y a hoặc depuis vào chỗ trống.",
+      "sourcePage": 50,
+      "grammarTag": "il_y_a_vs_depuis",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u21_ex03_i01",
+            "template": "1 J'ai fait tomber mon téléphone ___ deux jours et ___ je ne peux plus téléphoner.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il y a"
+                ]
+              },
+              {
+                "accepted": [
+                  "depuis"
+                ]
+              }
+            ],
+            "explanationVi": "Vế đầu chỉ thời điểm trong quá khứ dùng 'il y a', vế sau chỉ trạng thái kéo dài dùng 'depuis'."
+          },
+          {
+            "id": "a2_u21_ex03_i02",
+            "template": "2 Quelqu'un a volé sa bicyclette ___ une semaine et ___ elle va à l'école à pied.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il y a"
+                ]
+              },
+              {
+                "accepted": [
+                  "depuis"
+                ]
+              }
+            ],
+            "explanationVi": "Sự việc xảy ra trong quá khứ dùng 'il y a', hệ quả kéo dài dùng 'depuis'."
+          },
+          {
+            "id": "a2_u21_ex03_i03",
+            "template": "3 Elle a eu mal au ventre ___ trois jours et ___ elle ne mange rien.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il y a"
+                ]
+              },
+              {
+                "accepted": [
+                  "depuis"
+                ]
+              }
+            ],
+            "explanationVi": "Mốc thời gian trong quá khứ dùng 'il y a', hành động tiếp diễn dùng 'depuis'."
+          },
+          {
+            "id": "a2_u21_ex03_i04",
+            "template": "4 Je conduis avec mon père ___ deux ans mais j'ai passé mon permis de conduire ___ dix jours.",
+            "blanks": [
+              {
+                "accepted": [
+                  "depuis"
+                ]
+              },
+              {
+                "accepted": [
+                  "il y a"
+                ]
+              }
+            ],
+            "explanationVi": "Hành động kéo dài dùng 'depuis', mốc thời gian trong quá khứ dùng 'il y a'."
+          },
+          {
+            "id": "a2_u21_ex03_i05",
+            "template": "5 Ils ont gagné un match ___ un an et il n'ont rien gagné ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il y a"
+                ]
+              },
+              {
+                "accepted": [
+                  "depuis"
+                ]
+              }
+            ],
+            "explanationVi": "Mốc quá khứ dùng 'il y a', khoảng thời gian kéo dài đến nay dùng 'depuis'."
+          },
+          {
+            "id": "a2_u21_ex03_i06",
+            "template": "6 Julien et Julie se sont disputés ___ un mois et ils ne se parlent plus ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il y a"
+                ]
+              },
+              {
+                "accepted": [
+                  "depuis"
+                ]
+              }
+            ],
+            "explanationVi": "Sự việc bắt đầu trong quá khứ dùng 'il y a', trạng thái tiếp diễn dùng 'depuis'."
+          },
+          {
+            "id": "a2_u21_ex03_i07",
+            "template": "7 Il est parti au Canada ___ un an et il est de nouveau ici ___ hier.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il y a"
+                ]
+              },
+              {
+                "accepted": [
+                  "depuis"
+                ]
+              }
+            ],
+            "explanationVi": "Mốc thời gian quá khứ dùng 'il y a', mốc bắt đầu tính từ hôm qua dùng 'depuis'."
+          },
+          {
+            "id": "a2_u21_ex03_i08",
+            "template": "8 Marie est en vacances ___ une semaine, elle m'a appelé ___ deux jours.",
+            "blanks": [
+              {
+                "accepted": [
+                  "depuis"
+                ]
+              },
+              {
+                "accepted": [
+                  "il y a"
+                ]
+              }
+            ],
+            "explanationVi": "Trạng thái kéo dài dùng 'depuis', thời điểm trong quá khứ dùng 'il y a'."
+          },
+          {
+            "id": "a2_u21_ex03_i09",
+            "template": "9 Il fait du piano ___ dix ans et il a commencé à faire des concerts ___ un an.",
+            "blanks": [
+              {
+                "accepted": [
+                  "depuis"
+                ]
+              },
+              {
+                "accepted": [
+                  "il y a"
+                ]
+              }
+            ],
+            "explanationVi": "Thời gian kéo dài dùng 'depuis', mốc quá khứ dùng 'il y a'."
+          },
+          {
+            "id": "a2_u21_ex03_i10",
+            "template": "10 J'ai fini ___ une heure mais j'ai rendu ma feuille ___ 5 mn.",
+            "blanks": [
+              {
+                "accepted": [
+                  "depuis"
+                ]
+              },
+              {
+                "accepted": [
+                  "il y a"
+                ]
+              }
+            ],
+            "explanationVi": "Trạng thái kéo dài dùng 'depuis', thời điểm trong quá khứ dùng 'il y a'."
+          }
+        ]
+      },
+      "points": 20
+    },
+    {
+      "id": "a2_u21_ex04",
+      "exerciseNumber": 4,
+      "type": "sentence_transform",
+      "instructionFr": "Reformule les phrases comme dans l'exemple et associe-les à la photo correspondante.",
+      "instructionVi": "Viết lại các câu theo ví dụ và nối chúng với bức ảnh tương ứng.",
+      "sourcePage": 50,
+      "grammarTag": "il_y_a_que_ca_fait_que",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u21_ex04_i01",
+            "template": "1 Juliette travaille dans cette entreprise depuis de nombreuses années.\n___\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il y a de nombreuses années que Juliette travaille dans cette entreprise.",
+                  "Il y a de nombreuses années que Juliette travaille dans cette entreprise"
+                ]
+              },
+              {
+                "accepted": [
+                  "Ça fait de nombreuses années que Juliette travaille dans cette entreprise.",
+                  "Ca fait de nombreuses années que Juliette travaille dans cette entreprise."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển đổi câu từ 'depuis' sang cấu trúc 'Il y a ... que' và 'Ça fait ... que'."
+          },
+          {
+            "id": "a2_u21_ex04_i02",
+            "template": "2 Les enfants savent lire depuis quelques mois.\n___\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il y a quelques mois que les enfants savent lire.",
+                  "Il y a quelques mois que les enfants savent lire"
+                ]
+              },
+              {
+                "accepted": [
+                  "Ça fait quelques mois que les enfants savent lire.",
+                  "Ca fait quelques mois que les enfants savent lire."
+                ]
+              }
+            ],
+            "explanationVi": "Áp dụng cấu trúc tương đương với khoảng thời gian."
+          },
+          {
+            "id": "a2_u21_ex04_i03",
+            "template": "3 Nous venons en vacances à Bordeaux depuis presque dix ans.\n___\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il y a presque dix ans que nous venons en vacances à Bordeaux.",
+                  "Il y a presque dix ans que nous venons en vacances à Bordeaux"
+                ]
+              },
+              {
+                "accepted": [
+                  "Ça fait presque dix ans que nous venons en vacances à Bordeaux.",
+                  "Ca fait presque dix ans que nous venons en vacances à Bordeaux."
+                ]
+              }
+            ],
+            "explanationVi": "Áp dụng cấu trúc tương đương với thời gian đi nghỉ mát."
+          },
+          {
+            "id": "a2_u21_ex04_i04",
+            "template": "4 Il est malade depuis une semaine.\n___\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il y a une semaine qu’il est malade.",
+                  "Il y a une semaine qu'il est malade."
+                ]
+              },
+              {
+                "accepted": [
+                  "Ça fait une semaine qu’il est malade.",
+                  "Ca fait une semaine qu'il est malade."
+                ]
+              }
+            ],
+            "explanationVi": "Áp dụng cấu trúc tương đương cho tình trạng bệnh."
+          },
+          {
+            "id": "a2_u21_ex04_i05",
+            "template": "5 Elle est absente depuis plusieurs jours.\n___\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il y a plusieurs jours qu’elle est absente.",
+                  "Il y a plusieurs jours qu'elle est absente."
+                ]
+              },
+              {
+                "accepted": [
+                  "Ça fait plusieurs jours qu’elle est absente.",
+                  "Ca fait plusieurs jours qu'elle est absente."
+                ]
+              }
+            ],
+            "explanationVi": "Áp dụng cấu trúc tương đương cho sự vắng mặt."
+          }
+        ]
+      },
+      "points": 12,
+      "example": {
+        "promptFr": "Il est parti depuis cinq ans.",
+        "answerFr": "Il y a cinq ans qu’il est parti.\nÇa fait cinq ans qu’il est parti.",
+        "noteVi": "Dùng cấu trúc il y a ... que hoặc ça fait ... que để diễn tả hành động kéo dài."
+      }
+    },
+    {
+      "id": "a2_u21_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases avec pendant ou pour.",
+      "instructionVi": "Điền pendant hoặc pour vào chỗ trống.",
+      "sourcePage": 51,
+      "grammarTag": "pendant_vs_pour",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u21_ex05_i01",
+            "template": "1 Il s'en va ___ un semestre au Canada. Elle va te téléphoner ___ la fête.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pour"
+                ]
+              },
+              {
+                "accepted": [
+                  "pendant"
+                ]
+              }
+            ],
+            "explanationVi": "'Pour' chỉ dự định thời gian cho chuyến đi, 'pendant' chỉ thời điểm diễn ra song song."
+          },
+          {
+            "id": "a2_u21_ex05_i02",
+            "template": "2 Je vous envoie ___ un semestre en stage à Lille.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pour"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ thời gian dự định cho mục đích thực tập dùng 'pour'."
+          },
+          {
+            "id": "a2_u21_ex05_i03",
+            "template": "3 Chaque année, elle va ___ trois semaines au Club Med.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pour",
+                  "pendant"
+                ]
+              }
+            ],
+            "explanationVi": "Với 'aller / partir' chỉ thời hạn dự kiến của chuyến đi dùng 'pour' (cũng có thể chấp nhận 'pendant')."
+          },
+          {
+            "id": "a2_u21_ex05_i04",
+            "template": "4 Il reste ___ des heures à la fenêtre sans parler.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pendant"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ khoảng thời gian kéo dài của hành động dùng 'pendant'."
+          },
+          {
+            "id": "a2_u21_ex05_i05",
+            "template": "5 Elsa a dormi ___ tout le voyage.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pendant"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ khoảng thời gian diễn ra suốt chuyến đi dùng 'pendant'."
+          },
+          {
+            "id": "a2_u21_ex05_i06",
+            "template": "6 Vous cherchez M. Blanc ? Revenez demain, il est parti ___ l'après-midi.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pour"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ khoảng thời gian dự định vắng mặt trong buổi chiều dùng 'pour'."
+          }
+        ]
+      },
+      "points": 6
+    },
+    {
+      "id": "a2_u21_ex06",
+      "exerciseNumber": 6,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec en ou dans, comme dans l'exemple.",
+      "instructionVi": "Điền en hoặc dans theo ví dụ.",
+      "sourcePage": 51,
+      "grammarTag": "en_vs_dans",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u21_ex06_i01",
+            "template": "1 Cette épreuve doit se faire ___ dix minutes.",
+            "blanks": [
+              {
+                "accepted": [
+                  "en"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ thời gian cần thiết để hoàn thành bài kiểm tra dùng 'en'."
+          },
+          {
+            "id": "a2_u21_ex06_i02",
+            "template": "2 Attends-moi, je suis libre ___ quelques minutes.",
+            "blanks": [
+              {
+                "accepted": [
+                  "dans"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ thời điểm trong tương lai dùng 'dans'."
+          },
+          {
+            "id": "a2_u21_ex06_i03",
+            "template": "3 Ils ont construit cette maison ___ un an.",
+            "blanks": [
+              {
+                "accepted": [
+                  "en"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ thời gian cần thiết để xây xong ngôi nhà dùng 'en'."
+          },
+          {
+            "id": "a2_u21_ex06_i04",
+            "template": "4 ___ dix ans le paysage va être différent.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Dans"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ mốc thời gian trong tương lai dùng 'dans'."
+          },
+          {
+            "id": "a2_u21_ex06_i05",
+            "template": "5 On fait Paris-Lyon ___ trois heures en voiture.",
+            "blanks": [
+              {
+                "accepted": [
+                  "en"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ thời gian cần thiết để hoàn thành chuyến đi dùng 'en'."
+          }
+        ]
+      },
+      "points": 6,
+      "example": {
+        "promptFr": "Je reviens ___ cinq minutes. Il a fait le voyage ___ une heure et demie.",
+        "answerFr": "Je reviens dans cinq minutes. Il a fait le voyage en une heure et demie.",
+        "noteVi": "Dans chỉ tương lai, en chỉ thời gian cần thiết để hoàn thành hành động."
+      }
+    },
+    {
+      "id": "a2_u21_ex07",
+      "exerciseNumber": 7,
+      "type": "matching_pairs",
+      "instructionFr": "Associe le début de la phrase à l'expression de temps correspondante.",
+      "instructionVi": "Nối vế đầu của câu với biểu thức chỉ thời gian tương ứng.",
+      "sourcePage": 51,
+      "grammarTag": "time_expressions_matching",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "pairs": [
+          {
+            "id": "a2_u21_ex07_p1",
+            "left": "1 Son stage est à Orléans, il va louer un appartement",
+            "right": "F pour six mois.",
+            "explanationVi": "Thuê căn hộ dự định trong khoảng thời gian 6 tháng dùng 'pour'."
+          },
+          {
+            "id": "a2_u21_ex07_p2",
+            "left": "2 Il a fait l'aller-retour",
+            "right": "D en un quart d'heure.",
+            "explanationVi": "Thời gian hoàn thành việc đi và về dùng 'en'."
+          },
+          {
+            "id": "a2_u21_ex07_p3",
+            "left": "3 Reste là, je reviens",
+            "right": "E dans cinq minutes.",
+            "explanationVi": "Thời điểm quay lại trong tương lai dùng 'dans'."
+          },
+          {
+            "id": "a2_u21_ex07_p4",
+            "left": "4 Elle a été absente",
+            "right": "B pendant deux semaines.",
+            "explanationVi": "Khoảng thời gian vắng mặt đã qua dùng 'pendant'."
+          },
+          {
+            "id": "a2_u21_ex07_p5",
+            "left": "5 Louise ne fume plus",
+            "right": "C depuis trois mois.",
+            "explanationVi": "Hành động kéo dài từ quá khứ đến hiện tại dùng 'depuis'."
+          },
+          {
+            "id": "a2_u21_ex07_p6",
+            "left": "6 Peter est arrivé en Argentine",
+            "right": "A il y a huit ans.",
+            "explanationVi": "Mốc thời gian trong quá khứ dùng 'il y a'."
+          }
+        ]
+      },
+      "points": 6
+    },
+    {
+      "id": "a2_u21_ex08",
+      "exerciseNumber": 8,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases avec une expression de temps.",
+      "instructionVi": "Điền vào các câu một biểu thức thời gian thích hợp.",
+      "sourcePage": 51,
+      "grammarTag": "mixed_time_expressions",
+      "difficulty": 4,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u21_ex08_i01",
+            "template": "1 Miguel est venu en France ___ un an. Il s'est intéressé à la cuisine française ___ ses années à l'Université. Il a décidé de resté à Paris ___ deux ans. Il a su parler parfaitement le français ___ six mois.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il y a"
+                ]
+              },
+              {
+                "accepted": [
+                  "pendant"
+                ]
+              },
+              {
+                "accepted": [
+                  "pour"
+                ]
+              },
+              {
+                "accepted": [
+                  "en"
+                ]
+              }
+            ],
+            "explanationVi": "Kết hợp linh hoạt các giới từ thời gian theo ngữ cảnh câu."
+          },
+          {
+            "id": "a2_u21_ex08_i02",
+            "template": "2 ___ trois jours c'est l'hiver et pourtant il fait encore beau. Espérons que ce temps se prolonge encore un mois.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Dans"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ thời điểm trong tương lai gần dùng 'dans'."
+          },
+          {
+            "id": "a2_u21_ex08_i03",
+            "template": "3 ___ deux ans que je n'ai pas vu Elise, en fait ___ qu'elle est allée habiter à Londres. Mais nous sommes restées en contact ___ tout ce temps ! Nous avons décidé de nous revoir moins d'un mois, ___ la période de Noël.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il y a",
+                  "Ça fait",
+                  "Ca fait"
+                ]
+              },
+              {
+                "accepted": [
+                  "depuis"
+                ]
+              },
+              {
+                "accepted": [
+                  "pendant"
+                ]
+              },
+              {
+                "accepted": [
+                  "pendant"
+                ]
+              }
+            ],
+            "explanationVi": "Sử dụng các cấu trúc chỉ thời gian tương ứng cho từng vế."
+          },
+          {
+            "id": "a2_u21_ex08_i04",
+            "template": "4 Ils se sont rencontrés ___ deux jours et ils s'entendent si bien qu'ils ont l'impression qu'ils se connaissent ___ dix ans.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il y a"
+                ]
+              },
+              {
+                "accepted": [
+                  "depuis"
+                ]
+              }
+            ],
+            "explanationVi": "Mốc quá khứ dùng 'il y a', khoảng thời gian kéo dài dùng 'depuis'."
+          },
+          {
+            "id": "a2_u21_ex08_i05",
+            "template": "5 ___ un an que Mathieu grandit rapidement. ___ trois mois il a acheté 2 fois des chaussures.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il y a",
+                  "Ça fait",
+                  "Ca fait"
+                ]
+              },
+              {
+                "accepted": [
+                  "Il y a",
+                  "Ça fait",
+                  "Ca fait"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng cấu trúc chỉ khoảng thời gian kéo dài ở đầu câu."
+          }
+        ]
+      },
+      "points": 14
+    }
+  ]
+}

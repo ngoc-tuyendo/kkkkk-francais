@@ -34,25 +34,45 @@
         "titleFr": "Le verbe avoir au présent",
         "titleVi": "Bảng chia động từ avoir ở thì hiện tại",
         "headers": [
-          "Personne",
-          "Singulier",
-          "Pluriel"
+          "Tiếng Pháp",
+          "Nghĩa tiếng Việt"
         ],
         "rows": [
           [
-            "1ère pers.",
             "J’ai",
-            "Nous avons"
+            "Tôi có"
           ],
           [
-            "2ème pers.",
             "Tu as",
-            "Vous avez"
+            "Bạn có"
           ],
           [
-            "3ème pers.",
-            "Il / Elle / On a",
-            "Ils / Elles ont"
+            "Il a",
+            "Anh ấy có"
+          ],
+          [
+            "Elle a",
+            "Cô ấy có"
+          ],
+          [
+            "On a",
+            "Chúng ta / Người ta có"
+          ],
+          [
+            "Nous avons",
+            "Chúng tôi có"
+          ],
+          [
+            "Vous avez",
+            "Các bạn / Ngài có"
+          ],
+          [
+            "Ils ont",
+            "Họ (nam) có"
+          ],
+          [
+            "Elles ont",
+            "Họ (nữ) có"
           ]
         ]
       }

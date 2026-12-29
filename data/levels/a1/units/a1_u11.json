@@ -34,35 +34,35 @@
         "titleFr": "La construction de la forme négative",
         "titleVi": "Bảng cấu trúc câu phủ định",
         "headers": [
-          "Cas",
-          "Structure",
-          "Forme affirmative",
-          "Forme négative"
+          "Khẳng định",
+          "Phủ định",
+          "Cấu trúc & Nghĩa (Phủ định)"
         ],
         "rows": [
           [
-            "Verbe (consonne initiale)",
-            "ne + verbe + pas",
             "Il regarde le film.",
-            "Il ne regarde pas le film."
+            "Il ne regarde pas le film.",
+            "ne + V + pas · Anh ấy không xem phim."
           ],
           [
-            "Verbe (voyelle / h muet)",
-            "n' + verbe + pas",
             "Il aime le ski.",
-            "Il n'aime pas le ski."
+            "Il n'aime pas le ski.",
+            "n' + V + pas (nguyên âm/h câm) · Anh ấy không thích trượt tuyết."
           ],
           [
-            "Présentatif c'est",
-            "ce n'est pas",
             "C'est une voiture.",
-            "Ce n'est pas une voiture."
+            "Ce n'est pas une voiture.",
+            "ce n'est pas · Đó không phải là một chiếc ô tô."
           ],
           [
-            "Articles indéfinis / partitifs",
-            "ne ... pas de / d'",
             "J'ai des frères.",
-            "Je n'ai pas de frères."
+            "Je n'ai pas de frères.",
+            "ne ... pas de (phụ âm) · Tôi không có anh/em trai."
+          ],
+          [
+            "J'ai des amis.",
+            "Je n'ai pas d'amis.",
+            "ne ... pas d' (nguyên âm) · Tôi không có bạn bè."
           ]
         ]
       }

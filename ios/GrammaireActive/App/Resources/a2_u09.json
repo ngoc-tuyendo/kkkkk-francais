@@ -1,0 +1,1609 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u09",
+  "unitNumber": 9,
+  "moduleId": "a2_m02",
+  "titleFr": "Le participe passé et le passé composé",
+  "titleVi": "Phân từ quá khứ và thì Passé composé",
+  "subtitleVi": "Học cách tạo phân từ quá khứ và chia thì Passé composé với avoir và être.",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    19,
+    20,
+    21,
+    22,
+    92,
+    93
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_verbs_aux",
+    "concept_tenses"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u01",
+    "a1_u06",
+    "a1_u31"
+  ],
+  "nextInSpiralUnitIds": [
+    "a2_u10",
+    "a2_u26",
+    "b1_u03"
+  ],
+  "autoEvaluationIds": [
+    "a2_ae_09",
+    "a2_ae_10"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Bài học hướng dẫn cách thành lập phân từ quá khứ (participe passé) và cách sử dụng thì quá khứ kép (passé composé) với trợ động từ avoir hoặc être.",
+    "tables": [
+      {
+        "id": "a2_u09_tbl_01",
+        "titleFr": "Le participe passé",
+        "titleVi": "Phân từ quá khứ",
+        "headers": [
+          "INFINITIF",
+          "PARTICIPE PASSÉ"
+        ],
+        "rows": [
+          [
+            "Parler",
+            "parl -é"
+          ],
+          [
+            "Aller",
+            "all -é"
+          ],
+          [
+            "Entendre",
+            "entend -u"
+          ],
+          [
+            "Vendre",
+            "vend -u"
+          ],
+          [
+            "Ecrire",
+            "écr -it"
+          ],
+          [
+            "Choisir",
+            "chois -i"
+          ],
+          [
+            "Partir",
+            "part -i"
+          ],
+          [
+            "Pouvoir",
+            "p -u"
+          ],
+          [
+            "Croire",
+            "cr -u"
+          ]
+        ]
+      },
+      {
+        "id": "a2_u09_tbl_02",
+        "titleFr": "MANGER",
+        "titleVi": "Chia động từ Manger với Avoir",
+        "headers": [
+          "Tiếng Pháp",
+          "Nghĩa tiếng Việt"
+        ],
+        "rows": [
+          [
+            "J'ai mangé",
+            "Tôi đã ăn"
+          ],
+          [
+            "Tu as mangé",
+            "Bạn đã ăn"
+          ],
+          [
+            "Il a mangé",
+            "Anh ấy đã ăn"
+          ],
+          [
+            "Elle a mangé",
+            "Cô ấy đã ăn"
+          ],
+          [
+            "On a mangé",
+            "Chúng ta / Người ta đã ăn"
+          ],
+          [
+            "Nous avons mangé",
+            "Chúng tôi đã ăn"
+          ],
+          [
+            "Vous avez mangé",
+            "Các bạn / Ngài đã ăn"
+          ],
+          [
+            "Ils ont mangé",
+            "Họ (nam) đã ăn"
+          ],
+          [
+            "Elles ont mangé",
+            "Họ (nữ) đã ăn"
+          ]
+        ]
+      },
+      {
+        "id": "a2_u09_tbl_03",
+        "titleFr": "PARTIR",
+        "titleVi": "Chia động từ Partir với Être",
+        "headers": [
+          "Tiếng Pháp",
+          "Nghĩa tiếng Việt"
+        ],
+        "rows": [
+          [
+            "Je suis parti",
+            "Tôi đã rời đi (nam)"
+          ],
+          [
+            "Je suis partie",
+            "Tôi đã rời đi (nữ)"
+          ],
+          [
+            "Tu es parti",
+            "Bạn đã rời đi (nam)"
+          ],
+          [
+            "Tu es partie",
+            "Bạn đã rời đi (nữ)"
+          ],
+          [
+            "Il est parti",
+            "Anh ấy đã rời đi"
+          ],
+          [
+            "Elle est partie",
+            "Cô ấy đã rời đi"
+          ],
+          [
+            "On est partis",
+            "Chúng ta đã rời đi"
+          ],
+          [
+            "Nous sommes partis",
+            "Chúng tôi đã rời đi (nam / hỗn hợp)"
+          ],
+          [
+            "Nous sommes parties",
+            "Chúng tôi đã rời đi (nữ)"
+          ],
+          [
+            "Vous êtes parti",
+            "Ngài đã rời đi (1 người nam lịch sự)"
+          ],
+          [
+            "Vous êtes partis",
+            "Các bạn đã rời đi (số nhiều)"
+          ],
+          [
+            "Ils sont partis",
+            "Họ đã rời đi (nam / hỗn hợp)"
+          ],
+          [
+            "Elles sont parties",
+            "Họ đã rời đi (nữ)"
+          ]
+        ]
+      },
+      {
+        "id": "a2_u09_tbl_04",
+        "titleFr": "AVOIR",
+        "titleVi": "Trợ động từ Avoir ở Passé composé",
+        "headers": [
+          "Tiếng Pháp",
+          "Nghĩa tiếng Việt"
+        ],
+        "rows": [
+          [
+            "J'ai eu",
+            "Tôi đã có"
+          ],
+          [
+            "Tu as eu",
+            "Bạn đã có"
+          ],
+          [
+            "Il a eu",
+            "Anh ấy đã có"
+          ],
+          [
+            "Elle a eu",
+            "Cô ấy đã có"
+          ],
+          [
+            "On a eu",
+            "Chúng ta / Người ta đã có"
+          ],
+          [
+            "Nous avons eu",
+            "Chúng tôi đã có"
+          ],
+          [
+            "Vous avez eu",
+            "Các bạn / Ngài đã có"
+          ],
+          [
+            "Ils ont eu",
+            "Họ (nam) đã có"
+          ],
+          [
+            "Elles ont eu",
+            "Họ (nữ) đã có"
+          ]
+        ]
+      },
+      {
+        "id": "a2_u09_tbl_05",
+        "titleFr": "ÊTRE",
+        "titleVi": "Trợ động từ Être ở Passé composé",
+        "headers": [
+          "Tiếng Pháp",
+          "Nghĩa tiếng Việt"
+        ],
+        "rows": [
+          [
+            "J'ai été",
+            "Tôi đã là / đã ở"
+          ],
+          [
+            "Tu as été",
+            "Bạn đã là / đã ở"
+          ],
+          [
+            "Il a été",
+            "Anh ấy đã là / đã ở"
+          ],
+          [
+            "Elle a été",
+            "Cô ấy đã là / đã ở"
+          ],
+          [
+            "On a été",
+            "Chúng ta / Người ta đã là / đã ở"
+          ],
+          [
+            "Nous avons été",
+            "Chúng tôi đã là / đã ở"
+          ],
+          [
+            "Vous avez été",
+            "Các bạn / Ngài đã là / đã ở"
+          ],
+          [
+            "Ils ont été",
+            "Họ (nam) đã là / đã ở"
+          ],
+          [
+            "Elles ont été",
+            "Họ (nữ) đã là / đã ở"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a2_u09_rule_01",
+        "kind": "rule",
+        "bodyFr": "Verbes en -er -> désinence -é, Verbes en -ir -> désinence -i, Verbes en -oir/-re -> désinence -u.",
+        "bodyVi": "Động từ nhóm -er đổi thành -é, nhóm -ir thành -i, và nhóm -oir/-re thành -u.",
+        "titleFr": "Formation du participe passé",
+        "titleVi": "Cách thành lập phân từ quá khứ",
+        "examples": [
+          {
+            "fr": "Parler -> parlé",
+            "vi": "Nói -> đã nói"
+          },
+          {
+            "fr": "Finir -> fini",
+            "vi": "Hoàn thành -> đã hoàn thành"
+          }
+        ]
+      },
+      {
+        "id": "a2_u09_rule_02",
+        "kind": "attention",
+        "bodyFr": "Avoir -> eu, Être -> été, Venir -> venu, Vendre -> vendu, Mettre -> mis, Prendre -> pris, Comprendre -> compris, Faire -> fait.",
+        "bodyVi": "Các dạng phân từ quá khứ bất quy tắc thường gặp cần học thuộc lòng.",
+        "titleFr": "Attention !",
+        "titleVi": "Chú ý !",
+        "examples": [
+          {
+            "fr": "Faire -> fait",
+            "vi": "Làm -> đã làm"
+          }
+        ]
+      },
+      {
+        "id": "a2_u09_rule_03",
+        "kind": "rule",
+        "bodyFr": "On forme le passé composé avec l'auxiliaire avoir ou être au présent + le participe passé.",
+        "bodyVi": "Thì passé composé được cấu tạo bằng trợ động từ avoir hoặc être ở thì hiện tại cộng với phân từ quá khứ.",
+        "titleFr": "Le passé composé",
+        "titleVi": "Thì Passé composé",
+        "examples": [
+          {
+            "fr": "J'ai mangé",
+            "vi": "Tôi đã ăn"
+          }
+        ]
+      },
+      {
+        "id": "a2_u09_rule_04",
+        "kind": "attention",
+        "bodyFr": "On utilise l'auxiliaire être avec : Les verbes de mouvement (sortir, aller, venir...), les verbes de changement d'état (devenir, naître...), et les verbes pronominaux.",
+        "bodyVi": "Dùng trợ động từ être với các động từ chỉ sự di chuyển, thay đổi trạng thái và động từ phản thân.",
+        "titleFr": "Attention aux verbes avec être",
+        "titleVi": "Chú ý các động từ đi với Être",
+        "examples": [
+          {
+            "fr": "Je suis allé.",
+            "vi": "Tôi đã đi (người nói là nam)."
+          },
+          {
+            "fr": "Je suis allée.",
+            "vi": "Tôi đã đi (người nói là nữ)."
+          }
+        ]
+      },
+      {
+        "id": "a2_u09_rule_05",
+        "kind": "tip_vi",
+        "bodyFr": "Attention à bien accorder le participe passé avec le sujet quand on utilise l'auxiliaire être (ex: elle est partie).",
+        "bodyVi": "Khi dùng trợ động từ être, đừng quên thêm 'e' hoặc 's' vào phân từ quá khứ nếu chủ ngữ là giống cái hoặc số nhiều.",
+        "titleFr": "Mẹo cho người Việt",
+        "titleVi": "Mẹo ghi nhớ cho người Việt",
+        "examples": [
+          {
+            "fr": "Elle est partie",
+            "vi": "Cô ấy đã đi (thêm e vì chủ ngữ nữ)"
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u09_ex01",
+      "exerciseNumber": 1,
+      "type": "matching_pairs",
+      "instructionFr": "Associe les infinitifs et les participes passés.",
+      "instructionVi": "Nối các động từ nguyên thể với phân từ quá khứ tương ứng.",
+      "sourcePage": 19,
+      "grammarTag": "participe_passe",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "pairs": [
+          {
+            "id": "a2_u09_ex01_p1",
+            "left": "1 Traduire",
+            "right": "c traduit",
+            "explanationVi": "Traduire có phân từ quá khứ bất quy tắc là traduit."
+          },
+          {
+            "id": "a2_u09_ex01_p2",
+            "left": "2 Dormir",
+            "right": "e dormi",
+            "explanationVi": "Dormir (nhóm -ir) có phân từ quá khứ tận cùng là -i."
+          },
+          {
+            "id": "a2_u09_ex01_p3",
+            "left": "3 Pouvoir",
+            "right": "h pu",
+            "explanationVi": "Pouvoir có phân từ quá khứ là pu."
+          },
+          {
+            "id": "a2_u09_ex01_p4",
+            "left": "4 Manger",
+            "right": "g mangé",
+            "explanationVi": "Manger (nhóm -er) chuyển thành mangé."
+          },
+          {
+            "id": "a2_u09_ex01_p5",
+            "left": "5 Dire",
+            "right": "b dit",
+            "explanationVi": "Dire có phân từ quá khứ là dit."
+          },
+          {
+            "id": "a2_u09_ex01_p6",
+            "left": "6 Savoir",
+            "right": "d su",
+            "explanationVi": "Savoir có phân từ quá khứ là su."
+          },
+          {
+            "id": "a2_u09_ex01_p7",
+            "left": "7 Sortir",
+            "right": "f sorti",
+            "explanationVi": "Sortir có phân từ quá khứ là sorti."
+          },
+          {
+            "id": "a2_u09_ex01_p8",
+            "left": "8 Venir",
+            "right": "l venu",
+            "explanationVi": "Venir có phân từ quá khứ là venu."
+          },
+          {
+            "id": "a2_u09_ex01_p9",
+            "left": "9 Devoir",
+            "right": "i du",
+            "explanationVi": "Devoir có phân từ quá khứ là du."
+          },
+          {
+            "id": "a2_u09_ex01_p10",
+            "left": "10 Faire",
+            "right": "a fait",
+            "explanationVi": "Faire có phân từ quá khứ là fait."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a2_u09_ex02",
+      "exerciseNumber": 2,
+      "type": "inline_choice",
+      "instructionFr": "Auxiliaire être ou avoir au passé composé ? Coche la bonne réponse pour chaque verbe.",
+      "instructionVi": "Chọn trợ động từ être hay avoir ở passé composé cho mỗi động từ.",
+      "sourcePage": 20,
+      "grammarTag": "auxiliaire_etre_avoir",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u09_ex02_i01",
+            "beforeBlank": "1 avoir",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "avoir",
+            "afterBlank": "",
+            "explanationVi": "Động từ avoir dùng trợ động từ avoir."
+          },
+          {
+            "id": "a2_u09_ex02_i02",
+            "beforeBlank": "2 boire",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "avoir",
+            "afterBlank": "",
+            "explanationVi": "Boire dùng trợ động từ avoir."
+          },
+          {
+            "id": "a2_u09_ex02_i03",
+            "beforeBlank": "3 devoir",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "avoir",
+            "afterBlank": "",
+            "explanationVi": "Devoir dùng trợ động từ avoir."
+          },
+          {
+            "id": "a2_u09_ex02_i04",
+            "beforeBlank": "4 pouvoir",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "avoir",
+            "afterBlank": "",
+            "explanationVi": "Pouvoir dùng trợ động từ avoir."
+          },
+          {
+            "id": "a2_u09_ex02_i05",
+            "beforeBlank": "5 être",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "avoir",
+            "afterBlank": "",
+            "explanationVi": "Être dùng trợ động từ avoir."
+          },
+          {
+            "id": "a2_u09_ex02_i06",
+            "beforeBlank": "6 dire",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "avoir",
+            "afterBlank": "",
+            "explanationVi": "Dire dùng trợ động từ avoir."
+          },
+          {
+            "id": "a2_u09_ex02_i07",
+            "beforeBlank": "7 mettre",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "avoir",
+            "afterBlank": "",
+            "explanationVi": "Mettre dùng trợ động từ avoir."
+          },
+          {
+            "id": "a2_u09_ex02_i08",
+            "beforeBlank": "8 faire",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "avoir",
+            "afterBlank": "",
+            "explanationVi": "Faire dùng trợ động từ avoir."
+          },
+          {
+            "id": "a2_u09_ex02_i09",
+            "beforeBlank": "9 prendre",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "avoir",
+            "afterBlank": "",
+            "explanationVi": "Prendre dùng trợ động từ avoir."
+          },
+          {
+            "id": "a2_u09_ex02_i10",
+            "beforeBlank": "10 vendre",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "avoir",
+            "afterBlank": "",
+            "explanationVi": "Vendre dùng trợ động từ avoir."
+          },
+          {
+            "id": "a2_u09_ex02_i11",
+            "beforeBlank": "11 vouloir",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "avoir",
+            "afterBlank": "",
+            "explanationVi": "Vouloir dùng trợ động từ avoir."
+          },
+          {
+            "id": "a2_u09_ex02_i12",
+            "beforeBlank": "12 aller",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "être",
+            "afterBlank": "",
+            "explanationVi": "Aller là động từ chỉ chuyển động nên dùng être."
+          },
+          {
+            "id": "a2_u09_ex02_i13",
+            "beforeBlank": "13 venir",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "être",
+            "afterBlank": "",
+            "explanationVi": "Venir dùng trợ động từ être."
+          },
+          {
+            "id": "a2_u09_ex02_i14",
+            "beforeBlank": "14 sortir",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "être",
+            "afterBlank": "",
+            "explanationVi": "Sortir dùng trợ động từ être."
+          },
+          {
+            "id": "a2_u09_ex02_i15",
+            "beforeBlank": "15 naître",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "être",
+            "afterBlank": "",
+            "explanationVi": "Naître chỉ sự thay đổi trạng thái nên dùng être."
+          },
+          {
+            "id": "a2_u09_ex02_i16",
+            "beforeBlank": "16 mourir",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "être",
+            "afterBlank": "",
+            "explanationVi": "Mourir dùng trợ động từ être."
+          },
+          {
+            "id": "a2_u09_ex02_i17",
+            "beforeBlank": "17 téléphoner",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "avoir",
+            "afterBlank": "",
+            "explanationVi": "Téléphoner dùng trợ động từ avoir."
+          },
+          {
+            "id": "a2_u09_ex02_i18",
+            "beforeBlank": "18 réfléchir",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "avoir",
+            "afterBlank": "",
+            "explanationVi": "Réfléchir dùng trợ động từ avoir."
+          },
+          {
+            "id": "a2_u09_ex02_i19",
+            "beforeBlank": "19 attendre",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "avoir",
+            "afterBlank": "",
+            "explanationVi": "Attendre dùng trợ động từ avoir."
+          },
+          {
+            "id": "a2_u09_ex02_i20",
+            "beforeBlank": "20 travailler",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "avoir",
+            "afterBlank": "",
+            "explanationVi": "Travailler dùng trợ động từ avoir."
+          },
+          {
+            "id": "a2_u09_ex02_i21",
+            "beforeBlank": "21 finir",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "avoir",
+            "afterBlank": "",
+            "explanationVi": "Finir dùng trợ động từ avoir."
+          },
+          {
+            "id": "a2_u09_ex02_i22",
+            "beforeBlank": "22 décevoir",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "avoir",
+            "afterBlank": "",
+            "explanationVi": "Décevoir dùng trợ động từ avoir."
+          },
+          {
+            "id": "a2_u09_ex02_i23",
+            "beforeBlank": "23 aimer",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "avoir",
+            "afterBlank": "",
+            "explanationVi": "Aimer dùng trợ động từ avoir."
+          },
+          {
+            "id": "a2_u09_ex02_i24",
+            "beforeBlank": "24 obéir",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "avoir",
+            "afterBlank": "",
+            "explanationVi": "Obéir dùng trợ động từ avoir."
+          },
+          {
+            "id": "a2_u09_ex02_i25",
+            "beforeBlank": "25 arriver",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "être",
+            "afterBlank": "",
+            "explanationVi": "Arriver là động từ chuyển động nên dùng être."
+          },
+          {
+            "id": "a2_u09_ex02_i26",
+            "beforeBlank": "26 choisir",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "avoir",
+            "afterBlank": "",
+            "explanationVi": "Choisir dùng trợ động từ avoir."
+          },
+          {
+            "id": "a2_u09_ex02_i27",
+            "beforeBlank": "27 commencer",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "avoir",
+            "afterBlank": "",
+            "explanationVi": "Commencer dùng trợ động từ avoir."
+          },
+          {
+            "id": "a2_u09_ex02_i28",
+            "beforeBlank": "28 partir",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "être",
+            "afterBlank": "",
+            "explanationVi": "Partir dùng trợ động từ être."
+          },
+          {
+            "id": "a2_u09_ex02_i29",
+            "beforeBlank": "29 rentrer",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "être",
+            "afterBlank": "",
+            "explanationVi": "Rentrer dùng trợ động từ être."
+          },
+          {
+            "id": "a2_u09_ex02_i30",
+            "beforeBlank": "30 descendre",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "être",
+            "afterBlank": "",
+            "explanationVi": "Descendre dùng trợ động từ être (khi chỉ sự dịch chuyển)."
+          },
+          {
+            "id": "a2_u09_ex02_i31",
+            "beforeBlank": "31 tomber",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "être",
+            "afterBlank": "",
+            "explanationVi": "Tomber dùng trợ động từ être."
+          },
+          {
+            "id": "a2_u09_ex02_i32",
+            "beforeBlank": "32 retourner",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "être",
+            "afterBlank": "",
+            "explanationVi": "Retourner dùng trợ động từ être."
+          },
+          {
+            "id": "a2_u09_ex02_i33",
+            "beforeBlank": "33 dépendre",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "avoir",
+            "afterBlank": "",
+            "explanationVi": "Dépendre dùng trợ động từ avoir."
+          },
+          {
+            "id": "a2_u09_ex02_i34",
+            "beforeBlank": "34 parler",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "avoir",
+            "afterBlank": "",
+            "explanationVi": "Parler dùng trợ động từ avoir."
+          },
+          {
+            "id": "a2_u09_ex02_i35",
+            "beforeBlank": "35 remplir",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "avoir",
+            "afterBlank": "",
+            "explanationVi": "Remplir dùng trợ động từ avoir."
+          },
+          {
+            "id": "a2_u09_ex02_i36",
+            "beforeBlank": "36 annoncer",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "avoir",
+            "afterBlank": "",
+            "explanationVi": "Annoncer dùng trợ động từ avoir."
+          },
+          {
+            "id": "a2_u09_ex02_i37",
+            "beforeBlank": "37 bâtir",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "avoir",
+            "afterBlank": "",
+            "explanationVi": "Bâtir dùng trợ động từ avoir."
+          },
+          {
+            "id": "a2_u09_ex02_i38",
+            "beforeBlank": "38 étudier",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "avoir",
+            "afterBlank": "",
+            "explanationVi": "Étudier dùng trợ động từ avoir."
+          },
+          {
+            "id": "a2_u09_ex02_i39",
+            "beforeBlank": "39 réussir",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "avoir",
+            "afterBlank": "",
+            "explanationVi": "Réussir dùng trợ động từ avoir."
+          },
+          {
+            "id": "a2_u09_ex02_i40",
+            "beforeBlank": "40 apercevoir",
+            "options": [
+              "être",
+              "avoir"
+            ],
+            "correctOption": "avoir",
+            "afterBlank": "",
+            "explanationVi": "Apercevoir dùng trợ động từ avoir."
+          }
+        ]
+      },
+      "points": 40
+    },
+    {
+      "id": "a2_u09_ex03",
+      "exerciseNumber": 3,
+      "type": "error_correction",
+      "instructionFr": "Souligne les verbes au passé composé.",
+      "instructionVi": "Gạch chân các động từ ở thì passé composé trong đoạn văn.",
+      "sourcePage": 20,
+      "grammarTag": "passe_compose_identification",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u09_ex03_i01",
+            "template": "Chere Camille, Comme je suis heureux de t'avoir comme correspondante, je vais pouvoir enfin ameliorer mon francais ! Cette semaine je ne travaille pas donc je me repose. Hier ___ au marche, il fait beau donc je sors beaucoup me promener.... ___ des fruits et legumes frais et ___ chez moi pour cuisiner quelque chose de bon. Au meme moment ___ le telephone : un ami ___ et ___ de diner avec lui et d'autres amis. Grace a la recette que tu ___ , ___ l'idee d'inviter tout le monde chez moi et .... ___ un bon boeuf bourguignon tous ensemble ! On ___ tes conseils et on ___ le soir. On ___ un excellent moment ! Envoie-moi d'autres recettes dans ton prochain mail, ok ? Je te dis a bientot et attends de tes nouvelles ! Grosses bises. Olivier.",
+            "blanks": [
+              {
+                "accepted": [
+                  "je suis alle",
+                  "je suis allé"
+                ]
+              },
+              {
+                "accepted": [
+                  "j'ai achete",
+                  "j'ai acheté"
+                ]
+              },
+              {
+                "accepted": [
+                  "je suis rentre",
+                  "je suis rentré"
+                ]
+              },
+              {
+                "accepted": [
+                  "j'ai entendu"
+                ]
+              },
+              {
+                "accepted": [
+                  "m'a appele",
+                  "m'a appelé"
+                ]
+              },
+              {
+                "accepted": [
+                  "m'a demande",
+                  "m'a demandé"
+                ]
+              },
+              {
+                "accepted": [
+                  "m'as envoyee",
+                  "m'as envoyée"
+                ]
+              },
+              {
+                "accepted": [
+                  "j'ai eu"
+                ]
+              },
+              {
+                "accepted": [
+                  "nous avons fait"
+                ]
+              },
+              {
+                "accepted": [
+                  "on a suivi"
+                ]
+              },
+              {
+                "accepted": [
+                  "on l'a mange",
+                  "on l'a mangé"
+                ]
+              },
+              {
+                "accepted": [
+                  "on a passe",
+                  "on a passé"
+                ]
+              }
+            ],
+            "explanationVi": "Xác định các động từ được chia ở passé composé gồm trợ động từ (avoir/être) + phân từ quá khứ."
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "a2_u09_ex04",
+      "exerciseNumber": 4,
+      "type": "listening_fill_blank",
+      "instructionFr": "Mets les verbes entre parenthèses au passé composé pour compléter ce célèbre poème de Jacques Prévert, puis écoute le CD pour vérifier.",
+      "instructionVi": "Chia động từ trong ngoặc ở passé composé để hoàn thành bài thơ của Jacques Prévert, sau đó nghe CD để kiểm tra.",
+      "sourcePage": 21,
+      "grammarTag": "passe_compose_poeme",
+      "difficulty": 2,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u09_ex04_i01",
+            "template": "Il ___ (mettre) le café dans la tasse\nIl ___ (mettre) le lait dans la tasse de café\nIl ___ (mettre) le sucre dans le café au lait.\nAvec la petite cuiller\nIl ___ (tourner)\nIl ___ (boire) le café au lait\net il ___ (reposer) la tasse\nSans me parler\nIl ___ (allumer) une cigarette\nIl ___ (faire) des ronds avec la fumée\nIl ___ (mettre) les cendres dans le cendrier\nSans me parler\nSans me regarder\nIl ___ (se lever)\nIl ___ (mettre) son chapeau sur sa tête\nIl ___ (mettre) son manteau de pluie\nParce qu'il pleuvait\nEt il ___ (partir) sous la pluie\nSans une parole, sans me regarder\nEt moi j'___ (prendre) ma tête dans ma main\nEt j'___ (pleurer).",
+            "blanks": [
+              {
+                "accepted": [
+                  "a mis"
+                ]
+              },
+              {
+                "accepted": [
+                  "a mis"
+                ]
+              },
+              {
+                "accepted": [
+                  "a mis"
+                ]
+              },
+              {
+                "accepted": [
+                  "a tourné",
+                  "a tourne"
+                ]
+              },
+              {
+                "accepted": [
+                  "a bu"
+                ]
+              },
+              {
+                "accepted": [
+                  "a reposé",
+                  "a repose"
+                ]
+              },
+              {
+                "accepted": [
+                  "a allumé",
+                  "a allume"
+                ]
+              },
+              {
+                "accepted": [
+                  "a fait"
+                ]
+              },
+              {
+                "accepted": [
+                  "a mis"
+                ]
+              },
+              {
+                "accepted": [
+                  "s'est levé",
+                  "s'est leve"
+                ]
+              },
+              {
+                "accepted": [
+                  "a mis"
+                ]
+              },
+              {
+                "accepted": [
+                  "a mis"
+                ]
+              },
+              {
+                "accepted": [
+                  "est parti"
+                ]
+              },
+              {
+                "accepted": [
+                  "ai pris"
+                ]
+              },
+              {
+                "accepted": [
+                  "ai pleuré",
+                  "ai pleure"
+                ]
+              }
+            ],
+            "explanationVi": "Chia các động từ sang passé composé dựa vào chủ ngữ và quy tắc dùng trợ động từ avoir hoặc être.",
+            "audioTranscriptFr": "Il a mis le café dans la tasse\nIl a mis le lait dans la tasse de café\nIl a mis le sucre dans le café au lait.\nAvec la petite cuiller\nIl a tourné\nIl a bu le café au lait\net il a reposé la tasse\nSans me parler\nIl a allumé une cigarette\nIl a fait des ronds avec la fumée\nIl a mis les cendres dans le cendrier\nSans me parler\nSans me regarder\nIl s'est levé\nIl a mis son chapeau sur sa tête\nIl a mis son manteau de pluie\nParce qu'il pleuvait\nEt il est parti sous la pluie\nSans une parole, sans me regarder\nEt moi j'ai pris ma tête dans ma main\nAnd j'ai pleuré.",
+            "visualCue": "☕",
+            "visualCaptionVi": "Minh họa bài thơ quán cà phê mưa của Jacques Prévert.",
+            "audioStartSec": 6.72,
+            "audioEndSec": 8.78
+          }
+        ]
+      },
+      "points": 18,
+      "cdTrackNumber": 15,
+      "audioFile": "a2_cd_15.mp3"
+    },
+    {
+      "id": "a2_u09_ex05",
+      "exerciseNumber": 5,
+      "type": "sentence_transform",
+      "instructionFr": "Réponds aux questions, selon le modèle.",
+      "instructionVi": "Trả lời các câu hỏi theo mẫu.",
+      "sourcePage": 21,
+      "grammarTag": "passe_compose_transformation",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u09_ex05_i01",
+            "template": "1 D'habitude tu déjeunes ici ou à la cantine ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "D'habitude je déjeune ici mais hier j'ai déjeuné à la cantine."
+                ]
+              }
+            ],
+            "explanationVi": "Mẫu câu đối chiếu thói quen và quá khứ."
+          },
+          {
+            "id": "a2_u09_ex05_i02",
+            "template": "2 D'habitude tu te lèves à sept ou à huit heures ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "D'habitude je me lève à sept heures mais hier je me suis levé à huit heures.",
+                  "D'habitude je me lève à sept heures mais hier je me suis levée à huit heures."
+                ]
+              }
+            ],
+            "explanationVi": "Động từ phản thân se lever dùng trợ động từ être."
+          },
+          {
+            "id": "a2_u09_ex05_i03",
+            "template": "3 D'habitude tu prends le bus ou le métro ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "D'habitude je prends le bus mais hier j'ai pris le métro."
+                ]
+              }
+            ],
+            "explanationVi": "Prendre có phân từ là pris."
+          },
+          {
+            "id": "a2_u09_ex05_i04",
+            "template": "4 D'habitude tu fais du sport ou de la musique ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "D'habitude je fais du sport mais hier j'ai fait de la musique."
+                ]
+              }
+            ],
+            "explanationVi": "Faire có phân từ là fait."
+          },
+          {
+            "id": "a2_u09_ex05_i05",
+            "template": "5 D'habitude le dimanche, tu vas à la mer ou à la montagne ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "D'habitude le dimanche je vais à la mer mais hier je suis allé à la montagne.",
+                  "D'habitude le dimanche je vais à la mer mais hier je suis allé(e) à la montagne."
+                ]
+              }
+            ],
+            "explanationVi": "Aller dùng trợ động từ être."
+          },
+          {
+            "id": "a2_u09_ex05_i06",
+            "template": "6 D'habitude le soir tu fais tes devoirs ou tu joues ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "D'habitude le soir je fais mes devoirs mais hier j'ai joué."
+                ]
+              }
+            ],
+            "explanationVi": "Jouer chuyển thành a joué."
+          },
+          {
+            "id": "a2_u09_ex05_i07",
+            "template": "7 D'habitude tu bois de l'eau ou du thé froid ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "D'habitude je bois de l'eau mais hier j'ai bu du thé froid."
+                ]
+              }
+            ],
+            "explanationVi": "Boire có phân từ là bu."
+          },
+          {
+            "id": "a2_u09_ex05_i08",
+            "template": "8 D'habitude tu es en avance ou en retard ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "D'habitude je suis en avance mais hier j'ai été en retard."
+                ]
+              }
+            ],
+            "explanationVi": "Être ở passé composé là j'ai été."
+          },
+          {
+            "id": "a2_u09_ex05_i09",
+            "template": "9 D'habitude tu viens en vélo ou en voiture ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "D'habitude je viens en vélo mais hier je suis venu en voiture.",
+                  "D'habitude je viens en vélo mais hier je suis venue en voiture.",
+                  "D'habitude je viens en vélo mais hier je suis venu(e) en voiture."
+                ]
+              }
+            ],
+            "explanationVi": "Venir dùng trợ động từ être."
+          },
+          {
+            "id": "a2_u09_ex05_i10",
+            "template": "10 D'habitude tu manges du riz ou des pommes de terre ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "D'habitude je mange du riz mais hier j'ai mangé des pommes de terre."
+                ]
+              }
+            ],
+            "explanationVi": "Manger chuyển thành a mangé."
+          },
+          {
+            "id": "a2_u09_ex05_i11",
+            "template": "11 D'habitude le mercredi tu vas à la piscine ou à la patinoire ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "D'habitude le mercredi je vais à la piscine mais hier je suis allé à la patinoire.",
+                  "D'habitude le mercredi je vais à la piscine mais hier je suis allée à la patinoire.",
+                  "D'habitude le mercredi je vais à la piscine mais hier je suis allé(e) à la patinoire."
+                ]
+              }
+            ],
+            "explanationVi": "Aller dùng trợ động từ être."
+          },
+          {
+            "id": "a2_u09_ex05_i12",
+            "template": "12 D'habitude tu te couches tôt ou tard ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "D'habitude je me couche tôt mais hier je me suis couché tard.",
+                  "D'habitude je me couche tôt mais hier je me suis couchée tard.",
+                  "D'habitude je me couche tôt mais hier je me suis couché(e) tard."
+                ]
+              }
+            ],
+            "explanationVi": "Động từ phản thân se coucher dùng trợ động từ être."
+          }
+        ]
+      },
+      "points": 12,
+      "example": {
+        "promptFr": "D'habitude tu déjeunes ici ou à la cantine ?",
+        "answerFr": "D'habitude je déjeune ici mais hier j'ai déjeuné à la cantine.",
+        "noteVi": "Chuyển từ thói quen hiện tại sang hành động quá khứ với passé composé."
+      }
+    },
+    {
+      "id": "a2_u09_ex06",
+      "exerciseNumber": 6,
+      "type": "fill_in_blank",
+      "instructionFr": "Mets les phrases au passé composé.",
+      "instructionVi": "Chuyển các câu sau sang thì passé composé.",
+      "sourcePage": 22,
+      "grammarTag": "passe_compose_transformation",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u09_ex06_i01",
+            "template": "1 Marc achète le journal et il rentre à la maison.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Marc a acheté le journal et il est rentré à la maison."
+                ]
+              }
+            ],
+            "explanationVi": "Acheter -> a acheté, rentrer -> est rentré."
+          },
+          {
+            "id": "a2_u09_ex06_i02",
+            "template": "2 Paul mange et il sort.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Paul a mangé et il est sorti."
+                ]
+              }
+            ],
+            "explanationVi": "Manger -> a mangé, sortir -> est sorti."
+          },
+          {
+            "id": "a2_u09_ex06_i03",
+            "template": "3 Nous buvez un thé et vous lisez un livre.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous avons bu un thé et vous avez lu un livre."
+                ]
+              }
+            ],
+            "explanationVi": "Boire -> avons bu, lire -> avez lu."
+          },
+          {
+            "id": "a2_u09_ex06_i04",
+            "template": "4 Tu regardes une vitrine et tu achètes un pull noir.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu as regardé une vitrine et tu as acheté un pull noir."
+                ]
+              }
+            ],
+            "explanationVi": "Regarder -> as regardé, acheter -> as acheté."
+          },
+          {
+            "id": "a2_u09_ex06_i05",
+            "template": "5 Elle écrit à Marc et elle poste la lettre.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle a écrit à Marc et elle a posté la lettre."
+                ]
+              }
+            ],
+            "explanationVi": "Écrire -> a écrit, poster -> a posté."
+          },
+          {
+            "id": "a2_u09_ex06_i06",
+            "template": "6 Il prend le train et il arrive chez sa tante.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il a pris le train et il est arrivé chez sa tante."
+                ]
+              }
+            ],
+            "explanationVi": "Prendre -> a pris, arriver -> est arrivé."
+          },
+          {
+            "id": "a2_u09_ex06_i07",
+            "template": "7 Nous louons une vidéo et nous regardons un bon film.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous avons loué une vidéo et nous avons regardé un bon film."
+                ]
+              }
+            ],
+            "explanationVi": "Louer -> avons loué, regarder -> avons regardé."
+          },
+          {
+            "id": "a2_u09_ex06_i08",
+            "template": "8 Tu achètes la farine et tu prépares un bon gâteau.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu as acheté la farine et tu as préparé un bon gâteau."
+                ]
+              }
+            ],
+            "explanationVi": "Acheter -> as acheté, préparer -> as préparé."
+          },
+          {
+            "id": "a2_u09_ex06_i09",
+            "template": "9 Julie prépare le repas et nous mangeons chez elle.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Julie a préparé le repas et nous avons mangé chez elle."
+                ]
+              }
+            ],
+            "explanationVi": "Préparer -> a préparé, manger -> avons mangé."
+          },
+          {
+            "id": "a2_u09_ex06_i10",
+            "template": "10 Nous prenons le bus et nous faisons une promenade.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous avons pris le bus et nous avons fait une promenade."
+                ]
+              }
+            ],
+            "explanationVi": "Prendre -> avons pris, faire -> avons fait."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a2_u09_ex07",
+      "exerciseNumber": 7,
+      "type": "inline_choice",
+      "instructionFr": "Écoute le CD et souligne le verbe que tu entends.",
+      "instructionVi": "Nghe CD và chọn dạng động từ bạn nghe được.",
+      "sourcePage": 22,
+      "grammarTag": "passe_compose_ecoute",
+      "difficulty": 1,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u09_ex07_i01",
+            "beforeBlank": "1",
+            "options": [
+              "Je mange",
+              "J'ai mangé"
+            ],
+            "correctOption": "J'ai mangé",
+            "afterBlank": "",
+            "explanationVi": "Nghe được J'ai mangé (thì quá khứ).",
+            "audioStartSec": 8.08,
+            "audioEndSec": 9.04,
+            "audioTranscriptFr": "J'ai mangé."
+          },
+          {
+            "id": "a2_u09_ex07_i02",
+            "beforeBlank": "2",
+            "options": [
+              "J'habite",
+              "J'ai habité"
+            ],
+            "correctOption": "J'ai habité",
+            "afterBlank": "",
+            "explanationVi": "Nghe được J'ai habité.",
+            "audioStartSec": 13.08,
+            "audioEndSec": 14.22,
+            "audioTranscriptFr": "J'ai habité."
+          },
+          {
+            "id": "a2_u09_ex07_i03",
+            "beforeBlank": "3",
+            "options": [
+              "Je marche",
+              "J'ai marché"
+            ],
+            "correctOption": "Je marche",
+            "afterBlank": "",
+            "explanationVi": "Nghe được Je marche (hiện tại).",
+            "audioStartSec": 18.14,
+            "audioEndSec": 19.06,
+            "audioTranscriptFr": "Je marche."
+          },
+          {
+            "id": "a2_u09_ex07_i04",
+            "beforeBlank": "4",
+            "options": [
+              "Je téléphone",
+              "J'ai téléphoné"
+            ],
+            "correctOption": "Je téléphone",
+            "afterBlank": "",
+            "explanationVi": "Nghe được Je téléphone.",
+            "audioStartSec": 23.22,
+            "audioEndSec": 24.36,
+            "audioTranscriptFr": "Je téléphone."
+          },
+          {
+            "id": "a2_u09_ex07_i05",
+            "beforeBlank": "5",
+            "options": [
+              "Je parle",
+              "J'ai parlé"
+            ],
+            "correctOption": "J'ai parlé",
+            "afterBlank": "",
+            "explanationVi": "Nghe được J'ai parlé.",
+            "audioStartSec": 28.6,
+            "audioEndSec": 29.52,
+            "audioTranscriptFr": "J'ai parlé."
+          },
+          {
+            "id": "a2_u09_ex07_i06",
+            "beforeBlank": "6",
+            "options": [
+              "Je donne",
+              "J'ai donné"
+            ],
+            "correctOption": "Je donne",
+            "afterBlank": "",
+            "explanationVi": "Nghe được Je donne.",
+            "audioStartSec": 33.82,
+            "audioEndSec": 34.72,
+            "audioTranscriptFr": "Je donne."
+          },
+          {
+            "id": "a2_u09_ex07_i07",
+            "beforeBlank": "7",
+            "options": [
+              "Je regarde",
+              "J'ai regardé"
+            ],
+            "correctOption": "J'ai regardé",
+            "afterBlank": "",
+            "explanationVi": "Nghe được J'ai regardé.",
+            "audioStartSec": 38.94,
+            "audioEndSec": 40.0,
+            "audioTranscriptFr": "J'ai regardé."
+          },
+          {
+            "id": "a2_u09_ex07_i08",
+            "beforeBlank": "8",
+            "options": [
+              "Je range",
+              "J'ai rangé"
+            ],
+            "correctOption": "Je range",
+            "afterBlank": "",
+            "explanationVi": "Nghe được Je range.",
+            "audioStartSec": 43.76,
+            "audioEndSec": 44.86,
+            "audioTranscriptFr": "Je range."
+          },
+          {
+            "id": "a2_u09_ex07_i09",
+            "beforeBlank": "9",
+            "options": [
+              "J'écoute",
+              "J'ai écouté"
+            ],
+            "correctOption": "J'écoute",
+            "afterBlank": "",
+            "explanationVi": "Nghe được J'écoute.",
+            "audioStartSec": 48.86,
+            "audioEndSec": 49.86,
+            "audioTranscriptFr": "J'écoute."
+          },
+          {
+            "id": "a2_u09_ex07_i10",
+            "beforeBlank": "10",
+            "options": [
+              "Je demande",
+              "J'ai demandé"
+            ],
+            "correctOption": "J'ai demandé",
+            "afterBlank": "",
+            "explanationVi": "Nghe được J'ai demandé.",
+            "audioStartSec": 54.02,
+            "audioEndSec": 55.22,
+            "audioTranscriptFr": "J'ai demandé."
+          },
+          {
+            "id": "a2_u09_ex07_i11",
+            "beforeBlank": "11",
+            "options": [
+              "Je préfère",
+              "J'ai préféré"
+            ],
+            "correctOption": "Je préfère",
+            "afterBlank": "",
+            "explanationVi": "Nghe được Je préfère.",
+            "audioStartSec": 59.48,
+            "audioEndSec": 60.4,
+            "audioTranscriptFr": "Je préfère."
+          }
+        ]
+      },
+      "points": 11,
+      "cdTrackNumber": 16,
+      "audioFile": "a2_cd_16.mp3"
+    },
+    {
+      "id": "a2_u09_ex08",
+      "exerciseNumber": 8,
+      "type": "free_writing",
+      "instructionFr": "Qu'est-ce que tu as fait hier ? Écris-le en utilisant le passé composé.",
+      "instructionVi": "Bạn đã làm gì ngày hôm qua? Hãy viết lại bằng cách sử dụng thì passé composé.",
+      "sourcePage": 22,
+      "grammarTag": "production_libre",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "promptsFr": [
+          "Qu'est-ce que tu as fait hier ?"
+        ],
+        "referenceAnswersFr": [
+          "Hier, je me suis levé à huit heures, j'ai pris le petit déjeuner, puis je suis allé au travail."
+        ],
+        "rubricVi": "Tự kiểm tra: Sử dụng đúng thì passé composé với trợ động từ avoir hoặc être, chia đúng phân từ quá khứ và miêu tả các hoạt động ngày hôm qua."
+      }
+    }
+  ]
+}

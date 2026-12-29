@@ -35,65 +35,90 @@
         "titleFr": "Dire l'heure (système de 12 heures)",
         "titleVi": "Cách nói giờ (hệ thống 12 giờ)",
         "headers": [
-          "Heures courantes",
-          "Heures officielles"
+          "Giờ",
+          "Cách nói thông dụng",
+          "Cách nói chính thức"
         ],
         "rows": [
           [
+            "9:00 / 21:00",
             "Il est neuf heures.",
-            "Il est vingt et une heure."
+            "Il est vingt et une heures."
           ],
           [
+            "9:05 / 21:05",
             "Il est neuf heures cinq.",
             "Il est vingt et une heures cinq."
           ],
           [
+            "9:10 / 21:10",
             "Il est neuf heures dix.",
             "Il est vingt et une heures dix."
           ],
           [
+            "9:15 / 21:15",
             "Il est neuf heures et quart.",
             "Il est vingt et une heures quinze."
           ],
           [
+            "9:20 / 21:20",
             "Il est neuf heures vingt.",
             "Il est vingt et une heures vingt."
           ],
           [
+            "9:25 / 21:25",
             "Il est neuf heures vingt-cinq.",
             "Il est vingt et une heures vingt-cinq."
           ],
           [
-            "Il est neuf heures et demie / trente.",
+            "9:30 / 21:30",
+            "Il est neuf heures et demie.",
             "Il est vingt et une heures trente."
           ],
           [
+            "9:30 (cách 2)",
+            "Il est neuf heures trente.",
+            "Il est vingt et une heures trente."
+          ],
+          [
+            "9:35 / 21:35",
             "Il est dix heures moins vingt-cinq.",
             "Il est vingt et une heures trente-cinq."
           ],
           [
+            "9:40 / 21:40",
             "Il est dix heures moins vingt.",
             "Il est vingt et une heures quarante."
           ],
           [
+            "9:45 / 21:45",
             "Il est dix heures moins le quart.",
             "Il est vingt et une heures quarante-cinq."
           ],
           [
+            "9:50 / 21:50",
             "Il est dix heures moins dix.",
             "Il est vingt et une heures cinquante."
           ],
           [
+            "9:55 / 21:55",
             "Il est dix heures moins cinq.",
             "Il est vingt et une heures cinquante-cinq."
           ],
           [
+            "10:00 / 22:00",
             "Il est dix heures.",
             "Il est vingt-deux heures."
           ],
           [
-            "Il est midi. / Il est minuit.",
-            "Il est midi. / Il est minuit."
+            "12:00 (trưa)",
+            "Il est midi.",
+            "Il est midi."
+          ],
+          [
+            "0:00 (đêm)",
+            "Il est minuit.",
+            "Il est minuit."
           ]
         ]
       }

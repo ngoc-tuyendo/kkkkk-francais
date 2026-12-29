@@ -25,25 +25,45 @@
         "titleFr": "Conjugaison au présent",
         "titleVi": "Bảng chia động từ être ở hiện tại",
         "headers": [
-          "Personne",
-          "Singulier",
-          "Pluriel"
+          "Tiếng Pháp",
+          "Nghĩa tiếng Việt"
         ],
         "rows": [
           [
-            "1ère pers.",
             "Je suis",
-            "Nous sommes"
+            "Tôi là / thì / ở"
           ],
           [
-            "2ème pers.",
             "Tu es",
-            "Vous êtes"
+            "Bạn là / thì / ở"
           ],
           [
-            "3ème pers.",
-            "Il est / Elle est",
-            "Ils sont / Elles sont"
+            "Il est",
+            "Anh ấy là / thì / ở"
+          ],
+          [
+            "Elle est",
+            "Cô ấy là / thì / ở"
+          ],
+          [
+            "On est",
+            "Chúng ta / Người ta là / thì / ở"
+          ],
+          [
+            "Nous sommes",
+            "Chúng tôi là / thì / ở"
+          ],
+          [
+            "Vous êtes",
+            "Các bạn / Ngài là / thì / ở"
+          ],
+          [
+            "Ils sont",
+            "Họ (nam) là / thì / ở"
+          ],
+          [
+            "Elles sont",
+            "Họ (nữ) là / thì / ở"
           ]
         ]
       }

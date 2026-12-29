@@ -1,0 +1,1066 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u01",
+  "unitNumber": 1,
+  "moduleId": "a2_m01",
+  "titleFr": "Les pronoms possessifs",
+  "titleVi": "Đại từ sở hữu (le mien, la tienne...)",
+  "subtitleVi": "Học cách sử dụng đại từ sở hữu (le mien, la tienne...) để chỉ sự sở hữu và tránh lặp từ.",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    3,
+    4,
+    91
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_pronouns",
+    "concept_gender_number"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u14",
+    "a1_u03",
+    "a1_u04"
+  ],
+  "nextInSpiralUnitIds": [
+    "a2_u03"
+  ],
+  "autoEvaluationIds": [
+    "a2_ae_01",
+    "a2_ae_03",
+    "a2_ae_13"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Đại từ sở hữu thay thế cho danh từ có kèm tính từ sở hữu để tránh lặp từ và chỉ quyền sở hữu.",
+    "tables": [
+      {
+        "id": "a2_u01_tbl_01",
+        "titleFr": "Masculin singulier",
+        "titleVi": "Đực số ít",
+        "headers": [
+          "Câu gốc",
+          "Đại từ sở hữu",
+          "Nghĩa tiếng Việt"
+        ],
+        "rows": [
+          [
+            "C'est mon livre.",
+            "C'est le mien.",
+            "Sách của tôi → Là cuốn của tôi."
+          ],
+          [
+            "C'est ton livre.",
+            "C'est le tien.",
+            "Sách của bạn → Là cuốn của bạn."
+          ],
+          [
+            "C'est son livre.",
+            "C'est le sien.",
+            "Sách của anh ấy → Là cuốn của anh ấy."
+          ],
+          [
+            "C'est son livre.",
+            "C'est le sien.",
+            "Sách của cô ấy → Là cuốn của cô ấy."
+          ],
+          [
+            "C'est notre livre.",
+            "C'est le nôtre.",
+            "Sách của chúng tôi → Là cuốn của chúng tôi."
+          ],
+          [
+            "C'est votre livre.",
+            "C'est le vôtre.",
+            "Sách của các bạn → Là cuốn của các bạn."
+          ],
+          [
+            "C'est leur livre.",
+            "C'est le leur.",
+            "Sách của họ (nam) → Là cuốn của họ."
+          ],
+          [
+            "C'est leur livre.",
+            "C'est le leur.",
+            "Sách của họ (nữ) → Là cuốn của họ."
+          ]
+        ]
+      },
+      {
+        "id": "a2_u01_tbl_02",
+        "titleFr": "Féminin singulier",
+        "titleVi": "Cái số ít",
+        "headers": [
+          "Câu gốc",
+          "Đại từ sở hữu",
+          "Nghĩa tiếng Việt"
+        ],
+        "rows": [
+          [
+            "C'est ma veste.",
+            "C'est la mienne.",
+            "Áo khoác của tôi → Là chiếc của tôi."
+          ],
+          [
+            "C'est ta veste.",
+            "C'est la tienne.",
+            "Áo khoác của bạn → Là chiếc của bạn."
+          ],
+          [
+            "C'est sa veste.",
+            "C'est la sienne.",
+            "Áo khoác của anh ấy → Là chiếc của anh ấy."
+          ],
+          [
+            "C'est sa veste.",
+            "C'est la sienne.",
+            "Áo khoác của cô ấy → Là chiếc của cô ấy."
+          ],
+          [
+            "C'est notre veste.",
+            "C'est la nôtre.",
+            "Áo khoác của chúng tôi → Là chiếc của chúng tôi."
+          ],
+          [
+            "C'est votre veste.",
+            "C'est la vôtre.",
+            "Áo khoác của các bạn → Là chiếc của các bạn."
+          ],
+          [
+            "C'est leur veste.",
+            "C'est la leur.",
+            "Áo khoác của họ (nam) → Là chiếc của họ."
+          ],
+          [
+            "C'est leur veste.",
+            "C'est la leur.",
+            "Áo khoác của họ (nữ) → Là chiếc của họ."
+          ]
+        ]
+      },
+      {
+        "id": "a2_u01_tbl_03",
+        "titleFr": "Masculin pluriel",
+        "titleVi": "Đực số nhiều",
+        "headers": [
+          "Câu gốc",
+          "Đại từ sở hữu",
+          "Nghĩa tiếng Việt"
+        ],
+        "rows": [
+          [
+            "Ce sont mes livres.",
+            "Ce sont les miens.",
+            "Những cuốn sách của tôi → Là của tôi."
+          ],
+          [
+            "Ce sont tes livres.",
+            "Ce sont les tiens.",
+            "Những cuốn sách của bạn → Là của bạn."
+          ],
+          [
+            "Ce sont ses livres.",
+            "Ce sont les siens.",
+            "Những cuốn sách của anh ấy → Là của anh ấy."
+          ],
+          [
+            "Ce sont ses livres.",
+            "Ce sont les siens.",
+            "Những cuốn sách của cô ấy → Là của cô ấy."
+          ],
+          [
+            "Ce sont nos livres.",
+            "Ce sont les nôtres.",
+            "Những cuốn sách của chúng tôi → Là của chúng tôi."
+          ],
+          [
+            "Ce sont vos livres.",
+            "Ce sont les vôtres.",
+            "Những cuốn sách của các bạn → Là của các bạn."
+          ],
+          [
+            "Ce sont leurs livres.",
+            "Ce sont les leurs.",
+            "Những cuốn sách của họ (nam) → Là của họ."
+          ],
+          [
+            "Ce sont leurs livres.",
+            "Ce sont les leurs.",
+            "Những cuốn sách của họ (nữ) → Là của họ."
+          ]
+        ]
+      },
+      {
+        "id": "a2_u01_tbl_04",
+        "titleFr": "Féminin pluriel",
+        "titleVi": "Cái số nhiều",
+        "headers": [
+          "Câu gốc",
+          "Đại từ sở hữu",
+          "Nghĩa tiếng Việt"
+        ],
+        "rows": [
+          [
+            "Ce sont mes lunettes.",
+            "Ce sont les miennes.",
+            "Cặp kính của tôi → Là của tôi."
+          ],
+          [
+            "Ce sont tes lunettes.",
+            "Ce sont les tiennes.",
+            "Cặp kính của bạn → Là của bạn."
+          ],
+          [
+            "Ce sont ses lunettes.",
+            "Ce sont les siennes.",
+            "Cặp kính của anh ấy → Là của anh ấy."
+          ],
+          [
+            "Ce sont ses lunettes.",
+            "Ce sont les siennes.",
+            "Cặp kính của cô ấy → Là của cô ấy."
+          ],
+          [
+            "Ce sont nos lunettes.",
+            "Ce sont les nôtres.",
+            "Cặp kính của chúng tôi → Là của chúng tôi."
+          ],
+          [
+            "Ce sont vos lunettes.",
+            "Ce sont les vôtres.",
+            "Cặp kính của các bạn → Là của các bạn."
+          ],
+          [
+            "Ce sont leurs lunettes.",
+            "Ce sont les leurs.",
+            "Cặp kính của họ (nam) → Là của họ."
+          ],
+          [
+            "Ce sont leurs lunettes.",
+            "Ce sont les leurs.",
+            "Cặp kính của họ (nữ) → Là của họ."
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a2_u01_rule_01",
+        "kind": "rule",
+        "bodyFr": "Les pronoms possessifs s'utilisent pour indiquer un lien d'appartenance et pour ne pas répéter un nom deux fois dans la même phrase.",
+        "bodyVi": "Đại từ sở hữu được dùng để chỉ mối quan hệ sở hữu và tránh lặp lại danh từ hai lần trong cùng một câu.",
+        "titleFr": "Utilisation",
+        "titleVi": "Cách sử dụng",
+        "examples": [
+          {
+            "fr": "C'est ton livre ? Oui, c'est le mien.",
+            "vi": "Đó có phải là sách của bạn không? Vâng, đó là của tôi.",
+            "highlight": "le mien"
+          }
+        ]
+      },
+      {
+        "id": "a2_u01_rule_02",
+        "kind": "tip_vi",
+        "bodyFr": "Attention aux articles définis contractés avec à et de (au, du, des) qui s'appliquent aux pronoms possessifs pluriels (les miens, des miens -> aux miens, des miens). En vietnamien, on utilise souvent 'của tôi', 'của bạn', hãy nhớ tiếng Pháp thay đổi dạng theo giống và số của vật bị sở hữu.",
+        "bodyVi": "Hãy chú ý mạo từ đi kèm (le, la, les) kết hợp với giới tính và số nhiều của vật được thay thế, không phải theo chủ ngữ sở hữu.",
+        "titleFr": "Astuce pour les Vietnamiens",
+        "titleVi": "Mẹo cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u01_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Souligne les adjectifs possessifs et entoure les pronoms possessifs.",
+      "instructionVi": "Xác định tính từ sở hữu (gạch chân) và đại từ sở hữu (khoanh tròn) trong mỗi câu.",
+      "sourcePage": 3,
+      "grammarTag": "possessive_pronouns_identification",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u01_ex01_i01",
+            "template": "1 Mon frère travaille plus que le tien.\nAdjectif possessif : ___ · Pronom possessif : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Mon",
+                  "mon"
+                ]
+              },
+              {
+                "accepted": [
+                  "le tien"
+                ]
+              }
+            ],
+            "explanationVi": "'Mon' là tính từ sở hữu (đứng trước danh từ frère); 'le tien' là đại từ sở hữu thay cho 'ton frère'."
+          },
+          {
+            "id": "a2_u01_ex01_i02",
+            "template": "2 Mes amis habitent au Canada et les tiens en Amérique.\nAdjectif possessif : ___ · Pronom possessif : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Mes",
+                  "mes"
+                ]
+              },
+              {
+                "accepted": [
+                  "les tiens"
+                ]
+              }
+            ],
+            "explanationVi": "'Mes' là tính từ sở hữu (số nhiều); 'les tiens' là đại từ sở hữu thay cho 'tes amis'."
+          },
+          {
+            "id": "a2_u01_ex01_i03",
+            "template": "3 Son vélo est tout neuf, le tien est plutôt vieux.\nAdjectif possessif : ___ · Pronom possessif : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Son",
+                  "son"
+                ]
+              },
+              {
+                "accepted": [
+                  "le tien"
+                ]
+              }
+            ],
+            "explanationVi": "'Son' là tính từ sở hữu (đi với vélo); 'le tien' là đại từ sở hữu thay cho 'ton vélo'."
+          },
+          {
+            "id": "a2_u01_ex01_i04",
+            "template": "4 Nos devoirs sont difficiles, les vôtres sont très faciles.\nAdjectif possessif : ___ · Pronom possessif : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nos",
+                  "nos"
+                ]
+              },
+              {
+                "accepted": [
+                  "les vôtres"
+                ]
+              }
+            ],
+            "explanationVi": "'Nos' là tính từ sở hữu; 'les vôtres' là đại từ sở hữu thay cho 'vos devoirs' (chú ý dấu mũ ô)."
+          },
+          {
+            "id": "a2_u01_ex01_i05",
+            "template": "5 Leurs profs sont sympas, les nôtres sont trop sévères.\nAdjectif possessif : ___ · Pronom possessif : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Leurs",
+                  "leurs"
+                ]
+              },
+              {
+                "accepted": [
+                  "les nôtres"
+                ]
+              }
+            ],
+            "explanationVi": "'Leurs' là tính từ sở hữu; 'les nôtres' là đại từ sở hữu thay cho 'nos profs'."
+          },
+          {
+            "id": "a2_u01_ex01_i06",
+            "template": "6 Vos vacances sont en juillet, les leurs sont en août.\nAdjectif possessif : ___ · Pronom possessif : ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vos",
+                  "vos"
+                ]
+              },
+              {
+                "accepted": [
+                  "les leurs"
+                ]
+              }
+            ],
+            "explanationVi": "'Vos' là tính từ sở hữu; 'les leurs' là đại từ sở hữu thay cho 'leurs vacances'."
+          }
+        ]
+      },
+      "points": 12,
+      "example": {
+        "promptFr": "Ta maison est plus grande que la mienne.",
+        "answerFr": "Adjectif : Ta · Pronom : la mienne",
+        "noteVi": "Ví dụ mẫu trong sách."
+      }
+    },
+    {
+      "id": "a2_u01_ex02",
+      "exerciseNumber": 2,
+      "type": "matching_pairs",
+      "instructionFr": "Associe l'adjectif possessif de la première colonne au pronom possessif correspondant dans la deuxième colonne.",
+      "instructionVi": "Nối tính từ sở hữu ở cột thứ nhất với đại từ sở hữu tương ứng ở cột thứ hai.",
+      "sourcePage": 3,
+      "grammarTag": "possessive_matching",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "pairs": [
+          {
+            "id": "a2_u01_ex02_p1",
+            "left": "mon adresse",
+            "right": "la mienne",
+            "explanationVi": "mon adresse (f.sg) -> la mienne."
+          },
+          {
+            "id": "a2_u01_ex02_p2",
+            "left": "mes amis",
+            "right": "les miens",
+            "explanationVi": "mes amis (m.pl) -> les miens."
+          },
+          {
+            "id": "a2_u01_ex02_p3",
+            "left": "ta voiture",
+            "right": "la tienne",
+            "explanationVi": "ta voiture (f.sg) -> la tienne."
+          },
+          {
+            "id": "a2_u01_ex02_p4",
+            "left": "son père",
+            "right": "le sien",
+            "explanationVi": "son père (m.sg) -> le sien."
+          },
+          {
+            "id": "a2_u01_ex02_p5",
+            "left": "notre sœur",
+            "right": "la nôtre",
+            "explanationVi": "notre sœur (f.sg) -> la nôtre."
+          },
+          {
+            "id": "a2_u01_ex02_p6",
+            "left": "mes filles",
+            "right": "les miennes",
+            "explanationVi": "mes filles (f.pl) -> les miennes."
+          },
+          {
+            "id": "a2_u01_ex02_p7",
+            "left": "vos chaussures",
+            "right": "les vôtres",
+            "explanationVi": "vos chaussures (f.pl) -> les vôtres."
+          },
+          {
+            "id": "a2_u01_ex02_p8",
+            "left": "leurs bonnets",
+            "right": "les leurs",
+            "explanationVi": "leurs bonnets (m.pl) -> les leurs."
+          },
+          {
+            "id": "a2_u01_ex02_p9",
+            "left": "leur photo",
+            "right": "la leur",
+            "explanationVi": "leur photo (f.sg) -> la leur."
+          },
+          {
+            "id": "a2_u01_ex02_p10",
+            "left": "ma copine",
+            "right": "la mienne (ma copine)",
+            "explanationVi": "ma copine (f.sg) -> la mienne (trong sách có 2 đáp án 'la mienne' ở mục f và g)."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a2_u01_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Remplace le deuxième adjectif possessif par un pronom possessif.",
+      "instructionVi": "Thay thế tính từ sở hữu thứ hai bằng một đại từ sở hữu.",
+      "sourcePage": 4,
+      "grammarTag": "replace_possessive_adjective",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u01_ex03_i01",
+            "template": "2 Ton ordinateur est plus moderne que mon ordinateur.\n→ Ton ordinateur est plus moderne que ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "le mien"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'mon ordinateur' (m.sg) bằng 'le mien'."
+          },
+          {
+            "id": "a2_u01_ex03_i02",
+            "template": "3 Leur père est plus sévère que notre père.\n→ Leur père est plus sévère que ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "le nôtre"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'notre père' (m.sg) bằng 'le nôtre'."
+          },
+          {
+            "id": "a2_u01_ex03_i03",
+            "template": "4 Ses pantalons sont plus neufs que tes pantalons.\n→ Ses pantalons sont plus neufs que ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "les tiens"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'tes pantalons' (m.pl) bằng 'les tiens'."
+          },
+          {
+            "id": "a2_u01_ex03_i04",
+            "template": "5 Leurs enfants sont plus sages que nos enfants.\n→ Leurs enfants sont plus sages que ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "les nôtres"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'nos enfants' (pl) bằng 'les nôtres'."
+          },
+          {
+            "id": "a2_u01_ex03_i05",
+            "template": "6 Mon école est moins grande que leur école.\n→ Mon école est moins grande que ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "la leur"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'leur école' (f.sg) bằng 'la leur'."
+          },
+          {
+            "id": "a2_u01_ex03_i06",
+            "template": "7 Notre petit frère pleure autant que votre petit frère.\n→ Notre petit frère pleure autant que ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "le vôtre"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'votre petit frère' (m.sg) bằng 'le vôtre'."
+          },
+          {
+            "id": "a2_u01_ex03_i07",
+            "template": "8 Ta maison est plus petite que notre maison.\n→ Ta maison est plus petite que ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "la nôtre"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'notre maison' (f.sg) bằng 'la nôtre'."
+          },
+          {
+            "id": "a2_u01_ex03_i08",
+            "template": "9 Mes chaussures sont plus belles que tes chaussures.\n→ Mes chaussures sont plus belles que ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "les tiennes"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'tes chaussures' (f.pl) bằng 'les tiennes'."
+          },
+          {
+            "id": "a2_u01_ex03_i09",
+            "template": "10 Sa voiture est moins rapide que ta voiture.\n→ Sa voiture est moins rapide que ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "la tienne"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'ta voiture' (f.sg) bằng 'la tienne'."
+          },
+          {
+            "id": "a2_u01_ex03_i10",
+            "template": "11 Leur chambre est plus grande que ma chambre.\n→ Leur chambre est plus grande que ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "la mienne"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'ma chambre' (f.sg) bằng 'la mienne'."
+          },
+          {
+            "id": "a2_u01_ex03_i11",
+            "template": "12 Votre café est plus chaud que leur café.\n→ Votre café est plus chaud que ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "le leur"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'leur café' (m.sg) bằng 'le leur'."
+          }
+        ]
+      },
+      "points": 11,
+      "example": {
+        "promptFr": "Ta jupe est plus courte que ma jupe.",
+        "answerFr": "Ta jupe est plus courte que la mienne.",
+        "noteVi": "Thay 'ma jupe' thành 'la mienne'."
+      }
+    },
+    {
+      "id": "a2_u01_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Réponds en utilisant le pronom possessif, puis écoute le CD pour vérifier.",
+      "instructionVi": "Trả lời bằng cách sử dụng đại từ sở hữu, sau đó nghe CD để kiểm tra.",
+      "sourcePage": 4,
+      "grammarTag": "listening_possessive_response",
+      "difficulty": 2,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u01_ex04_i01",
+            "template": "1 « C’est la voiture du directeur ? »\n« Oui, c’est ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "la sienne.",
+                  "la sienne"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'la voiture du directeur' (la voiture de lui) bằng 'la sienne'.",
+            "audioTranscriptFr": "« C'est la voiture du directeur ? »\n« Oui, c'est la sienne. »",
+            "audioStartSec": 8.7,
+            "audioEndSec": 12.68
+          },
+          {
+            "id": "a2_u01_ex04_i02",
+            "template": "2 C’est leur frère ?\nOui, c’est ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "le leur.",
+                  "le leur"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'leur frère' bằng 'le leur'.",
+            "audioTranscriptFr": "C'est leur frère ? Oui, c'est le leur.",
+            "audioStartSec": 16.74,
+            "audioEndSec": 20.42
+          },
+          {
+            "id": "a2_u01_ex04_i03",
+            "template": "3 Ce sont tes affaires ?\nOui, ce sont ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "les miennes.",
+                  "les miennes"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'tes affaires' (f.pl) thành 'les miennes'.",
+            "audioTranscriptFr": "Ce sont tes affaires ? Oui, ce sont les miennes.",
+            "audioStartSec": 24.52,
+            "audioEndSec": 28.78
+          },
+          {
+            "id": "a2_u01_ex04_i04",
+            "template": "4 C’est le professeur de Julie ?\nOui, c’est ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "le sien.",
+                  "le sien"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'le professeur de Julie' bằng 'le sien'.",
+            "audioTranscriptFr": "C'est le professeur de Julie ? Oui, c'est le sien.",
+            "audioStartSec": 33.18,
+            "audioEndSec": 37.76
+          },
+          {
+            "id": "a2_u01_ex04_i05",
+            "template": "5 C’est ton pantalon ?\nOui, c’est ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "le mien.",
+                  "le mien"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'ton pantalon' bằng 'le mien'.",
+            "audioTranscriptFr": "C'est ton pantalon ? Oui, c'est le mien.",
+            "audioStartSec": 41.92,
+            "audioEndSec": 45.42
+          },
+          {
+            "id": "a2_u01_ex04_i06",
+            "template": "6 C’est votre appartement ?\nOui, c’est ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "le nôtre.",
+                  "le nôtre"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'votre appartement' bằng 'le nôtre'.",
+            "audioTranscriptFr": "C'est votre appartement ? Oui, c'est le nôtre.",
+            "audioStartSec": 49.72,
+            "audioEndSec": 53.4
+          },
+          {
+            "id": "a2_u01_ex04_i07",
+            "template": "7 Ce sont les clés de Pierre ?\nOui, ce sont ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "les siennes.",
+                  "les siennes"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'les clés de Pierre' bằng 'les siennes'.",
+            "audioTranscriptFr": "Ce sont les clés de Pierre ? Oui, ce sont les siennes.",
+            "audioStartSec": 57.86,
+            "audioEndSec": 61.56
+          },
+          {
+            "id": "a2_u01_ex04_i08",
+            "template": "8 C’est ma chaise ?\nOui, c’est ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "la tienne.",
+                  "la tienne"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'ma chaise' bằng 'la tienne'.",
+            "audioTranscriptFr": "C'est ma chaise ? Oui, c'est la tienne.",
+            "audioStartSec": 66.2,
+            "audioEndSec": 69.78
+          },
+          {
+            "id": "a2_u01_ex04_i09",
+            "template": "9 Ce sont les cousins de Pierre et Jérémie ?\nOui, ce sont ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "les leurs.",
+                  "les leurs"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'les cousins de Pierre et Jérémie' bằng 'les leurs'.",
+            "audioTranscriptFr": "Ce sont les cousins de Pierre et Jérémie ? Oui, ce sont les leurs.",
+            "audioStartSec": 73.96,
+            "audioEndSec": 78.7
+          },
+          {
+            "id": "a2_u01_ex04_i10",
+            "template": "10 C’est la trousse de Sandrine ?\nOui, c’est ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "la sienne.",
+                  "la sienne"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'la trousse de Sandrine' bằng 'la sienne'.",
+            "audioTranscriptFr": "C'est la trousse de Sandrine ? Oui, c'est la sienne.",
+            "audioStartSec": 82.86,
+            "audioEndSec": 86.68
+          },
+          {
+            "id": "a2_u01_ex04_i11",
+            "template": "11 Ce sont tes copines ?\nOui, ce sont ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "les miennes.",
+                  "les miennes"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'tes copines' bằng 'les miennes'.",
+            "audioTranscriptFr": "Ce sont tes copines ? Oui, ce sont les miennes.",
+            "audioStartSec": 91.08,
+            "audioEndSec": 95.02
+          },
+          {
+            "id": "a2_u01_ex04_i12",
+            "template": "12 Ce sont nos places ?\nOui, ce sont ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "les nôtres.",
+                  "les nôtres"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'nos places' bằng 'les nôtres'.",
+            "audioTranscriptFr": "Ce sont nos places ? Oui, ce sont les nôtres.",
+            "audioStartSec": 99.9,
+            "audioEndSec": 103.82
+          }
+        ]
+      },
+      "points": 12,
+      "cdTrackNumber": 1,
+      "example": {
+        "promptFr": "« C'est la voiture du directeur ? »",
+        "answerFr": "« Oui, c'est la sienne. »",
+        "noteVi": "Ví dụ mẫu trong sách."
+      },
+      "audioFile": "a2_cd_01.mp3"
+    },
+    {
+      "id": "a2_u01_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Écoute le CD et complète le dialogue.",
+      "instructionVi": "Nghe CD và hoàn thành đoạn hội thoại.",
+      "sourcePage": 4,
+      "grammarTag": "dialogue_listening_possessive",
+      "difficulty": 3,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u01_ex05_i01",
+            "template": "JOËL : Salut ! C’est ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "ton sac"
+                ]
+              }
+            ],
+            "explanationVi": "Điền cụm từ hỏi về vật sở hữu 'ton sac'.",
+            "audioTranscriptFr": "JOËL : Salut ! C'est ton sac ?",
+            "audioStartSec": 6.68,
+            "audioEndSec": 7.22
+          },
+          {
+            "id": "a2_u01_ex05_i02",
+            "template": "MARC : Non, ce n’est pas ___, c’est celui de Paul.",
+            "blanks": [
+              {
+                "accepted": [
+                  "le mien"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng đại từ 'le mien' để thay thế 'mon sac'.",
+            "audioTranscriptFr": "MARC : Non, ce n'est pas le mien, c'est celui de Paul.",
+            "audioStartSec": 7.92,
+            "audioEndSec": 9.78
+          },
+          {
+            "id": "a2_u01_ex05_i03",
+            "template": "JOËL : Et, cette veste, c’est ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "la tienne"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng đại từ 'la tienne' để hỏi về 'ta veste'.",
+            "audioTranscriptFr": "JOËL : Et, cette veste, c'est la tienne ?",
+            "audioStartSec": 10.52,
+            "audioEndSec": 13.14
+          },
+          {
+            "id": "a2_u01_ex05_i04",
+            "template": "MARC : Oui, c’est ___ pourquoi ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "la mienne"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'la mienne' chỉ áo khoác của tôi.",
+            "audioTranscriptFr": "MARC : Oui, c'est la mienne pourquoi ?",
+            "audioStartSec": 13.7,
+            "audioEndSec": 16.28
+          },
+          {
+            "id": "a2_u01_ex05_i05",
+            "template": "JOËL : Parce que la mienne est presque identique. Ces chaussures, ce sont les chaussures de Paul ?\nMARC : Oui, ce sont ___ ! Elles sont belles, n'est-ce pas ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "les siennes"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'les siennes' chỉ giày của Paul (les chaussures de Paul).",
+            "audioTranscriptFr": "MARC : Oui, ce sont les siennes ! Elles sont belles, n'est-ce pas ?",
+            "audioStartSec": 16.94,
+            "audioEndSec": 18.5
+          },
+          {
+            "id": "a2_u01_ex05_i06",
+            "template": "JOËL : Oui mais ___ sont plus modernes !",
+            "blanks": [
+              {
+                "accepted": [
+                  "les miennes"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'les miennes' chỉ giày của Joël.",
+            "audioTranscriptFr": "JOËL : Oui mais les miennes sont plus modernes !",
+            "audioStartSec": 19,
+            "audioEndSec": 24.72
+          }
+        ]
+      },
+      "points": 6,
+      "cdTrackNumber": 2,
+      "audioFile": "a2_cd_02.mp3"
+    },
+    {
+      "id": "a2_u01_ex06",
+      "exerciseNumber": 6,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète en utilisant le pronom possessif approprié au sujet.",
+      "instructionVi": "Hoàn thành bằng cách sử dụng đại từ sở hữu phù hợp với chủ ngữ.",
+      "sourcePage": 4,
+      "grammarTag": "possessive_pronouns_subject_match",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u01_ex06_i01",
+            "template": "1 Je ne veux pas ta voiture, je veux ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "la mienne"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ là 'je', vật sở hữu là 'voiture' (f.sg) -> la mienne."
+          },
+          {
+            "id": "a2_u01_ex06_i02",
+            "template": "2 Il ne veut pas ton disque, il veut ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "le sien"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ là 'il', vật sở hữu là 'disque' (m.sg) -> le sien."
+          },
+          {
+            "id": "a2_u01_ex06_i03",
+            "template": "3 Je ne veux pas tes lunettes, je veux ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "les miennes"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ là 'je', vật sở hữu là 'lunettes' (f.pl) -> les miennes."
+          },
+          {
+            "id": "a2_u01_ex06_i04",
+            "template": "4 Je ne veux pas tes livres, je veux ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "les miens"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ là 'je', vật sở hữu là 'livres' (m.pl) -> les miens."
+          },
+          {
+            "id": "a2_u01_ex06_i05",
+            "template": "5 Ils ne veulent pas votre grammaire, ils veulent ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "la leur"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ là 'ils', vật sở hữu là 'grammaire' (f.sg) -> la leur."
+          },
+          {
+            "id": "a2_u01_ex06_i06",
+            "template": "6 Vous ne voulez pas nos revues, vous voulez ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "les vôtres"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ là 'vous', vật sở hữu là 'revues' (f.pl) -> les vôtres."
+          },
+          {
+            "id": "a2_u01_ex06_i07",
+            "template": "7 Il ne veut pas ton PC, il veut ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "le sien"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ là 'il', vật sở hữu là 'PC' (m.sg) -> le sien."
+          },
+          {
+            "id": "a2_u01_ex06_i08",
+            "template": "8 Nous ne voulons pas vos livres, nous voulons ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "les nôtres"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ là 'nous', vật sở hữu là 'livres' (m.pl) -> les nôtres."
+          }
+        ]
+      },
+      "points": 8
+    }
+  ]
+}

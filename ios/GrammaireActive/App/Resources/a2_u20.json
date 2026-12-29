@@ -1,0 +1,830 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u20",
+  "unitNumber": 20,
+  "moduleId": "a2_m04",
+  "titleFr": "Les comparatifs de qualité et de quantité",
+  "titleVi": "So sánh chất lượng và số lượng (plus/moins/aussi/autant... que)",
+  "subtitleVi": "Học cách dùng cấu trúc so sánh chất lượng và số lượng với plus, moins, aussi, autant... que trong tiếng Pháp.",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    47,
+    48,
+    94
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_sentences",
+    "concept_communication"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u07",
+    "a1_u28"
+  ],
+  "nextInSpiralUnitIds": [
+    "a2_u24"
+  ],
+  "autoEvaluationIds": [
+    "a2_ae_07",
+    "a2_ae_20"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Unit này giới thiệu cách so sánh chất lượng (dùng với tính từ/trạng từ) và số lượng (dùng với động từ hoặc danh từ qua cấu trúc plus de, moins de, autant de).",
+    "tables": [],
+    "rules": [
+      {
+        "id": "a2_u20_rule_01",
+        "kind": "rule",
+        "bodyFr": "S'utilise pour comparer les qualités entre des personnes ou des choses. Formule: plus / moins / aussi + adjectif / adverbe + que.",
+        "bodyVi": "Dùng để so sánh tính chất giữa người hoặc vật, kết hợp với tính từ hoặc trạng từ.",
+        "titleFr": "Le comparatif de qualité",
+        "titleVi": "So sánh chất lượng",
+        "examples": [
+          {
+            "fr": "Jean est plus grand que Marcel.",
+            "vi": "Jean cao hơn Marcel.",
+            "highlight": "plus... que"
+          },
+          {
+            "fr": "Martine travaille plus rapidement que Mélanie.",
+            "vi": "Martine làm việc nhanh hơn Mélanie.",
+            "highlight": "plus... que"
+          }
+        ]
+      },
+      {
+        "id": "a2_u20_rule_02",
+        "kind": "rule",
+        "bodyFr": "S'utilise pour comparer les quantités. Formule avec verbe: verbe + plus / moins / autant + que. Devant un nom, on ajoute 'de'.",
+        "bodyVi": "Dùng để so sánh số lượng. Với động từ: động từ + plus/moins/autant + que. Trước danh từ, dùng 'de' (plus de, moins de, autant de).",
+        "titleFr": "Le comparatif de quantité",
+        "titleVi": "So sánh số lượng",
+        "examples": [
+          {
+            "fr": "Maxime mange plus que Léonard.",
+            "vi": "Maxime ăn nhiều hơn Léonard.",
+            "highlight": "plus que"
+          },
+          {
+            "fr": "Julie a plus de cartes que Marc.",
+            "vi": "Julie có nhiều thẻ bài hơn Marc.",
+            "highlight": "plus de... que"
+          }
+        ]
+      },
+      {
+        "id": "a2_u20_rule_03",
+        "kind": "tip_vi",
+        "bodyFr": "N'oubliez pas que 'de' ne change pas en 'des' devant un nom pluriel dans le comparatif de quantité (ex: autant de livres).",
+        "bodyVi": "Người Việt hay nhầm lẫn đổi 'de' thành 'des' khi danh từ số nhiều. Trong so sánh số lượng, luôn dùng 'de' (hoặc d') cố định trước danh từ.",
+        "titleFr": "Attention aux noms",
+        "titleVi": "Lưu ý khi dùng so sánh số lượng với danh từ"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u20_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Écoute le Cd audio et coche la case appropriée pour chaque phrase.",
+      "instructionVi": "Nghe CD audio và đánh dấu vào ô phù hợp cho mỗi câu.",
+      "sourcePage": 47,
+      "grammarTag": "comparative_identification",
+      "difficulty": 2,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u20_ex01_i01",
+            "template": "1. Cette chaise est plus vieille que la table. (___)",
+            "blanks": [
+              {
+                "accepted": [
+                  "qualité +",
+                  "qualité plus"
+                ]
+              }
+            ],
+            "explanationVi": "Câu 1 so sánh tính chất cũ của đồ vật bằng tính từ 'vieille' (chất lượng +).",
+            "audioTranscriptFr": "Cette chaise est plus vieille que la table.",
+            "audioStartSec": 10.68,
+            "audioEndSec": 12.98
+          },
+          {
+            "id": "a2_u20_ex01_i02",
+            "template": "2. Les filles lisent plus de livres que les garçons. (___)",
+            "blanks": [
+              {
+                "accepted": [
+                  "quantité +",
+                  "quantité plus"
+                ]
+              }
+            ],
+            "explanationVi": "Câu 2 so sánh số lượng sách đọc với cụm 'plus de livres' (số lượng +).",
+            "audioTranscriptFr": "Les filles lisent plus de livres que les garçons.",
+            "audioStartSec": 16.52,
+            "audioEndSec": 18.82
+          },
+          {
+            "id": "a2_u20_ex01_i03",
+            "template": "3. Ton sac est moins lourd que mon sac. (___)",
+            "blanks": [
+              {
+                "accepted": [
+                  "qualité -",
+                  "qualité moins"
+                ]
+              }
+            ],
+            "explanationVi": "Câu 3 so sánh trọng lượng (tính chất) qua tính từ 'lourd' (chất lượng -).",
+            "audioTranscriptFr": "Ton sac est moins lourd que mon sac.",
+            "audioStartSec": 25.4,
+            "audioEndSec": 29.64
+          },
+          {
+            "id": "a2_u20_ex01_i04",
+            "template": "4. Le prof de maths donne plus de devoirs que le prof de français. (___)",
+            "blanks": [
+              {
+                "accepted": [
+                  "quantité +"
+                ]
+              }
+            ],
+            "explanationVi": "Câu 4 so sánh số lượng bài tập 'plus de devoirs' (số lượng +).",
+            "audioTranscriptFr": "Le prof de maths donne plus de devoirs que le prof de français.",
+            "audioStartSec": 31.88,
+            "audioEndSec": 36.12
+          },
+          {
+            "id": "a2_u20_ex01_i05",
+            "template": "5. Les croissants sont aussi bons que les pains au chocolat. (___)",
+            "blanks": [
+              {
+                "accepted": [
+                  "qualité =",
+                  "qualité aussi"
+                ]
+              }
+            ],
+            "explanationVi": "Câu 5 so sánh chất lượng bằng nhau qua tính từ 'bons' (chất lượng =).",
+            "audioTranscriptFr": "Les croissants sont aussi bons que les pains au chocolat.",
+            "audioStartSec": 58,
+            "audioEndSec": 61.38
+          },
+          {
+            "id": "a2_u20_ex01_i06",
+            "template": "6. J'ai autant d'argent que toi. (___)",
+            "blanks": [
+              {
+                "accepted": [
+                  "quantité ="
+                ]
+              }
+            ],
+            "explanationVi": "Câu 6 so sánh số lượng tiền bạc 'autant d'argent' (số lượng =).",
+            "audioTranscriptFr": "J'ai autant d'argent que toi.",
+            "audioStartSec": 65.42,
+            "audioEndSec": 68.78
+          },
+          {
+            "id": "a2_u20_ex01_i07",
+            "template": "7. Il fait moins chaud à l'ombre qu'au soleil. (___)",
+            "blanks": [
+              {
+                "accepted": [
+                  "qualité -"
+                ]
+              }
+            ],
+            "explanationVi": "Câu 7 so sánh nhiệt độ/thời tiết bằng tính từ 'chaud' (chất lượng -).",
+            "audioTranscriptFr": "Il fait moins chaud à l'ombre qu'au soleil.",
+            "audioStartSec": 76.92,
+            "audioEndSec": 80.5
+          },
+          {
+            "id": "a2_u20_ex01_i08",
+            "template": "8. Les grands ont moins peur que les petits. (___)",
+            "blanks": [
+              {
+                "accepted": [
+                  "quantité -"
+                ]
+              }
+            ],
+            "explanationVi": "Câu 8 dùng cụm danh từ 'peur' trong cấu trúc so sánh số lượng (ít sợ hơn) (số lượng -).",
+            "audioTranscriptFr": "Les grands ont moins peur que les petits.",
+            "audioStartSec": 82.88,
+            "audioEndSec": 86.48
+          },
+          {
+            "id": "a2_u20_ex01_i09",
+            "template": "9. Laura boit plus que Jessica. (___)",
+            "blanks": [
+              {
+                "accepted": [
+                  "quantité +"
+                ]
+              }
+            ],
+            "explanationVi": "Câu 9 so sánh lượng uống trực tiếp sau động từ 'boit' (số lượng +).",
+            "audioTranscriptFr": "Laura boit plus que Jessica.",
+            "audioStartSec": 106.1,
+            "audioEndSec": 108.74
+          },
+          {
+            "id": "a2_u20_ex01_i10",
+            "template": "10. Ce chat est aussi gros que ce chien. (___)",
+            "blanks": [
+              {
+                "accepted": [
+                  "qualité ="
+                ]
+              }
+            ],
+            "explanationVi": "Câu 10 so sánh độ béo qua tính từ 'gros' (chất lượng =).",
+            "audioTranscriptFr": "Ce chat est aussi gros que ce chien.",
+            "audioStartSec": 111.22,
+            "audioEndSec": 113.88
+          },
+          {
+            "id": "a2_u20_ex01_i11",
+            "template": "11. J'aime autant les chevaux que les hommes. (___)",
+            "blanks": [
+              {
+                "accepted": [
+                  "quantité ="
+                ]
+              }
+            ],
+            "explanationVi": "Câu 11 so sánh mức độ thích qua động từ 'aime' (số lượng =).",
+            "audioTranscriptFr": "J'aime autant les chevaux que les hommes.",
+            "audioStartSec": 134,
+            "audioEndSec": 136.32
+          },
+          {
+            "id": "a2_u20_ex01_i12",
+            "template": "12. Je suis aussi intelligent que toi ! (___)",
+            "blanks": [
+              {
+                "accepted": [
+                  "qualité ="
+                ]
+              }
+            ],
+            "explanationVi": "Câu 12 so sánh trí thông minh qua tính từ 'intelligent' (chất lượng =).",
+            "audioTranscriptFr": "Je suis aussi intelligent que toi !",
+            "audioStartSec": 138.7,
+            "audioEndSec": 141.02
+          },
+          {
+            "id": "a2_u20_ex01_i13",
+            "template": "13. Jacques est plus sympathique que Pierre. (___)",
+            "blanks": [
+              {
+                "accepted": [
+                  "qualité +"
+                ]
+              }
+            ],
+            "explanationVi": "Câu 13 so sánh tính cách qua tính từ 'sympathique' (chất lượng +).",
+            "audioTranscriptFr": "Jacques est plus sympathique que Pierre.",
+            "audioStartSec": 162.04,
+            "audioEndSec": 165.44
+          },
+          {
+            "id": "a2_u20_ex01_i14",
+            "template": "14. Pierre est moins bavard que Marie. (___)",
+            "blanks": [
+              {
+                "accepted": [
+                  "qualité -"
+                ]
+              }
+            ],
+            "explanationVi": "Câu 14 so sánh tính cách qua tính từ 'bavard' (chất lượng -).",
+            "audioTranscriptFr": "Pierre est moins bavard que Marie.",
+            "audioStartSec": 167.9,
+            "audioEndSec": 171.3
+          }
+        ]
+      },
+      "points": 14,
+      "cdTrackNumber": 25,
+      "audioFile": "a2_cd_25.mp3"
+    },
+    {
+      "id": "a2_u20_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases avec les comparatifs de qualité.",
+      "instructionVi": "Hoàn thành các câu sau với cấu trúc so sánh chất lượng.",
+      "sourcePage": 47,
+      "grammarTag": "quality_comparative_fill",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u20_ex02_i01",
+            "template": "1. Le coton est ___ chaud ___ la laine mais ___ chaud ___ la soie.",
+            "blanks": [
+              {
+                "accepted": [
+                  "moins"
+                ]
+              },
+              {
+                "accepted": [
+                  "que"
+                ]
+              },
+              {
+                "accepted": [
+                  "plus"
+                ]
+              },
+              {
+                "accepted": [
+                  "que"
+                ]
+              }
+            ],
+            "explanationVi": "Bông ít ấm hơn len nhưng ấm hơn lụa (moins... que, plus... que)."
+          },
+          {
+            "id": "a2_u20_ex02_i02",
+            "template": "2. L'argent est ___ précieux ___ le fer mais ___ précieux ___ l'or.",
+            "blanks": [
+              {
+                "accepted": [
+                  "plus"
+                ]
+              },
+              {
+                "accepted": [
+                  "que"
+                ]
+              },
+              {
+                "accepted": [
+                  "moins"
+                ]
+              },
+              {
+                "accepted": [
+                  "que"
+                ]
+              }
+            ],
+            "explanationVi": "Bạc quý hơn sắt nhưng ít quý hơn vàng."
+          },
+          {
+            "id": "a2_u20_ex02_i03",
+            "template": "3. La voiture est ___ rapide ___ le train mais ___ rapide ___ le vélo.",
+            "blanks": [
+              {
+                "accepted": [
+                  "moins"
+                ]
+              },
+              {
+                "accepted": [
+                  "que"
+                ]
+              },
+              {
+                "accepted": [
+                  "plus"
+                ]
+              },
+              {
+                "accepted": [
+                  "que"
+                ]
+              }
+            ],
+            "explanationVi": "Ô tô chậm hơn tàu hỏa nhưng nhanh hơn xe đạp (tùy ngữ cảnh sách gốc: moins rapide que le train mais plus rapide que le vélo)."
+          },
+          {
+            "id": "a2_u20_ex02_i04",
+            "template": "4. Les auberges de jeunesse sont ___ confortables ___ les camping mais ___ chères ___ les hôtels.",
+            "blanks": [
+              {
+                "accepted": [
+                  "plus"
+                ]
+              },
+              {
+                "accepted": [
+                  "que"
+                ]
+              },
+              {
+                "accepted": [
+                  "moins"
+                ]
+              },
+              {
+                "accepted": [
+                  "que"
+                ]
+              }
+            ],
+            "explanationVi": "Nhà nghỉ thanh niên thoải mái hơn cắm trại nhưng ít đắt hơn khách sạn."
+          }
+        ]
+      },
+      "points": 16
+    },
+    {
+      "id": "a2_u20_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Écris une phrase comparative pour chaque dessin comme dans l'exemple.",
+      "instructionVi": "Viết một câu so sánh cho mỗi bức tranh giống như ví dụ.",
+      "sourcePage": 48,
+      "grammarTag": "visual_comparative_quality",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u20_ex03_i01",
+            "template": "2. Charlotte ___ Julie. (âgée)",
+            "blanks": [
+              {
+                "accepted": [
+                  "est moins âgée que"
+                ]
+              }
+            ],
+            "explanationVi": "Dựa vào hình bánh sinh nhật 21 và 18, Charlotte trẻ tuổi hơn Julie.",
+            "visualCue": "🎂",
+            "visualCaptionVi": "So sánh tuổi của hai cô gái"
+          },
+          {
+            "id": "a2_u20_ex03_i02",
+            "template": "3. Charlotte ___ Julie. (maigre)",
+            "blanks": [
+              {
+                "accepted": [
+                  "est moins maigre que"
+                ]
+              }
+            ],
+            "explanationVi": "Charlotte trông đầy đặn hơn Julie (ít gầy hơn).",
+            "visualCue": "🧍‍♀️",
+            "visualCaptionVi": "So sánh vóc dáng"
+          },
+          {
+            "id": "a2_u20_ex03_i03",
+            "template": "4. Charlotte ___ Julie. (studieuse)",
+            "blanks": [
+              {
+                "accepted": [
+                  "est moins studieuse que"
+                ]
+              }
+            ],
+            "explanationVi": "Julie đang chăm chỉ học bài còn Charlotte chơi với bươm bướm.",
+            "visualCue": "📚",
+            "visualCaptionVi": "So sánh sự chăm chỉ"
+          },
+          {
+            "id": "a2_u20_ex03_i04",
+            "template": "5. Charlotte ___ Julie. (sportive)",
+            "blanks": [
+              {
+                "accepted": [
+                  "est plus sportive que"
+                ]
+              }
+            ],
+            "explanationVi": "Charlotte mặc đồ thể thao năng động hơn.",
+            "visualCue": "🏃‍♀️",
+            "visualCaptionVi": "So sánh tính thể thao"
+          },
+          {
+            "id": "a2_u20_ex03_i05",
+            "template": "6. Charlotte ___ Julie. (souriante)",
+            "blanks": [
+              {
+                "accepted": [
+                  "est plus souriante que"
+                ]
+              }
+            ],
+            "explanationVi": "Charlotte cười tươi hơn Julie.",
+            "visualCue": "😊",
+            "visualCaptionVi": "So sánh nụ cười"
+          }
+        ]
+      },
+      "points": 5,
+      "example": {
+        "promptFr": "1. Charlotte / Julie (grande)",
+        "answerFr": "Charlotte est plus grande que Julie.",
+        "noteVi": "Ví dụ mẫu dựa trên hình ảnh."
+      }
+    },
+    {
+      "id": "a2_u20_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases avec autant, autant de, aussi.",
+      "instructionVi": "Hoàn thành các câu với autant, autant de, aussi.",
+      "sourcePage": 48,
+      "grammarTag": "autant_aussi_quantity_quality",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u20_ex04_i01",
+            "template": "1. Julie travaille ___ que Jules.",
+            "blanks": [
+              {
+                "accepted": [
+                  "autant"
+                ]
+              }
+            ],
+            "explanationVi": "So sánh ngang bằng với động từ (travaille autant que)."
+          },
+          {
+            "id": "a2_u20_ex04_i02",
+            "template": "2. J'ai ___ travail que toi.",
+            "blanks": [
+              {
+                "accepted": [
+                  "autant de"
+                ]
+              }
+            ],
+            "explanationVi": "Trước danh từ 'travail' dùng 'autant de'."
+          },
+          {
+            "id": "a2_u20_ex04_i03",
+            "template": "3. Il est ___ travailleur que toi.",
+            "blanks": [
+              {
+                "accepted": [
+                  "aussi"
+                ]
+              }
+            ],
+            "explanationVi": "Trước tính từ 'travailleur' dùng 'aussi'."
+          },
+          {
+            "id": "a2_u20_ex04_i04",
+            "template": "4. Les Duval ont ___ amis que les Dufour.",
+            "blanks": [
+              {
+                "accepted": [
+                  "autant d'"
+                ]
+              }
+            ],
+            "explanationVi": "Trước danh từ bắt đầu bằng nguyên âm 'amis' dùng 'autant d'' hoặc 'autant d'."
+          },
+          {
+            "id": "a2_u20_ex04_i05",
+            "template": "5. Elle a ___ problèmes que lui.",
+            "blanks": [
+              {
+                "accepted": [
+                  "autant de"
+                ]
+              }
+            ],
+            "explanationVi": "Trước danh từ số nhiều 'problèmes' dùng 'autant de'."
+          },
+          {
+            "id": "a2_u20_ex04_i06",
+            "template": "6. Les élèves de 5ème ont ___ devoirs que les élèves de 4ème.",
+            "blanks": [
+              {
+                "accepted": [
+                  "autant de"
+                ]
+              }
+            ],
+            "explanationVi": "Trước danh từ 'devoirs' dùng 'autant de'."
+          },
+          {
+            "id": "a2_u20_ex04_i07",
+            "template": "7. Il court ___ vite que moi.",
+            "blanks": [
+              {
+                "accepted": [
+                  "aussi"
+                ]
+              }
+            ],
+            "explanationVi": "Trước trạng từ 'vite' dùng 'aussi'."
+          },
+          {
+            "id": "a2_u20_ex04_i08",
+            "template": "8. Elles lisent ___ livres que les garçons.",
+            "blanks": [
+              {
+                "accepted": [
+                  "autant de"
+                ]
+              }
+            ],
+            "explanationVi": "Trước danh từ 'livres' dùng 'autant de'."
+          },
+          {
+            "id": "a2_u20_ex04_i09",
+            "template": "9. Il est ___ bon en maths qu'en sciences.",
+            "blanks": [
+              {
+                "accepted": [
+                  "aussi"
+                ]
+              }
+            ],
+            "explanationVi": "Trước tính từ 'bon' dùng 'aussi'."
+          },
+          {
+            "id": "a2_u20_ex04_i10",
+            "template": "10. Elle est ___ jolie que sa cousine Martine.",
+            "blanks": [
+              {
+                "accepted": [
+                  "aussi"
+                ]
+              }
+            ],
+            "explanationVi": "Trước tính từ 'jolie' dùng 'aussi'."
+          },
+          {
+            "id": "a2_u20_ex04_i11",
+            "template": "11. Ils ont ___ enfants que leurs voisins.",
+            "blanks": [
+              {
+                "accepted": [
+                  "autant d'"
+                ]
+              }
+            ],
+            "explanationVi": "Trước danh từ 'enfants' dùng 'autant d''."
+          },
+          {
+            "id": "a2_u20_ex04_i12",
+            "template": "12. Maurice est ___ drôle que Julien.",
+            "blanks": [
+              {
+                "accepted": [
+                  "aussi"
+                ]
+              }
+            ],
+            "explanationVi": "Trước tính từ 'drôle' dùng 'aussi'."
+          }
+        ]
+      },
+      "points": 12
+    },
+    {
+      "id": "a2_u20_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Fais des comparaisons.",
+      "instructionVi": "Hãy đặt các câu so sánh dựa trên các gợi ý.",
+      "sourcePage": 48,
+      "grammarTag": "sentence_comparative_creation",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u20_ex05_i01",
+            "template": "1. Lire : les filles (+) / les garçons (-) -> ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les filles lisent plus que les garçons"
+                ]
+              }
+            ],
+            "explanationVi": "So sánh động từ đọc sách giữa con gái (+) và con trai (-)."
+          },
+          {
+            "id": "a2_u20_ex05_i02",
+            "template": "2. Jouer : les enfants (+) / les adultes (-) -> ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les enfants jouent plus que les adultes"
+                ]
+              }
+            ],
+            "explanationVi": "Trẻ em chơi nhiều hơn người lớn."
+          },
+          {
+            "id": "a2_u20_ex05_i03",
+            "template": "3. Jouer au loto : les femmes (=) / les hommes (=) -> ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les femmes jouent au loto autant que les hommes"
+                ]
+              }
+            ],
+            "explanationVi": "Phụ nữ chơi loto nhiều bằng nam giới."
+          },
+          {
+            "id": "a2_u20_ex05_i04",
+            "template": "4. Gagner : les infirmières (-) / les médecins (+) -> ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les infirmières gagnent moins que les médecins"
+                ]
+              }
+            ],
+            "explanationVi": "Y tá kiếm được ít tiền hơn bác sĩ."
+          },
+          {
+            "id": "a2_u20_ex05_i05",
+            "template": "5. Dormir : les enfants (+) / les adultes (-) -> ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les enfants dorment plus que les adultes"
+                ]
+              }
+            ],
+            "explanationVi": "Trẻ em ngủ nhiều hơn người lớn."
+          },
+          {
+            "id": "a2_u20_ex05_i06",
+            "template": "6. Fumer : les jeunes (=) / les vieux (=) -> ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les jeunes fument autant que les vieux"
+                ]
+              }
+            ],
+            "explanationVi": "Giới trẻ hút thuốc nhiều bằng người già."
+          },
+          {
+            "id": "a2_u20_ex05_i07",
+            "template": "7. Voyager : les français (=) / les espagnols (=) -> ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les français voyagent autant que les espagnols"
+                ]
+              }
+            ],
+            "explanationVi": "Người Pháp đi du lịch bằng người Tây Ban Nha."
+          },
+          {
+            "id": "a2_u20_ex05_i08",
+            "template": "8. Avoir des CD : Pierre (+) / Louise (-) -> ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Pierre a plus de CD que Louise"
+                ]
+              }
+            ],
+            "explanationVi": "Pierre có nhiều CD hơn Louise (so sánh số lượng với danh từ)."
+          },
+          {
+            "id": "a2_u20_ex05_i09",
+            "template": "9. Avoir des dents : les bébés (-) / les adultes (+) -> ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les bébés ont moins de dents que les adultes"
+                ]
+              }
+            ],
+            "explanationVi": "Em bé có ít răng hơn người lớn."
+          },
+          {
+            "id": "a2_u20_ex05_i10",
+            "template": "10. Être gentil : chat (=) / chien (=) -> ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Le chat est aussi gentil que le chien"
+                ]
+              }
+            ],
+            "explanationVi": "Mèo thân thiện bằng chó (so sánh chất lượng với tính từ)."
+          }
+        ]
+      },
+      "points": 10
+    }
+  ]
+}

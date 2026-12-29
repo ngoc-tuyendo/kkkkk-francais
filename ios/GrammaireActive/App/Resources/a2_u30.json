@@ -1,0 +1,755 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u30",
+  "unitNumber": 30,
+  "moduleId": "a2_m05",
+  "titleFr": "Les verbes impersonnels au présent, passé, futur",
+  "titleVi": "Động từ vô nhân xưng ở hiện tại, quá khứ và tương lai",
+  "subtitleVi": "Học cách sử dụng các động từ vô nhân xưng để nói về thời tiết, sự tồn tại và nghĩa vụ ở các thì hiện tại, quá khứ và tương lai.",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    73,
+    74,
+    75,
+    95
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_verbs_aux",
+    "concept_tenses"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u20",
+    "a2_u09",
+    "a2_u25",
+    "a2_u27"
+  ],
+  "nextInSpiralUnitIds": [
+    "b1_u01"
+  ],
+  "autoEvaluationIds": [
+    "a2_ae_22"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Động từ vô nhân xưng chỉ được chia ở ngôi thứ ba số ít (il), không chỉ định người hay vật cụ thể. Thường dùng để chỉ thời tiết, sự tồn tại (il y a) hoặc nghĩa vụ (il faut).",
+    "tables": [
+      {
+        "id": "a2_u30_tbl_01",
+        "titleFr": "Présence, Obligation, Météo",
+        "titleVi": "Sự tồn tại, Nghĩa vụ, Thời tiết",
+        "headers": [
+          "PRÉSENT",
+          "IMPARFAIT",
+          "PASSÉ COMPOSÉ",
+          "FUTUR"
+        ],
+        "rows": [
+          [
+            "Il y a",
+            "Il y avait",
+            "Il y a eu",
+            "Il y aura"
+          ],
+          [
+            "Il faut",
+            "Il fallait",
+            "Il a fallu",
+            "Il faudra"
+          ],
+          [
+            "Il pleut",
+            "Il pleuvait",
+            "Il a plu",
+            "Il pleuvra"
+          ],
+          [
+            "Il neige",
+            "Il neigeait",
+            "Il a neigé",
+            "Il neigera"
+          ],
+          [
+            "Il fait beau",
+            "Il faisait beau",
+            "Il a fait beau",
+            "Il fera beau"
+          ],
+          [
+            "Il fait chaud",
+            "Il faisait chaud",
+            "Il a fait chaud",
+            "Il fera chaud"
+          ],
+          [
+            "Il fait froid",
+            "Il faisait froid",
+            "Il a fait froid",
+            "Il fera froid"
+          ],
+          [
+            "Il gèle",
+            "Il gelait",
+            "Il a gelé",
+            "Il gèlera"
+          ],
+          [
+            "Il grêle",
+            "Il grêlait",
+            "Il a grêlé",
+            "Il grèlera"
+          ],
+          [
+            "Il tonne",
+            "Il tonnait",
+            "Il a tonné",
+            "Il tonnera"
+          ],
+          [
+            "Il y a du brouillard",
+            "Il y avait du brouillard",
+            "Il y a eu du brouillard",
+            "Il y aura du brouillard"
+          ],
+          [
+            "Il y a du vent",
+            "Il y avait du vent",
+            "Il y a eu du vent",
+            "Il y aura du vent"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a2_u30_rule_01",
+        "kind": "rule",
+        "bodyFr": "Un verbe impersonnel est un verbe qui ne se conjugue qu'à la troisième personne du singulier (il). Le sujet il ne désigne ni une personne ni une chose.",
+        "bodyVi": "Động từ vô nhân xưng chỉ được chia ở ngôi thứ ba số ít (il). Chủ ngữ 'il' không chỉ người hay vật cụ thể.",
+        "titleFr": "Définition",
+        "titleVi": "Định nghĩa",
+        "examples": [
+          {
+            "fr": "Il pleut.",
+            "vi": "Trời đang mưa.",
+            "highlight": "Il pleut"
+          }
+        ]
+      },
+      {
+        "id": "a2_u30_rule_02",
+        "kind": "tip_vi",
+        "bodyFr": "Ne traduisez pas mot à mot le sujet 'il'. En français, l'utilisation de 'il' est obligatoire pour les verbes impersonnels (temps, il faut, il y a), contrairement au vietnamien où le sujet est souvent omis.",
+        "bodyVi": "Không dịch từ 'il' sang tiếng Việt là 'anh ấy' hay 'nó'. Trong tiếng Pháp, 'il' là bắt buộc đối với các động từ vô nhân xưng (thời tiết, nghĩa vụ, sự tồn tại).",
+        "titleFr": "Conseil pour les Vietnamiens",
+        "titleVi": "Mẹo cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u30_ex01",
+      "exerciseNumber": 1,
+      "type": "sentence_transform",
+      "instructionFr": "Mets les verbes impersonnels à l'imparfait, comme dans l'exemple.",
+      "instructionVi": "Chia các động từ vô nhân xưng ở thì quá khứ chưa hoàn thành (imparfait), như trong ví dụ.",
+      "sourcePage": 74,
+      "grammarTag": "imparfait_impersonnel",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u30_ex01_i01",
+            "template": "1 Il faut partir.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il fallait partir."
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'il faut' ở imparfait là 'il fallait'."
+          },
+          {
+            "id": "a2_u30_ex01_i02",
+            "template": "2 Il faut faire du sport.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il fallait faire du sport."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển 'il faut' thành 'il fallait'."
+          },
+          {
+            "id": "a2_u30_ex01_i03",
+            "template": "3 Il pleut souvent en cette saison.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il pleuvait souvent en cette saison."
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'il pleut' ở imparfait là 'il pleuvait'."
+          },
+          {
+            "id": "a2_u30_ex01_i04",
+            "template": "4 Il y a aussi des amis de Luc à la fête ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il y avait aussi des amis de Luc à la fête ?"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'il y a' ở imparfait là 'il y avait'."
+          },
+          {
+            "id": "a2_u30_ex01_i05",
+            "template": "5 Il fait beau.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il faisait beau."
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'il fait' ở imparfait là 'il faisait'."
+          },
+          {
+            "id": "a2_u30_ex01_i06",
+            "template": "6 Il neige toujours beaucoup.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il neigeait toujours beaucoup."
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'il neige' ở imparfait là 'il neigeait'."
+          },
+          {
+            "id": "a2_u30_ex01_i07",
+            "template": "7 Il y a une lettre pour toi sur la table.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il y avait une lettre pour toi sur la table."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển 'il y a' thành 'il y avait'."
+          },
+          {
+            "id": "a2_u30_ex01_i08",
+            "template": "8 Il gèle toujours beaucoup dans cette région.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il gelait toujours beaucoup dans cette région."
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'il gèle' ở imparfait là 'il gelait'."
+          }
+        ]
+      },
+      "points": 8,
+      "example": {
+        "promptFr": "Il faut partir.",
+        "answerFr": "Il fallait partir.",
+        "noteVi": "Il faut chuyển thành Il fallait."
+      }
+    },
+    {
+      "id": "a2_u30_ex02",
+      "exerciseNumber": 2,
+      "type": "sentence_transform",
+      "instructionFr": "Mets les verbes impersonnels au passé composé.",
+      "instructionVi": "Chia các động từ vô nhân xưng ở thì quá khứ phức (passé composé).",
+      "sourcePage": 75,
+      "grammarTag": "passe_compose_impersonnel",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u30_ex02_i01",
+            "template": "1 Il y a un accident sur la route.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il y a eu un accident sur la route."
+                ]
+              }
+            ],
+            "explanationVi": "Passé composé của 'il y a' là 'il y a eu'."
+          },
+          {
+            "id": "a2_u30_ex02_i02",
+            "template": "2 Il faut répondre au directeur.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il a fallu répondre au directeur."
+                ]
+              }
+            ],
+            "explanationVi": "Passé composé của 'il faut' là 'il a fallu'."
+          },
+          {
+            "id": "a2_u30_ex02_i03",
+            "template": "3 Il neige peu cette année.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il a peu neigé cette année.",
+                  "Il a neigé peu cette année."
+                ]
+              }
+            ],
+            "explanationVi": "Passé composé của 'il neige' là 'il a neigé'."
+          },
+          {
+            "id": "a2_u30_ex02_i04",
+            "template": "4 Il pleut toute la journée.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il a plu toute la journée."
+                ]
+              }
+            ],
+            "explanationVi": "Passé composé của 'il pleut' là 'il a plu'."
+          },
+          {
+            "id": "a2_u30_ex02_i05",
+            "template": "5 Il fait mauvais temps ici.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il a fait mauvais temps ici."
+                ]
+              }
+            ],
+            "explanationVi": "Passé composé của 'il fait' là 'il a fait'."
+          },
+          {
+            "id": "a2_u30_ex02_i06",
+            "template": "6 Il y a des problèmes au bureau.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il y a eu des problèmes au bureau."
+                ]
+              }
+            ],
+            "explanationVi": "Passé composé của 'il y a' là 'il y a eu'."
+          }
+        ]
+      },
+      "points": 6
+    },
+    {
+      "id": "a2_u30_ex03",
+      "exerciseNumber": 3,
+      "type": "sentence_transform",
+      "instructionFr": "Mets les verbes impersonnels au futur.",
+      "instructionVi": "Chia các động từ vô nhân xưng ở thì tương lai (futur simple).",
+      "sourcePage": 75,
+      "grammarTag": "futur_impersonnel",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u30_ex03_i01",
+            "template": "1 Il y a de la bonne musique.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il y aura de la bonne musique."
+                ]
+              }
+            ],
+            "explanationVi": "Futur của 'il y a' là 'il y aura'."
+          },
+          {
+            "id": "a2_u30_ex03_i02",
+            "template": "2 Il faut faire un effort.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il faudra faire un effort."
+                ]
+              }
+            ],
+            "explanationVi": "Futur của 'il faut' là 'il faudra'."
+          },
+          {
+            "id": "a2_u30_ex03_i03",
+            "template": "3 Il ne neige pas.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il ne neigera pas."
+                ]
+              }
+            ],
+            "explanationVi": "Futur của 'il neige' là 'il neigera'."
+          },
+          {
+            "id": "a2_u30_ex03_i04",
+            "template": "4 Il pleut sur tout le Sud de la France.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il pleuvra sur tout le Sud de la France."
+                ]
+              }
+            ],
+            "explanationVi": "Futur của 'il pleut' là 'il pleuvra'."
+          },
+          {
+            "id": "a2_u30_ex03_i05",
+            "template": "5 Il fait un temps splendide.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il fera un temps splendide."
+                ]
+              }
+            ],
+            "explanationVi": "Futur của 'il fait' là 'il fera'."
+          },
+          {
+            "id": "a2_u30_ex03_i06",
+            "template": "6 Il y a des films intéressants.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il y aura des films intéressants."
+                ]
+              }
+            ],
+            "explanationVi": "Futur của 'il y a' là 'il y aura'."
+          }
+        ]
+      },
+      "points": 6
+    },
+    {
+      "id": "a2_u30_ex04",
+      "exerciseNumber": 4,
+      "type": "image_prompt_fill",
+      "instructionFr": "Complète chaque phrase avec le verbe qui correspond au dessin. Attention aux temps des verbes !",
+      "instructionVi": "Hoàn thành mỗi câu với động từ tương ứng với bức tranh. Chú ý thì của động từ!",
+      "sourcePage": 75,
+      "grammarTag": "meteo_images",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u30_ex04_i01",
+            "template": "1 ___ depuis ce matin sur le Jura.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il neigeait",
+                  "Il neige"
+                ]
+              }
+            ],
+            "explanationVi": "Dựa vào hình ảnh tuyết rơi và ngữ cảnh 'depuis ce matin', dùng 'Il neigeait' hoặc 'Il neige'.",
+            "visualCue": "❄️",
+            "visualCaptionVi": "Tuyết rơi"
+          },
+          {
+            "id": "a2_u30_ex04_i02",
+            "template": "2 La tempête a été violente, ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il a grêlé",
+                  "il a neigé"
+                ]
+              }
+            ],
+            "explanationVi": "Bão và hiện tượng đá rơi: 'il a grêlé'.",
+            "visualCue": "🌨️",
+            "visualCaptionVi": "Mưa đá"
+          },
+          {
+            "id": "a2_u30_ex04_i03",
+            "template": "3 Ferme les fenêtres parce qu'___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il fait froid"
+                ]
+              }
+            ],
+            "explanationVi": "Hình ảnh người mặc áo lạnh, ăn kem nhưng trời lạnh: 'il fait froid'.",
+            "visualCue": "🥶",
+            "visualCaptionVi": "Trời lạnh"
+          },
+          {
+            "id": "a2_u30_ex04_i04",
+            "template": "4 La température est très basse, ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "il gèle"
+                ]
+              }
+            ],
+            "explanationVi": "Nhiệt độ rất thấp, nước đóng băng: 'il gèle'.",
+            "visualCue": "🧊",
+            "visualCaptionVi": "Đóng băng"
+          },
+          {
+            "id": "a2_u30_ex04_i05",
+            "template": "5 Chez mon grand-père, à la campagne, les orages étaient très forts, quand ___ j'avais un peu peur.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il tonnait"
+                ]
+              }
+            ],
+            "explanationVi": "Sấm chớp: 'il tonnait' (imparfait).",
+            "visualCue": "⚡",
+            "visualCaptionVi": "Sấm sét"
+          },
+          {
+            "id": "a2_u30_ex04_i06",
+            "template": "6 Aujourd'hui, l'aéroport est fermé parce qu'___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il y a du brouillard"
+                ]
+              }
+            ],
+            "explanationVi": "Sương mù làm đóng cửa sân bay: 'il y a du brouillard'.",
+            "visualCue": "🌫️",
+            "visualCaptionVi": "Sương mù"
+          },
+          {
+            "id": "a2_u30_ex04_i07",
+            "template": "7 Hier, ___ pendant toute la journée. Nous n'avons pas pu sortir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il a plu"
+                ]
+              }
+            ],
+            "explanationVi": "Mưa suốt cả ngày hôm qua: 'il a plu'.",
+            "visualCue": "🌧️",
+            "visualCaptionVi": "Trời mưa"
+          },
+          {
+            "id": "a2_u30_ex04_i08",
+            "template": "8 Nous irons nous baigner, quand ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il fera beau"
+                ]
+              }
+            ],
+            "explanationVi": "Thời tiết đẹp để đi tắm biển: 'il fera beau'.",
+            "visualCue": "☀️",
+            "visualCaptionVi": "Trời đẹp"
+          }
+        ]
+      },
+      "points": 8
+    },
+    {
+      "id": "a2_u30_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases avec il y a / il y aura / il faut / il faudra.",
+      "instructionVi": "Hoàn thành các câu với il y a, il y aura, il faut, hoặc il faudra.",
+      "sourcePage": 75,
+      "grammarTag": "il_y_a_il_faut",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u30_ex05_i01",
+            "template": "1 ___ du courage pour sauter à l'élastique dans le vide.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il faut"
+                ]
+              }
+            ],
+            "explanationVi": "Cần có lòng dũng cảm: dùng cấu trúc nghĩa vụ 'Il faut'."
+          },
+          {
+            "id": "a2_u30_ex05_i02",
+            "template": "2 Demain, ___ se lever de bonne heure.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il faudra"
+                ]
+              }
+            ],
+            "explanationVi": "Có từ 'Demain' (ngày mai) nên dùng thì tương lai 'il faudra'."
+          },
+          {
+            "id": "a2_u30_ex05_i03",
+            "template": "3 ___ souvent lui expliquer deux fois les choses.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il faut"
+                ]
+              }
+            ],
+            "explanationVi": "Diễn tả thói quen hiện tại: 'Il faut'."
+          },
+          {
+            "id": "a2_u30_ex05_i04",
+            "template": "4 ___ venir avec nous.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il faudra",
+                  "Il faut"
+                ]
+              }
+            ],
+            "explanationVi": "Diễn tả sự cần thiết: 'Il faut'."
+          },
+          {
+            "id": "a2_u30_ex05_i05",
+            "template": "5 L'année prochaine, ___ plus de travail.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il y aura"
+                ]
+              }
+            ],
+            "explanationVi": "Có 'L'année prochaine' (năm tới) nên dùng tương lai của 'il y a' là 'il y aura'."
+          },
+          {
+            "id": "a2_u30_ex05_i06",
+            "template": "6 ___ des lunettes sur la table, ce sont les tiennes ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il y a"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ sự tồn tại ở hiện tại: 'Il y a'."
+          },
+          {
+            "id": "a2_u30_ex05_i07",
+            "template": "7 ___ du monde dans les rues, ce soir !",
+            "blanks": [
+              {
+                "accepted": [
+                  "il y aura"
+                ]
+              }
+            ],
+            "explanationVi": "Có 'ce soir' (tối nay) chỉ tương lai: 'il y aura'."
+          },
+          {
+            "id": "a2_u30_ex05_i08",
+            "template": "8 Pour faire cette recette, ___ des œufs et de la farine.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il faut"
+                ]
+              }
+            ],
+            "explanationVi": "Để làm công thức này thì cần nguyên liệu: 'il faut'."
+          }
+        ]
+      },
+      "points": 8
+    },
+    {
+      "id": "a2_u30_ex06",
+      "exerciseNumber": 6,
+      "type": "listening_fill_blank",
+      "instructionFr": "Écoute le CD, puis complète le bulletin météo.",
+      "instructionVi": "Nghe CD, sau đó hoàn thành bản tin dự báo thời tiết.",
+      "sourcePage": 75,
+      "grammarTag": "meteo_listening",
+      "difficulty": 3,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u30_ex06_i01",
+            "template": "Demain, sur tout le Nord du pays, il (1) ___ et (2) ___ du vent. Il est déconseillé de prendre la mer ou de se baigner. Il (3) ___ mauvais temps jusqu'à vendredi. Dans le centre, les températures seront plus douces, le ciel (4) ___ nuageux avec un risque de pluie. Si vous sortez, il (5) ___ prévoir un parapluie. Dans le Jura, il (6) ___ et il (7) ___ . Dans le sud du pays il (8) ___ beau.",
+            "blanks": [
+              {
+                "accepted": [
+                  "fera froid"
+                ]
+              },
+              {
+                "accepted": [
+                  "il y aura"
+                ]
+              },
+              {
+                "accepted": [
+                  "fera"
+                ]
+              },
+              {
+                "accepted": [
+                  "sera"
+                ]
+              },
+              {
+                "accepted": [
+                  "faudra"
+                ]
+              },
+              {
+                "accepted": [
+                  "neigera"
+                ]
+              },
+              {
+                "accepted": [
+                  "gèlera"
+                ]
+              },
+              {
+                "accepted": [
+                  "fera"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe đoạn băng audio bài 33 để điền các động từ thời tiết ở thì tương lai.",
+            "audioTranscriptFr": "Demain, sur tout le Nord du pays, il fera froid et il y aura du vent. Il est déconseillé de prendre la mer ou de se baigner. Il fera mauvais temps jusqu'à vendredi. Dans le centre, les températures seront plus douces, le ciel sera nuageux avec un risque de pluie. Si vous sortez, il faudra prévoir un parapluie. Dans le Jura, il neigera et il gèlera. Dans le sud du pays il fera beau.",
+            "audioStartSec": 7,
+            "audioEndSec": 77.3
+          }
+        ]
+      },
+      "points": 8,
+      "cdTrackNumber": 33,
+      "audioFile": "a2_cd_33.mp3"
+    }
+  ]
+}

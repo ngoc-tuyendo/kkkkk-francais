@@ -53,6 +53,24 @@ struct GrammaireValidator {
         check(a1Manifest.unitsIndex.count == 34, "A1 manifest indexes all 34 units")
         check(a1Manifest.autoEvaluation.count == 21, "A1 Auto-évaluation has 21 CEFR criteria")
 
+        let a2Manifest = manifestsById["a2"]!
+        check(a2Manifest.modules.count == 5, "A2 manifest has 5 modules")
+        check(a2Manifest.unitsIndex.count == 31, "A2 manifest indexes all 31 units")
+        check(a2Manifest.autoEvaluation.count == 22, "A2 Auto-évaluation has 22 CEFR criteria")
+
+        // 2c. A2 Bilan Exam validation (pages 78-83, 23 sections, 200 points)
+        let a2Bilan = try ContentLoader.load(
+            BilanExam.self,
+            from: dataRoot.appendingPathComponent("levels/a2/bilan.json")
+        )
+        check(a2Bilan.sections.count == 23 && a2Bilan.totalPoints == 200,
+              "A2 Bilan exam decoded cleanly (\(a2Bilan.sections.count) sections, \(a2Bilan.totalItemCount) items, \(a2Bilan.totalPoints) points)")
+        let a2UnitIdSet = Set(a2Manifest.unitsIndex.map(\.id))
+        for sec in a2Bilan.sections {
+            check(!sec.linkedUnitIds.isEmpty && sec.linkedUnitIds.allSatisfy { a2UnitIdSet.contains($0) },
+                  "Bilan section \(sec.id) links to valid A2 unit(s): \(sec.linkedUnitIds.joined(separator: ", "))")
+        }
+
         // 2b. Book CD Transcripts & Chunk Timings (A1)
         let a1CD = try ContentLoader.load(
             CDTranscriptCatalog.self,
@@ -99,20 +117,53 @@ struct GrammaireValidator {
         check(minimalPairGroups.count >= 5 && minimalPairItems >= 25,
               "IPA minimal pairs catalog has \(minimalPairGroups.count) contrast groups (\(minimalPairItems) pairs/triples)")
         let verbs = try ContentLoader.load(ConjugationCatalog.self, from: dataRoot.appendingPathComponent("reference/conjugations.json"))
-        check(verbs.verbs.count == 21, "Conjugation table has all \(verbs.verbs.count) A1 Tableau des conjugaisons verbs")
+        check(verbs.verbs.count == 41, "Conjugation table has all \(verbs.verbs.count) A1–A2 Tableau des conjugaisons verbs (21 A1 + 20 A2 new)")
+        check(verbs.verbs.allSatisfy { $0.futur != nil && $0.imparfait != nil && $0.passeCompose != nil && !($0.participePasse ?? "").isEmpty },
+              "Every verb in conjugations.json includes Futur, Imparfait, Passé composé, and Participe passé")
         if let pleuvoir = verbs.verbs.first(where: { $0.infinitive == "pleuvoir" }) {
             check(pleuvoir.present.orderedRows.count == 1 && pleuvoir.present.orderedRows[0].form == "il pleut",
                   "Impersonal verb 'pleuvoir' exposes only 'il pleut' row")
         } else {
             check(false, "Missing impersonal verb 'pleuvoir' from Tableau des conjugaisons")
         }
+        if let seCoucher = verbs.verbs.first(where: { $0.infinitive == "se coucher" }) {
+            check(seCoucher.isPronominal && seCoucher.auxiliary == "être" && seCoucher.participePasse == "couché",
+                  "Pronominal verb 'se coucher' has être auxiliary and participe passé 'couché'")
+        } else {
+            check(false, "Missing pronominal verb 'se coucher' from A2 Tableau des conjugaisons")
+        }
+        let expandedIssues: [String] = verbs.verbs.flatMap { verb -> [String] in
+            verb.availableTenses.flatMap { tense -> [String] in
+                guard let forms = verb.forms(for: tense) else { return [] }
+                return forms.expandedDisplayRows.compactMap { row in
+                    if row.form.contains("/") || row.form.contains("(") || row.form.contains("assiss") || row.pronounVi.isEmpty {
+                        return "\(verb.infinitive)[\(tense.rawValue)]: \(row.form)"
+                    }
+                    return nil
+                }
+            }
+        }
+        check(expandedIssues.isEmpty, "VerbConjugation.expandedDisplayRows splits all 41 verbs cleanly for TTS (0 slashes/parens)")
+        if let aller = verbs.verbs.first(where: { $0.infinitive == "aller" }),
+           let allerPC = aller.passeCompose?.expandedDisplayRows {
+            check(aller.present.expandedDisplayRows.count == 9
+                  && allerPC.contains(where: { $0.form == "il est allé" && $0.pronounVi == "Anh ấy" })
+                  && allerPC.contains(where: { $0.form == "elle est allée" && $0.pronounVi == "Cô ấy" })
+                  && allerPC.contains(where: { $0.form == "elles sont allées" && $0.pronounVi == "Họ (nữ)" }),
+                  "expandedDisplayRows produces natural separated forms & gender agreement for 'aller'")
+        } else {
+            check(false, "Missing 'aller' in conjugations.json")
+        }
 
-        // Phase 4: Conjugation Drill Engine checks
-        let drillPool = ConjugationDrillEngine.buildQuestionPool(verbs: verbs.verbs, tense: .mixed, scope: .all)
+        // Phase 4 & A2 Phase 5: Conjugation Drill Engine checks (A1 + A2 5-tense)
+        let drillPool = ConjugationDrillEngine.buildQuestionPool(verbs: verbs.verbs, tense: .mixedA2, scope: .all)
         let presentQs = drillPool.filter { $0.tense == .present }
+        let pcQs = drillPool.filter { $0.tense == .passeCompose }
+        let impfQs = drillPool.filter { $0.tense == .imparfait }
+        let futurQs = drillPool.filter { $0.tense == .futur }
         let impQs = drillPool.filter { $0.tense == .imperatif }
-        check(presentQs.count == 121 && impQs.count == 51,
-              "ConjugationDrillEngine builds \(presentQs.count) Présent + \(impQs.count) Impératif prompts across 21 A1 verbs")
+        check(presentQs.count >= 230 && pcQs.count >= 230 && impfQs.count >= 230 && futurQs.count >= 230 && impQs.count >= 105,
+              "ConjugationDrillEngine builds \(presentQs.count) Présent + \(pcQs.count) PC + \(impfQs.count) Impf + \(futurQs.count) Futur + \(impQs.count) Impératif prompts across 41 A1–A2 verbs")
         check(drillPool.allSatisfy { $0.choices.count == 4 && Set($0.choices.map { $0.lowercased() }).count == 4 },
               "Every ConjugationDrillEngine question has 4 unique choices")
         if let faireVous = presentQs.first(where: { $0.verbInfinitive == "faire" && $0.pronounLabel == "vous" }) {
@@ -122,6 +173,14 @@ struct GrammaireValidator {
                   "ConjugationDrillEngine accepts both bare ('faites') and full ('vous faites') forms")
         } else {
             check(false, "Missing 'faire' + 'vous' drill question")
+        }
+        if let allerPC = pcQs.first(where: { $0.verbInfinitive == "aller" && $0.pronounLabel == "je" }) {
+            check(allerPC.expectedForm == "suis allé"
+                  && ConjugationDrillEngine.evaluate(userAnswer: "suis allée", question: allerPC).status == .correct
+                  && ConjugationDrillEngine.evaluate(userAnswer: "je suis allé", question: allerPC).status == .correct,
+                  "ConjugationDrillEngine handles Passé composé agreement variants ('suis allé' / 'suis allée')")
+        } else {
+            check(false, "Missing 'aller' Passé composé 'je' drill question")
         }
         let combo3 = ConjugationDrillEngine.score(status: .correct, currentCombo: 2, inputMode: .multipleChoice)
         let combo10 = ConjugationDrillEngine.score(status: .correct, currentCombo: 9, inputMode: .typing)

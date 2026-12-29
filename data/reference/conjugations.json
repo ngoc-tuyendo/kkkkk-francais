@@ -1,13 +1,22 @@
 {
-  "sourcePages": [90, 91],
+  "sourcePages": [
+    86,
+    87,
+    88,
+    89,
+    90
+  ],
   "titleFr": "Tableau des conjugaisons",
-  "titleVi": "Bảng chia động từ A1 (21 động từ)",
+  "titleVi": "Bảng chia động từ A1–A2 (41 động từ · 5 thì & thức)",
   "verbs": [
     {
       "infinitive": "aller",
       "group": 3,
-      "meaningVi": "đi (cũng dùng tạo tương lai gần: aller + V)",
+      "minLevel": "A1",
       "unitRef": 9,
+      "meaningVi": "đi (cũng dùng tạo tương lai gần: aller + V)",
+      "auxiliary": "être",
+      "participePasse": "allé",
       "present": {
         "je": "je vais",
         "tu": "tu vas",
@@ -16,14 +25,45 @@
         "vous": "vous allez",
         "ils": "ils / elles vont"
       },
-      "imperatif": ["Va !", "Allons !", "Allez !"],
-      "notesVi": "Tuy kết thúc bằng -er nhưng là động từ bất quy tắc nhóm 3."
+      "futur": {
+        "je": "j'irai",
+        "tu": "tu iras",
+        "il": "il / elle / on ira",
+        "nous": "nous irons",
+        "vous": "vous irez",
+        "ils": "ils / elles iront"
+      },
+      "imparfait": {
+        "je": "j'allais",
+        "tu": "tu allais",
+        "il": "il / elle / on allait",
+        "nous": "nous allions",
+        "vous": "vous alliez",
+        "ils": "ils / elles allaient"
+      },
+      "passeCompose": {
+        "je": "je suis allé(e)",
+        "tu": "tu es allé(e)",
+        "il": "il / elle / on est allé(e)(s)",
+        "nous": "nous sommes allé(e)s",
+        "vous": "vous êtes allé(e)(s)",
+        "ils": "ils / elles sont allé(e)s"
+      },
+      "imperatif": [
+        "Va !",
+        "Allons !",
+        "Allez !"
+      ],
+      "notesVi": "Động từ bất quy tắc nhóm 3; chia Passé composé với trợ động từ être (hợp giống số) và gốc Futur là 'ir-'."
     },
     {
       "infinitive": "appeler",
       "group": 1,
-      "meaningVi": "gọi (s'appeler: tên là)",
+      "minLevel": "A1",
       "unitRef": 33,
+      "meaningVi": "gọi (s'appeler: tên là)",
+      "auxiliary": "avoir",
+      "participePasse": "appelé",
       "present": {
         "je": "j'appelle",
         "tu": "tu appelles",
@@ -32,14 +72,45 @@
         "vous": "vous appelez",
         "ils": "ils / elles appellent"
       },
-      "imperatif": ["Appelle !", "Appelons !", "Appelez !"],
-      "notesVi": "Gấp đôi chữ 'l' ở các ngôi je, tu, il/elle/on, ils/elles."
+      "futur": {
+        "je": "j'appellerai",
+        "tu": "tu appelleras",
+        "il": "il / elle / on appellera",
+        "nous": "nous appellerons",
+        "vous": "vous appellerez",
+        "ils": "ils / elles appelleront"
+      },
+      "imparfait": {
+        "je": "j'appelais",
+        "tu": "tu appelais",
+        "il": "il / elle / on appelait",
+        "nous": "nous appelions",
+        "vous": "vous appeliez",
+        "ils": "ils / elles appelaient"
+      },
+      "passeCompose": {
+        "je": "j'ai appelé",
+        "tu": "tu as appelé",
+        "il": "il / elle / on a appelé",
+        "nous": "nous avons appelé",
+        "vous": "vous avez appelé",
+        "ils": "ils / elles ont appelé"
+      },
+      "imperatif": [
+        "Appelle !",
+        "Appelons !",
+        "Appelez !"
+      ],
+      "notesVi": "Gấp đôi chữ 'l' ở hiện tại (je, tu, il, ils) và ở toàn bộ các ngôi thì Futur simple (appeller-)."
     },
     {
       "infinitive": "avoir",
       "group": 0,
-      "meaningVi": "có (cũng dùng chỉ tuổi, đói, khát, nóng, lạnh)",
+      "minLevel": "A1",
       "unitRef": 6,
+      "meaningVi": "có (trợ động từ cốt lõi; dùng chỉ tuổi, đói, khát, nóng, lạnh)",
+      "auxiliary": "avoir",
+      "participePasse": "eu",
       "present": {
         "je": "j'ai",
         "tu": "tu as",
@@ -48,14 +119,92 @@
         "vous": "vous avez",
         "ils": "ils / elles ont"
       },
-      "imperatif": ["Aie !", "Ayons !", "Ayez !"],
-      "notesVi": "Trợ động từ cốt lõi. Chú ý lược âm j'ai và nối âm nous avons [nuzavɔ̃]."
+      "futur": {
+        "je": "j'aurai",
+        "tu": "tu auras",
+        "il": "il / elle / on aura",
+        "nous": "nous aurons",
+        "vous": "vous aurez",
+        "ils": "ils / elles auront"
+      },
+      "imparfait": {
+        "je": "j'avais",
+        "tu": "tu avais",
+        "il": "il / elle / on avait",
+        "nous": "nous avions",
+        "vous": "vous aviez",
+        "ils": "ils / elles avaient"
+      },
+      "passeCompose": {
+        "je": "j'ai eu",
+        "tu": "tu as eu",
+        "il": "il / elle / on a eu",
+        "nous": "nous avons eu",
+        "vous": "vous avez eu",
+        "ils": "ils / elles ont eu"
+      },
+      "imperatif": [
+        "Aie !",
+        "Ayons !",
+        "Ayez !"
+      ],
+      "notesVi": "Trợ động từ cốt lõi. Chú ý 'eu' đọc là [y], gốc Futur là 'aur-' và Impératif bất quy tắc (Aie, Ayons, Ayez)."
+    },
+    {
+      "infinitive": "choisir",
+      "group": 2,
+      "minLevel": "A2",
+      "unitRef": 9,
+      "meaningVi": "chọn lựa",
+      "auxiliary": "avoir",
+      "participePasse": "choisi",
+      "present": {
+        "je": "je choisis",
+        "tu": "tu choisis",
+        "il": "il / elle / on choisit",
+        "nous": "nous choisissons",
+        "vous": "vous choisissez",
+        "ils": "ils / elles choisissent"
+      },
+      "futur": {
+        "je": "je choisirai",
+        "tu": "tu choisiras",
+        "il": "il / elle / on choisira",
+        "nous": "nous choisirons",
+        "vous": "vous choisirez",
+        "ils": "ils / elles choisiront"
+      },
+      "imparfait": {
+        "je": "je choisissais",
+        "tu": "tu choisissais",
+        "il": "il / elle / on choisissait",
+        "nous": "nous choisissions",
+        "vous": "vous choisissiez",
+        "ils": "ils / elles choisissaient"
+      },
+      "passeCompose": {
+        "je": "j'ai choisi",
+        "tu": "tu as choisi",
+        "il": "il / elle / on a choisi",
+        "nous": "nous avons choisi",
+        "vous": "vous avez choisi",
+        "ils": "ils / elles ont choisi"
+      },
+      "imperatif": [
+        "Choisis !",
+        "Choisissons !",
+        "Choisissez !"
+      ],
+      "notesVi": "Mẫu chuẩn của động từ nhóm 2 (-ir): thêm -iss- ở số nhiều Hiện tại và toàn bộ Imparfait (choisiss-)."
     },
     {
       "infinitive": "commencer",
       "group": 1,
-      "meaningVi": "bắt đầu",
+      "minLevel": "A1",
       "unitRef": 32,
+      "meaningVi": "bắt đầu",
+      "auxiliary": "avoir",
+      "participePasse": "commencé",
       "present": {
         "je": "je commence",
         "tu": "tu commences",
@@ -64,14 +213,144 @@
         "vous": "vous commencez",
         "ils": "ils / elles commencent"
       },
-      "imperatif": ["Commence !", "Commençons !", "Commencez !"],
-      "notesVi": "Thêm dấu móc ç ở ngôi nous (commençons) để giữ âm [s]."
+      "futur": {
+        "je": "je commencerai",
+        "tu": "tu commenceras",
+        "il": "il / elle / on commencera",
+        "nous": "nous commencerons",
+        "vous": "vous commencerez",
+        "ils": "ils / elles commenceront"
+      },
+      "imparfait": {
+        "je": "je commençais",
+        "tu": "tu commençais",
+        "il": "il / elle / on commençait",
+        "nous": "nous commencions",
+        "vous": "vous commenciez",
+        "ils": "ils / elles commençaient"
+      },
+      "passeCompose": {
+        "je": "j'ai commencé",
+        "tu": "tu as commencé",
+        "il": "il / elle / on a commencé",
+        "nous": "nous avons commencé",
+        "vous": "vous avez commencé",
+        "ils": "ils / elles ont commencé"
+      },
+      "imperatif": [
+        "Commence !",
+        "Commençons !",
+        "Commencez !"
+      ],
+      "notesVi": "Thêm dấu móc ç trước 'o' và 'a' (nous commençons, je commençais) để giữ âm [s]."
+    },
+    {
+      "infinitive": "connaître",
+      "group": 3,
+      "minLevel": "A2",
+      "unitRef": 9,
+      "relatedVerbs": [
+        "apparaître",
+        "disparaître",
+        "paraître"
+      ],
+      "meaningVi": "biết, quen biết (người, địa điểm, tác phẩm)",
+      "auxiliary": "avoir",
+      "participePasse": "connu",
+      "present": {
+        "je": "je connais",
+        "tu": "tu connais",
+        "il": "il / elle / on connaît",
+        "nous": "nous connaissons",
+        "vous": "vous connaissez",
+        "ils": "ils / elles connaissent"
+      },
+      "futur": {
+        "je": "je connaîtrai",
+        "tu": "tu connaîtras",
+        "il": "il / elle / on connaîtra",
+        "nous": "nous connaîtrons",
+        "vous": "vous connaîtrez",
+        "ils": "ils / elles connaîtront"
+      },
+      "imparfait": {
+        "je": "je connaissais",
+        "tu": "tu connaissais",
+        "il": "il / elle / on connaissait",
+        "nous": "nous connaissions",
+        "vous": "vous connaissiez",
+        "ils": "ils / elles connaissaient"
+      },
+      "passeCompose": {
+        "je": "j'ai connu",
+        "tu": "tu as connu",
+        "il": "il / elle / on a connu",
+        "nous": "nous avons connu",
+        "vous": "vous avez connu",
+        "ils": "ils / elles ont connu"
+      },
+      "imperatif": [
+        "Connais !",
+        "Connaissons !",
+        "Connaissez !"
+      ],
+      "notesVi": "Chia tương tự apparaître, disparaître, paraître; phân từ quá khứ kết thúc bằng -u (connu)."
+    },
+    {
+      "infinitive": "croire",
+      "group": 3,
+      "minLevel": "A2",
+      "unitRef": 5,
+      "meaningVi": "tin, nghĩ rằng",
+      "auxiliary": "avoir",
+      "participePasse": "cru",
+      "present": {
+        "je": "je crois",
+        "tu": "tu crois",
+        "il": "il / elle / on croit",
+        "nous": "nous croyons",
+        "vous": "vous croyez",
+        "ils": "ils / elles croient"
+      },
+      "futur": {
+        "je": "je croirai",
+        "tu": "tu croiras",
+        "il": "il / elle / on croira",
+        "nous": "nous croirons",
+        "vous": "vous croirez",
+        "ils": "ils / elles croiront"
+      },
+      "imparfait": {
+        "je": "je croyais",
+        "tu": "tu croyais",
+        "il": "il / elle / on croyait",
+        "nous": "nous croyions",
+        "vous": "vous croyiez",
+        "ils": "ils / elles croyaient"
+      },
+      "passeCompose": {
+        "je": "j'ai cru",
+        "tu": "tu as cru",
+        "il": "il / elle / on a cru",
+        "nous": "nous avons cru",
+        "vous": "vous avez cru",
+        "ils": "ils / elles ont cru"
+      },
+      "imperatif": [
+        "Crois !",
+        "Croyons !",
+        "Croyez !"
+      ],
+      "notesVi": "Đổi i → y ở nous/vous hiện tại và Imparfait (croyons, croyais); phân từ quá khứ là 'cru'."
     },
     {
       "infinitive": "devoir",
       "group": 3,
-      "meaningVi": "phải",
+      "minLevel": "A1",
       "unitRef": 24,
+      "meaningVi": "phải, nợ",
+      "auxiliary": "avoir",
+      "participePasse": "dû",
       "present": {
         "je": "je dois",
         "tu": "tu dois",
@@ -80,14 +359,45 @@
         "vous": "vous devez",
         "ils": "ils / elles doivent"
       },
-      "imperatif": [],
-      "notesVi": "Động từ khiếm khuyết, thường đi kèm động từ nguyên mẫu."
+      "futur": {
+        "je": "je devrai",
+        "tu": "tu devras",
+        "il": "il / elle / on devra",
+        "nous": "nous devrons",
+        "vous": "vous devrez",
+        "ils": "ils / elles devront"
+      },
+      "imparfait": {
+        "je": "je devais",
+        "tu": "tu devais",
+        "il": "il / elle / on devait",
+        "nous": "nous devions",
+        "vous": "vous deviez",
+        "ils": "ils / elles devaient"
+      },
+      "passeCompose": {
+        "je": "j'ai dû",
+        "tu": "tu as dû",
+        "il": "il / elle / on a dû",
+        "nous": "nous avons dû",
+        "vous": "vous avez dû",
+        "ils": "ils / elles ont dû"
+      },
+      "imperatif": [
+        "Dois !",
+        "Devons !",
+        "Devez !"
+      ],
+      "notesVi": "Phân từ quá khứ 'dû' có dấu mũ ^ (ở giống đực số ít) để phân biệt với mạo từ 'du'; gốc Futur là 'devr-'."
     },
     {
       "infinitive": "écrire",
       "group": 3,
-      "meaningVi": "viết",
+      "minLevel": "A1",
       "unitRef": 27,
+      "meaningVi": "viết",
+      "auxiliary": "avoir",
+      "participePasse": "écrit",
       "present": {
         "je": "j'écris",
         "tu": "tu écris",
@@ -96,14 +406,150 @@
         "vous": "vous écrivez",
         "ils": "ils / elles écrivent"
       },
-      "imperatif": ["Écris !", "Écrivons !", "Écrivez !"],
-      "notesVi": "Số nhiều thêm phụ âm 'v' (écriv-)."
+      "futur": {
+        "je": "j'écrirai",
+        "tu": "tu écriras",
+        "il": "il / elle / on écrira",
+        "nous": "nous écrirons",
+        "vous": "vous écrirez",
+        "ils": "ils / elles écriront"
+      },
+      "imparfait": {
+        "je": "j'écrivais",
+        "tu": "tu écrivais",
+        "il": "il / elle / on écrivait",
+        "nous": "nous écrivions",
+        "vous": "vous écriviez",
+        "ils": "ils / elles écrivaient"
+      },
+      "passeCompose": {
+        "je": "j'ai écrit",
+        "tu": "tu as écrit",
+        "il": "il / elle / on a écrit",
+        "nous": "nous avons écrit",
+        "vous": "vous avez écrit",
+        "ils": "ils / elles ont écrit"
+      },
+      "imperatif": [
+        "Écris !",
+        "Écrivons !",
+        "Écrivez !"
+      ],
+      "notesVi": "Số nhiều hiện tại và toàn bộ Imparfait thêm phụ âm 'v' (écriv-); phân từ quá khứ là 'écrit'."
+    },
+    {
+      "infinitive": "entendre",
+      "group": 3,
+      "minLevel": "A2",
+      "unitRef": 4,
+      "relatedVerbs": [
+        "rendre",
+        "attendre",
+        "descendre",
+        "perdre",
+        "répondre",
+        "vendre"
+      ],
+      "meaningVi": "nghe thấy",
+      "auxiliary": "avoir",
+      "participePasse": "entendu",
+      "present": {
+        "je": "j'entends",
+        "tu": "tu entends",
+        "il": "il / elle / on entend",
+        "nous": "nous entendons",
+        "vous": "vous entendez",
+        "ils": "ils / elles entendent"
+      },
+      "futur": {
+        "je": "j'entendrai",
+        "tu": "tu entendras",
+        "il": "il / elle / on entendra",
+        "nous": "nous entendrons",
+        "vous": "vous entendrez",
+        "ils": "ils / elles entendront"
+      },
+      "imparfait": {
+        "je": "j'entendais",
+        "tu": "tu entendais",
+        "il": "il / elle / on entendait",
+        "nous": "nous entendions",
+        "vous": "vous entendiez",
+        "ils": "ils / elles entendaient"
+      },
+      "passeCompose": {
+        "je": "j'ai entendu",
+        "tu": "tu as entendu",
+        "il": "il / elle / on a entendu",
+        "nous": "nous avons entendu",
+        "vous": "vous avez entendu",
+        "ils": "ils / elles ont entendu"
+      },
+      "imperatif": [
+        "Entends !",
+        "Entendons !",
+        "Entendez !"
+      ],
+      "notesVi": "Mẫu chuẩn của nhóm -endre/-ondre/-andre (attendre, répondre, vendre...): ngôi il không thêm -t (il entend)."
+    },
+    {
+      "infinitive": "éteindre",
+      "group": 3,
+      "minLevel": "A2",
+      "unitRef": 4,
+      "relatedVerbs": [
+        "peindre"
+      ],
+      "meaningVi": "tắt (đèn, máy, lửa)",
+      "auxiliary": "avoir",
+      "participePasse": "éteint",
+      "present": {
+        "je": "j'éteins",
+        "tu": "tu éteins",
+        "il": "il / elle / on éteint",
+        "nous": "nous éteignons",
+        "vous": "vous éteignez",
+        "ils": "ils / elles éteignent"
+      },
+      "futur": {
+        "je": "j'éteindrai",
+        "tu": "tu éteindras",
+        "il": "il / elle / on éteindra",
+        "nous": "nous éteindrons",
+        "vous": "vous éteindrez",
+        "ils": "ils / elles éteindront"
+      },
+      "imparfait": {
+        "je": "j'éteignais",
+        "tu": "tu éteignais",
+        "il": "il / elle / on éteignait",
+        "nous": "nous éteignions",
+        "vous": "vous éteigniez",
+        "ils": "ils / elles éteignaient"
+      },
+      "passeCompose": {
+        "je": "j'ai éteint",
+        "tu": "tu as éteint",
+        "il": "il / elle / on a éteint",
+        "nous": "nous avons éteint",
+        "vous": "vous avez éteint",
+        "ils": "ils / elles ont éteint"
+      },
+      "imperatif": [
+        "Éteins !",
+        "Éteignons !",
+        "Éteignez !"
+      ],
+      "notesVi": "Mẫu chuẩn của nhóm -eindre/-aindre/-oindre (peindre, craindre, joindre): đổi gốc sang -gn- ở số nhiều & Imparfait."
     },
     {
       "infinitive": "être",
       "group": 0,
-      "meaningVi": "thì, là, ở",
+      "minLevel": "A1",
       "unitRef": 1,
+      "meaningVi": "thì, là, ở (trợ động từ cốt lõi)",
+      "auxiliary": "avoir",
+      "participePasse": "été",
       "present": {
         "je": "je suis",
         "tu": "tu es",
@@ -112,14 +558,45 @@
         "vous": "vous êtes",
         "ils": "ils / elles sont"
       },
-      "imperatif": ["Sois !", "Soyons !", "Soyez !"],
-      "notesVi": "Trợ động từ cốt lõi, bất quy tắc hoàn toàn."
+      "futur": {
+        "je": "je serai",
+        "tu": "tu seras",
+        "il": "il / elle / on sera",
+        "nous": "nous serons",
+        "vous": "vous serez",
+        "ils": "ils / elles seront"
+      },
+      "imparfait": {
+        "je": "j'étais",
+        "tu": "tu étais",
+        "il": "il / elle / on était",
+        "nous": "nous étions",
+        "vous": "vous étiez",
+        "ils": "ils / elles étaient"
+      },
+      "passeCompose": {
+        "je": "j'ai été",
+        "tu": "tu as été",
+        "il": "il / elle / on a été",
+        "nous": "nous avons été",
+        "vous": "vous avez été",
+        "ils": "ils / elles ont été"
+      },
+      "imperatif": [
+        "Sois !",
+        "Soyons !",
+        "Soyez !"
+      ],
+      "notesVi": "Bất quy tắc hoàn toàn: Imparfait dùng gốc 'ét-' (duy nhất không lấy từ ngôi nous), Futur gốc 'ser-', Passé composé chia với avoir ('j'ai été')."
     },
     {
       "infinitive": "faire",
       "group": 3,
-      "meaningVi": "làm",
+      "minLevel": "A1",
       "unitRef": 19,
+      "meaningVi": "làm",
+      "auxiliary": "avoir",
+      "participePasse": "fait",
       "present": {
         "je": "je fais",
         "tu": "tu fais",
@@ -128,14 +605,92 @@
         "vous": "vous faites",
         "ils": "ils / elles font"
       },
-      "imperatif": ["Fais !", "Faisons !", "Faites !"],
-      "notesVi": "Ngôi vous là 'vous faites' (không phải faisez!), ngôi ils/elles là 'font'."
+      "futur": {
+        "je": "je ferai",
+        "tu": "tu feras",
+        "il": "il / elle / on fera",
+        "nous": "nous ferons",
+        "vous": "vous ferez",
+        "ils": "ils / elles feront"
+      },
+      "imparfait": {
+        "je": "je faisais",
+        "tu": "tu faisais",
+        "il": "il / elle / on faisait",
+        "nous": "nous faisions",
+        "vous": "vous faisiez",
+        "ils": "ils / elles faisaient"
+      },
+      "passeCompose": {
+        "je": "j'ai fait",
+        "tu": "tu as fait",
+        "il": "il / elle / on a fait",
+        "nous": "nous avons fait",
+        "vous": "vous avez fait",
+        "ils": "ils / elles ont fait"
+      },
+      "imperatif": [
+        "Fais !",
+        "Faisons !",
+        "Faites !"
+      ],
+      "notesVi": "Ngôi vous là 'vous faites', ils/elles là 'font', gốc Futur là 'fer-', và 'ai' trong faisons/faisais đọc là [ə]."
+    },
+    {
+      "infinitive": "fuir",
+      "group": 3,
+      "minLevel": "A2",
+      "unitRef": 9,
+      "meaningVi": "chạy trốn, tránh xa",
+      "auxiliary": "avoir",
+      "participePasse": "fui",
+      "present": {
+        "je": "je fuis",
+        "tu": "tu fuis",
+        "il": "il / elle / on fuit",
+        "nous": "nous fuyons",
+        "vous": "vous fuyez",
+        "ils": "ils / elles fuient"
+      },
+      "futur": {
+        "je": "je fuirai",
+        "tu": "tu fuiras",
+        "il": "il / elle / on fuira",
+        "nous": "nous fuirons",
+        "vous": "vous fuirez",
+        "ils": "ils / elles fuiront"
+      },
+      "imparfait": {
+        "je": "je fuyais",
+        "tu": "tu fuyais",
+        "il": "il / elle / on fuyait",
+        "nous": "nous fuyions",
+        "vous": "vous fuyiez",
+        "ils": "ils / elles fuyaient"
+      },
+      "passeCompose": {
+        "je": "j'ai fui",
+        "tu": "tu as fui",
+        "il": "il / elle / on a fui",
+        "nous": "nous avons fui",
+        "vous": "vous avez fui",
+        "ils": "ils / elles ont fui"
+      },
+      "imperatif": [
+        "Fuis !",
+        "Fuyons !",
+        "Fuyez !"
+      ],
+      "notesVi": "Đổi i → y ở nous/vous hiện tại và toàn bộ Imparfait (fuyons, fuyais)."
     },
     {
       "infinitive": "jeter",
       "group": 1,
-      "meaningVi": "ném, vứt",
+      "minLevel": "A1",
       "unitRef": 33,
+      "meaningVi": "ném, vứt",
+      "auxiliary": "avoir",
+      "participePasse": "jeté",
       "present": {
         "je": "je jette",
         "tu": "tu jettes",
@@ -144,14 +699,45 @@
         "vous": "vous jetez",
         "ils": "ils / elles jettent"
       },
-      "imperatif": ["Jette !", "Jetons !", "Jetez !"],
-      "notesVi": "Gấp đôi chữ 't' ở các ngôi je, tu, il/elle/on, ils/elles."
+      "futur": {
+        "je": "je jetterai",
+        "tu": "tu jetteras",
+        "il": "il / elle / on jettera",
+        "nous": "nous jetterons",
+        "vous": "vous jetterez",
+        "ils": "ils / elles jetteront"
+      },
+      "imparfait": {
+        "je": "je jetais",
+        "tu": "tu jetais",
+        "il": "il / elle / on jetait",
+        "nous": "nous jetions",
+        "vous": "vous jetiez",
+        "ils": "ils / elles jetaient"
+      },
+      "passeCompose": {
+        "je": "j'ai jeté",
+        "tu": "tu as jeté",
+        "il": "il / elle / on a jeté",
+        "nous": "nous avons jeté",
+        "vous": "vous avez jeté",
+        "ils": "ils / elles ont jeté"
+      },
+      "imperatif": [
+        "Jette !",
+        "Jetons !",
+        "Jetez !"
+      ],
+      "notesVi": "Gấp đôi chữ 't' ở hiện tại (je, tu, il, ils) và toàn bộ thì Futur simple (jetter-)."
     },
     {
       "infinitive": "lire",
       "group": 3,
-      "meaningVi": "đọc",
+      "minLevel": "A1",
       "unitRef": 27,
+      "meaningVi": "đọc",
+      "auxiliary": "avoir",
+      "participePasse": "lu",
       "present": {
         "je": "je lis",
         "tu": "tu lis",
@@ -160,14 +746,45 @@
         "vous": "vous lisez",
         "ils": "ils / elles lisent"
       },
-      "imperatif": ["Lis !", "Lisons !", "Lisez !"],
-      "notesVi": "Số nhiều thêm âm 's' đọc là [z] (lisons, lisez, lisent)."
+      "futur": {
+        "je": "je lirai",
+        "tu": "tu liras",
+        "il": "il / elle / on lira",
+        "nous": "nous lirons",
+        "vous": "vous lirez",
+        "ils": "ils / elles liront"
+      },
+      "imparfait": {
+        "je": "je lisais",
+        "tu": "tu lisais",
+        "il": "il / elle / on lisait",
+        "nous": "nous lisions",
+        "vous": "vous lisiez",
+        "ils": "ils / elles lisaient"
+      },
+      "passeCompose": {
+        "je": "j'ai lu",
+        "tu": "tu as lu",
+        "il": "il / elle / on a lu",
+        "nous": "nous avons lu",
+        "vous": "vous avez lu",
+        "ils": "ils / elles ont lu"
+      },
+      "imperatif": [
+        "Lis !",
+        "Lisons !",
+        "Lisez !"
+      ],
+      "notesVi": "Số nhiều và Imparfait thêm 's' đọc là [z] (lisons, lisais); phân từ quá khứ là 'lu'."
     },
     {
       "infinitive": "manger",
       "group": 1,
-      "meaningVi": "ăn",
+      "minLevel": "A1",
       "unitRef": 32,
+      "meaningVi": "ăn",
+      "auxiliary": "avoir",
+      "participePasse": "mangé",
       "present": {
         "je": "je mange",
         "tu": "tu manges",
@@ -176,14 +793,98 @@
         "vous": "vous mangez",
         "ils": "ils / elles mangent"
       },
-      "imperatif": ["Mange !", "Mangeons !", "Mangez !"],
-      "notesVi": "Thêm chữ 'e' ở ngôi nous (mangeons) để giữ âm [ʒ]."
+      "futur": {
+        "je": "je mangerai",
+        "tu": "tu mangeras",
+        "il": "il / elle / on mangera",
+        "nous": "nous mangerons",
+        "vous": "vous mangerez",
+        "ils": "ils / elles mangeront"
+      },
+      "imparfait": {
+        "je": "je mangeais",
+        "tu": "tu mangeais",
+        "il": "il / elle / on mangeait",
+        "nous": "nous mangions",
+        "vous": "vous mangiez",
+        "ils": "ils / elles mangeaient"
+      },
+      "passeCompose": {
+        "je": "j'ai mangé",
+        "tu": "tu as mangé",
+        "il": "il / elle / on a mangé",
+        "nous": "nous avons mangé",
+        "vous": "vous avez mangé",
+        "ils": "ils / elles ont mangé"
+      },
+      "imperatif": [
+        "Mange !",
+        "Mangeons !",
+        "Mangez !"
+      ],
+      "notesVi": "Thêm chữ 'e' trước 'o' và 'a' (nous mangeons, je mangeais, ils mangeaient) để giữ âm [ʒ]."
+    },
+    {
+      "infinitive": "mentir",
+      "group": 3,
+      "minLevel": "A2",
+      "unitRef": 9,
+      "meaningVi": "nói dối",
+      "auxiliary": "avoir",
+      "participePasse": "menti",
+      "present": {
+        "je": "je mens",
+        "tu": "tu mens",
+        "il": "il / elle / on ment",
+        "nous": "nous mentons",
+        "vous": "vous mentez",
+        "ils": "ils / elles mentent"
+      },
+      "futur": {
+        "je": "je mentirai",
+        "tu": "tu mentiras",
+        "il": "il / elle / on mentira",
+        "nous": "nous mentirons",
+        "vous": "vous mentirez",
+        "ils": "ils / elles mentiront"
+      },
+      "imparfait": {
+        "je": "je mentais",
+        "tu": "tu mentais",
+        "il": "il / elle / on mentait",
+        "nous": "nous mentions",
+        "vous": "vous mentiez",
+        "ils": "ils / elles mentaient"
+      },
+      "passeCompose": {
+        "je": "j'ai menti",
+        "tu": "tu as menti",
+        "il": "il / elle / on a menti",
+        "nous": "nous avons menti",
+        "vous": "vous avez menti",
+        "ils": "ils / elles ont menti"
+      },
+      "imperatif": [
+        "Mens !",
+        "Mentons !",
+        "Mentez !"
+      ],
+      "notesVi": "Chia tương tự partir/sentir/sortir: bỏ phụ âm 't' ở je/tu hiện tại (je mens), giữ 't' ở số nhiều & Imparfait."
     },
     {
       "infinitive": "mettre",
       "group": 3,
-      "meaningVi": "đặt, để, mặc (quần áo)",
+      "minLevel": "A1",
       "unitRef": 27,
+      "relatedVerbs": [
+        "commettre",
+        "permettre",
+        "remettre",
+        "soumettre"
+      ],
+      "meaningVi": "đặt, để, mặc (quần áo)",
+      "auxiliary": "avoir",
+      "participePasse": "mis",
       "present": {
         "je": "je mets",
         "tu": "tu mets",
@@ -192,14 +893,141 @@
         "vous": "vous mettez",
         "ils": "ils / elles mettent"
       },
-      "imperatif": ["Mets !", "Mettons !", "Mettez !"],
-      "notesVi": "Số ít bỏ một chữ 't' (mets, met); số nhiều giữ hai chữ 'tt'."
+      "futur": {
+        "je": "je mettrai",
+        "tu": "tu mettras",
+        "il": "il / elle / on mettra",
+        "nous": "nous mettrons",
+        "vous": "vous mettrez",
+        "ils": "ils / elles mettront"
+      },
+      "imparfait": {
+        "je": "je mettais",
+        "tu": "tu mettais",
+        "il": "il / elle / on mettait",
+        "nous": "nous mettions",
+        "vous": "vous mettiez",
+        "ils": "ils / elles mettaient"
+      },
+      "passeCompose": {
+        "je": "j'ai mis",
+        "tu": "tu as mis",
+        "il": "il / elle / on a mis",
+        "nous": "nous avons mis",
+        "vous": "vous avez mis",
+        "ils": "ils / elles ont mis"
+      },
+      "imperatif": [
+        "Mets !",
+        "Mettons !",
+        "Mettez !"
+      ],
+      "notesVi": "Số ít bỏ một chữ 't' (mets, met); số nhiều & Imparfait giữ 'tt'; phân từ quá khứ là 'mis'."
+    },
+    {
+      "infinitive": "neiger",
+      "group": 1,
+      "minLevel": "A2",
+      "unitRef": 30,
+      "meaningVi": "có tuyết rơi",
+      "auxiliary": "avoir",
+      "participePasse": "neigé",
+      "present": {
+        "je": "",
+        "tu": "",
+        "il": "il neige",
+        "nous": "",
+        "vous": "",
+        "ils": ""
+      },
+      "futur": {
+        "je": "",
+        "tu": "",
+        "il": "il neigera",
+        "nous": "",
+        "vous": "",
+        "ils": ""
+      },
+      "imparfait": {
+        "je": "",
+        "tu": "",
+        "il": "il neigeait",
+        "nous": "",
+        "vous": "",
+        "ils": ""
+      },
+      "passeCompose": {
+        "je": "",
+        "tu": "",
+        "il": "il a neigé",
+        "nous": "",
+        "vous": "",
+        "ils": ""
+      },
+      "imperatif": [],
+      "notesVi": "Động từ vô nhân xưng chỉ thời tiết, chỉ chia ở ngôi 'il' (chú ý thêm 'e' ở il neigeait để giữ âm [ʒ])."
+    },
+    {
+      "infinitive": "ouvrir",
+      "group": 3,
+      "minLevel": "A2",
+      "unitRef": 9,
+      "relatedVerbs": [
+        "couvrir",
+        "découvrir",
+        "offrir",
+        "souffrir"
+      ],
+      "meaningVi": "mở (cửa, hộp, tài khoản)",
+      "auxiliary": "avoir",
+      "participePasse": "ouvert",
+      "present": {
+        "je": "j'ouvre",
+        "tu": "tu ouvres",
+        "il": "il / elle / on ouvre",
+        "nous": "nous ouvrons",
+        "vous": "vous ouvrez",
+        "ils": "ils / elles ouvrent"
+      },
+      "futur": {
+        "je": "j'ouvrirai",
+        "tu": "tu ouvriras",
+        "il": "il / elle / on ouvrira",
+        "nous": "nous ouvrirons",
+        "vous": "vous ouvrirez",
+        "ils": "ils / elles ouvriront"
+      },
+      "imparfait": {
+        "je": "j'ouvrais",
+        "tu": "tu ouvrais",
+        "il": "il / elle / on ouvrait",
+        "nous": "nous ouvrions",
+        "vous": "vous ouvriez",
+        "ils": "ils / elles ouvraient"
+      },
+      "passeCompose": {
+        "je": "j'ai ouvert",
+        "tu": "tu as ouvert",
+        "il": "il / elle / on a ouvert",
+        "nous": "nous avons ouvert",
+        "vous": "vous avez ouvert",
+        "ils": "ils / elles ont ouvert"
+      },
+      "imperatif": [
+        "Ouvre !",
+        "Ouvrons !",
+        "Ouvrez !"
+      ],
+      "notesVi": "Tuy kết thúc -ir nhưng chia hiện tại đuôi giống nhóm 1 (-e, -es, -e); phân từ quá khứ bất quy tắc 'ouvert'."
     },
     {
       "infinitive": "parler",
       "group": 1,
-      "meaningVi": "nói, nói chuyện",
+      "minLevel": "A1",
       "unitRef": 8,
+      "meaningVi": "nói, nói chuyện",
+      "auxiliary": "avoir",
+      "participePasse": "parlé",
       "present": {
         "je": "je parle",
         "tu": "tu parles",
@@ -208,14 +1036,45 @@
         "vous": "vous parlez",
         "ils": "ils / elles parlent"
       },
-      "imperatif": ["Parle !", "Parlons !", "Parlez !"],
-      "notesVi": "Mẫu chuẩn của động từ nhóm 1 (-er): -e, -es, -e, -ons, -ez, -ent."
+      "futur": {
+        "je": "je parlerai",
+        "tu": "tu parleras",
+        "il": "il / elle / on parlera",
+        "nous": "nous parlerons",
+        "vous": "vous parlerez",
+        "ils": "ils / elles parleront"
+      },
+      "imparfait": {
+        "je": "je parlais",
+        "tu": "tu parlais",
+        "il": "il / elle / on parlait",
+        "nous": "nous parlions",
+        "vous": "vous parliez",
+        "ils": "ils / elles parlaient"
+      },
+      "passeCompose": {
+        "je": "j'ai parlé",
+        "tu": "tu as parlé",
+        "il": "il / elle / on a parlé",
+        "nous": "nous avons parlé",
+        "vous": "vous avez parlé",
+        "ils": "ils / elles ont parlé"
+      },
+      "imperatif": [
+        "Parle !",
+        "Parlons !",
+        "Parlez !"
+      ],
+      "notesVi": "Mẫu chuẩn của động từ nhóm 1 (-er) ở tất cả các thì: Présent, Futur, Imparfait, Passé composé (-é)."
     },
     {
       "infinitive": "partir",
       "group": 3,
-      "meaningVi": "rời đi, khởi hành",
+      "minLevel": "A1",
       "unitRef": 27,
+      "meaningVi": "rời đi, khởi hành",
+      "auxiliary": "être",
+      "participePasse": "parti",
       "present": {
         "je": "je pars",
         "tu": "tu pars",
@@ -224,14 +1083,139 @@
         "vous": "vous partez",
         "ils": "ils / elles partent"
       },
-      "imperatif": ["Pars !", "Partons !", "Partez !"],
-      "notesVi": "Động từ nhóm 3 kết thúc -ir (không chia theo -issons): số ít bỏ 't'."
+      "futur": {
+        "je": "je partirai",
+        "tu": "tu partiras",
+        "il": "il / elle / on partira",
+        "nous": "nous partirons",
+        "vous": "vous partirez",
+        "ils": "ils / elles partiront"
+      },
+      "imparfait": {
+        "je": "je partais",
+        "tu": "tu partais",
+        "il": "il / elle / on partait",
+        "nous": "nous partions",
+        "vous": "vous partiez",
+        "ils": "ils / elles partaient"
+      },
+      "passeCompose": {
+        "je": "je suis parti(e)",
+        "tu": "tu es parti(e)",
+        "il": "il / elle / on est parti(e)(s)",
+        "nous": "nous sommes parti(e)s",
+        "vous": "vous êtes parti(e)(s)",
+        "ils": "ils / elles sont parti(e)s"
+      },
+      "imperatif": [
+        "Pars !",
+        "Partons !",
+        "Partez !"
+      ],
+      "notesVi": "Số ít hiện tại bỏ 't' (pars); chia Passé composé với trợ động từ être (hợp giống số với chủ ngữ)."
+    },
+    {
+      "infinitive": "payer",
+      "group": 1,
+      "minLevel": "A2",
+      "unitRef": 27,
+      "meaningVi": "trả tiền, thanh toán",
+      "auxiliary": "avoir",
+      "participePasse": "payé",
+      "present": {
+        "je": "je paie",
+        "tu": "tu paies",
+        "il": "il / elle / on paie",
+        "nous": "nous payons",
+        "vous": "vous payez",
+        "ils": "ils / elles paient"
+      },
+      "futur": {
+        "je": "je paierai",
+        "tu": "tu paieras",
+        "il": "il / elle / on paiera",
+        "nous": "nous paierons",
+        "vous": "vous paierez",
+        "ils": "ils / elles paieront"
+      },
+      "imparfait": {
+        "je": "je payais",
+        "tu": "tu payais",
+        "il": "il / elle / on payait",
+        "nous": "nous payions",
+        "vous": "vous payiez",
+        "ils": "ils / elles payaient"
+      },
+      "passeCompose": {
+        "je": "j'ai payé",
+        "tu": "tu as payé",
+        "il": "il / elle / on a payé",
+        "nous": "nous avons payé",
+        "vous": "vous avez payé",
+        "ils": "ils / elles ont payé"
+      },
+      "imperatif": [
+        "Paie !",
+        "Payons !",
+        "Payez !"
+      ],
+      "notesVi": "Động từ đuôi -ayer chấp nhận cả 2 cách viết (je paie / je paye, je paierai / je payerai); riêng nous/vous luôn dùng 'y'."
+    },
+    {
+      "infinitive": "plaire",
+      "group": 3,
+      "minLevel": "A2",
+      "unitRef": 5,
+      "meaningVi": "làm hài lòng, khiến ai thích",
+      "auxiliary": "avoir",
+      "participePasse": "plu",
+      "present": {
+        "je": "je plais",
+        "tu": "tu plais",
+        "il": "il / elle / on plaît",
+        "nous": "nous plaisons",
+        "vous": "vous plaisez",
+        "ils": "ils / elles plaisent"
+      },
+      "futur": {
+        "je": "je plairai",
+        "tu": "tu plairas",
+        "il": "il / elle / on plaira",
+        "nous": "nous plairons",
+        "vous": "vous plairez",
+        "ils": "ils / elles plairont"
+      },
+      "imparfait": {
+        "je": "je plaisais",
+        "tu": "tu plaisais",
+        "il": "il / elle / on plaisait",
+        "nous": "nous plaisions",
+        "vous": "vous plaisiez",
+        "ils": "ils / elles plaisaient"
+      },
+      "passeCompose": {
+        "je": "j'ai plu",
+        "tu": "tu as plu",
+        "il": "il / elle / on a plu",
+        "nous": "nous avons plu",
+        "vous": "vous avez plu",
+        "ils": "ils / elles ont plu"
+      },
+      "imperatif": [
+        "Plais !",
+        "Plaisons !",
+        "Plaisez !"
+      ],
+      "notesVi": "Phân từ quá khứ là 'plu' (giống 'pleuvoir'); cấu trúc phổ biến: Ça me plaît (Tôi thích điều đó)."
     },
     {
       "infinitive": "pleuvoir",
       "group": 3,
-      "meaningVi": "mưa (trời mưa)",
+      "minLevel": "A1",
       "unitRef": 20,
+      "meaningVi": "mưa (trời mưa)",
+      "auxiliary": "avoir",
+      "participePasse": "plu",
       "present": {
         "je": "",
         "tu": "",
@@ -240,14 +1224,41 @@
         "vous": "",
         "ils": ""
       },
+      "futur": {
+        "je": "",
+        "tu": "",
+        "il": "il pleuvra",
+        "nous": "",
+        "vous": "",
+        "ils": ""
+      },
+      "imparfait": {
+        "je": "",
+        "tu": "",
+        "il": "il pleuvait",
+        "nous": "",
+        "vous": "",
+        "ils": ""
+      },
+      "passeCompose": {
+        "je": "",
+        "tu": "",
+        "il": "il a plu",
+        "nous": "",
+        "vous": "",
+        "ils": ""
+      },
       "imperatif": [],
-      "notesVi": "Động từ vô nhân xưng, chỉ chia ở ngôi 'il' (il pleut)."
+      "notesVi": "Động từ vô nhân xưng, chỉ chia ở ngôi 'il' (il pleut, il a plu, il pleuvait, il pleuvra)."
     },
     {
       "infinitive": "pouvoir",
       "group": 3,
-      "meaningVi": "có thể",
+      "minLevel": "A1",
       "unitRef": 24,
+      "meaningVi": "có thể",
+      "auxiliary": "avoir",
+      "participePasse": "pu",
       "present": {
         "je": "je peux",
         "tu": "tu peux",
@@ -256,14 +1267,241 @@
         "vous": "vous pouvez",
         "ils": "ils / elles peuvent"
       },
+      "futur": {
+        "je": "je pourrai",
+        "tu": "tu pourras",
+        "il": "il / elle / on pourra",
+        "nous": "nous pourrons",
+        "vous": "vous pourrez",
+        "ils": "ils / elles pourront"
+      },
+      "imparfait": {
+        "je": "je pouvais",
+        "tu": "tu pouvais",
+        "il": "il / elle / on pouvait",
+        "nous": "nous pouvions",
+        "vous": "vous pouviez",
+        "ils": "ils / elles pouvaient"
+      },
+      "passeCompose": {
+        "je": "j'ai pu",
+        "tu": "tu as pu",
+        "il": "il / elle / on a pu",
+        "nous": "nous avons pu",
+        "vous": "vous avez pu",
+        "ils": "ils / elles ont pu"
+      },
       "imperatif": [],
-      "notesVi": "Động từ khiếm khuyết: je/tu kết thúc bằng -x (peux)."
+      "notesVi": "Động từ khiếm khuyết không có Impératif; chú ý Futur có 2 chữ 'r' (pourr-) và phân từ quá khứ 'pu'."
+    },
+    {
+      "infinitive": "préférer",
+      "group": 1,
+      "minLevel": "A2",
+      "unitRef": 25,
+      "relatedVerbs": [
+        "espérer"
+      ],
+      "meaningVi": "thích hơn",
+      "auxiliary": "avoir",
+      "participePasse": "préféré",
+      "present": {
+        "je": "je préfère",
+        "tu": "tu préfères",
+        "il": "il / elle / on préfère",
+        "nous": "nous préférons",
+        "vous": "vous préférez",
+        "ils": "ils / elles préfèrent"
+      },
+      "futur": {
+        "je": "je préférerai",
+        "tu": "tu préféreras",
+        "il": "il / elle / on préférera",
+        "nous": "nous préférerons",
+        "vous": "vous préférerez",
+        "ils": "ils / elles préféreront"
+      },
+      "imparfait": {
+        "je": "je préférais",
+        "tu": "tu préférais",
+        "il": "il / elle / on préférait",
+        "nous": "nous préférions",
+        "vous": "vous préfériez",
+        "ils": "ils / elles préféraient"
+      },
+      "passeCompose": {
+        "je": "j'ai préféré",
+        "tu": "tu as préféré",
+        "il": "il / elle / on a préféré",
+        "nous": "nous avons préféré",
+        "vous": "vous avez préféré",
+        "ils": "ils / elles ont préféré"
+      },
+      "imperatif": [
+        "Préfère !",
+        "Préférons !",
+        "Préférez !"
+      ],
+      "notesVi": "Đổi é → è ở hiện tại (je, tu, il, ils) nhưng giữ nguyên é ở nous/vous, Imparfait và Futur."
+    },
+    {
+      "infinitive": "prendre",
+      "group": 3,
+      "minLevel": "A2",
+      "unitRef": 4,
+      "relatedVerbs": [
+        "apprendre",
+        "comprendre",
+        "surprendre"
+      ],
+      "meaningVi": "lấy, cầm, bắt (xe), dùng (bữa)",
+      "auxiliary": "avoir",
+      "participePasse": "pris",
+      "present": {
+        "je": "je prends",
+        "tu": "tu prends",
+        "il": "il / elle / on prend",
+        "nous": "nous prenons",
+        "vous": "vous prenez",
+        "ils": "ils / elles prennent"
+      },
+      "futur": {
+        "je": "je prendrai",
+        "tu": "tu prendras",
+        "il": "il / elle / on prendra",
+        "nous": "nous prendrons",
+        "vous": "vous prendrez",
+        "ils": "ils / elles prendront"
+      },
+      "imparfait": {
+        "je": "je prenais",
+        "tu": "tu prenais",
+        "il": "il / elle / on prenait",
+        "nous": "nous prenions",
+        "vous": "vous preniez",
+        "ils": "ils / elles prenaient"
+      },
+      "passeCompose": {
+        "je": "j'ai pris",
+        "tu": "tu as pris",
+        "il": "il / elle / on a pris",
+        "nous": "nous avons pris",
+        "vous": "vous avez pris",
+        "ils": "ils / elles ont pris"
+      },
+      "imperatif": [
+        "Prends !",
+        "Prenons !",
+        "Prenez !"
+      ],
+      "notesVi": "Bỏ 'd' ở số nhiều & Imparfait (prenons, prenais), gấp đôi 'n' ở ils/elles (prennent); phân từ quá khứ 'pris'."
+    },
+    {
+      "infinitive": "recevoir",
+      "group": 3,
+      "minLevel": "A2",
+      "unitRef": 5,
+      "relatedVerbs": [
+        "apercevoir",
+        "concevoir"
+      ],
+      "meaningVi": "nhận được, đón tiếp",
+      "auxiliary": "avoir",
+      "participePasse": "reçu",
+      "present": {
+        "je": "je reçois",
+        "tu": "tu reçois",
+        "il": "il / elle / on reçoit",
+        "nous": "nous recevons",
+        "vous": "vous recevez",
+        "ils": "ils / elles reçoivent"
+      },
+      "futur": {
+        "je": "je recevrai",
+        "tu": "tu recevras",
+        "il": "il / elle / on recevra",
+        "nous": "nous recevrons",
+        "vous": "vous recevrez",
+        "ils": "ils / elles recevront"
+      },
+      "imparfait": {
+        "je": "je recevais",
+        "tu": "tu recevais",
+        "il": "il / elle / on recevait",
+        "nous": "nous recevions",
+        "vous": "vous receviez",
+        "ils": "ils / elles recevaient"
+      },
+      "passeCompose": {
+        "je": "j'ai reçu",
+        "tu": "tu as reçu",
+        "il": "il / elle / on a reçu",
+        "nous": "nous avons reçu",
+        "vous": "vous avez reçu",
+        "ils": "ils / elles ont reçu"
+      },
+      "imperatif": [
+        "Reçois !",
+        "Recevons !",
+        "Recevez !"
+      ],
+      "notesVi": "Thêm dấu móc ç trước 'o' và 'u' (reçois, reçu) để giữ âm [s]; gốc Futur bỏ 'oi' (recevr-)."
+    },
+    {
+      "infinitive": "s'asseoir",
+      "group": 3,
+      "minLevel": "A2",
+      "unitRef": 19,
+      "meaningVi": "ngồi xuống (động từ phản thân)",
+      "auxiliary": "être",
+      "participePasse": "assis",
+      "present": {
+        "je": "je m'assieds",
+        "tu": "tu t'assieds",
+        "il": "il / elle / on s'assied",
+        "nous": "nous nous asseyons",
+        "vous": "vous vous asseyez",
+        "ils": "ils / elles s'asseyent"
+      },
+      "futur": {
+        "je": "je m'assiérai",
+        "tu": "tu t'assiéras",
+        "il": "il / elle / on s'assiéra",
+        "nous": "nous nous assiérons",
+        "vous": "vous vous assiérez",
+        "ils": "ils / elles s'assiéront"
+      },
+      "imparfait": {
+        "je": "je m'asseyais",
+        "tu": "tu t'asseyais",
+        "il": "il / elle / on s'asseyait",
+        "nous": "nous nous asseyions",
+        "vous": "vous vous asseyiez",
+        "ils": "ils / elles s'asseyaient"
+      },
+      "passeCompose": {
+        "je": "je me suis assis(e)",
+        "tu": "tu t'es assis(e)",
+        "il": "il / elle / on s'est assis(e)",
+        "nous": "nous nous sommes assis(es)",
+        "vous": "vous vous êtes assis(e)(s)",
+        "ils": "ils / elles se sont assis(es)"
+      },
+      "imperatif": [
+        "Assieds-toi !",
+        "Asseyons-nous !",
+        "Asseyez-vous !"
+      ],
+      "notesVi": "Động từ phản thân bất quy tắc; luôn chia Passé composé với trợ động từ être (phân từ 'assis')."
     },
     {
       "infinitive": "savoir",
       "group": 3,
-      "meaningVi": "biết",
+      "minLevel": "A1",
       "unitRef": 27,
+      "meaningVi": "biết (thông tin, kỹ năng, biết cách làm)",
+      "auxiliary": "avoir",
+      "participePasse": "su",
       "present": {
         "je": "je sais",
         "tu": "tu sais",
@@ -272,14 +1510,236 @@
         "vous": "vous savez",
         "ils": "ils / elles savent"
       },
-      "imperatif": ["Sache !", "Sachons !", "Sachez !"],
-      "notesVi": "Chú ý thức mệnh lệnh bất quy tắc: Sache, Sachons, Sachez."
+      "futur": {
+        "je": "je saurai",
+        "tu": "tu sauras",
+        "il": "il / elle / on saura",
+        "nous": "nous saurons",
+        "vous": "vous saurez",
+        "ils": "ils / elles sauront"
+      },
+      "imparfait": {
+        "je": "je savais",
+        "tu": "tu savais",
+        "il": "il / elle / on savait",
+        "nous": "nous savions",
+        "vous": "vous saviez",
+        "ils": "ils / elles savaient"
+      },
+      "passeCompose": {
+        "je": "j'ai su",
+        "tu": "tu as su",
+        "il": "il / elle / on a su",
+        "nous": "nous avons su",
+        "vous": "vous avez su",
+        "ils": "ils / elles ont su"
+      },
+      "imperatif": [
+        "Sache !",
+        "Sachons !",
+        "Sachez !"
+      ],
+      "notesVi": "Chú ý gốc Futur 'saur-', phân từ quá khứ 'su' và Impératif bất quy tắc (Sache, Sachons, Sachez)."
+    },
+    {
+      "infinitive": "se coucher",
+      "group": 1,
+      "minLevel": "A2",
+      "unitRef": 19,
+      "meaningVi": "đi ngủ, nằm xuống (động từ phản thân)",
+      "auxiliary": "être",
+      "participePasse": "couché",
+      "present": {
+        "je": "je me couche",
+        "tu": "tu te couches",
+        "il": "il / elle / on se couche",
+        "nous": "nous nous couchons",
+        "vous": "vous vous couchez",
+        "ils": "ils / elles se couchent"
+      },
+      "futur": {
+        "je": "je me coucherai",
+        "tu": "tu te coucheras",
+        "il": "il / elle / on se couchera",
+        "nous": "nous nous coucherons",
+        "vous": "vous vous coucherez",
+        "ils": "ils / elles se coucheront"
+      },
+      "imparfait": {
+        "je": "je me couchais",
+        "tu": "tu te couchais",
+        "il": "il / elle / on se couchait",
+        "nous": "nous nous couchions",
+        "vous": "vous vous couchiez",
+        "ils": "ils / elles se couchaient"
+      },
+      "passeCompose": {
+        "je": "je me suis couché(e)",
+        "tu": "tu t'es couché(e)",
+        "il": "il / elle / on s'est couché(e)(s)",
+        "nous": "nous nous sommes couché(e)s",
+        "vous": "vous vous êtes couché(e)(s)",
+        "ils": "ils / elles se sont couché(e)s"
+      },
+      "imperatif": [
+        "Couche-toi !",
+        "Couchons-nous !",
+        "Couchez-vous !"
+      ],
+      "notesVi": "Mẫu chuẩn động từ phản thân nhóm 1: Passé composé luôn dùng être và hợp giống số phân từ; Impératif khẳng định đổi te → -toi."
+    },
+    {
+      "infinitive": "se lever",
+      "group": 1,
+      "minLevel": "A2",
+      "unitRef": 19,
+      "relatedVerbs": [
+        "se promener"
+      ],
+      "meaningVi": "thức dậy, đứng dậy (động từ phản thân)",
+      "auxiliary": "être",
+      "participePasse": "levé",
+      "present": {
+        "je": "je me lève",
+        "tu": "tu te lèves",
+        "il": "il / elle / on se lève",
+        "nous": "nous nous levons",
+        "vous": "vous vous levez",
+        "ils": "ils / elles se lèvent"
+      },
+      "futur": {
+        "je": "je me lèverai",
+        "tu": "tu te lèveras",
+        "il": "il / elle / on se lèvera",
+        "nous": "nous nous lèverons",
+        "vous": "vous vous lèverez",
+        "ils": "ils / elles se lèveront"
+      },
+      "imparfait": {
+        "je": "je me levais",
+        "tu": "tu te levais",
+        "il": "il / elle / on se levait",
+        "nous": "nous nous levions",
+        "vous": "vous vous leviez",
+        "ils": "ils / elles se levaient"
+      },
+      "passeCompose": {
+        "je": "je me suis levé(e)",
+        "tu": "tu t'es levé(e)",
+        "il": "il / elle / on s'est levé(e)(s)",
+        "nous": "nous nous sommes levé(e)s",
+        "vous": "vous vous êtes levé(e)(s)",
+        "ils": "ils / elles se sont levé(e)s"
+      },
+      "imperatif": [
+        "Lève-toi !",
+        "Levons-nous !",
+        "Levez-vous !"
+      ],
+      "notesVi": "Thêm dấu huyền è ở hiện tại (je, tu, il, ils) và toàn bộ Futur (lèver-); chia Passé composé với être."
+    },
+    {
+      "infinitive": "sentir",
+      "group": 3,
+      "minLevel": "A2",
+      "unitRef": 9,
+      "meaningVi": "cảm thấy, ngửi thấy (se sentir: cảm thấy trong người)",
+      "auxiliary": "avoir",
+      "participePasse": "senti",
+      "present": {
+        "je": "je sens",
+        "tu": "tu sens",
+        "il": "il / elle / on sent",
+        "nous": "nous sentons",
+        "vous": "vous sentez",
+        "ils": "ils / elles sentent"
+      },
+      "futur": {
+        "je": "je sentirai",
+        "tu": "tu sentiras",
+        "il": "il / elle / on sentira",
+        "nous": "nous sentirons",
+        "vous": "vous sentirez",
+        "ils": "ils / elles sentiront"
+      },
+      "imparfait": {
+        "je": "je sentais",
+        "tu": "tu sentais",
+        "il": "il / elle / on sentait",
+        "nous": "nous sentions",
+        "vous": "vous sentiez",
+        "ils": "ils / elles sentaient"
+      },
+      "passeCompose": {
+        "je": "j'ai senti",
+        "tu": "tu as senti",
+        "il": "il / elle / on a senti",
+        "nous": "nous avons senti",
+        "vous": "vous avez senti",
+        "ils": "ils / elles ont senti"
+      },
+      "imperatif": [
+        "Sens !",
+        "Sentons !",
+        "Sentez !"
+      ],
+      "notesVi": "Chia tương tự partir/mentir/sortir: số ít bỏ 't' (je sens), số nhiều & Imparfait giữ 't'."
+    },
+    {
+      "infinitive": "servir",
+      "group": 3,
+      "minLevel": "A2",
+      "unitRef": 9,
+      "meaningVi": "phục vụ, dùng vào việc gì",
+      "auxiliary": "avoir",
+      "participePasse": "servi",
+      "present": {
+        "je": "je sers",
+        "tu": "tu sers",
+        "il": "il / elle / on sert",
+        "nous": "nous servons",
+        "vous": "vous servez",
+        "ils": "ils / elles servent"
+      },
+      "futur": {
+        "je": "je servirai",
+        "tu": "tu serviras",
+        "il": "il / elle / on servira",
+        "nous": "nous servirons",
+        "vous": "vous servirez",
+        "ils": "ils / elles serviront"
+      },
+      "imparfait": {
+        "je": "je servais",
+        "tu": "tu servais",
+        "il": "il / elle / on servait",
+        "nous": "nous servions",
+        "vous": "vous serviez",
+        "ils": "ils / elles servaient"
+      },
+      "passeCompose": {
+        "je": "j'ai servi",
+        "tu": "tu as servi",
+        "il": "il / elle / on a servi",
+        "nous": "nous avons servi",
+        "vous": "vous avez servi",
+        "ils": "ils / elles ont servi"
+      },
+      "imperatif": [
+        "Sers !",
+        "Servons !",
+        "Servez !"
+      ],
+      "notesVi": "Số ít bỏ 'v' (je sers, il sert); số nhiều & Imparfait giữ 'v' (nous servons, je servais)."
     },
     {
       "infinitive": "sortir",
       "group": 3,
-      "meaningVi": "đi ra ngoài",
+      "minLevel": "A1",
       "unitRef": 27,
+      "meaningVi": "đi ra ngoài",
+      "auxiliary": "être",
+      "participePasse": "sorti",
       "present": {
         "je": "je sors",
         "tu": "tu sors",
@@ -288,14 +1748,45 @@
         "vous": "vous sortez",
         "ils": "ils / elles sortent"
       },
-      "imperatif": ["Sors !", "Sortons !", "Sortez !"],
-      "notesVi": "Chia tương tự 'partir': số ít bỏ 't' (sors), số nhiều giữ 't'."
+      "futur": {
+        "je": "je sortirai",
+        "tu": "tu sortiras",
+        "il": "il / elle / on sortira",
+        "nous": "nous sortirons",
+        "vous": "vous sortirez",
+        "ils": "ils / elles sortiront"
+      },
+      "imparfait": {
+        "je": "je sortais",
+        "tu": "tu sortais",
+        "il": "il / elle / on sortait",
+        "nous": "nous sortions",
+        "vous": "vous sortiez",
+        "ils": "ils / elles sortaient"
+      },
+      "passeCompose": {
+        "je": "je suis sorti(e)",
+        "tu": "tu es sorti(e)",
+        "il": "il / elle / on est sorti(e)(s)",
+        "nous": "nous sommes sorti(e)s",
+        "vous": "vous êtes sorti(e)(s)",
+        "ils": "ils / elles sont sorti(e)s"
+      },
+      "imperatif": [
+        "Sors !",
+        "Sortons !",
+        "Sortez !"
+      ],
+      "notesVi": "Chia tương tự partir; Passé composé dùng être khi không có COD (je suis sorti(e)) và dùng avoir khi có COD (j'ai sorti le chien)."
     },
     {
       "infinitive": "traduire",
       "group": 3,
-      "meaningVi": "dịch (ngôn ngữ)",
+      "minLevel": "A1",
       "unitRef": 27,
+      "meaningVi": "dịch (ngôn ngữ)",
+      "auxiliary": "avoir",
+      "participePasse": "traduit",
       "present": {
         "je": "je traduis",
         "tu": "tu traduis",
@@ -304,14 +1795,49 @@
         "vous": "vous traduisez",
         "ils": "ils / elles traduisent"
       },
-      "imperatif": ["Traduis !", "Traduisons !", "Traduisez !"],
-      "notesVi": "Số nhiều thêm âm 's' đọc là [z] (traduisons, traduisez, traduisent)."
+      "futur": {
+        "je": "je traduirai",
+        "tu": "tu traduiras",
+        "il": "il / elle / on traduira",
+        "nous": "nous traduirons",
+        "vous": "vous traduirez",
+        "ils": "ils / elles traduiront"
+      },
+      "imparfait": {
+        "je": "je traduisais",
+        "tu": "tu traduisais",
+        "il": "il / elle / on traduisait",
+        "nous": "nous traduisions",
+        "vous": "vous traduisiez",
+        "ils": "ils / elles traduisaient"
+      },
+      "passeCompose": {
+        "je": "j'ai traduit",
+        "tu": "tu as traduit",
+        "il": "il / elle / on a traduit",
+        "nous": "nous avons traduit",
+        "vous": "vous avez traduit",
+        "ils": "ils / elles ont traduit"
+      },
+      "imperatif": [
+        "Traduis !",
+        "Traduisons !",
+        "Traduisez !"
+      ],
+      "notesVi": "Số nhiều và Imparfait thêm 's' đọc là [z] (traduisons, traduisais); phân từ quá khứ kết thúc -t ('traduit')."
     },
     {
       "infinitive": "venir",
       "group": 3,
-      "meaningVi": "đến (cũng dùng tạo quá khứ gần: venir de + V)",
+      "minLevel": "A1",
       "unitRef": 19,
+      "relatedVerbs": [
+        "revenir",
+        "tenir"
+      ],
+      "meaningVi": "đến (cũng dùng tạo quá khứ gần: venir de + V)",
+      "auxiliary": "être",
+      "participePasse": "venu",
       "present": {
         "je": "je viens",
         "tu": "tu viens",
@@ -320,14 +1846,92 @@
         "vous": "vous venez",
         "ils": "ils / elles viennent"
       },
-      "imperatif": ["Viens !", "Venons !", "Venez !"],
-      "notesVi": "Đổi gốc thành 'vien-' ở số ít và 'vienn-' ở ngôi ils/elles."
+      "futur": {
+        "je": "je viendrai",
+        "tu": "tu viendras",
+        "il": "il / elle / on viendra",
+        "nous": "nous viendrons",
+        "vous": "vous viendrez",
+        "ils": "ils / elles viendront"
+      },
+      "imparfait": {
+        "je": "je venais",
+        "tu": "tu venais",
+        "il": "il / elle / on venait",
+        "nous": "nous venions",
+        "vous": "vous veniez",
+        "ils": "ils / elles venaient"
+      },
+      "passeCompose": {
+        "je": "je suis venu(e)",
+        "tu": "tu es venu(e)",
+        "il": "il / elle / on est venu(e)(s)",
+        "nous": "nous sommes venu(e)s",
+        "vous": "vous êtes venu(e)(s)",
+        "ils": "ils / elles sont venu(e)s"
+      },
+      "imperatif": [
+        "Viens !",
+        "Venons !",
+        "Venez !"
+      ],
+      "notesVi": "Đổi gốc vien-/vienn- ở hiện tại, gốc Futur viendr- (có chữ 'd'), và chia Passé composé với être."
+    },
+    {
+      "infinitive": "voir",
+      "group": 3,
+      "minLevel": "A2",
+      "unitRef": 5,
+      "meaningVi": "nhìn thấy, gặp",
+      "auxiliary": "avoir",
+      "participePasse": "vu",
+      "present": {
+        "je": "je vois",
+        "tu": "tu vois",
+        "il": "il / elle / on voit",
+        "nous": "nous voyons",
+        "vous": "vous voyez",
+        "ils": "ils / elles voient"
+      },
+      "futur": {
+        "je": "je verrai",
+        "tu": "tu verras",
+        "il": "il / elle / on verra",
+        "nous": "nous verrons",
+        "vous": "vous verrez",
+        "ils": "ils / elles verront"
+      },
+      "imparfait": {
+        "je": "je voyais",
+        "tu": "tu voyais",
+        "il": "il / elle / on voyait",
+        "nous": "nous voyions",
+        "vous": "vous voyiez",
+        "ils": "ils / elles voyaient"
+      },
+      "passeCompose": {
+        "je": "j'ai vu",
+        "tu": "tu as vu",
+        "il": "il / elle / on a vu",
+        "nous": "nous avons vu",
+        "vous": "vous avez vu",
+        "ils": "ils / elles ont vu"
+      },
+      "imperatif": [
+        "Vois !",
+        "Voyons !",
+        "Voyez !"
+      ],
+      "notesVi": "Đổi i → y ở nous/vous hiện tại và Imparfait (voyons, voyais); gốc Futur bất quy tắc 2 chữ 'r' (verr-); phân từ 'vu'."
     },
     {
       "infinitive": "vouloir",
       "group": 3,
-      "meaningVi": "muốn",
+      "minLevel": "A1",
       "unitRef": 24,
+      "meaningVi": "muốn",
+      "auxiliary": "avoir",
+      "participePasse": "voulu",
       "present": {
         "je": "je veux",
         "tu": "tu veux",
@@ -336,8 +1940,32 @@
         "vous": "vous voulez",
         "ils": "ils / elles veulent"
       },
+      "futur": {
+        "je": "je voudrai",
+        "tu": "tu voudras",
+        "il": "il / elle / on voudra",
+        "nous": "nous voudrons",
+        "vous": "vous voudrez",
+        "ils": "ils / elles voudront"
+      },
+      "imparfait": {
+        "je": "je voulais",
+        "tu": "tu voulais",
+        "il": "il / elle / on voulait",
+        "nous": "nous voulions",
+        "vous": "vous vouliez",
+        "ils": "ils / elles voulaient"
+      },
+      "passeCompose": {
+        "je": "j'ai voulu",
+        "tu": "tu as voulu",
+        "il": "il / elle / on a voulu",
+        "nous": "nous avons voulu",
+        "vous": "vous avez voulu",
+        "ils": "ils / elles ont voulu"
+      },
       "imperatif": [],
-      "notesVi": "Động từ khiếm khuyết: je/tu kết thúc bằng -x (veux)."
+      "notesVi": "Động từ khiếm khuyết: je/tu kết thúc -x (veux), gốc Futur 'voudr-' (có chữ 'd'), phân từ quá khứ 'voulu'."
     }
   ]
 }

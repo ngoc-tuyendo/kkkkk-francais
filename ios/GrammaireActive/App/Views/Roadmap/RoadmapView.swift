@@ -22,6 +22,8 @@ struct RoadmapView: View {
     @Query private var srsCards: [SRSCardRecord]
     #endif
 
+    @State private var activeBilanExam: BilanExam? = nil
+
     private var totalXP: Int {
         progressRecords.reduce(0) { $0 + $1.xpEarned }
     }
@@ -137,6 +139,9 @@ struct RoadmapView: View {
                         if settings.roadmapBrowseMode == .byLevel {
                             cefrLevelStrip
                             selectedLevelModules
+                            if let bilan = store.bilan(for: store.selectedLevel) {
+                                bilanLauncherCard(bilan)
+                            }
                         } else {
                             spiralConceptBrowser
                         }
@@ -149,6 +154,67 @@ struct RoadmapView: View {
             .background(Color.clear)
         }
         .background(AppBackgroundView())
+        .sheet(item: $activeBilanExam) { exam in
+            BilanExamView(exam: exam) { unitId in
+                settings.roadmapNavigationPath.append(unitId)
+            }
+            #if os(macOS)
+            .frame(minWidth: 680, minHeight: 720)
+            #endif
+        }
+    }
+
+    private func bilanLauncherCard(_ exam: BilanExam) -> some View {
+        let palette = DomainPalette.forCEFR(exam.cefr)
+        let best = BilanStorage.bestScore(for: exam.levelId)
+        return Button {
+            activeBilanExam = exam
+        } label: {
+            HStack(spacing: 12) {
+                ZStack {
+                    RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                        .fill(palette.softBg)
+                        .frame(width: 44, height: 44)
+                    Image(systemName: "doc.text.magnifyingglass")
+                        .font(.system(size: 19, weight: .bold))
+                        .foregroundStyle(palette.solid)
+                }
+                VStack(alignment: .leading, spacing: 3) {
+                    HStack(spacing: 6) {
+                        Text(exam.titleFr)
+                            .font(AppTheme.FontStyle.cardTitle)
+                            .foregroundStyle(AppTheme.textPrimary)
+                        Text("\(exam.sections.count) bài · \(exam.totalPoints) pts")
+                            .font(.system(size: 10, weight: .bold).monospacedDigit())
+                            .foregroundStyle(palette.text)
+                            .padding(.horizontal, 6)
+                            .padding(.vertical, 2)
+                            .background(Capsule().fill(palette.softBg))
+                    }
+                    Text(best > 0
+                         ? "Điểm cao nhất: \(best)/\(exam.totalPoints) · Chẩn đoán điểm yếu từng chuyên đề"
+                         : "Thi thử tổng hợp toàn quyển \(exam.cefrLevel) & dẫn thẳng về Unité cần ôn")
+                        .font(AppTheme.FontStyle.caption)
+                        .foregroundStyle(AppTheme.textMuted)
+                        .lineLimit(2)
+                        .multilineTextAlignment(.leading)
+                }
+                Spacer()
+                Image(systemName: "chevron.right")
+                    .font(.system(size: 12, weight: .bold))
+                    .foregroundStyle(palette.solid)
+            }
+            .padding(14)
+            .background(
+                RoundedRectangle(cornerRadius: AppTheme.Radius.lg, style: .continuous)
+                    .fill(AppTheme.cardBg)
+            )
+            .overlay(
+                RoundedRectangle(cornerRadius: AppTheme.Radius.lg, style: .continuous)
+                    .stroke(palette.border, lineWidth: 1)
+            )
+        }
+        .buttonStyle(.plain)
     }
 
     // MARK: - 0. Compact Profile Status Summary

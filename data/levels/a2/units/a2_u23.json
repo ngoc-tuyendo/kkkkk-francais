@@ -1,0 +1,1092 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u23",
+  "unitNumber": 23,
+  "moduleId": "a2_m04",
+  "titleFr": "Les adverbes de manière",
+  "titleVi": "Trạng từ chỉ cách thức (-ment, bien, mal, vite...)",
+  "subtitleVi": "Học cách thành lập và sử dụng trạng từ chỉ cách thức trong tiếng Pháp.",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    54,
+    55
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_gender_number",
+    "concept_communication"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u03",
+    "a2_u22"
+  ],
+  "nextInSpiralUnitIds": [
+    "a2_u24"
+  ],
+  "autoEvaluationIds": [
+    "a2_ae_19"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Trạng từ chỉ cách thức bổ nghĩa cho động từ, tính từ hoặc trạng từ khác, thường được thành lập từ tính từ giống cái thêm đuôi -ment.",
+    "tables": [],
+    "rules": [
+      {
+        "id": "a2_u23_rule_01",
+        "kind": "rule",
+        "bodyFr": "La plupart des adjectifs féminins prennent -ment pour former l'adverbe.",
+        "bodyVi": "Phần lớn các tính từ giống cái thêm đuôi -ment để tạo thành trạng từ.",
+        "titleFr": "Adjectif féminin + -ment",
+        "titleVi": "Tính từ giống cái + -ment",
+        "examples": [
+          {
+            "fr": "douce → doucement",
+            "vi": "ngọt ngào → một cách ngọt ngào"
+          },
+          {
+            "fr": "lente → lentement",
+            "vi": "chậm → một cách chậm rãi"
+          }
+        ]
+      },
+      {
+        "id": "a2_u23_rule_02",
+        "kind": "rule",
+        "bodyFr": "Certains adjectifs masculins se terminant par une voyelle ajoutent directement -ment.",
+        "bodyVi": "Một số tính từ giống đực kết thúc bằng nguyên âm thêm trực tiếp -ment.",
+        "titleFr": "Adjectif masculin en voyelle + -ment",
+        "titleVi": "Tính từ kết thúc bằng nguyên âm + -ment",
+        "examples": [
+          {
+            "fr": "absolu → absolument",
+            "vi": "tuyệt đối → hoàn toàn"
+          }
+        ]
+      },
+      {
+        "id": "a2_u23_rule_03",
+        "kind": "rule",
+        "bodyFr": "Les adjectifs en -ant font -amment, et les adjectifs en -ent font -emment.",
+        "bodyVi": "Tính từ kết thúc bằng -ant đổi thành -amment, và kết thúc bằng -ent đổi thành -emment.",
+        "titleFr": "Adjectifs en -ant et -ent",
+        "titleVi": "Tính từ tận cùng -ant và -ent",
+        "examples": [
+          {
+            "fr": "bruyant → bruyamment",
+            "vi": "ồn ào → một cách ồn ào"
+          },
+          {
+            "fr": "récent → récemment",
+            "vi": "gần đây → một cách gần đây"
+          }
+        ]
+      },
+      {
+        "id": "a2_u23_rule_04",
+        "kind": "attention",
+        "bodyFr": "Certains adjectifs ont des formes irrégulières ou prennent un accent.",
+        "bodyVi": "Một số tính từ có dạng bất quy tắc hoặc phải thêm dấu sắc.",
+        "titleFr": "Attention !",
+        "titleVi": "Chú ý !",
+        "examples": [
+          {
+            "fr": "bref → brièvement",
+            "vi": "ngắn gọn → một cách ngắn gọn"
+          }
+        ]
+      },
+      {
+        "id": "a2_u23_rule_05",
+        "kind": "tip_vi",
+        "bodyFr": "Faites attention aux changements d'orthographe (comme -ant en -amment) qui n'ont pas d'équivalent direct en vietnamien.",
+        "bodyVi": "Hãy chú ý các quy tắc biến đổi đặc biệt từ tính từ sang trạng từ, đặc biệt là các đuôi -amment và -emment vì tiếng Việt không có cấu trúc tương đương.",
+        "titleFr": "Mẹo cho người Việt",
+        "titleVi": "Mẹo cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u23_ex01",
+      "exerciseNumber": 1,
+      "type": "inline_choice",
+      "instructionFr": "Souligne les adverbes de manière.",
+      "instructionVi": "Gạch chân các trạng từ chỉ cách thức.",
+      "sourcePage": 54,
+      "grammarTag": "adverbes_de_maniere",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u23_ex01_i01",
+            "beforeBlank": "L'éléphant marche",
+            "options": [
+              "lentement",
+              "devant"
+            ],
+            "correctOption": "lentement",
+            "afterBlank": "le public.",
+            "explanationVi": "'lentement' là trạng từ chỉ cách thức bổ nghĩa cho động từ 'marche'."
+          },
+          {
+            "id": "a2_u23_ex01_i02",
+            "beforeBlank": "Il est",
+            "options": [
+              "vraiment",
+              "méchant"
+            ],
+            "correctOption": "vraiment",
+            "afterBlank": "méchant et parle toujours mal des gens.",
+            "explanationVi": "'vraiment' là trạng từ chỉ mức độ/cách thức bổ nghĩa cho tính từ 'méchant'."
+          },
+          {
+            "id": "a2_u23_ex01_i03",
+            "beforeBlank": "Le professeur de maths explique",
+            "options": [
+              "clairement",
+              "la"
+            ],
+            "correctOption": "clairement",
+            "afterBlank": "la règle à la classe.",
+            "explanationVi": "'clairement' bổ nghĩa cho động từ 'explique'."
+          },
+          {
+            "id": "a2_u23_ex01_i04",
+            "beforeBlank": "Marie ne sort jamais avec ses amis. Elle sort",
+            "options": [
+              "seulement",
+              "avec"
+            ],
+            "correctOption": "seulement",
+            "afterBlank": "avec sa sœur.",
+            "explanationVi": "'seulement' là trạng từ hạn chế."
+          },
+          {
+            "id": "a2_u23_ex01_i05",
+            "beforeBlank": "Il travaille",
+            "options": [
+              "calmement",
+              "dans"
+            ],
+            "correctOption": "calmement",
+            "afterBlank": "dans son bureau pendant qu'elle chante doucement une chanson au bébé.",
+            "explanationVi": "'calmement' bổ nghĩa cho động từ 'travaille'."
+          },
+          {
+            "id": "a2_u23_ex01_i06",
+            "beforeBlank": "Cet appartement est très élégant et énormément lumineux.",
+            "options": [
+              "Sincèrement",
+              "appartement"
+            ],
+            "correctOption": "Sincèrement",
+            "afterBlank": ", le prix de vente est raisonnable.",
+            "explanationVi": "'Sincèrement' là trạng từ đứng đầu câu."
+          }
+        ]
+      },
+      "points": 6
+    },
+    {
+      "id": "a2_u23_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Écris le féminin de chaque adjectif et forme l'adverbe.",
+      "instructionVi": "Viết dạng giống cái của mỗi tính từ và thành lập trạng từ.",
+      "sourcePage": 54,
+      "grammarTag": "formation_adverbes",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u23_ex02_i01",
+            "template": "1. grand -> ___ / ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "grande",
+                  "Grande"
+                ]
+              },
+              {
+                "accepted": [
+                  "grandement",
+                  "Grandement"
+                ]
+              }
+            ],
+            "explanationVi": "grand -> grande -> grandement."
+          },
+          {
+            "id": "a2_u23_ex02_i02",
+            "template": "2. net -> ___ / ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "nette",
+                  "Nette"
+                ]
+              },
+              {
+                "accepted": [
+                  "nettement",
+                  "Nettement"
+                ]
+              }
+            ],
+            "explanationVi": "net -> nette -> nettement."
+          },
+          {
+            "id": "a2_u23_ex02_i03",
+            "template": "3. doux -> ___ / ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "douce",
+                  "Douce"
+                ]
+              },
+              {
+                "accepted": [
+                  "doucement",
+                  "Doucement"
+                ]
+              }
+            ],
+            "explanationVi": "doux -> douce -> doucement."
+          },
+          {
+            "id": "a2_u23_ex02_i04",
+            "template": "4. heureux -> ___ / ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "heureuse",
+                  "Heureuse"
+                ]
+              },
+              {
+                "accepted": [
+                  "heureusement",
+                  "Heureusement"
+                ]
+              }
+            ],
+            "explanationVi": "heureux -> heureuse -> heureusement."
+          },
+          {
+            "id": "a2_u23_ex02_i05",
+            "template": "5. calme -> ___ / ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "calme",
+                  "Calme"
+                ]
+              },
+              {
+                "accepted": [
+                  "calmement",
+                  "Calmement"
+                ]
+              }
+            ],
+            "explanationVi": "calme -> calme -> calmement."
+          },
+          {
+            "id": "a2_u23_ex02_i06",
+            "template": "6. chaud -> ___ / ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "chaude",
+                  "Chaude"
+                ]
+              },
+              {
+                "accepted": [
+                  "chaudement",
+                  "Chaudement"
+                ]
+              }
+            ],
+            "explanationVi": "chaud -> chaude -> chaudement."
+          },
+          {
+            "id": "a2_u23_ex02_i07",
+            "template": "7. long -> ___ / ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "longue",
+                  "Longue"
+                ]
+              },
+              {
+                "accepted": [
+                  "longuement",
+                  "Longuement"
+                ]
+              }
+            ],
+            "explanationVi": "long -> longue -> longuement."
+          },
+          {
+            "id": "a2_u23_ex02_i08",
+            "template": "8. secret -> ___ / ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "secrète",
+                  "Secrète"
+                ]
+              },
+              {
+                "accepted": [
+                  "secrètement",
+                  "Secrètement"
+                ]
+              }
+            ],
+            "explanationVi": "secret -> secrète -> secrètement."
+          },
+          {
+            "id": "a2_u23_ex02_i09",
+            "template": "9. attentif -> ___ / ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "attentive",
+                  "Attentive"
+                ]
+              },
+              {
+                "accepted": [
+                  "attentivement",
+                  "Attentivement"
+                ]
+              }
+            ],
+            "explanationVi": "attentif -> attentive -> attentivement."
+          },
+          {
+            "id": "a2_u23_ex02_i10",
+            "template": "10. sportif -> ___ / ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "sportive",
+                  "Sportive"
+                ]
+              },
+              {
+                "accepted": [
+                  "sportivement",
+                  "Sportivement"
+                ]
+              }
+            ],
+            "explanationVi": "sportif -> sportive -> sportivement."
+          },
+          {
+            "id": "a2_u23_ex02_i11",
+            "template": "11. franc -> ___ / ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "franche",
+                  "Franche"
+                ]
+              },
+              {
+                "accepted": [
+                  "franchement",
+                  "Franchement"
+                ]
+              }
+            ],
+            "explanationVi": "franc -> franche -> franchement."
+          },
+          {
+            "id": "a2_u23_ex02_i12",
+            "template": "12. lent -> ___ / ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "lente",
+                  "Lente"
+                ]
+              },
+              {
+                "accepted": [
+                  "lentement",
+                  "Lentement"
+                ]
+              }
+            ],
+            "explanationVi": "lent -> lente -> lentement."
+          },
+          {
+            "id": "a2_u23_ex02_i13",
+            "template": "13. clair -> ___ / ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "claire",
+                  "Claire"
+                ]
+              },
+              {
+                "accepted": [
+                  "clairement",
+                  "Clairement"
+                ]
+              }
+            ],
+            "explanationVi": "clair -> claire -> clairement."
+          },
+          {
+            "id": "a2_u23_ex02_i14",
+            "template": "14. régulier -> ___ / ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "régulière",
+                  "Régulière"
+                ]
+              },
+              {
+                "accepted": [
+                  "régulièrement",
+                  "Régulièrement"
+                ]
+              }
+            ],
+            "explanationVi": "régulier -> régulière -> régulièrement."
+          },
+          {
+            "id": "a2_u23_ex02_i15",
+            "template": "15. soigneux -> ___ / ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "soigneuse",
+                  "Soigneuse"
+                ]
+              },
+              {
+                "accepted": [
+                  "soigneusement",
+                  "Soigneusement"
+                ]
+              }
+            ],
+            "explanationVi": "soigneux -> soigneuse -> soigneusement."
+          },
+          {
+            "id": "a2_u23_ex02_i16",
+            "template": "16. sérieux -> ___ / ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "sérieuse",
+                  "Sérieuse"
+                ]
+              },
+              {
+                "accepted": [
+                  "sérieusement",
+                  "Sérieusement"
+                ]
+              }
+            ],
+            "explanationVi": "sérieux -> sérieuse -> sérieusement."
+          }
+        ]
+      },
+      "points": 32
+    },
+    {
+      "id": "a2_u23_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Forme les adverbes.",
+      "instructionVi": "Thành lập các trạng từ.",
+      "sourcePage": 55,
+      "grammarTag": "formation_adverbes",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u23_ex03_i01",
+            "template": "1. triste -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "tristement"
+                ]
+              }
+            ],
+            "explanationVi": "tristement"
+          },
+          {
+            "id": "a2_u23_ex03_i02",
+            "template": "2. jaloux -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "jalousement"
+                ]
+              }
+            ],
+            "explanationVi": "jalousement"
+          },
+          {
+            "id": "a2_u23_ex03_i03",
+            "template": "3. positif -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "positivement"
+                ]
+              }
+            ],
+            "explanationVi": "positivement"
+          },
+          {
+            "id": "a2_u23_ex03_i04",
+            "template": "4. négatif -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "négativement"
+                ]
+              }
+            ],
+            "explanationVi": "négativement"
+          },
+          {
+            "id": "a2_u23_ex03_i05",
+            "template": "5. intense -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "intensément"
+                ]
+              }
+            ],
+            "explanationVi": "intensément"
+          },
+          {
+            "id": "a2_u23_ex03_i06",
+            "template": "6. nouveau -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "nouvellement"
+                ]
+              }
+            ],
+            "explanationVi": "nouvellement"
+          },
+          {
+            "id": "a2_u23_ex03_i07",
+            "template": "7. frais -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "fraîchement"
+                ]
+              }
+            ],
+            "explanationVi": "fraîchement"
+          },
+          {
+            "id": "a2_u23_ex03_i08",
+            "template": "8. immense -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "immensément"
+                ]
+              }
+            ],
+            "explanationVi": "immensément"
+          },
+          {
+            "id": "a2_u23_ex03_i09",
+            "template": "9. profond -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "profondément"
+                ]
+              }
+            ],
+            "explanationVi": "profondément"
+          },
+          {
+            "id": "a2_u23_ex03_i10",
+            "template": "10. commode -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "commodément"
+                ]
+              }
+            ],
+            "explanationVi": "commodément"
+          },
+          {
+            "id": "a2_u23_ex03_i11",
+            "template": "11. précis -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "précisément"
+                ]
+              }
+            ],
+            "explanationVi": "précisément"
+          },
+          {
+            "id": "a2_u23_ex03_i12",
+            "template": "12. puissant -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "puissamment"
+                ]
+              }
+            ],
+            "explanationVi": "puissamment"
+          },
+          {
+            "id": "a2_u23_ex03_i13",
+            "template": "13. suffisant -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "suffisamment"
+                ]
+              }
+            ],
+            "explanationVi": "suffisamment"
+          },
+          {
+            "id": "a2_u23_ex03_i14",
+            "template": "14. abondant -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "abondamment"
+                ]
+              }
+            ],
+            "explanationVi": "abondamment"
+          },
+          {
+            "id": "a2_u23_ex03_i15",
+            "template": "15. violent -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "violemment"
+                ]
+              }
+            ],
+            "explanationVi": "violemment"
+          },
+          {
+            "id": "a2_u23_ex03_i16",
+            "template": "16. excellent -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "excellemment"
+                ]
+              }
+            ],
+            "explanationVi": "excellemment"
+          },
+          {
+            "id": "a2_u23_ex03_i17",
+            "template": "17. ardent -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "ardemment"
+                ]
+              }
+            ],
+            "explanationVi": "ardemment"
+          },
+          {
+            "id": "a2_u23_ex03_i18",
+            "template": "18. prudent -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "prudemment"
+                ]
+              }
+            ],
+            "explanationVi": "prudemment"
+          }
+        ]
+      },
+      "points": 18
+    },
+    {
+      "id": "a2_u23_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases avec les adverbes de manière.",
+      "instructionVi": "Hoàn thành các câu với các trạng từ chỉ cách thức.",
+      "sourcePage": 55,
+      "grammarTag": "emploi_adverbes",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u23_ex04_i01",
+            "template": "1. Quand nous avons vu l'accident, nous avons (immédiat) ___ téléphoné à la police.",
+            "blanks": [
+              {
+                "accepted": [
+                  "immédiatement"
+                ]
+              }
+            ],
+            "explanationVi": "immédiat -> immédiatement"
+          },
+          {
+            "id": "a2_u23_ex04_i02",
+            "template": "2. Bernadette parle (courant) ___ italien parce qu'elle a passé quelques années en Italie.",
+            "blanks": [
+              {
+                "accepted": [
+                  "couramment"
+                ]
+              }
+            ],
+            "explanationVi": "courant -> couramment"
+          },
+          {
+            "id": "a2_u23_ex04_i03",
+            "template": "3. Roger fait (sérieux) ___ son travail.",
+            "blanks": [
+              {
+                "accepted": [
+                  "sérieusement"
+                ]
+              }
+            ],
+            "explanationVi": "sérieux -> sérieusement"
+          },
+          {
+            "id": "a2_u23_ex04_i04",
+            "template": "4. La police a (facile) ___ trouvé le lieu de l'accident.",
+            "blanks": [
+              {
+                "accepted": [
+                  "facilement"
+                ]
+              }
+            ],
+            "explanationVi": "facile -> facilement"
+          },
+          {
+            "id": "a2_u23_ex04_i05",
+            "template": "5. La voisine propose (gentil) ___ son aide à Madame Legrand qui s'est cassé la jambe.",
+            "blanks": [
+              {
+                "accepted": [
+                  "gentiment"
+                ]
+              }
+            ],
+            "explanationVi": "gentil -> gentiment"
+          },
+          {
+            "id": "a2_u23_ex04_i06",
+            "template": "6. Mon frère et moi, nous nous disputons (régulier) ___ , mais nous nous aimons bien !",
+            "blanks": [
+              {
+                "accepted": [
+                  "régulièrement"
+                ]
+              }
+            ],
+            "explanationVi": "régulier -> régulièrement"
+          },
+          {
+            "id": "a2_u23_ex04_i07",
+            "template": "7. Quand elle est fatiguée, elle répond toujours (vague) ___ aux questions.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vaguement"
+                ]
+              }
+            ],
+            "explanationVi": "vague -> vaguement"
+          },
+          {
+            "id": "a2_u23_ex04_i08",
+            "template": "8. En train, on peut rejoindre (rapide) ___ Paris.",
+            "blanks": [
+              {
+                "accepted": [
+                  "rapidement"
+                ]
+              }
+            ],
+            "explanationVi": "rapide -> rapidement"
+          },
+          {
+            "id": "a2_u23_ex04_i09",
+            "template": "9. Les filles sont (absolu) ___ sûres de n'avoir rien entendu.",
+            "blanks": [
+              {
+                "accepted": [
+                  "absolument"
+                ]
+              }
+            ],
+            "explanationVi": "absolu -> absolument"
+          },
+          {
+            "id": "a2_u23_ex04_i10",
+            "template": "10. Les enfants ont joué (joyeux) ___ au foot tout l'après-midi.",
+            "blanks": [
+              {
+                "accepted": [
+                  "joyeusement"
+                ]
+              }
+            ],
+            "explanationVi": "joyeux -> joyeusement"
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a2_u23_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Transforme les phrases, selon le modèle.",
+      "instructionVi": "Biến đổi các câu theo mẫu.",
+      "sourcePage": 55,
+      "grammarTag": "transformation_adverbes",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u23_ex05_i01",
+            "template": "1. Parler avec gentillesse. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Parler gentiment."
+                ]
+              }
+            ],
+            "explanationVi": "gentillesse -> gentiment"
+          },
+          {
+            "id": "a2_u23_ex05_i02",
+            "template": "2. Parler avec cordialité. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Parler cordialement."
+                ]
+              }
+            ],
+            "explanationVi": "cordialité -> cordialement"
+          },
+          {
+            "id": "a2_u23_ex05_i03",
+            "template": "3. Marcher avec lenteur. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Marcher lentement."
+                ]
+              }
+            ],
+            "explanationVi": "lenteur -> lentement"
+          },
+          {
+            "id": "a2_u23_ex05_i04",
+            "template": "4. Manger avec difficulté. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Manger difficilement."
+                ]
+              }
+            ],
+            "explanationVi": "difficulté -> difficilement"
+          },
+          {
+            "id": "a2_u23_ex05_i05",
+            "template": "5. Traverser avec prudence. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Traverser prudemment."
+                ]
+              }
+            ],
+            "explanationVi": "prudence -> prudemment"
+          },
+          {
+            "id": "a2_u23_ex05_i06",
+            "template": "6. Regarder avec attention. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Regarder attentivement."
+                ]
+              }
+            ],
+            "explanationVi": "attention -> attentivement"
+          },
+          {
+            "id": "a2_u23_ex05_i07",
+            "template": "7. Expliquer avec patience. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Expliquer patiemment."
+                ]
+              }
+            ],
+            "explanationVi": "patience -> patiemment"
+          },
+          {
+            "id": "a2_u23_ex05_i08",
+            "template": "8. Introduire avec clarté. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Introduire clairement."
+                ]
+              }
+            ],
+            "explanationVi": "clarté -> clairement"
+          },
+          {
+            "id": "a2_u23_ex05_i09",
+            "template": "9. Vivre dans la pauvreté. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vivre pauvrement."
+                ]
+              }
+            ],
+            "explanationVi": "pauvreté -> pauvrement"
+          },
+          {
+            "id": "a2_u23_ex05_i10",
+            "template": "10. Parler avec discrétion. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Parler discrètement."
+                ]
+              }
+            ],
+            "explanationVi": "discrétion -> discrètement"
+          },
+          {
+            "id": "a2_u23_ex05_i11",
+            "template": "11. Expliquer avec franchise. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Expliquer franchement."
+                ]
+              }
+            ],
+            "explanationVi": "franchise -> franchement"
+          },
+          {
+            "id": "a2_u23_ex05_i12",
+            "template": "12. Comprendre avec difficulté. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Comprendre difficilement."
+                ]
+              }
+            ],
+            "explanationVi": "difficulté -> difficilement"
+          },
+          {
+            "id": "a2_u23_ex05_i13",
+            "template": "13. Sortir avec tranquillité. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Sortir tranquillement."
+                ]
+              }
+            ],
+            "explanationVi": "tranquillité -> tranquillement"
+          },
+          {
+            "id": "a2_u23_ex05_i14",
+            "template": "14. Comprendre avec facilité. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Comprendre facilement."
+                ]
+              }
+            ],
+            "explanationVi": "facilité -> facilement"
+          },
+          {
+            "id": "a2_u23_ex05_i15",
+            "template": "15. Faire avec négligence. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Faire négligemment."
+                ]
+              }
+            ],
+            "explanationVi": "négligence -> négligemment"
+          },
+          {
+            "id": "a2_u23_ex05_i16",
+            "template": "16. Travailler avec joie. -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Travailler joyeusement."
+                ]
+              }
+            ],
+            "explanationVi": "joie -> joyeusement"
+          }
+        ]
+      },
+      "points": 16,
+      "example": {
+        "promptFr": "Parler avec gentillesse.",
+        "answerFr": "Parler gentiment.",
+        "noteVi": "Chuyển cụm từ 'avec + danh từ' thành trạng từ tương ứng."
+      }
+    }
+  ]
+}

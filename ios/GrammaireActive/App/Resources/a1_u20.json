@@ -66,9 +66,14 @@
         "titleVi": "Các động từ thời tiết",
         "examples": [
           {
-            "fr": "Il pleut / Il fait beau.",
-            "vi": "Trời mưa / Trời đẹp.",
-            "highlight": "il pleut"
+            "fr": "Il pleut.",
+            "vi": "Trời mưa.",
+            "highlight": "Il pleut"
+          },
+          {
+            "fr": "Il fait beau.",
+            "vi": "Trời đẹp.",
+            "highlight": "Il fait beau"
           }
         ]
       },

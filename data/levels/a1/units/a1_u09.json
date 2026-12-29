@@ -37,25 +37,45 @@
         "titleFr": "Le verbe aller au présent",
         "titleVi": "Bảng chia động từ aller ở thì hiện tại",
         "headers": [
-          "Personne",
-          "Singulier",
-          "Pluriel"
+          "Tiếng Pháp",
+          "Nghĩa tiếng Việt"
         ],
         "rows": [
           [
-            "1ère pers.",
             "Je vais",
-            "Nous allons"
+            "Tôi đi"
           ],
           [
-            "2ème pers.",
             "Tu vas",
-            "Vous allez"
+            "Bạn đi"
           ],
           [
-            "3ème pers.",
-            "Il/Elle/On va",
-            "Ils/Elles vont"
+            "Il va",
+            "Anh ấy đi"
+          ],
+          [
+            "Elle va",
+            "Cô ấy đi"
+          ],
+          [
+            "On va",
+            "Chúng ta / Người ta đi"
+          ],
+          [
+            "Nous allons",
+            "Chúng tôi đi"
+          ],
+          [
+            "Vous allez",
+            "Các bạn / Ngài đi"
+          ],
+          [
+            "Ils vont",
+            "Họ (nam) đi"
+          ],
+          [
+            "Elles vont",
+            "Họ (nữ) đi"
           ]
         ]
       },
@@ -64,55 +84,75 @@
         "titleFr": "Aller + prépositions (à la, au, à l', chez, en, aux)",
         "titleVi": "Bảng tổng hợp giới từ đi với động từ aller",
         "headers": [
-          "Catégorie",
-          "Préposition",
-          "Exemple"
+          "Giới từ",
+          "Ví dụ",
+          "Nghĩa & Cách dùng"
         ],
         "rows": [
           [
-            "Lieu (nom féminin + consonne)",
             "à la",
-            "Je vais à la piscine."
+            "Je vais à la piscine.",
+            "Tôi đi bể bơi. (nơi chốn giống cái + phụ âm)"
           ],
           [
-            "Lieu (nom masculin + consonne)",
             "au",
-            "Je vais au cinéma."
+            "Je vais au cinéma.",
+            "Tôi đi rạp chiếu phim. (nơi chốn giống đực + phụ âm)"
           ],
           [
-            "Lieu (voyelle ou h muet)",
             "à l'",
-            "Je vais à l'hôpital."
+            "Je vais à l'hôpital.",
+            "Tôi đi bệnh viện. (nơi chốn nguyên âm / h câm)"
           ],
           [
-            "Lieu (nom pluriel)",
             "aux",
-            "Je vais aux toilettes."
+            "Je vais aux toilettes.",
+            "Tôi đi nhà vệ sinh. (nơi chốn số nhiều)"
           ],
           [
-            "Ville",
             "à",
-            "Je vais à Paris."
+            "Je vais à Paris.",
+            "Tôi đi Paris. (thành phố)"
           ],
           [
-            "Personne (prénom, métier, pronom)",
             "chez",
-            "Je vais chez Pierre / chez le dentiste / chez elle."
+            "Je vais chez Pierre.",
+            "Tôi đến nhà Pierre. (tên riêng)"
           ],
           [
-            "Pays (féminin, ou masculin + voyelle / h muet)",
+            "chez",
+            "Je vais chez le dentiste.",
+            "Tôi đi khám nha sĩ. (nghề nghiệp)"
+          ],
+          [
+            "chez",
+            "Je vais chez elle.",
+            "Tôi đến nhà cô ấy. (đại từ nhấn mạnh)"
+          ],
+          [
             "en",
-            "Je vais en France / en Iran."
+            "Je vais en France.",
+            "Tôi đi Pháp. (quốc gia giống cái)"
           ],
           [
-            "Pays (masculin singulier + consonne)",
+            "en",
+            "Je vais en Iran.",
+            "Tôi đi Iran. (quốc gia giống đực + nguyên âm)"
+          ],
+          [
             "au",
-            "Je vais au Mexique / au Vietnam."
+            "Je vais au Mexique.",
+            "Tôi đi Mexico. (quốc gia giống đực + phụ âm)"
           ],
           [
-            "Pays (nom pluriel)",
+            "au",
+            "Je vais au Vietnam.",
+            "Tôi đi Việt Nam. (quốc gia giống đực + phụ âm)"
+          ],
+          [
             "aux",
-            "Je vais aux États-Unis."
+            "Je vais aux États-Unis.",
+            "Tôi đi Mỹ. (quốc gia số nhiều)"
           ]
         ]
       }

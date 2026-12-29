@@ -98,6 +98,9 @@ struct SelfEvaluationView: View {
             }
             .background(Color.clear)
         }
+        .onAppear {
+            selectedLevel = store.selectedLevel
+        }
     }
 
     private var readinessSummaryCard: some View {
@@ -150,6 +153,21 @@ struct SelfEvaluationView: View {
             Text(criterion.statementVi)
                 .font(AppTheme.FontStyle.caption)
                 .foregroundStyle(AppTheme.textMuted)
+
+            if !criterion.linkedUnitIds.isEmpty {
+                FlowChipLayout(spacing: 5) {
+                    ForEach(criterion.linkedUnitIds, id: \.self) { uid in
+                        if let entry = store.graph?.allUnitsById[uid] {
+                            Text("\(entry.cefr.rawValue) · U\(entry.unitNumber)")
+                                .font(.system(size: 10, weight: .bold).monospacedDigit())
+                                .foregroundStyle(DomainPalette.forCEFR(entry.cefr).text)
+                                .padding(.horizontal, 7)
+                                .padding(.vertical, 2)
+                                .background(Capsule().fill(DomainPalette.forCEFR(entry.cefr).softBg))
+                        }
+                    }
+                }
+            }
 
             HStack(spacing: 6) {
                 ForEach(SelfEvaluationLevel.allCases, id: \.self) { option in

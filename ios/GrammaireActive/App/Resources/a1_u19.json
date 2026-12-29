@@ -34,40 +34,65 @@
         "titleFr": "Conjugaison au présent",
         "titleVi": "Chia động từ ở thì hiện tại",
         "headers": [
-          "FAIRE",
-          "VENIR",
-          "DIRE"
+          "Nghĩa ngôi",
+          "FAIRE (làm)",
+          "VENIR (đến)",
+          "DIRE (nói)"
         ],
         "rows": [
           [
-            "je fais",
+            "Tôi",
+            "Je fais",
             "Je viens",
             "Je dis"
           ],
           [
+            "Bạn",
             "Tu fais",
             "Tu viens",
             "Tu dis"
           ],
           [
-            "Il/Elle/On fait",
-            "Il/Elle/On vient",
-            "Il / Elle /On dit"
+            "Anh ấy",
+            "Il fait",
+            "Il vient",
+            "Il dit"
           ],
           [
+            "Cô ấy",
+            "Elle fait",
+            "Elle vient",
+            "Elle dit"
+          ],
+          [
+            "Chúng ta / Người ta",
+            "On fait",
+            "On vient",
+            "On dit"
+          ],
+          [
+            "Chúng tôi",
             "Nous faisons",
             "Nous venons",
             "Nous disons"
           ],
           [
+            "Các bạn / Ngài",
             "Vous faites",
             "Vous venez",
             "Vous dites"
           ],
           [
-            "Ils/Elles font",
-            "Ils/Elles viennent",
-            "Ils / elles disent"
+            "Họ (nam)",
+            "Ils font",
+            "Ils viennent",
+            "Ils disent"
+          ],
+          [
+            "Họ (nữ)",
+            "Elles font",
+            "Elles viennent",
+            "Elles disent"
           ]
         ]
       }

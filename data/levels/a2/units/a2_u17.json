@@ -1,0 +1,733 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u17",
+  "unitNumber": 17,
+  "moduleId": "a2_m03",
+  "titleFr": "Quelque(s), quelqu'un, quelque chose, quelque part, quelque temps, quelques-un(e)s",
+  "titleVi": "Các từ bất định họ Quelque",
+  "subtitleVi": "Học cách sử dụng các từ bất định liên quan đến quelque (quelque, quelques, quelqu'un, quelque chose, quelque part, quelque temps, quelques-un(e)s).",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    41,
+    42,
+    94
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_articles",
+    "concept_pronouns"
+  ],
+  "prerequisiteUnitIds": [
+    "a2_u16"
+  ],
+  "nextInSpiralUnitIds": [
+    "a2_u18",
+    "b1_u05"
+  ],
+  "autoEvaluationIds": [
+    "a2_ae_16"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Unit này giới thiệu cách dùng các từ chỉ số lượng hoặc đối tượng không xác định bắt đầu bằng quelque-.",
+    "tables": [],
+    "rules": [
+      {
+        "id": "a2_u17_rule_01",
+        "kind": "rule",
+        "bodyFr": "Quelques est un adjectif qui désigne un nombre limité de personnes ou de choses.",
+        "bodyVi": "Quelques là tính từ chỉ một số lượng giới hạn người hoặc vật (vài, một vài).",
+        "titleFr": "Quelques",
+        "titleVi": "Quelques (số nhiều)",
+        "examples": [
+          {
+            "fr": "Il reste encore quelques personnes dans le restaurant.",
+            "vi": "Vẫn còn vài người trong nhà hàng.",
+            "highlight": "quelques"
+          }
+        ]
+      },
+      {
+        "id": "a2_u17_rule_02",
+        "kind": "rule",
+        "bodyFr": "Devant un nom abstrait a le sens de 'un peu de'. Devant un chiffre a le sens de 'environ'.",
+        "bodyVi": "Đi trước danh từ trừu tượng mang nghĩa 'một chút'; đi trước số từ mang nghĩa 'khoảng chừng'.",
+        "titleFr": "Quelque",
+        "titleVi": "Quelque (số ít)",
+        "examples": [
+          {
+            "fr": "Il garde encore quelque espoir.",
+            "vi": "Anh ấy vẫn còn chút ít hy vọng.",
+            "highlight": "quelque"
+          },
+          {
+            "fr": "Il m'a fait attendre quelque cinq minutes.",
+            "vi": "Anh ấy bắt tôi đợi khoảng năm phút.",
+            "highlight": "quelque"
+          }
+        ]
+      },
+      {
+        "id": "a2_u17_rule_03",
+        "kind": "rule",
+        "bodyFr": "Quelque chose / part / temps désignent un objet, un lieu, une durée indéterminée.",
+        "bodyVi": "Chỉ một vật, một nơi, hoặc một khoảng thời gian bất định (cái gì đó, đâu đó, một thời gian).",
+        "titleFr": "Quelque chose / part / temps",
+        "titleVi": "Các cụm từ chỉ vật, nơi chốn, thời gian không xác định",
+        "examples": [
+          {
+            "fr": "Tu vas quelque part cet après-midi ?",
+            "vi": "Chiều nay bạn đi đâu đó à?",
+            "highlight": "quelque part"
+          }
+        ]
+      },
+      {
+        "id": "a2_u17_rule_04",
+        "kind": "tip_vi",
+        "bodyFr": "Attention à la distinction entre 'quelque' (adjectif singulier invariable devant nom) et 'quelques' (pluriel). Ne pas confondre 'quelqu'un' (prononom) avec 'quelque' + nom.",
+        "bodyVi": "Người học hay nhầm lẫn giữa dạng số ít 'quelque' và số ít/nhiều của các đại từ. Cần nhớ 'quelques-uns/quelques-unes' luôn ở số nhiều và dùng để thay thế cho danh từ đã nhắc đến trước đó.",
+        "titleFr": "Conseil pour les Vietnamiens",
+        "titleVi": "Lưu ý cho người Việt học tiếng Pháp"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u17_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Reformule les questions en utilisant quelque chose, quelque part, quelque temps, comme dans l'exemple, puis écoute le CD pour vérifier.",
+      "instructionVi": "Viết lại các câu hỏi sử dụng quelque chose, quelque part, quelque temps như ví dụ, sau đó nghe CD để kiểm tra.",
+      "sourcePage": 41,
+      "grammarTag": "quelque_chose_part_temps",
+      "difficulty": 2,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u17_ex01_i01",
+            "template": "Tu as acheté ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelque chose"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'quelque chose' để thay cho 'qu'est-ce que' (điều gì đó).",
+            "audioTranscriptFr": "Tu as acheté quelque chose ?",
+            "audioStartSec": 9.04,
+            "audioEndSec": 10.72
+          },
+          {
+            "id": "a2_u17_ex01_i02",
+            "template": "Ils sont allés ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelque part"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'quelque part' thay cho địa điểm không xác định.",
+            "audioTranscriptFr": "Ils sont allés quelque part ?",
+            "audioStartSec": 15.18,
+            "audioEndSec": 16.84
+          },
+          {
+            "id": "a2_u17_ex01_i03",
+            "template": "Il est resté ___ à Marseille ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelque temps"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'quelque temps' để chỉ một khoảng thời gian.",
+            "audioTranscriptFr": "Il est resté quelque temps à Marseille ?",
+            "audioStartSec": 21.12,
+            "audioEndSec": 23.26
+          },
+          {
+            "id": "a2_u17_ex01_i04",
+            "template": "Il vous a dit ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelque chose"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế 'quoi' bằng 'quelque chose'.",
+            "audioTranscriptFr": "Il vous a dit quelque chose ?",
+            "audioStartSec": 27.76,
+            "audioEndSec": 29.38
+          },
+          {
+            "id": "a2_u17_ex01_i05",
+            "template": "Elles sont allées ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelque part"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế 'en ville' bằng 'quelque part'.",
+            "audioTranscriptFr": "Elles sont allées quelque part ?",
+            "audioStartSec": 33.78,
+            "audioEndSec": 35.34
+          },
+          {
+            "id": "a2_u17_ex01_i06",
+            "template": "Vous y travaillez depuis ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelque temps"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'deux ans' bằng 'quelque temps'.",
+            "audioTranscriptFr": "Vous y travaillez depuis quelque temps ?",
+            "audioStartSec": 39.74,
+            "audioEndSec": 41.72
+          },
+          {
+            "id": "a2_u17_ex01_i07",
+            "template": "Tu fais ___ ce soir ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelque chose"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'qu'est-ce que tu fais' thành 'Tu fais quelque chose'.",
+            "audioTranscriptFr": "Tu fais quelque chose ce soir ?",
+            "audioStartSec": 45.96,
+            "audioEndSec": 47.72
+          },
+          {
+            "id": "a2_u17_ex01_i08",
+            "template": "Tu pars pour ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelque temps"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'trois mois' bằng 'quelque temps'.",
+            "audioTranscriptFr": "Tu pars pour quelque temps ?",
+            "audioStartSec": 50.82,
+            "audioEndSec": 52.26
+          },
+          {
+            "id": "a2_u17_ex01_i09",
+            "template": "Il doit aller ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelque part"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'à la montagne' bằng 'quelque part'.",
+            "audioTranscriptFr": "Il doit aller quelque part ?",
+            "audioStartSec": 55.98,
+            "audioEndSec": 57.5
+          },
+          {
+            "id": "a2_u17_ex01_i10",
+            "template": "Tu as vu ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelque chose"
+                ]
+              }
+            ],
+            "explanationVi": "Thay 'qu'est-ce que tu as vu' thành 'Tu as vu quelque chose'.",
+            "audioTranscriptFr": "Tu as vu quelque chose ?",
+            "audioStartSec": 61.66,
+            "audioEndSec": 63.06
+          }
+        ]
+      },
+      "points": 10,
+      "cdTrackNumber": 22,
+      "example": {
+        "promptFr": "Qu'est-ce que tu as acheté ?",
+        "answerFr": "Tu as acheté quelque chose ?",
+        "noteVi": "Thay thế cụm hỏi vật bằng quelque chose."
+      },
+      "audioFile": "a2_cd_22.mp3"
+    },
+    {
+      "id": "a2_u17_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Reformule les phrases avec quelques-uns/unes, comme dans l'exemple.",
+      "instructionVi": "Viết lại các câu với quelques-uns/unes như trong ví dụ.",
+      "sourcePage": 41,
+      "grammarTag": "quelques_uns_unes",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u17_ex02_i01",
+            "template": "On en a acheté ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelques-unes"
+                ]
+              }
+            ],
+            "explanationVi": "Revues (f.pl) thay bằng đại từ quelques-unes."
+          },
+          {
+            "id": "a2_u17_ex02_i02",
+            "template": "J'en ai appelé ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelques-uns"
+                ]
+              }
+            ],
+            "explanationVi": "Amis (m.pl) thay bằng đại từ quelques-uns."
+          },
+          {
+            "id": "a2_u17_ex02_i03",
+            "template": "On en fait ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelques-uns"
+                ]
+              }
+            ],
+            "explanationVi": "Exercices (m.pl) thay bằng quelques-uns."
+          },
+          {
+            "id": "a2_u17_ex02_i04",
+            "template": "On en prend ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelques-unes"
+                ]
+              }
+            ],
+            "explanationVi": "Chaises (f.pl) thay bằng quelques-unes."
+          },
+          {
+            "id": "a2_u17_ex02_i05",
+            "template": "Il en a apporté ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelques-uns"
+                ]
+              }
+            ],
+            "explanationVi": "Cadeaux (m.pl) thay bằng quelques-uns."
+          },
+          {
+            "id": "a2_u17_ex02_i06",
+            "template": "Nous en voulons ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelques-unes"
+                ]
+              }
+            ],
+            "explanationVi": "Bouteilles (f.pl) thay bằng quelques-unes."
+          },
+          {
+            "id": "a2_u17_ex02_i07",
+            "template": "Tu en as lu ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelques-uns"
+                ]
+              }
+            ],
+            "explanationVi": "Romans (m.pl) thay bằng quelques-uns."
+          },
+          {
+            "id": "a2_u17_ex02_i08",
+            "template": "Marie nous en montre ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelques-unes"
+                ]
+              }
+            ],
+            "explanationVi": "Photos (f.pl) thay bằng quelques-unes."
+          }
+        ]
+      },
+      "points": 8,
+      "example": {
+        "promptFr": "On a acheté quelques revues.",
+        "answerFr": "On en a acheté quelques-unes.",
+        "noteVi": "Revues là danh từ giống cái số nhiều nên dùng quelques-unes."
+      }
+    },
+    {
+      "id": "a2_u17_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases avec quelque ou quelques.",
+      "instructionVi": "Hoàn thành các câu với quelque hoặc quelques.",
+      "sourcePage": 42,
+      "grammarTag": "quelque_vs_quelques",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u17_ex03_i01",
+            "template": "J'ai réussi a prendre ___ photos de lui.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelques"
+                ]
+              }
+            ],
+            "explanationVi": "Photos là danh từ số nhiều, dùng quelques.",
+            "visualCue": "📸",
+            "visualCaptionVi": "Chụp vài bức ảnh"
+          },
+          {
+            "id": "a2_u17_ex03_i02",
+            "template": "Il a invité ___ amis pour son anniversaire.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelques"
+                ]
+              }
+            ],
+            "explanationVi": "Amis là danh từ số nhiều, dùng quelques.",
+            "visualCue": "🎂",
+            "visualCaptionVi": "Mời vài người bạn"
+          },
+          {
+            "id": "a2_u17_ex03_i03",
+            "template": "Cette tour a bien ___ trois-cent mètres de haut.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelque"
+                ]
+              }
+            ],
+            "explanationVi": "Đi trước số từ chỉ ý nghĩa khoảng chừng, dùng quelque (luôn ở dạng số ít).",
+            "visualCue": "🗼",
+            "visualCaptionVi": "Tháp cao khoảng 300 mét"
+          },
+          {
+            "id": "a2_u17_ex03_i04",
+            "template": "Je sors avec ___ filles de ma classe.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelques"
+                ]
+              }
+            ],
+            "explanationVi": "Filles là danh từ số nhiều, dùng quelques.",
+            "visualCue": "👭",
+            "visualCaptionVi": "Đi chơi với vài bạn nữ"
+          },
+          {
+            "id": "a2_u17_ex03_i05",
+            "template": "J'ai encore ___ espoir de réussir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelque"
+                ]
+              }
+            ],
+            "explanationVi": "Espoir là danh từ trừu tượng số ít, dùng quelque.",
+            "visualCue": "🏆",
+            "visualCaptionVi": "Vẫn còn chút hy vọng"
+          },
+          {
+            "id": "a2_u17_ex03_i06",
+            "template": "Ils ont acheté ___ souvenirs.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelques"
+                ]
+              }
+            ],
+            "explanationVi": "Souvenirs là danh từ số nhiều, dùng quelques.",
+            "visualCue": "🛍️",
+            "visualCaptionVi": "Mua vài món quà lưu niệm"
+          }
+        ]
+      },
+      "points": 6
+    },
+    {
+      "id": "a2_u17_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec l'adjectif ou le pronom, comme dans l'exemple.",
+      "instructionVi": "Hoàn thành bằng tính từ hoặc đại từ như trong ví dụ.",
+      "sourcePage": 42,
+      "grammarTag": "mixed_quelque_pronouns",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u17_ex04_i01",
+            "template": "Prends donc ___ biscuits !",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelques"
+                ]
+              }
+            ],
+            "explanationVi": "Biscuits là danh từ số nhiều, dùng quelques."
+          },
+          {
+            "id": "a2_u17_ex04_i02",
+            "template": "Vous en voulez ___ ? Ils sont excellents.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelques-uns"
+                ]
+              }
+            ],
+            "explanationVi": "Đại từ thay thế cho biscuits (m.pl), dùng quelques-uns."
+          },
+          {
+            "id": "a2_u17_ex04_i03",
+            "template": "Des pommes ? Ils en ont apporté ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelques-unes"
+                ]
+              }
+            ],
+            "explanationVi": "Đại từ thay thế cho pommes (f.pl), dùng quelques-unes."
+          },
+          {
+            "id": "a2_u17_ex04_i04",
+            "template": "Je peux vous poser ___ questions ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelques"
+                ]
+              }
+            ],
+            "explanationVi": "Questions là danh từ số nhiều, dùng quelques."
+          },
+          {
+            "id": "a2_u17_ex04_i05",
+            "template": "Voilà ___ de mes copines.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelques-unes"
+                ]
+              }
+            ],
+            "explanationVi": "Copines (f.pl), dùng đại từ quelques-unes."
+          },
+          {
+            "id": "a2_u17_ex04_i06",
+            "template": "Des films en français, j'en ai vu ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelques-uns"
+                ]
+              }
+            ],
+            "explanationVi": "Films (m.pl), dùng quelques-uns."
+          },
+          {
+            "id": "a2_u17_ex04_i07",
+            "template": "Tu n'as pas de stylo ? Achètes-en ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelques-uns"
+                ]
+              }
+            ],
+            "explanationVi": "Stylo (thay cho số nhiều tùy ngữ cảnh hoặc số lượng bút), đáp án chuẩn theo sách là quelques-uns."
+          },
+          {
+            "id": "a2_u17_ex04_i08",
+            "template": "Avons-nous ___ chance de gagner au loto ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelque"
+                ]
+              }
+            ],
+            "explanationVi": "Chance là danh từ trừu tượng số ít, dùng quelque."
+          },
+          {
+            "id": "a2_u17_ex04_i09",
+            "template": "J'ai vu ___ film en français.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelque"
+                ]
+              }
+            ],
+            "explanationVi": "Film là danh từ số ít, dùng quelque."
+          }
+        ]
+      },
+      "points": 10,
+      "example": {
+        "promptFr": "Vérifie dans ___ dictionnaire !",
+        "answerFr": "Vérifie dans quelque dictionnaire !",
+        "noteVi": "Dictionnaire là danh từ số ít, dùng quelque với nghĩa 'trong một cuốn từ điển nào đó'."
+      }
+    },
+    {
+      "id": "a2_u17_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Écoute le CD, puis complète les phrases.",
+      "instructionVi": "Nghe CD, sau đó hoàn thành các câu.",
+      "sourcePage": 42,
+      "grammarTag": "listening_quelque_review",
+      "difficulty": 3,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u17_ex05_i01",
+            "template": "Il s'est passé ___ ce matin ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelque chose"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng quelque chose (điều gì đó).",
+            "audioTranscriptFr": "Il s'est passé quelque chose ce matin ?",
+            "audioStartSec": 8.7,
+            "audioEndSec": 10.56
+          },
+          {
+            "id": "a2_u17_ex05_i02",
+            "template": "Si tu arrives en retard, ___ va prendre ta place.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelqu'un"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng quelqu'un (ai đó).",
+            "audioTranscriptFr": "Si tu arrives en retard, quelqu'un va prendre ta place.",
+            "audioStartSec": 17.62,
+            "audioEndSec": 20.72
+          },
+          {
+            "id": "a2_u17_ex05_i03",
+            "template": "Depuis ___, elle ne donne plus de nouvelles. Je sais seulement qu'elle habite ___ en Amérique du sud.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelque temps"
+                ]
+              },
+              {
+                "accepted": [
+                  "quelque part"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng quelque temps (một thời gian) và quelque part (đâu đó).",
+            "audioTranscriptFr": "Depuis quelque temps, elle ne donne plus de nouvelles. Je sais seulement qu'elle habite quelque part en Amérique du Sud.",
+            "audioStartSec": 27.92,
+            "audioEndSec": 34.2
+          },
+          {
+            "id": "a2_u17_ex05_i04",
+            "template": "« Avez-vous ___ questions ? » « Oui, j'en ai ___ . »",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelques"
+                ]
+              },
+              {
+                "accepted": [
+                  "quelques-unes"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng quelques (tính từ) và quelques-unes (đại từ thay cho questions).",
+            "audioTranscriptFr": "« Avez-vous quelques questions ? » « Oui, j'en ai quelques-unes. »",
+            "audioStartSec": 41.26,
+            "audioEndSec": 45.34
+          },
+          {
+            "id": "a2_u17_ex05_i05",
+            "template": "Si ___ ne va pas, il faut le dire.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelque chose"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng quelque chose làm chủ ngữ.",
+            "audioTranscriptFr": "Si quelque chose ne va pas, il faut le dire.",
+            "audioStartSec": 52.4,
+            "audioEndSec": 55.02
+          },
+          {
+            "id": "a2_u17_ex05_i06",
+            "template": "j'ai des CD dans mon sac. ___ sont tout neufs.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Quelques-uns"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng đại từ Quelques-uns ở đầu câu để chỉ các CD.",
+            "audioTranscriptFr": "J'ai des CD dans mon sac. Quelques-uns sont tout neufs.",
+            "audioStartSec": 62.6,
+            "audioEndSec": 66.02
+          }
+        ]
+      },
+      "points": 6,
+      "cdTrackNumber": 23,
+      "audioFile": "a2_cd_23.mp3"
+    }
+  ]
+}

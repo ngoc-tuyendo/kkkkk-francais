@@ -213,27 +213,111 @@ struct GrammaireCoreTests {
         #expect(labels.contains("[e] / [ɛ]"))
         #expect(labels.contains("[ɑ̃] / [ɔ̃] / [ɛ̃]"))
         #expect(labels.contains("[s] / [z]"))
+        #expect(labels.contains("A2 [e]/[ɛ]"))
 
         let verbs = try ContentLoader.load(
             ConjugationCatalog.self,
             from: dataRootURL.appendingPathComponent("reference/conjugations.json")
         )
-        #expect(verbs.verbs.count == 21)
+        #expect(verbs.verbs.count == 41)
+        #expect(verbs.verbs.filter { $0.effectiveLevel == .a1 }.count == 21)
+        #expect(verbs.verbs.filter { $0.effectiveLevel == .a2 }.count == 20)
+        #expect(verbs.verbs.allSatisfy { $0.futur != nil && $0.imparfait != nil && $0.passeCompose != nil })
 
-        let pool = ConjugationDrillEngine.buildQuestionPool(verbs: verbs.verbs, tense: .mixed, scope: .all)
-        #expect(pool.filter { $0.tense == .present }.count == 121)
-        #expect(pool.filter { $0.tense == .imperatif }.count == 51)
+        let pool = ConjugationDrillEngine.buildQuestionPool(verbs: verbs.verbs, tense: .mixedA2, scope: .all)
+        #expect(pool.filter { $0.tense == .present }.count >= 230)
+        #expect(pool.filter { $0.tense == .passeCompose }.count >= 230)
+        #expect(pool.filter { $0.tense == .imparfait }.count >= 230)
+        #expect(pool.filter { $0.tense == .futur }.count >= 230)
+        #expect(pool.filter { $0.tense == .imperatif }.count >= 105)
         #expect(pool.allSatisfy { $0.choices.count == 4 })
 
-        let etreVous = try #require(pool.first(where: { $0.verbInfinitive == "être" && $0.tense == .present && $0.pronounLabel == "vous" }))
+        let etreVousMatch = pool.first { $0.verbInfinitive == "être" && $0.tense == .present && $0.pronounLabel == "vous" }
+        let etreVous = try #require(etreVousMatch)
         #expect(ConjugationDrillEngine.evaluate(userAnswer: "etes", question: etreVous).status == .accentWarning)
         #expect(ConjugationDrillEngine.evaluate(userAnswer: "êtes", question: etreVous).status == .correct)
 
-        let savoirTuImp = try #require(pool.first(where: { $0.verbInfinitive == "savoir" && $0.tense == .imperatif && $0.pronounLabel == "(tu)" }))
+        let savoirTuMatch = pool.first { $0.verbInfinitive == "savoir" && $0.tense == .imperatif && $0.pronounLabel == "(tu)" }
+        let savoirTuImp = try #require(savoirTuMatch)
         #expect(savoirTuImp.expectedForm == "Sache")
         #expect(ConjugationDrillEngine.evaluate(userAnswer: "sache", question: savoirTuImp).status == .correct)
 
+        let allerPCMatch = pool.first { $0.verbInfinitive == "aller" && $0.tense == .passeCompose && $0.pronounLabel == "je" }
+        let allerPC = try #require(allerPCMatch)
+        #expect(allerPC.expectedForm == "suis allé")
+        #expect(ConjugationDrillEngine.evaluate(userAnswer: "suis allée", question: allerPC).status == .correct)
+        #expect(ConjugationDrillEngine.evaluate(userAnswer: "je suis allé", question: allerPC).status == .correct)
+
+        let pronominalPool = ConjugationDrillEngine.buildQuestionPool(verbs: verbs.verbs, tense: .present, scope: .pronominal)
+        #expect(pronominalPool.count == 18)
+
         let outcome = ConjugationDrillEngine.score(status: .correct, currentCombo: 4, inputMode: .multipleChoice)
         #expect(outcome.newCombo == 5 && outcome.pointsAwarded == 20 && outcome.multiplierLabel == "2×")
+    }
+
+    @Test("A2 Bilan exam (23 sections / 200 pts) decodes cleanly and AnswerEvaluator normalizes French punctuation spacing")
+    func testA2BilanAndPunctuationNormalization() throws {
+        let bilan = try ContentLoader.load(
+            BilanExam.self,
+            from: dataRootURL.appendingPathComponent("levels/a2/bilan.json")
+        )
+        #expect(bilan.sections.count == 23)
+        #expect(bilan.totalPoints == 200)
+        #expect(bilan.totalItemCount >= 160)
+        #expect(bilan.sections.allSatisfy { !$0.linkedUnitIds.isEmpty })
+
+        // Verify French typographic space normalization (?, !, :, ;)
+        let qRes = AnswerEvaluator.evaluateBlank(
+            userInput: "Tu lui parles?",
+            acceptedAnswers: ["Tu lui parles ?"],
+            explanationVi: "COI lui."
+        )
+        #expect(qRes.status == .correct)
+
+        let exRes = AnswerEvaluator.evaluateBlank(
+            userInput: "Garde-les pour toi!",
+            acceptedAnswers: ["Garde-les pour toi !"],
+            explanationVi: "COD à l'impératif."
+        )
+        #expect(exRes.status == .correct)
+    }
+
+    @Test("VerbConjugation expandedDisplayRows splits merged pronouns & agreement parens cleanly for TTS")
+    func testExpandedConjugationDisplayRows() throws {
+        let verbs = try ContentLoader.load(
+            ConjugationCatalog.self,
+            from: dataRootURL.appendingPathComponent("reference/conjugations.json")
+        )
+        for verb in verbs.verbs {
+            for tense in verb.availableTenses {
+                guard let forms = verb.forms(for: tense) else { continue }
+                let rows = forms.expandedDisplayRows
+                #expect(!rows.isEmpty)
+                for row in rows {
+                    #expect(!row.form.contains("/"), "Slash remained in \(verb.infinitive) \(tense): \(row.form)")
+                    #expect(!row.form.contains("("), "Paren remained in \(verb.infinitive) \(tense): \(row.form)")
+                    #expect(!row.pronounVi.isEmpty)
+                }
+            }
+        }
+
+        let aller = try #require(verbs.verbs.first { $0.infinitive == "aller" })
+        #expect(aller.present.expandedDisplayRows.count == 9)
+        let allerPCRows = try #require(aller.passeCompose?.expandedDisplayRows)
+        #expect(allerPCRows.contains { $0.form == "il est allé" && $0.pronounVi == "Anh ấy" })
+        #expect(allerPCRows.contains { $0.form == "elle est allée" && $0.pronounVi == "Cô ấy" })
+        #expect(allerPCRows.contains { $0.form == "on est allés" })
+        #expect(allerPCRows.contains { $0.form == "elles sont allées" && $0.pronounVi == "Họ (nữ)" })
+
+        let sAsseoir = try #require(verbs.verbs.first { $0.infinitive == "s'asseoir" })
+        let sAsseoirPCRows = try #require(sAsseoir.passeCompose?.expandedDisplayRows)
+        #expect(sAsseoirPCRows.contains { $0.form == "il s'est assis" })
+        #expect(sAsseoirPCRows.contains { $0.form == "elle s'est assise" })
+        #expect(sAsseoirPCRows.contains { $0.form == "vous vous êtes assis" })
+        #expect(!sAsseoirPCRows.contains { $0.form.contains("assiss") })
+
+        let pleuvoir = try #require(verbs.verbs.first { $0.infinitive == "pleuvoir" })
+        #expect(pleuvoir.present.expandedDisplayRows.count == 1)
+        #expect(pleuvoir.present.expandedDisplayRows[0].form == "il pleut")
     }
 }

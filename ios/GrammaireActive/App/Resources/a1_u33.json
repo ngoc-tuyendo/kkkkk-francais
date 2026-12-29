@@ -29,17 +29,55 @@
         "titleFr": "APPELER / JETER",
         "titleVi": "Động từ nhân đôi phụ âm",
         "headers": [
+          "Nghĩa ngôi",
           "APPELER (gọi)",
           "JETER (ném)"
         ],
         "rows": [
           [
-            "J'appelle / Tu appelles / Il appelle",
-            "Je jette / Tu jettes / Il jette"
+            "Tôi",
+            "J'appelle",
+            "Je jette"
           ],
           [
-            "Nous appelons / Vous appelez / Ils appellent",
-            "Nous jetons / Vous jetez / Ils jettent"
+            "Bạn",
+            "Tu appelles",
+            "Tu jettes"
+          ],
+          [
+            "Anh ấy",
+            "Il appelle",
+            "Il jette"
+          ],
+          [
+            "Cô ấy",
+            "Elle appelle",
+            "Elle jette"
+          ],
+          [
+            "Chúng ta / Người ta",
+            "On appelle",
+            "On jette"
+          ],
+          [
+            "Chúng tôi",
+            "Nous appelons",
+            "Nous jetons"
+          ],
+          [
+            "Các bạn / Ngài",
+            "Vous appelez",
+            "Vous jetez"
+          ],
+          [
+            "Họ (nam)",
+            "Ils appellent",
+            "Ils jettent"
+          ],
+          [
+            "Họ (nữ)",
+            "Elles appellent",
+            "Elles jettent"
           ]
         ]
       },
@@ -48,17 +86,55 @@
         "titleFr": "MODELER / ACHETER",
         "titleVi": "Động từ đổi e thành è",
         "headers": [
+          "Nghĩa ngôi",
           "MODELER (nặn)",
           "ACHETER (mua)"
         ],
         "rows": [
           [
-            "Je modèle / Tu modèles / Il modèle",
-            "J'achète / Tu achètes / Il achète"
+            "Tôi",
+            "Je modèle",
+            "J'achète"
           ],
           [
-            "Nous modelons / Vous modelez / Ils modèlent",
-            "Nous achetons / Vous achetez / Ils achètent"
+            "Bạn",
+            "Tu modèles",
+            "Tu achètes"
+          ],
+          [
+            "Anh ấy",
+            "Il modèle",
+            "Il achète"
+          ],
+          [
+            "Cô ấy",
+            "Elle modèle",
+            "Elle achète"
+          ],
+          [
+            "Chúng ta / Người ta",
+            "On modèle",
+            "On achète"
+          ],
+          [
+            "Chúng tôi",
+            "Nous modelons",
+            "Nous achetons"
+          ],
+          [
+            "Các bạn / Ngài",
+            "Vous modelez",
+            "Vous achetez"
+          ],
+          [
+            "Họ (nam)",
+            "Ils modèlent",
+            "Ils achètent"
+          ],
+          [
+            "Họ (nữ)",
+            "Elles modèlent",
+            "Elles achètent"
           ]
         ]
       },
@@ -67,17 +143,55 @@
         "titleFr": "LEVER / PRÉFÉRER",
         "titleVi": "Động từ đổi e/é thành è",
         "headers": [
+          "Nghĩa ngôi",
           "LEVER (nâng lên)",
           "PRÉFÉRER (thích hơn)"
         ],
         "rows": [
           [
-            "Je lève / Tu lèves / Il lève",
-            "Je préfère / Tu préfères / Il préfère"
+            "Tôi",
+            "Je lève",
+            "Je préfère"
           ],
           [
-            "Nous levons / Vous levez / Ils lèvent",
-            "Nous préférons / Vous préférez / Ils préfèrent"
+            "Bạn",
+            "Tu lèves",
+            "Tu préfères"
+          ],
+          [
+            "Anh ấy",
+            "Il lève",
+            "Il préfère"
+          ],
+          [
+            "Cô ấy",
+            "Elle lève",
+            "Elle préfère"
+          ],
+          [
+            "Chúng ta / Người ta",
+            "On lève",
+            "On préfère"
+          ],
+          [
+            "Chúng tôi",
+            "Nous levons",
+            "Nous préférons"
+          ],
+          [
+            "Các bạn / Ngài",
+            "Vous levez",
+            "Vous préférez"
+          ],
+          [
+            "Họ (nam)",
+            "Ils lèvent",
+            "Ils préfèrent"
+          ],
+          [
+            "Họ (nữ)",
+            "Elles lèvent",
+            "Elles préfèrent"
           ]
         ]
       }

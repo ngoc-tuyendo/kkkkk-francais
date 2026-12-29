@@ -1,0 +1,566 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u22",
+  "unitNumber": 22,
+  "moduleId": "a2_m04",
+  "titleFr": "Les adverbes de fréquence",
+  "titleVi": "Trạng từ chỉ tần suất (toujours, souvent, parfois, rarement...)",
+  "subtitleVi": "Học cách sử dụng các trạng từ chỉ tần suất trong tiếng Pháp từ luôn luôn đến không bao giờ.",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    52,
+    53,
+    94
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_prepositions",
+    "concept_communication"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u18",
+    "a2_u13"
+  ],
+  "nextInSpiralUnitIds": [
+    "a2_u23",
+    "a2_u25"
+  ],
+  "autoEvaluationIds": [
+    "a2_ae_06",
+    "a2_ae_18"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Unit này giới thiệu các trạng từ chỉ tần suất (toujours, souvent, parfois, rarement, jamais...) dùng để diễn tả mức độ thường xuyên của các sự việc.",
+    "tables": [
+      {
+        "id": "a2_u22_tbl_01",
+        "titleFr": "Les adverbs de fréquence",
+        "titleVi": "Trạng từ chỉ tần suất",
+        "headers": [
+          "Français",
+          "Pourcentage",
+          "Exemple"
+        ],
+        "rows": [
+          [
+            "Toujours",
+            "100% du temps",
+            "Je vais toujours à l'école en bus"
+          ],
+          [
+            "Habituellement",
+            "80-90%",
+            "Habituellement, je mange au self le midi."
+          ],
+          [
+            "Souvent",
+            "60-70%",
+            "Je fais souvent mes courses le samedi."
+          ],
+          [
+            "Quelquefois",
+            "40-50%",
+            "Quelquefois, je vais au cinéma le vendredi soir."
+          ],
+          [
+            "Parfois",
+            "30-40%",
+            "Parfois, nous allons au restaurant le dimanche."
+          ],
+          [
+            "Rarement",
+            "10-20%",
+            "Je vais rarement à la piscine."
+          ],
+          [
+            "Jamais",
+            "0% du temps",
+            "Je ne travaille jamais le dimanche"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a2_u22_rule_01",
+        "kind": "rule",
+        "bodyFr": "Les adverbes de fréquence indiquent la fréquence à laquelle se produisent des événements. Certains s'mettent en début de phrase, certains après le verbe.",
+        "bodyVi": "Trạng từ chỉ tần suất diễn tả mức độ thường xuyên của hành động. Một số đứng đầu câu, một số đứng sau động từ.",
+        "titleFr": "Position des adverbes",
+        "titleVi": "Vị trí của trạng từ",
+        "examples": [
+          {
+            "fr": "Habituellement, je mange au self le midi.",
+            "vi": "Thường thì tôi ăn ở nhà ăn vào buổi trưa.",
+            "highlight": "Habituellement"
+          },
+          {
+            "fr": "Je vais rarement à la piscine.",
+            "vi": "Tôi hiếm khi đi bơi.",
+            "highlight": "rarement"
+          }
+        ]
+      },
+      {
+        "id": "a2_u22_rule_02",
+        "kind": "tip_vi",
+        "bodyFr": "Attention à la place de l'adverbe en français par rapport au vietnamien. Avec les temps composés, l'adverbe court se place généralement entre l'auxiliaire et le participe passé.",
+        "bodyVi": "Hãy chú ý vị trí của trạng từ trong tiếng Pháp khác với tiếng Việt. Với thì phức, trạng từ ngắn thường đứng giữa trợ động từ và quá khứ phân từ.",
+        "titleFr": "Conseil pour les Vietnamiens",
+        "titleVi": "Mẹo cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u22_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Réécris les phrases en utilisant un adverbe de fréquence, comme dans l'exemple.",
+      "instructionVi": "Viết lại các câu sử dụng trạng từ chỉ tần suất, như trong ví dụ.",
+      "sourcePage": 52,
+      "grammarTag": "adverbes_frequence",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u22_ex01_i01",
+            "template": "Je vais au cinéma une fois par an. \nJe vais ___ au cinéma.",
+            "blanks": [
+              {
+                "accepted": [
+                  "rarement",
+                  "Rarement"
+                ]
+              }
+            ],
+            "explanationVi": "Một năm một lần nghĩa là hiếm khi (rarement)."
+          },
+          {
+            "id": "a2_u22_ex01_i02",
+            "template": "Il ne m'arrive pas de prendre le bus. \nJe ne prends ___ le bus.",
+            "blanks": [
+              {
+                "accepted": [
+                  "jamais",
+                  "Jamais"
+                ]
+              }
+            ],
+            "explanationVi": "Không bao giờ xảy ra tương đương với ne... jamais."
+          },
+          {
+            "id": "a2_u22_ex01_i03",
+            "template": "Je fais mes devoirs tous les soirs sans exception. \nJe fais ___ mes devoirs le soir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toujours",
+                  "Toujours"
+                ]
+              }
+            ],
+            "explanationVi": "Mọi buổi tối không ngoại trừ là luôn luôn (toujours)."
+          },
+          {
+            "id": "a2_u22_ex01_i04",
+            "template": "Je vois Simon 3 fois par semaine. \nJe vois ___ Simon.",
+            "blanks": [
+              {
+                "accepted": [
+                  "souvent",
+                  "Souvent"
+                ]
+              }
+            ],
+            "explanationVi": "3 lần một tuần là thường xuyên (souvent)."
+          },
+          {
+            "id": "a2_u22_ex01_i05",
+            "template": "Nous allons leur rendre visite 1 fois tous les 2 mois. \n___ , nous allons leur rendre visite.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Quelquefois",
+                  "quelquefois",
+                  "Parfois",
+                  "parfois"
+                ]
+              }
+            ],
+            "explanationVi": "2 tháng một lần tương ứng với thỉnh thoảng (quelquefois / parfois)."
+          },
+          {
+            "id": "a2_u22_ex01_i06",
+            "template": "Trois ou quatre fois par an, nous nous retrouvons pour fêter un anniversaire. \n___ , nous nous retrouvons pour fêter un anniversaire.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Parfois",
+                  "parfois",
+                  "Quelquefois",
+                  "quelquefois"
+                ]
+              }
+            ],
+            "explanationVi": "3-4 lần một năm là đôi khi (parfois / quelquefois)."
+          },
+          {
+            "id": "a2_u22_ex01_i07",
+            "template": "Sauf exception, je le rencontre au marché le samedi matin. \n___ , je le rencontre au marché le samedi matin.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Habituellement",
+                  "habituellement"
+                ]
+              }
+            ],
+            "explanationVi": "Trừ trường hợp ngoại lệ có nghĩa là thông thường (habituellement)."
+          }
+        ]
+      },
+      "points": 7,
+      "example": {
+        "promptFr": "En général, Martin finit l'école à 17.00.",
+        "answerFr": "Habituellement , Martin finit l'école à 17.00.",
+        "noteVi": "En général tương đương với habituellement."
+      }
+    },
+    {
+      "id": "a2_u22_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Écoute le Cd puis, pour chaque phrase, coche la bonne fréquence.",
+      "instructionVi": "Nghe CD và điền tần suất đúng cho mỗi câu.",
+      "sourcePage": 52,
+      "grammarTag": "adverbes_frequence_listening",
+      "difficulty": 2,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u22_ex02_i01",
+            "template": "1. J'adore cette émission de télé !! Je la regarde ___ les soirs !",
+            "blanks": [
+              {
+                "accepted": [
+                  "toujours",
+                  "Toujours"
+                ]
+              }
+            ],
+            "explanationVi": "J'adore et tous les soirs indique toujours.",
+            "audioTranscriptFr": "J'adore cette émission de télé !! Je la regarde tous les soirs !",
+            "audioStartSec": 8.92,
+            "audioEndSec": 12.86
+          },
+          {
+            "id": "a2_u22_ex02_i02",
+            "template": "2. Lucie et Géraldine adorent skier... ___ en hiver, elles partent toutes les deux en week-end à la montagne.",
+            "blanks": [
+              {
+                "accepted": [
+                  "quelquefois",
+                  "Quelquefois"
+                ]
+              }
+            ],
+            "explanationVi": "Đi trượt tuyết vào mùa đông là thỉnh thoảng.",
+            "audioTranscriptFr": "Lucie et Géraldine adorent skier... quelquefois en hiver, elles partent toutes les deux en week-end à la montagne.",
+            "audioStartSec": 17.16,
+            "audioEndSec": 23.96
+          },
+          {
+            "id": "a2_u22_ex02_i03",
+            "template": "3. Je déteste les lentilles, je ne les cuisine pas et n'en mange ___ pas !!",
+            "blanks": [
+              {
+                "accepted": [
+                  "jamais",
+                  "Jamais"
+                ]
+              }
+            ],
+            "explanationVi": "Ghét đậu lăng nên không bao giờ ăn.",
+            "audioTranscriptFr": "Je déteste les lentilles, je ne les cuisine pas et n'en mange surtout pas !!",
+            "audioStartSec": 28.48,
+            "audioEndSec": 33.18
+          },
+          {
+            "id": "a2_u22_ex02_i04",
+            "template": "4. Tom et Carine font tous les deux du sport, ils se voient ___ les mercredis au club de gym.",
+            "blanks": [
+              {
+                "accepted": [
+                  "habituellement",
+                  "Habituellement"
+                ]
+              }
+            ],
+            "explanationVi": "Thứ tư nào cũng gặp chỉ thói quen đều đặn.",
+            "audioTranscriptFr": "Tom et Carine font tous les deux du sport, ils se voient tous les mercredis au club de gym.",
+            "audioStartSec": 38.18,
+            "audioEndSec": 43.52
+          },
+          {
+            "id": "a2_u22_ex02_i05",
+            "template": "5. Les filles habitent dans le même quartier, elles se rencontrent ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "souvent",
+                  "Souvent"
+                ]
+              }
+            ],
+            "explanationVi": "Ở cùng khu phố nên thường xuyên gặp nhau.",
+            "audioTranscriptFr": "Les filles habitent dans le même quartier, elles se rencontrent souvent.",
+            "audioStartSec": 48.34,
+            "audioEndSec": 52.28
+          },
+          {
+            "id": "a2_u22_ex02_i06",
+            "template": "6. Je ne suis pas fort aux jeux vidéos... ___ j'y joue mais je préfère jouer au ballon dehors...",
+            "blanks": [
+              {
+                "accepted": [
+                  "parfois",
+                  "Parfois"
+                ]
+              }
+            ],
+            "explanationVi": "Thỉnh thoảng chơi game.",
+            "audioTranscriptFr": "Je ne suis pas fort aux jeux vidéos... parfois j'y joue mais je préfère jouer au ballon dehors, c'est plus amusant !",
+            "audioStartSec": 57.28,
+            "audioEndSec": 63.48
+          },
+          {
+            "id": "a2_u22_ex02_i07",
+            "template": "7. En général, je fais mes courses le samedi matin. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Habituellement",
+                  "habituellement"
+                ]
+              }
+            ],
+            "explanationVi": "En général tương đương habituellement.",
+            "audioTranscriptFr": "En général, je fais mes courses le samedi matin.",
+            "audioStartSec": 67.68,
+            "audioEndSec": 70.9
+          },
+          {
+            "id": "a2_u22_ex02_i08",
+            "template": "8. Les élèves réussissent ce test dans 100% des cas. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "toujours",
+                  "Toujours"
+                ]
+              }
+            ],
+            "explanationVi": "100% các trường hợp là luôn luôn.",
+            "audioTranscriptFr": "Les élèves réussissent ce test dans 100% des cas.",
+            "audioStartSec": 75.38,
+            "audioEndSec": 78.56
+          },
+          {
+            "id": "a2_u22_ex02_i09",
+            "template": "9. Julien passe 50% de son temps à étudier. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "habituellement",
+                  "Habituellement",
+                  "souvent",
+                  "Souvent"
+                ]
+              }
+            ],
+            "explanationVi": "50% thời gian tương đương mức độ thường xuyên hoặc quen thuộc.",
+            "audioTranscriptFr": "Julien passe 50% de son temps à étudier.",
+            "audioStartSec": 83.2,
+            "audioEndSec": 86.3
+          },
+          {
+            "id": "a2_u22_ex02_i10",
+            "template": "10. Ce petit garçon ne pleure jamais, il est vraiment gentil. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "jamais",
+                  "Jamais"
+                ]
+              }
+            ],
+            "explanationVi": "Ne pleure jamais chỉ mức 0%.",
+            "audioTranscriptFr": "Ce petit garçon ne pleure jamais, il est vraiment gentil.",
+            "audioStartSec": 90.98,
+            "audioEndSec": 94.16
+          }
+        ]
+      },
+      "points": 10,
+      "cdTrackNumber": 26,
+      "audioFile": "a2_cd_26.mp3"
+    },
+    {
+      "id": "a2_u22_ex03",
+      "exerciseNumber": 3,
+      "type": "error_correction",
+      "instructionFr": "Voici des questions sur ta ville. Réponds aux questions avec des adverbes de fréquence.",
+      "instructionVi": "Dưới đây là các câu hỏi về thành phố của bạn. Hãy trả lời bằng cách dùng trạng từ tần suất.",
+      "sourcePage": 53,
+      "grammarTag": "production_libre",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u22_ex03_i01",
+            "template": "1. Dans ta ville... Il neige en hiver ? \n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il neige rarement en hiver.",
+                  "Il neige parfois en hiver.",
+                  "Il ne neige jamais en hiver."
+                ]
+              }
+            ],
+            "explanationVi": "Câu trả lời mang tính cá nhân về thời tiết nơi sinh sống."
+          },
+          {
+            "id": "a2_u22_ex03_i02",
+            "template": "2. Les enfants vont à l'école l'après-midi ? \n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les enfants vont souvent à l'école l'après-midi.",
+                  "Les enfants vont rarement à l'école l'après-midi."
+                ]
+              }
+            ],
+            "explanationVi": "Tự do diễn đạt theo thực tế."
+          },
+          {
+            "id": "a2_u22_ex03_i03",
+            "template": "3. Il pleut ? \n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il pleut souvent.",
+                  "Il pleut parfois."
+                ]
+              }
+            ],
+            "explanationVi": "Tự do diễn đạt."
+          },
+          {
+            "id": "a2_u22_ex03_i04",
+            "template": "4. Il y a des manifestations culturelles ? \n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il y a souvent des manifestations culturelles.",
+                  "Il y a parfois des manifestations culturelles."
+                ]
+              }
+            ],
+            "explanationVi": "Tự do diễn đạt."
+          },
+          {
+            "id": "a2_u22_ex03_i05",
+            "template": "5. Il y a des concerts ? \n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il y a souvent des concerts.",
+                  "Il y a parfois des concerts."
+                ]
+              }
+            ],
+            "explanationVi": "Tự do diễn đạt."
+          },
+          {
+            "id": "a2_u22_ex03_i06",
+            "template": "6. Les magasins ouvrent le dimanche ? \n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les magasins ouvrent parfois le dimanche.",
+                  "Les magasins n'ouvrent jamais le dimanche."
+                ]
+              }
+            ],
+            "explanationVi": "Tự do diễn đạt."
+          },
+          {
+            "id": "a2_u22_ex03_i07",
+            "template": "7. Il y a du brouillard ? \n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il y a rarement du brouillard.",
+                  "Il y a parfois du brouillard."
+                ]
+              }
+            ],
+            "explanationVi": "Tự do diễn đạt."
+          },
+          {
+            "id": "a2_u22_ex03_i08",
+            "template": "8. Les gens se déplacent en vélo ? \n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les gens se déplacent souvent en vélo.",
+                  "Les gens se déplacent rarement en vélo."
+                ]
+              }
+            ],
+            "explanationVi": "Tự do diễn đạt."
+          }
+        ]
+      },
+      "points": 8
+    },
+    {
+      "id": "a2_u22_ex04",
+      "exerciseNumber": 4,
+      "type": "error_correction",
+      "instructionFr": "Pour chaque adverbe de fréquence, écris deux phrases qui correspondent à tes activités personnelles.",
+      "instructionVi": "Với mỗi trạng từ tần suất, hãy viết hai câu ứng với hoạt động cá nhân của bạn.",
+      "sourcePage": 53,
+      "grammarTag": "production_libre",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u22_ex04_i01",
+            "template": "Toujours : \n1. ___\n2. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Je prends toujours le petit déjeuner."
+                ]
+              },
+              {
+                "accepted": [
+                  "Je fais toujours mes devoirs."
+                ]
+              }
+            ],
+            "explanationVi": "Sử dụng 'toujours' để viết câu cá nhân."
+          }
+        ]
+      },
+      "points": 2
+    }
+  ]
+}

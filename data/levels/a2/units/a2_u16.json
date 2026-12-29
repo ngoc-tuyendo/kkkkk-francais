@@ -1,0 +1,1214 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u16",
+  "unitNumber": 16,
+  "moduleId": "a2_m03",
+  "titleFr": "Chaque, chacun(e), aucun(e), certain(e)s",
+  "titleVi": "Từ bất định: chaque, chacun(e), aucun(e), certain(e)s",
+  "subtitleVi": "Học về các từ bất định chaque, chacun(e), aucun(e) và certain(e)s trong tiếng Pháp.",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    38,
+    39,
+    40
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_articles",
+    "concept_pronouns"
+  ],
+  "prerequisiteUnitIds": [
+    "a2_u13",
+    "a2_u15"
+  ],
+  "nextInSpiralUnitIds": [
+    "a2_u17",
+    "b1_u05"
+  ],
+  "autoEvaluationIds": [],
+  "grammarLesson": {
+    "summaryVi": "Unit này hướng dẫn cách sử dụng các từ bất định chỉ sự phân phối, tổng thể phủ định hoặc một phần trong tiếng Pháp bao gồm chaque, chacun(e), aucun(e) và certain(e)s.",
+    "tables": [],
+    "rules": [
+      {
+        "id": "a2_u16_rule_01",
+        "kind": "rule",
+        "bodyFr": "Chaque, chacun, chacune insistent sur l'individualité. Chaque est un adjectif; chacun, chacune sont des pronoms.",
+        "bodyVi": "Chaque, chacun và chacune nhấn mạnh tính cá thể. Chaque đi kèm danh từ (tính từ), còn chacun/chacune là đại từ.",
+        "titleFr": "Chaque, chacun, chacune",
+        "titleVi": "Chaque, chacun, chacune",
+        "examples": [
+          {
+            "fr": "Dans la classe, chaque enfant a sa place.",
+            "vi": "Trong lớp học, mỗi đứa trẻ đều có chỗ của mình."
+          },
+          {
+            "fr": "Chacune de ces images est différente.",
+            "vi": "Mỗi tấm hình trong số này đều khác nhau."
+          }
+        ]
+      },
+      {
+        "id": "a2_u16_rule_02",
+        "kind": "rule",
+        "bodyFr": "Aucun, aucune indiquent l'absence totale. Ils s'emploient toujours à la forme négative.",
+        "bodyVi": "Aucun, aucune chỉ sự vắng mặt hoàn toàn và luôn được dùng trong câu phủ định.",
+        "titleFr": "Aucun, aucune",
+        "titleVi": "Aucun, aucune",
+        "examples": [
+          {
+            "fr": "Aucun train de circule à cause de la neige.",
+            "vi": "Không có chuyến tàu nào chạy vì tuyết."
+          }
+        ]
+      },
+      {
+        "id": "a2_u16_rule_03",
+        "kind": "rule",
+        "bodyFr": "Certains, certaines ont le sens de quelques-uns parmi d'autres.",
+        "bodyVi": "Certains, certaines có nghĩa là 'một số, vài người/vật trong số những thứ khác'.",
+        "titleFr": "Certains, certaines",
+        "titleVi": "Certains, certaines",
+        "examples": [
+          {
+            "fr": "Mes voisins sont tous gentils, mais certains font du bruit.",
+            "vi": "Hàng xóm của tôi đều tốt bụng, nhưng một số người lại làm ồn."
+          }
+        ]
+      },
+      {
+        "id": "a2_u16_rule_04",
+        "kind": "tip_vi",
+        "bodyFr": "Attention à bien accorder le genre (masculin/féminin) avec aucun(e) et certain(e)s, et à ne pas oublier la négation 'ne... aucun(e)'.",
+        "bodyVi": "Hãy chú ý chia đúng giống đực/cái với aucun(e) và certain(e)s, đồng thời luôn nhớ đi kèm với thể phủ định ne... aucun(e).",
+        "titleFr": "Astuce pour les Vietnamiens",
+        "titleVi": "Mẹo cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u16_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Transforme les phrases, comme dans l'exemple.",
+      "instructionVi": "Biến đổi các câu theo mẫu.",
+      "sourcePage": 38,
+      "grammarTag": "chaque_transformation",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u16_ex01_i01",
+            "template": "J’y vais toutes les semaines.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "J’y vais chaque semaine.",
+                  "J'y vais chaque semaine."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'chaque' đi với danh từ số ít để thay cho 'toutes les' + số nhiều."
+          },
+          {
+            "id": "a2_u16_ex01_i02",
+            "template": "Elle va tous les matins boire un café avec ses collègues.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle va chaque matin boire un café avec ses collègues.",
+                  "Elle va chaque matin boire un café avec ses collègues"
+                ]
+              }
+            ],
+            "explanationVi": "Tous les matins đổi thành chaque matin."
+          },
+          {
+            "id": "a2_u16_ex01_i03",
+            "template": "Toutes les années, on passe le Nouvel An avec eux.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Chaque année, on passe le Nouvel An avec eux.",
+                  "Chaque année, on passe le Nouvel An avec eux"
+                ]
+              }
+            ],
+            "explanationVi": "Toutes les années chuyển thành Chaque année."
+          },
+          {
+            "id": "a2_u16_ex01_i04",
+            "template": "Tous les étés, il vient en Provence.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Chaque été, il vient en Provence.",
+                  "Chaque été, il vient en Provence"
+                ]
+              }
+            ],
+            "explanationVi": "Tous les étés chuyển thành Chaque été."
+          },
+          {
+            "id": "a2_u16_ex01_i05",
+            "template": "Ils vont tous les hivers quinze jours à la montagne.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils vont chaque hiver quinze jours à la montagne.",
+                  "Ils vont chaque hiver quinze jours à la montagne"
+                ]
+              }
+            ],
+            "explanationVi": "Tous les hivers chuyển thành chaque hiver."
+          },
+          {
+            "id": "a2_u16_ex01_i06",
+            "template": "Il y a du désordre dans toutes les pièces.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il y a du désordre dans chaque pièce.",
+                  "Il y a du désordre dans chaque pièce"
+                ]
+              }
+            ],
+            "explanationVi": "Toutes les pièces chuyển thành chaque pièce."
+          },
+          {
+            "id": "a2_u16_ex01_i07",
+            "template": "Il sort tous les jours à la même heure.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il sort chaque jour à la même heure.",
+                  "Il sort chaque jour à la même heure"
+                ]
+              }
+            ],
+            "explanationVi": "Tous les jours chuyển thành chaque jour."
+          },
+          {
+            "id": "a2_u16_ex01_i08",
+            "template": "On va au cinéma tous les vendredis.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "On va au cinéma chaque vendredi.",
+                  "On va au cinéma chaque vendredi"
+                ]
+              }
+            ],
+            "explanationVi": "Tous les vendredis chuyển thành chaque vendredi."
+          }
+        ]
+      },
+      "points": 8,
+      "example": {
+        "promptFr": "J’y vais toutes les semaines.",
+        "answerFr": "J’y vais chaque semaine",
+        "noteVi": "Thay thế 'toutes les' bằng 'chaque'."
+      }
+    },
+    {
+      "id": "a2_u16_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases en utilisant chaque ou chacune, chacun.",
+      "instructionVi": "Hoàn thành các câu sử dụng chaque, chacune hoặc chacun.",
+      "sourcePage": 38,
+      "grammarTag": "chaque_chacun",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u16_ex02_i01",
+            "template": "Il a besoin de faire ___ jour ses exercices.",
+            "blanks": [
+              {
+                "accepted": [
+                  "chaque"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'chaque' trước danh từ 'jour'."
+          },
+          {
+            "id": "a2_u16_ex02_i02",
+            "template": "___ sait qu'il ne faut pas abuser de boissons alcoolisées avant de prendre la route.",
+            "blanks": [
+              {
+                "accepted": [
+                  "chacun",
+                  "Chacun"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng đại từ 'chacun' làm chủ ngữ."
+          },
+          {
+            "id": "a2_u16_ex02_i03",
+            "template": "Les filles ont fait ___ un dessin pour toi.",
+            "blanks": [
+              {
+                "accepted": [
+                  "chacune"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'chacune' để chỉ từng người trong số 'les filles' (giống cái số nhiều)."
+          },
+          {
+            "id": "a2_u16_ex02_i04",
+            "template": "Il a tout organisé pour que ___ personne se sente à l'aise.",
+            "blanks": [
+              {
+                "accepted": [
+                  "chaque"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'chaque' trước danh từ đơn 'personne'."
+          },
+          {
+            "id": "a2_u16_ex02_i05",
+            "template": "Ces villas sont très agréables, ___ a un jardin indépendant.",
+            "blanks": [
+              {
+                "accepted": [
+                  "chacune"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'chacune' thay cho 'chaque villa'."
+          },
+          {
+            "id": "a2_u16_ex02_i06",
+            "template": "Il ne faut pas gaspiller notre temps, ___ moment est précieux.",
+            "blanks": [
+              {
+                "accepted": [
+                  "chaque"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'chaque' trước danh từ đếm được số ít 'moment'."
+          },
+          {
+            "id": "a2_u16_ex02_i07",
+            "template": "___ place est numérotée.",
+            "blanks": [
+              {
+                "accepted": [
+                  "chaque",
+                  "Chaque"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'chaque' trước danh từ 'place'."
+          },
+          {
+            "id": "a2_u16_ex02_i08",
+            "template": "On passe l'un après l'autre, à ___ son tour !",
+            "blanks": [
+              {
+                "accepted": [
+                  "chacun"
+                ]
+              }
+            ],
+            "explanationVi": "Theo đáp án chuẩn: chacun."
+          },
+          {
+            "id": "a2_u16_ex02_i09",
+            "template": "C'est ___ fois la même chose, à la fin ils se battent.",
+            "blanks": [
+              {
+                "accepted": [
+                  "chaque"
+                ]
+              }
+            ],
+            "explanationVi": "Cụm 'chaque fois' có nghĩa là 'mỗi lần'."
+          },
+          {
+            "id": "a2_u16_ex02_i10",
+            "template": "___ a ses défauts et ses qualités, on ne peut rien y faire !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Chacun",
+                  "chacun"
+                ]
+              }
+            ],
+            "explanationVi": "Chacun làm chủ ngữ."
+          },
+          {
+            "id": "a2_u16_ex02_i11",
+            "template": "J'ai acheté une jupe pour ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "chacune"
+                ]
+              }
+            ],
+            "explanationVi": "Chacune chỉ từng người trong số các bạn nữ."
+          },
+          {
+            "id": "a2_u16_ex02_i12",
+            "template": "___ jour me réserve une surprise !",
+            "blanks": [
+              {
+                "accepted": [
+                  "Chaque",
+                  "chaque"
+                ]
+              }
+            ],
+            "explanationVi": "Chaque đi với jour."
+          },
+          {
+            "id": "a2_u16_ex02_i13",
+            "template": "Prenez deux livres ___, les enfants !",
+            "blanks": [
+              {
+                "accepted": [
+                  "chacun"
+                ]
+              }
+            ],
+            "explanationVi": "Chacun dùng ở cuối mệnh đề để phân phối."
+          },
+          {
+            "id": "a2_u16_ex02_i14",
+            "template": "___ de mes amies a apporté quelque chose pour le dîner canadien.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Chacune",
+                  "chacune"
+                ]
+              }
+            ],
+            "explanationVi": "Chacune de + nhóm danh từ giống cái."
+          },
+          {
+            "id": "a2_u16_ex02_i15",
+            "template": "On répondra à ___ par écrit.",
+            "blanks": [
+              {
+                "accepted": [
+                  "chacun"
+                ]
+              }
+            ],
+            "explanationVi": "Chacun đóng vai trò đại từ chỉ người."
+          },
+          {
+            "id": "a2_u16_ex02_i16",
+            "template": "Ils partent au bord du lac ___ week-end.",
+            "blanks": [
+              {
+                "accepted": [
+                  "chaque"
+                ]
+              }
+            ],
+            "explanationVi": "Chaque đi trước week-end."
+          }
+        ]
+      },
+      "points": 16
+    },
+    {
+      "id": "a2_u16_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Mets les phrases suivantes à la forme négative en utilisant aucun, selon le modèle. N'oublie pas d'accorder le mot !",
+      "instructionVi": "Chuyển các câu sau sang thể phủ định dùng aucun theo mẫu. Nhớ hợp giống!",
+      "sourcePage": 39,
+      "grammarTag": "aucun_negation",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u16_ex03_i01",
+            "template": "Il m'a prêté quelques cassettes.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il ne m’a prêté aucune cassette.",
+                  "Il ne m'a prêté aucune cassette."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'ne ... aucune cassette'."
+          },
+          {
+            "id": "a2_u16_ex03_i02",
+            "template": "Il nous a posé quelques questions.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il ne nous a posé aucune question.",
+                  "Il ne nous a posé aucune question"
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển thành 'ne nous a posé aucune question'."
+          },
+          {
+            "id": "a2_u16_ex03_i03",
+            "template": "Toutes les filles ont été reçues à l'examen.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Aucune fille n'a été reçue à l'examen.",
+                  "Aucune fille n'a été reçue à l'examen"
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển thành 'Aucune fille n'a été reçue...'."
+          },
+          {
+            "id": "a2_u16_ex03_i04",
+            "template": "Il a quelques amis au Canada.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il n’a aucun ami au Canada.",
+                  "Il n'a aucun ami au Canada."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển thành 'Il n'a aucun ami au Canada'."
+          },
+          {
+            "id": "a2_u16_ex03_i05",
+            "template": "Tous les amis de Pierre sont partis.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Aucun ami de Pierre n’est parti.",
+                  "Aucun ami de Pierre n'est parti."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển thành 'Aucun ami de Pierre n'est parti'."
+          },
+          {
+            "id": "a2_u16_ex03_i06",
+            "template": "Elle a plusieurs robes de soirée.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle n’a aucune robe de soirée.",
+                  "Elle n'a aucune robe de soirée."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển thành 'Elle n'a aucune robe de soirée'."
+          },
+          {
+            "id": "a2_u16_ex03_i07",
+            "template": "Il y a plusieurs livres auxquels je tiens particulièrement.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il n’y a aucun livre auquel je tiens particulièrement.",
+                  "Il n'y a aucun livre auquel je tiens particulièrement."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển thành 'Il n'y a aucun livre...'."
+          },
+          {
+            "id": "a2_u16_ex03_i08",
+            "template": "Tous les élèves ont été reçus au concours.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Aucun élève n’a été reçu au concours.",
+                  "Aucun élève n'a été reçu au concours."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển thành 'Aucun élève n'a été reçu...'."
+          },
+          {
+            "id": "a2_u16_ex03_i09",
+            "template": "Toutes les informations ont été communiquées.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Aucune information n’a été communiquée.",
+                  "Aucune information n'a été communiquée."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển thành 'Aucune information n'a été communiquée'."
+          },
+          {
+            "id": "a2_u16_ex03_i10",
+            "template": "Vous avez fait plusieurs fautes.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous n’avez fait aucune faute.",
+                  "Vous n'avez fait aucune faute."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển thành 'Vous n'avez fait aucune faute'."
+          }
+        ]
+      },
+      "points": 10,
+      "example": {
+        "promptFr": "Il m'a prêté quelques cassettes.",
+        "answerFr": "Il ne m'a prêté aucune cassette.",
+        "noteVi": "Đổi vài/một số thành không... cái nào."
+      }
+    },
+    {
+      "id": "a2_u16_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Réponds, selon le modèle.",
+      "instructionVi": "Trả lời theo mẫu.",
+      "sourcePage": 39,
+      "grammarTag": "certains_certaines",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u16_ex04_i01",
+            "template": "« Tu as lu tous les livres de Le Clézio ? » (connu)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, j’en ai lu seulement certains, les plus connus.",
+                  "Non, j'en ai lu seulement certains, les plus connus."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'certains' hợp với livres (giống đực số nhiều)."
+          },
+          {
+            "id": "a2_u16_ex04_i02",
+            "template": "« Tu as vu tous les concerts de ce groupe ? » (proche de chez moi)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, j’en ai vu seulement certains, les plus proches de chez moi.",
+                  "Non, j'en ai vu seulement certains, les plus proches de chez moi."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'certains' cho les concerts."
+          },
+          {
+            "id": "a2_u16_ex04_i03",
+            "template": "« Tu as vu tous les films de Gérard Oury ? » (comique)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, j’en ai vu seulement certains, les plus comiques.",
+                  "Non, j'en ai vu seulement certains, les plus comiques."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'certains' cho les films."
+          },
+          {
+            "id": "a2_u16_ex04_i04",
+            "template": "« Tu as visité tous les sites de Disney ? » (intéressant)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, j’en ai visité seulement certains, les plus intéressants.",
+                  "Non, j'en ai visité seulement certains, les plus intéressants."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'certains' cho les sites."
+          },
+          {
+            "id": "a2_u16_ex04_i05",
+            "template": "« Tu as tous les CD de ZAZ ? » (vendu)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, j’en ai seulement certains, les plus vendus.",
+                  "Non, j'en ai seulement certains, les plus vendus."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'certains' cho les CD."
+          },
+          {
+            "id": "a2_u16_ex04_i06",
+            "template": "« Tu as revu tous tes camarades de lycée ? » (sympathique)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, j’en ai revu seulement certains, les plus sympathiques.",
+                  "Non, j'en ai revu seulement certains, les plus sympathiques."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'certains' cho les camarades."
+          },
+          {
+            "id": "a2_u16_ex04_i07",
+            "template": "« Tu as pris toutes les informations ? » (intéressant)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, j’en ai pris seulement certaines, les plus intéressantes.",
+                  "Non, j'en ai pris seulement certaines, les plus intéressantes."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'certaines' cho les informations (giống cái số nhiều)."
+          },
+          {
+            "id": "a2_u16_ex04_i08",
+            "template": "« Tu as noté toutes les adresses ? » (utile)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, j’en ai noté seulement certaines, les plus utiles.",
+                  "Non, j'en ai noté seulement certaines, les plus utiles."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'certaines' cho les adresses."
+          },
+          {
+            "id": "a2_u16_ex04_i09",
+            "template": "« Tu as lu toutes les BD ? » (drôle)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, j’en ai lu seulement certaines, les plus drôles.",
+                  "Non, j'en ai lu seulement certaines, les plus drôles."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'certaines' cho les BD."
+          },
+          {
+            "id": "a2_u16_ex04_i10",
+            "template": "« Tu as vu toutes les photos de Monique ? » (joli)\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, j’en ai vu seulement certaines, les plus jolies.",
+                  "Non, j'en ai vu seulement certaines, les plus jolies."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'certaines' cho les photos."
+          }
+        ]
+      },
+      "points": 10,
+      "example": {
+        "promptFr": "« Tu as lu tous les livres de Le Clézio ? » (connu)",
+        "answerFr": "« Non, j’en ai lu seulement certains, les plus connus. »",
+        "noteVi": "Dùng certains với tính từ."
+      }
+    },
+    {
+      "id": "a2_u16_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases avec tout / tous / toute / toutes ou chaque.",
+      "instructionVi": "Hoàn thành câu với tout / tous / toute / toutes hoặc chaque.",
+      "sourcePage": 39,
+      "grammarTag": "tout_vs_chaque",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u16_ex05_i01",
+            "template": "___ pays a ses traditions.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Chaque",
+                  "chaque"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'chaque' trước danh từ số ít 'pays'."
+          },
+          {
+            "id": "a2_u16_ex05_i02",
+            "template": "Nous avons attendu ___ la matinée.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toute"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'toute' trước danh từ giống cái số ít 'la matinée'."
+          },
+          {
+            "id": "a2_u16_ex05_i03",
+            "template": "___ les agences nous disent que ___ les hôtels sont complets.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Toutes",
+                  "toutes"
+                ]
+              },
+              {
+                "accepted": [
+                  "tous"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'toutes' trước 'les agences' và 'tous' trước 'les hôtels'."
+          },
+          {
+            "id": "a2_u16_ex05_i04",
+            "template": "___ jour je lui demande d'arriver à l'heure mais il est toujours en retard.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Chaque",
+                  "chaque"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'chaque' với ý nghĩa 'mỗi'."
+          },
+          {
+            "id": "a2_u16_ex05_i05",
+            "template": "Il faut faire attention à ___ détail.",
+            "blanks": [
+              {
+                "accepted": [
+                  "chaque"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'chaque' trước 'détail'."
+          },
+          {
+            "id": "a2_u16_ex05_i06",
+            "template": "Le bus passe ___ les quarts d'heure.",
+            "blanks": [
+              {
+                "accepted": [
+                  "tous"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'tous' trong cụm 'tous les ...'."
+          },
+          {
+            "id": "a2_u16_ex05_i07",
+            "template": "Il faut ___ fois refaire la queue pour renouveler son passeport.",
+            "blanks": [
+              {
+                "accepted": [
+                  "chaque"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'chaque' với 'fois'."
+          },
+          {
+            "id": "a2_u16_ex05_i08",
+            "template": "___ photographie a quelque chose de particulier.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Chaque",
+                  "chaque"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'chaque' trước danh từ số ít."
+          },
+          {
+            "id": "a2_u16_ex05_i09",
+            "template": "Elle se réveille ___ les matins à 6 heures.",
+            "blanks": [
+              {
+                "accepted": [
+                  "tous"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'tous' với 'les matins'."
+          },
+          {
+            "id": "a2_u16_ex05_i10",
+            "template": "___ questionnaire est différent.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Chaque",
+                  "chaque"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'chaque' trước danh từ số ít."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a2_u16_ex06",
+      "exerciseNumber": 6,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases avec chaque, chacun, aucun/aucune, certains/certaines.",
+      "instructionVi": "Hoàn thành câu với chaque, chacun, aucun/aucune, certains/certaines.",
+      "sourcePage": 40,
+      "grammarTag": "mixed_indefinites",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u16_ex06_i01",
+            "template": "___ sait ce qui est juste.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Chacun",
+                  "chacun"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng đại từ 'chacun'."
+          },
+          {
+            "id": "a2_u16_ex06_i02",
+            "template": "___ jours, je n'ai envie de rien faire.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Certains",
+                  "certains"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'certains' với 'jours'."
+          },
+          {
+            "id": "a2_u16_ex06_i03",
+            "template": "Il se réveille ___ matin de bonne humeur.",
+            "blanks": [
+              {
+                "accepted": [
+                  "chaque"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'chaque' với 'matin'."
+          },
+          {
+            "id": "a2_u16_ex06_i04",
+            "template": "___ de mes amis aiment le rap, d'autres préfèrent le jazz.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Certains",
+                  "certains"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'certains' tương ứng với 'd'autres'."
+          },
+          {
+            "id": "a2_u16_ex06_i05",
+            "template": "Je n'ai ___ envie d'aller à la piscine.",
+            "blanks": [
+              {
+                "accepted": [
+                  "aucune"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'aucune' trong câu phủ định với 'envie'."
+          },
+          {
+            "id": "a2_u16_ex06_i06",
+            "template": "___ filles de ma classe peuvent sortir le samedi soir, moi, je ne peux pas.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Certaines",
+                  "certaines"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'certaines' hợp với 'filles'."
+          },
+          {
+            "id": "a2_u16_ex06_i07",
+            "template": "Tu as lu des livres de Modiano ? Oui, ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "certains"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'certains' đại từ thay cho 'des livres'."
+          },
+          {
+            "id": "a2_u16_ex06_i08",
+            "template": "Il ne regarde ___ émission culturelle.",
+            "blanks": [
+              {
+                "accepted": [
+                  "aucune"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'aucune' với 'émission'."
+          },
+          {
+            "id": "a2_u16_ex06_i09",
+            "template": "Ils n'ont ___ ami ici.",
+            "blanks": [
+              {
+                "accepted": [
+                  "aucun"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'aucun' với 'ami'."
+          },
+          {
+            "id": "a2_u16_ex06_i10",
+            "template": "Il a parlé à ___ en particulier pour expliquer le problème.",
+            "blanks": [
+              {
+                "accepted": [
+                  "chacun"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'chacun'."
+          },
+          {
+            "id": "a2_u16_ex06_i11",
+            "template": "Il arrive en retard à ___ réunion.",
+            "blanks": [
+              {
+                "accepted": [
+                  "chaque"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'chaque'."
+          },
+          {
+            "id": "a2_u16_ex06_i12",
+            "template": "Je n'accepterai ___ excuse cette fois-ci.",
+            "blanks": [
+              {
+                "accepted": [
+                  "aucune"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'aucune'."
+          },
+          {
+            "id": "a2_u16_ex06_i13",
+            "template": "___ dessins animés lui font peur.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Certains",
+                  "certains"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'certains'."
+          },
+          {
+            "id": "a2_u16_ex06_i14",
+            "template": "Il va ___ jour à l'école à pied.",
+            "blanks": [
+              {
+                "accepted": [
+                  "chaque"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'chaque'."
+          },
+          {
+            "id": "a2_u16_ex06_i15",
+            "template": "Je ne connais ___ fille qui s'appelle Margot.",
+            "blanks": [
+              {
+                "accepted": [
+                  "aucune"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'aucune'."
+          },
+          {
+            "id": "a2_u16_ex06_i16",
+            "template": "C'est ___ fois la même histoire !",
+            "blanks": [
+              {
+                "accepted": [
+                  "chaque"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'chaque'."
+          },
+          {
+            "id": "a2_u16_ex06_i17",
+            "template": "___ émissions de musique sont bonnes.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Certaines",
+                  "certaines"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'certaines'."
+          },
+          {
+            "id": "a2_u16_ex06_i18",
+            "template": "Il les a tous invités : ___ a participé.",
+            "blanks": [
+              {
+                "accepted": [
+                  "chacun"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'chacun'."
+          },
+          {
+            "id": "a2_u16_ex06_i19",
+            "template": "___ d'elles ne connaît le secret.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Aucune",
+                  "aucune"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'Aucune'."
+          },
+          {
+            "id": "a2_u16_ex06_i20",
+            "template": "Sa mère lui lit une histoire ___ soir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "chaque"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'chaque'."
+          },
+          {
+            "id": "a2_u16_ex06_i21",
+            "template": "___ personnes de ce groupe sont très gentilles.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Certaines",
+                  "certaines"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'certaines'."
+          },
+          {
+            "id": "a2_u16_ex06_i22",
+            "template": "Si ___ de nous fait des efforts, nous serons plus performants.",
+            "blanks": [
+              {
+                "accepted": [
+                  "chacun"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'chacun'."
+          },
+          {
+            "id": "a2_u16_ex06_i23",
+            "template": "Est-ce que tu as fait des erreurs ? - Non, je n'en ai fait ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "aucune"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'aucune'."
+          },
+          {
+            "id": "a2_u16_ex06_i24",
+            "template": "___ restaurant a une ambiance particulière.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Chaque",
+                  "chaque"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'chaque'."
+          }
+        ]
+      },
+      "points": 24
+    },
+    {
+      "id": "a2_u16_ex07",
+      "exerciseNumber": 7,
+      "type": "free_writing",
+      "instructionFr": "Écris des phrases qui parlent de toi en utilisant les mots ci-dessous.",
+      "instructionVi": "Viết các câu nói về bản thân bạn sử dụng các từ dưới đây.",
+      "sourcePage": 40,
+      "grammarTag": "free_production",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "promptsFr": [
+          "chaque :",
+          "aucun :",
+          "aucune :",
+          "certains :",
+          "certaines :"
+        ],
+        "referenceAnswersFr": [
+          "Production libre"
+        ],
+        "rubricVi": "Tự viết câu cá nhân dựa trên các từ chỉ định lượng đã học."
+      }
+    }
+  ]
+}

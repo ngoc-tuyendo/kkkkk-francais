@@ -1,5 +1,6 @@
 #!/usr/bin/env zsh
 set -euo pipefail
+unsetopt BG_NICE
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 IOS_DIR="$ROOT/ios"
@@ -13,5 +14,18 @@ if [[ "$DEV_DIR" == "/Library/Developer/CommandLineTools" ]] && [[ -d "/Library/
 fi
 
 cd "$IOS_DIR"
-echo "Building and launching GrammairePreview (macOS native preview)..."
-swift run GrammairePreview
+echo "Building GrammairePreview (macOS native preview)..."
+swift build --product GrammairePreview
+
+BIN_DIR="$(swift build --product GrammairePreview --show-bin-path)"
+APP_BIN="$BIN_DIR/GrammairePreview"
+LOG_FILE="/tmp/grammaire-preview.log"
+
+# Stop any previous GrammairePreview instance before launching the new build
+pkill -x GrammairePreview 2>/dev/null || true
+
+nohup "$APP_BIN" </dev/null >"$LOG_FILE" 2>&1 &!
+APP_PID=$!
+
+echo "GrammairePreview is running in the background (PID: $APP_PID)."
+echo "Close the app window (or Cmd+Q) to stop the process. Logs: $LOG_FILE"

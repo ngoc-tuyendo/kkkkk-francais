@@ -29,125 +29,131 @@
         "titleFr": "Les adjectifs numéraux ordinaux",
         "titleVi": "Bảng tính từ chỉ số thứ tự",
         "headers": [
-          "Chữ số",
-          "Số thứ tự (FR)",
-          "Chữ số",
-          "Số thứ tự (FR)"
+          "Thứ tự",
+          "Tiếng Pháp",
+          "Thứ tự",
+          "Tiếng Pháp"
         ],
         "rows": [
           [
-            "1er",
-            "premier - première",
-            "20ème",
+            "Thứ 1 (đực)",
+            "premier",
+            "Thứ 20",
             "vingtième"
           ],
           [
-            "2ème",
-            "deuxième - second / seconde",
-            "21ème",
+            "Thứ 1 (cái)",
+            "première",
+            "Thứ 21",
             "vingt et unième"
           ],
           [
-            "3ème",
-            "troisième",
-            "22ème",
+            "Thứ 2 (chung)",
+            "deuxième",
+            "Thứ 22",
             "vingt-deuxième"
           ],
           [
-            "4ème",
-            "quatrième",
-            "23ème",
+            "Thứ 2 (đực, trong 2)",
+            "second",
+            "Thứ 23",
             "vingt-troisième"
           ],
           [
-            "5ème",
-            "cinquième",
-            "24ème",
+            "Thứ 2 (cái, trong 2)",
+            "seconde",
+            "Thứ 24",
             "vingt-quatrième"
           ],
           [
-            "6ème",
-            "sixième",
-            "25ème",
+            "Thứ 3",
+            "troisième",
+            "Thứ 25",
             "vingt-cinquième"
           ],
           [
-            "7ème",
-            "septième",
-            "26ème",
+            "Thứ 4",
+            "quatrième",
+            "Thứ 26",
             "vingt-sixième"
           ],
           [
-            "8ème",
-            "huitième",
-            "27ème",
+            "Thứ 5",
+            "cinquième",
+            "Thứ 27",
             "vingt-septième"
           ],
           [
-            "9ème",
-            "neuvième",
-            "28ème",
+            "Thứ 6",
+            "sixième",
+            "Thứ 28",
             "vingt-huitième"
           ],
           [
-            "10ème",
-            "dixième",
-            "29ème",
+            "Thứ 7",
+            "septième",
+            "Thứ 29",
             "vingt-neuvième"
           ],
           [
-            "11ème",
-            "onzième",
-            "30ème",
+            "Thứ 8",
+            "huitième",
+            "Thứ 30",
             "trentième"
           ],
           [
-            "12ème",
-            "douzième",
-            "40ème",
+            "Thứ 9",
+            "neuvième",
+            "Thứ 40",
             "quarantième"
           ],
           [
-            "13ème",
-            "treizième",
-            "50ème",
+            "Thứ 10",
+            "dixième",
+            "Thứ 50",
             "cinquantième"
           ],
           [
-            "14ème",
-            "quatorzième",
-            "60ème",
+            "Thứ 11",
+            "onzième",
+            "Thứ 60",
             "soixantième"
           ],
           [
-            "15ème",
-            "quinzième",
-            "70ème",
+            "Thứ 12",
+            "douzième",
+            "Thứ 70",
             "soixante-dixième"
           ],
           [
-            "16ème",
-            "seizième",
-            "80ème",
+            "Thứ 13",
+            "treizième",
+            "Thứ 80",
             "quatre-vingtième"
           ],
           [
-            "17ème",
-            "dix-septième",
-            "90ème",
+            "Thứ 14",
+            "quatorzième",
+            "Thứ 90",
             "quatre-vingt-dixième"
           ],
           [
-            "18ème",
-            "dix-huitième",
-            "100ème",
+            "Thứ 15",
+            "quinzième",
+            "Thứ 100",
             "centième"
           ],
           [
-            "19ème",
-            "dix-neuvième",
-            "",
-            ""
+            "Thứ 16",
+            "seizième",
+            "Thứ 18",
+            "dix-huitième"
+          ],
+          [
+            "Thứ 17",
+            "dix-septième",
+            "Thứ 19",
+            "dix-neuvième"
           ]
         ]
       }

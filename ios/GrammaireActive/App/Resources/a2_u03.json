@@ -1,0 +1,1050 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u03",
+  "unitNumber": 3,
+  "moduleId": "a2_m01",
+  "titleFr": "Les pronoms démonstratifs",
+  "titleVi": "Đại từ chỉ định (celui, celle, ceux, celles)",
+  "subtitleVi": "Học cách sử dụng đại từ chỉ định celui, celle, ceux, celles trong tiếng Pháp.",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    7,
+    8,
+    91
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_pronouns",
+    "concept_gender_number"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u14",
+    "a2_u01"
+  ],
+  "nextInSpiralUnitIds": [
+    "a2_u11"
+  ],
+  "autoEvaluationIds": [
+    "a2_ae_04"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Đại từ chỉ định dùng để thay thế cho danh từ đã nhắc đến nhằm tránh lặp từ, phân biệt theo giống (đực/cái) và số (ít/nhiều).",
+    "tables": [
+      {
+        "id": "a2_u03_tbl_01",
+        "titleFr": "Les pronoms démonstratifs",
+        "titleVi": "Bảng đại từ chỉ định",
+        "headers": [
+          "MASCULIN",
+          "FÉMININ"
+        ],
+        "rows": [
+          [
+            "Celui",
+            "Celle"
+          ],
+          [
+            "Celui-ci",
+            "Celle-ci"
+          ],
+          [
+            "Celui-là",
+            "Celle-là"
+          ],
+          [
+            "Ceux",
+            "Celles"
+          ],
+          [
+            "Ceux-ci",
+            "Celles-ci"
+          ],
+          [
+            "Ceux-là",
+            "Celles-là"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a2_u03_rule_01",
+        "kind": "rule",
+        "bodyFr": "Les pronoms démonstratifs s'utilisent pour désigner des personnes ou des objets sans répéter le nom.",
+        "bodyVi": "Đại từ chỉ định được dùng để chỉ người hoặc vật mà không cần lặp lại danh từ.",
+        "titleFr": "Utilisation",
+        "titleVi": "Cách sử dụng",
+        "examples": [
+          {
+            "fr": "Tu aimes cet hôtel ? Moi, je préfère celui de l'année dernière.",
+            "vi": "Bạn thích khách sạn này chứ? Tôi thì thích khách sạn của năm ngoái hơn.",
+            "highlight": "celui"
+          },
+          {
+            "fr": "De quels animaux parles-tu ? De ceux du zoo ?",
+            "vi": "Bạn đang nói về những con vật nào thế? Những con ở sở thú à?",
+            "highlight": "ceux"
+          }
+        ]
+      },
+      {
+        "id": "a2_u03_rule_02",
+        "kind": "rule",
+        "bodyFr": "Celui-ci / ceux-ci / celle-ci / celles-ci s'utilisent pour désigner des personnes ou objets proches. Celui-là / ceux-là / celle-là / celles-là s'utilisent pour désigner des personnes ou objets plus lointains.",
+        "bodyVi": "Các dạng có '-ci' dùng để chỉ người hoặc vật ở gần, các dạng có '-là' dùng cho người hoặc vật ở xa hơn.",
+        "titleFr": "-ci / -là",
+        "titleVi": "Hậu tố -ci và -là",
+        "examples": [
+          {
+            "fr": "Quelle carte postale veux-tu ? Celle-ci ou celle-là ?",
+            "vi": "Bạn muốn bưu thiếp nào? Cái này hay cái kia?",
+            "highlight": "Celle-ci ... celle-là"
+          }
+        ]
+      },
+      {
+        "id": "a2_u03_rule_03",
+        "kind": "tip_vi",
+        "bodyFr": "Faites attention à l'accord en genre (masculin/féminin) et en nombre (singulier/pluriel) avec le nom remplacé, ce qui n'existe pas de la même façon en vietnamien.",
+        "bodyVi": "Cần chú ý sự hòa hợp về giống và số của đại từ với danh từ mà nó thay thế, điều này khác với tiếng Việt vốn không chia giống/số cho từ thay thế.",
+        "titleFr": "Astuce pour les Vietnamiens",
+        "titleVi": "Mẹo cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u03_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec un pronom démonstratif, comme dans l'exemple.",
+      "instructionVi": "Hoàn thành bằng đại từ chỉ định thích hợp, giống như ví dụ.",
+      "sourcePage": 7,
+      "grammarTag": "pronoms_demostratifs_base",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u03_ex01_i01",
+            "template": "1 Cet ami est ___ qui voyage beaucoup.",
+            "blanks": [
+              {
+                "accepted": [
+                  "celui"
+                ]
+              }
+            ],
+            "explanationVi": "Danh từ 'ami' giống đực số ít, theo sau là mệnh đề quan hệ 'qui', nên dùng 'celui'."
+          },
+          {
+            "id": "a2_u03_ex01_i02",
+            "template": "2 Cette amie est ___ qui prend le bus avec moi.",
+            "blanks": [
+              {
+                "accepted": [
+                  "celle"
+                ]
+              }
+            ],
+            "explanationVi": "Danh từ 'amie' giống cái số ít, nên dùng đại từ 'celle'."
+          },
+          {
+            "id": "a2_u03_ex01_i03",
+            "template": "3 Ce stylo est ___ qui écrit bien.",
+            "blanks": [
+              {
+                "accepted": [
+                  "celui"
+                ]
+              }
+            ],
+            "explanationVi": "Danh từ 'stylo' giống đực số ít, dùng 'celui'."
+          },
+          {
+            "id": "a2_u03_ex01_i04",
+            "template": "4 Cet ordinateur est ___ qui fonctionne mal.",
+            "blanks": [
+              {
+                "accepted": [
+                  "celui"
+                ]
+              }
+            ],
+            "explanationVi": "Danh từ 'ordinateur' giống đực số ít, dùng 'celui'."
+          },
+          {
+            "id": "a2_u03_ex01_i05",
+            "template": "5 Ces pulls sont ___ de ma sœur.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ceux"
+                ]
+              }
+            ],
+            "explanationVi": "Danh từ 'pulls' giống đực số nhiều, dùng 'ceux'."
+          },
+          {
+            "id": "a2_u03_ex01_i06",
+            "template": "6 Ces livres sont ___ de l'école.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ceux"
+                ]
+              }
+            ],
+            "explanationVi": "Danh từ 'livres' giống đực số nhiều, dùng 'ceux'."
+          },
+          {
+            "id": "a2_u03_ex01_i07",
+            "template": "7 Ces clés sont ___ de la voiture.",
+            "blanks": [
+              {
+                "accepted": [
+                  "celles"
+                ]
+              }
+            ],
+            "explanationVi": "Danh từ 'clés' giống cái số nhiều, dùng 'celles'."
+          },
+          {
+            "id": "a2_u03_ex01_i08",
+            "template": "8 Cet agenda est ___ de l'année dernière !",
+            "blanks": [
+              {
+                "accepted": [
+                  "celui"
+                ]
+              }
+            ],
+            "explanationVi": "Danh từ 'agenda' giống đực số ít, dùng 'celui'."
+          },
+          {
+            "id": "a2_u03_ex01_i09",
+            "template": "9 Ces croissants sont ___ que je préfère.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ceux"
+                ]
+              }
+            ],
+            "explanationVi": "Danh từ 'croissants' giống đực số nhiều, dùng 'ceux'."
+          },
+          {
+            "id": "a2_u03_ex01_i10",
+            "template": "10 Cette maison est ___ qu'ils veulent acheter.",
+            "blanks": [
+              {
+                "accepted": [
+                  "celle"
+                ]
+              }
+            ],
+            "explanationVi": "Danh từ 'maison' giống cái số ít, dùng 'celle'."
+          },
+          {
+            "id": "a2_u03_ex01_i11",
+            "template": "11 Cet aéroport est ___ qui a fermé.",
+            "blanks": [
+              {
+                "accepted": [
+                  "celui"
+                ]
+              }
+            ],
+            "explanationVi": "Danh từ 'aéroport' giống đực số ít, dùng 'celui'."
+          },
+          {
+            "id": "a2_u03_ex01_i12",
+            "template": "12 Ces pommes sont ___ que j'utilise pour la tarte.",
+            "blanks": [
+              {
+                "accepted": [
+                  "celles"
+                ]
+              }
+            ],
+            "explanationVi": "Danh từ 'pommes' giống cái số nhiều, dùng 'celles'."
+          }
+        ]
+      },
+      "points": 12,
+      "example": {
+        "promptFr": "Cet ami est ___ qui voyage beaucoup.",
+        "answerFr": "celui",
+        "noteVi": "Cet ami (nam số ít) điền celui."
+      }
+    },
+    {
+      "id": "a2_u03_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases en utilisant le pronom démonstratif qui convient.",
+      "instructionVi": "Hoàn thành các câu bằng cách sử dụng đại từ chỉ định thích hợp.",
+      "sourcePage": 7,
+      "grammarTag": "pronoms_demostratifs_la",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u03_ex02_i01",
+            "template": "1 « J'aime bien ces chiens. »\n« Moi, je préfère ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "ceux-là"
+                ]
+              }
+            ],
+            "explanationVi": "'ces chiens' là danh từ đực số nhiều, dùng đại từ chỉ khoảng cách xa 'ceux-là'."
+          },
+          {
+            "id": "a2_u03_ex02_i02",
+            "template": "2 « J'aime bien cette voiture. »\n« Moi, je préfère ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "celle-là"
+                ]
+              }
+            ],
+            "explanationVi": "'cette voiture' là danh từ cái số ít, dùng 'celle-là'."
+          },
+          {
+            "id": "a2_u03_ex02_i03",
+            "template": "3 « J'aime bien ces disques. »\n« Moi, je préfère ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "ceux-là"
+                ]
+              }
+            ],
+            "explanationVi": "'ces disques' là danh từ đực số nhiều, dùng 'ceux-là'."
+          },
+          {
+            "id": "a2_u03_ex02_i04",
+            "template": "4 « J'aime bien cette photo. »\n« Moi, je préfère ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "celle-là"
+                ]
+              }
+            ],
+            "explanationVi": "'cette photo' là danh từ cái số ít, dùng 'celle-là'."
+          },
+          {
+            "id": "a2_u03_ex02_i05",
+            "template": "5 « J'aime bien ces bananes. »\n« Moi, je préfère ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "celles-là"
+                ]
+              }
+            ],
+            "explanationVi": "'ces bananes' là danh từ cái số nhiều, dùng 'celles-là'."
+          },
+          {
+            "id": "a2_u03_ex02_i06",
+            "template": "6 « J'aime bien cet animal. »\n« Moi, je préfère ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "celui-là"
+                ]
+              }
+            ],
+            "explanationVi": "'cet animal' là danh từ đực số ít, dùng 'celui-là'."
+          },
+          {
+            "id": "a2_u03_ex02_i07",
+            "template": "7 « J'aime bien ce DVD. »\n« Moi, je préfère ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "celui-là"
+                ]
+              }
+            ],
+            "explanationVi": "'ce DVD' là danh từ đực số ít, dùng 'celui-là'."
+          },
+          {
+            "id": "a2_u03_ex02_i08",
+            "template": "8 « J'aime bien cette émission. »\n« Moi, je préfère ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "celle-là"
+                ]
+              }
+            ],
+            "explanationVi": "'cette émission' là danh từ cái số ít, dùng 'celle-là'."
+          },
+          {
+            "id": "a2_u03_ex02_i09",
+            "template": "9 « J'aime bien ces gens. »\n« Moi, je préfère ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "ceux-là"
+                ]
+              }
+            ],
+            "explanationVi": "'ces gens' mang nghĩa số nhiều (đực), dùng 'ceux-là'."
+          },
+          {
+            "id": "a2_u03_ex02_i10",
+            "template": "10 « J'aime bien ce pays. »\n« Moi, je préfère ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "celui-là"
+                ]
+              }
+            ],
+            "explanationVi": "'ce pays' là danh từ đực số ít, dùng 'celui-là'."
+          },
+          {
+            "id": "a2_u03_ex02_i11",
+            "template": "11 « J'aime bien ces professeurs. »\n« Moi, je préfère ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "ceux-là"
+                ]
+              }
+            ],
+            "explanationVi": "'ces professeurs' là danh từ đực số nhiều, dùng 'ceux-là'."
+          },
+          {
+            "id": "a2_u03_ex02_i12",
+            "template": "12 « J'aime bien ces filles. »\n« Moi, je préfère ___ »",
+            "blanks": [
+              {
+                "accepted": [
+                  "celles-là"
+                ]
+              }
+            ],
+            "explanationVi": "'ces filles' là danh từ cái số nhiều, dùng 'celles-là'."
+          }
+        ]
+      },
+      "points": 12
+    },
+    {
+      "id": "a2_u03_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec l'adjectif ou le pronom démonstratif comme dans l'exemple.",
+      "instructionVi": "Hoàn thành bằng tính từ chỉ định hoặc đại từ chỉ định như trong ví dụ.",
+      "sourcePage": 7,
+      "grammarTag": "adjectif_vs_pronom_demostratif",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u03_ex03_i01",
+            "template": "1 J'aime beaucoup ___ magasin, mais je préfère ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ce"
+                ]
+              },
+              {
+                "accepted": [
+                  "celui-là"
+                ]
+              }
+            ],
+            "explanationVi": "Magasin (đực số ít): chỗ 1 điền tính từ 'ce', chỗ 2 điền đại từ 'celui-là'."
+          },
+          {
+            "id": "a2_u03_ex03_i02",
+            "template": "2 Prenez ___ chaise-là, moi je prends ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "cette"
+                ]
+              },
+              {
+                "accepted": [
+                  "celle-ci"
+                ]
+              }
+            ],
+            "explanationVi": "Chaise (cái số ít): dùng tính từ 'cette' và đại từ 'celle-ci'."
+          },
+          {
+            "id": "a2_u03_ex03_i03",
+            "template": "3 N'achetez pas ___ parfum, achetez ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ce"
+                ]
+              },
+              {
+                "accepted": [
+                  "celui-là"
+                ]
+              }
+            ],
+            "explanationVi": "Parfum (đực số ít): dùng tính từ 'ce' và đại từ 'celui-là'."
+          },
+          {
+            "id": "a2_u03_ex03_i04",
+            "template": "4 J'adore ___ livre-ci, mais Carine préfère ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ce"
+                ]
+              },
+              {
+                "accepted": [
+                  "celui-là"
+                ]
+              }
+            ],
+            "explanationVi": "Livre (đực số ít): dùng tính từ 'ce' và đại từ 'celui-là'."
+          },
+          {
+            "id": "a2_u03_ex03_i05",
+            "template": "5 Si tu mets ___ vêtements, moi je mets ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ces"
+                ]
+              },
+              {
+                "accepted": [
+                  "ceux-là"
+                ]
+              }
+            ],
+            "explanationVi": "Vêtements (đực số nhiều): dùng tính từ 'ces' và đại từ 'ceux-là'."
+          },
+          {
+            "id": "a2_u03_ex03_i06",
+            "template": "6 ___ musique est de Ravel, ___ de Debussy.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Cette"
+                ]
+              },
+              {
+                "accepted": [
+                  "celle-là"
+                ]
+              }
+            ],
+            "explanationVi": "Musique (cái số ít): dùng tính từ 'Cette' và đại từ 'celle-là'."
+          },
+          {
+            "id": "a2_u03_ex03_i07",
+            "template": "7 ___ revues sont vieilles, ___ sont récentes.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ces"
+                ]
+              },
+              {
+                "accepted": [
+                  "celles-ci"
+                ]
+              }
+            ],
+            "explanationVi": "Revues (cái số nhiều): dùng tính từ 'Ces' và đại từ 'celles-ci'."
+          },
+          {
+            "id": "a2_u03_ex03_i08",
+            "template": "8 ___ armoire-là est à vendre mais pas ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Cette"
+                ]
+              },
+              {
+                "accepted": [
+                  "celle-ci"
+                ]
+              }
+            ],
+            "explanationVi": "Armoire (cái số ít): dùng tính từ 'Cette' và đại từ 'celle-ci'."
+          },
+          {
+            "id": "a2_u03_ex03_i09",
+            "template": "9 ___ gâteaux sont salés, ___ sont sucrés.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ces"
+                ]
+              },
+              {
+                "accepted": [
+                  "ceux-là"
+                ]
+              }
+            ],
+            "explanationVi": "Gâteaux (đực số nhiều): dùng tính từ 'Ces' và đại từ 'ceux-là'."
+          },
+          {
+            "id": "a2_u03_ex03_i10",
+            "template": "10 ___ musée est intéressant, ___ un peu moins.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ce"
+                ]
+              },
+              {
+                "accepted": [
+                  "celui-là"
+                ]
+              }
+            ],
+            "explanationVi": "Musée (đực số ít): dùng tính từ 'Ce' và đại từ 'celui-là'."
+          }
+        ]
+      },
+      "points": 20,
+      "example": {
+        "promptFr": "J'aime beaucoup ___ magasin, mais je préfère ___.",
+        "answerFr": "ce / celui-là",
+        "noteVi": "Chỗ trống đầu dùng tính từ chỉ định (ce), chỗ trống sau dùng đại từ chỉ định (celui-là)."
+      }
+    },
+    {
+      "id": "a2_u03_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases avec le pronom démonstratif qui convient, puis écoute le CD pour vérifier.",
+      "instructionVi": "Hoàn thành câu với đại từ chỉ định thích hợp, sau đó nghe băng để kiểm tra.",
+      "sourcePage": 8,
+      "grammarTag": "pronoms_demostratifs_context",
+      "difficulty": 3,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u03_ex04_i01",
+            "template": "1 Voici un bon livre, c'est ___ que Pierre préfère !",
+            "blanks": [
+              {
+                "accepted": [
+                  "celui"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'un bon livre' (đực số ít), theo sau bởi mệnh đề quan hệ.",
+            "audioTranscriptFr": "Voici un bon livre, c'est celui que Pierre préfère !",
+            "audioStartSec": 8.68,
+            "audioEndSec": 12.7
+          },
+          {
+            "id": "a2_u03_ex04_i02",
+            "template": "2 Ma tante, c'est ___ qui a un sac bleu.",
+            "blanks": [
+              {
+                "accepted": [
+                  "celle"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'Ma tante' (cái số ít).",
+            "audioTranscriptFr": "Ma tante, c'est celle qui a un sac bleu.",
+            "audioStartSec": 19.88,
+            "audioEndSec": 23.14
+          },
+          {
+            "id": "a2_u03_ex04_i03",
+            "template": "3 Les cahiers rouges sont ___ de biologie.",
+            "blanks": [
+              {
+                "accepted": [
+                  "ceux"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'Les cahiers' (đực số nhiều).",
+            "audioTranscriptFr": "Les cahiers rouges sont ceux de biologie.",
+            "audioStartSec": 29.28,
+            "audioEndSec": 32.24
+          },
+          {
+            "id": "a2_u03_ex04_i04",
+            "template": "4 Le nouveau voisin est ___ qui parle avec la boulangère.",
+            "blanks": [
+              {
+                "accepted": [
+                  "celui"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'Le nouveau voisin' (đực số ít).",
+            "audioTranscriptFr": "Le nouveau voisin est celui qui parle avec la boulangère.",
+            "audioStartSec": 37.88,
+            "audioEndSec": 41.92
+          },
+          {
+            "id": "a2_u03_ex04_i05",
+            "template": "5 Quelle carte postale veux-tu ? ___ ou ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "Celle-ci"
+                ]
+              },
+              {
+                "accepted": [
+                  "celle-là"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'carte postale' (cái số ít), dùng cặp -ci / -là.",
+            "audioTranscriptFr": "Quelle carte postale veux-tu ? Celle-ci ou celle-là ?",
+            "audioStartSec": 49.98,
+            "audioEndSec": 54.32
+          },
+          {
+            "id": "a2_u03_ex04_i06",
+            "template": "6 Ces voitures sont belles mais ___ sont plus sûres.",
+            "blanks": [
+              {
+                "accepted": [
+                  "celles-ci"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'voitures' (cái số nhiều).",
+            "audioTranscriptFr": "Ces voitures sont belles mais celles-ci sont plus sûres.",
+            "audioStartSec": 61.96,
+            "audioEndSec": 65.68
+          },
+          {
+            "id": "a2_u03_ex04_i07",
+            "template": "7 Prends la veste de Jean, c'est ___ qui est dans l'armoire.",
+            "blanks": [
+              {
+                "accepted": [
+                  "celle"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'la veste' (cái số ít).",
+            "audioTranscriptFr": "Prends la veste de Jean, c'est celle qui est dans l'armoire.",
+            "audioStartSec": 73.16,
+            "audioEndSec": 76.8
+          },
+          {
+            "id": "a2_u03_ex04_i08",
+            "template": "8 Regarde cette fille, ___ qui boit un café.",
+            "blanks": [
+              {
+                "accepted": [
+                  "celle"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'cette fille' (cái số ít).",
+            "audioTranscriptFr": "Regarde cette fille, celle qui boit un café.",
+            "audioStartSec": 84.36,
+            "audioEndSec": 87.9
+          },
+          {
+            "id": "a2_u03_ex04_i09",
+            "template": "9 Passe-moi le journal, ___ qui est sur la table.",
+            "blanks": [
+              {
+                "accepted": [
+                  "celui"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'le journal' (đực số ít).",
+            "audioTranscriptFr": "Passe-moi le journal, celui qui est sur la table.",
+            "audioStartSec": 94.72,
+            "audioEndSec": 98.28
+          },
+          {
+            "id": "a2_u03_ex04_i10",
+            "template": "10 Tu préfères ces coussins ou ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "ceux-là"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'ces coussins' (đực số nhiều).",
+            "audioTranscriptFr": "Tu préfères ces coussins ou ceux-là ?",
+            "audioStartSec": 106.24,
+            "audioEndSec": 108.96
+          },
+          {
+            "id": "a2_u03_ex04_i11",
+            "template": "11 Je te donne ces clés et ___ du bureau.",
+            "blanks": [
+              {
+                "accepted": [
+                  "celles"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'ces clés' (cái số nhiều).",
+            "audioTranscriptFr": "Je te donne ces clés et celles du bureau.",
+            "audioStartSec": 115.08,
+            "audioEndSec": 118.08
+          },
+          {
+            "id": "a2_u03_ex04_i12",
+            "template": "12 Choisis de belles poires... par exemple ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "celles-là"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'de belles poires' (cái số nhiều).",
+            "audioTranscriptFr": "Choisis de belles poires... par exemple celles-là !",
+            "audioStartSec": 125.04,
+            "audioEndSec": 128.44
+          }
+        ]
+      },
+      "points": 12,
+      "cdTrackNumber": 5,
+      "audioFile": "a2_cd_05.mp3"
+    },
+    {
+      "id": "a2_u03_ex05",
+      "exerciseNumber": 5,
+      "type": "inline_choice",
+      "instructionFr": "Coche les pronoms démonstratifs que tu entends.",
+      "instructionVi": "Đánh dấu vào đại từ chỉ định mà bạn nghe được.",
+      "sourcePage": 8,
+      "grammarTag": "listening_pronoms_demostratifs",
+      "difficulty": 2,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u03_ex05_i01",
+            "beforeBlank": "1",
+            "options": [
+              "Celui-ci",
+              "Celles-ci",
+              "Ceux-ci"
+            ],
+            "correctOption": "Celui-ci",
+            "afterBlank": "",
+            "explanationVi": "Audio đọc: Celui-ci s'il vous plaît.",
+            "audioTranscriptFr": "Celui-ci s'il vous plaît.",
+            "audioStartSec": 8.88,
+            "audioEndSec": 10.36
+          },
+          {
+            "id": "a2_u03_ex05_i02",
+            "beforeBlank": "2",
+            "options": [
+              "Celle",
+              "Celles",
+              "Celle-ci"
+            ],
+            "correctOption": "Celles",
+            "afterBlank": "",
+            "explanationVi": "Audio đọc: Ces pommes sont celles du jardin.",
+            "audioTranscriptFr": "Ces pommes sont celles du jardin.",
+            "audioStartSec": 14.98,
+            "audioEndSec": 17.18
+          },
+          {
+            "id": "a2_u03_ex05_i03",
+            "beforeBlank": "3",
+            "options": [
+              "Ceux",
+              "Celui",
+              "Celle"
+            ],
+            "correctOption": "Ceux",
+            "afterBlank": "",
+            "explanationVi": "Audio đọc: MMMh !! Ce sont ceux que je préfère !",
+            "audioTranscriptFr": "MMMh !! Ce sont ceux que je préfère !",
+            "audioStartSec": 21.2,
+            "audioEndSec": 24.1
+          },
+          {
+            "id": "a2_u03_ex05_i04",
+            "beforeBlank": "4",
+            "options": [
+              "Celles-ci",
+              "Ceux-ci",
+              "Celles-là"
+            ],
+            "correctOption": "Celles-là",
+            "afterBlank": "",
+            "explanationVi": "Audio đọc: Ces chaussures-ci sont plus belles que celles-là.",
+            "audioTranscriptFr": "Ces chaussures-ci sont plus belles que celles-là.",
+            "audioStartSec": 28.7,
+            "audioEndSec": 31.52
+          },
+          {
+            "id": "a2_u03_ex05_i05",
+            "beforeBlank": "5",
+            "options": [
+              "Celui",
+              "Ceux",
+              "Celle"
+            ],
+            "correctOption": "Celui",
+            "afterBlank": "",
+            "explanationVi": "Audio đọc: Ce bus est celui que je prends le matin.",
+            "audioTranscriptFr": "Ce bus est celui que je prends le matin.",
+            "audioStartSec": 35.74,
+            "audioEndSec": 38.08
+          },
+          {
+            "id": "a2_u03_ex05_i06",
+            "beforeBlank": "6",
+            "options": [
+              "Celles-là",
+              "Ceux",
+              "Ceux-là"
+            ],
+            "correctOption": "Ceux-là",
+            "afterBlank": "",
+            "explanationVi": "Audio đọc: Attendez ! Ceux-là sont à moi !!",
+            "audioTranscriptFr": "Attendez ! Ceux-là sont à moi !!",
+            "audioStartSec": 43.46,
+            "audioEndSec": 44.64
+          },
+          {
+            "id": "a2_u03_ex05_i07",
+            "beforeBlank": "7",
+            "options": [
+              "Celles",
+              "Celles-là",
+              "Celles-ci"
+            ],
+            "correctOption": "Celles-ci",
+            "afterBlank": "",
+            "explanationVi": "Audio đọc: Deux baguettes ... Celles-ci s'il vous plaît.",
+            "audioTranscriptFr": "Bonjour vous désirez ?\nDeux baguettes ... Celles-ci s'il vous plaît.",
+            "audioStartSec": 48.98,
+            "audioEndSec": 53.88
+          },
+          {
+            "id": "a2_u03_ex05_i08",
+            "beforeBlank": "8",
+            "options": [
+              "Celles-là",
+              "Ceux-là",
+              "Celui-là"
+            ],
+            "correctOption": "Ceux-là",
+            "afterBlank": "",
+            "explanationVi": "Audio đọc: Tous ces objets sont très beaux mais ceux-là sont les plus chers.",
+            "audioTranscriptFr": "Tous ces objets sont très beaux mais ceux-là sont les plus chers.",
+            "audioStartSec": 58.5,
+            "audioEndSec": 62.02
+          }
+        ]
+      },
+      "points": 8,
+      "cdTrackNumber": 6,
+      "audioFile": "a2_cd_06.mp3"
+    },
+    {
+      "id": "a2_u03_ex06",
+      "exerciseNumber": 6,
+      "type": "matching_pairs",
+      "instructionFr": "Associe les noms aux pronoms démonstratifs correspondants, puis écris une phrase.",
+      "instructionVi": "Nối các danh từ với đại từ chỉ định tương ứng, sau đó viết một câu.",
+      "sourcePage": 8,
+      "grammarTag": "matching_pronoms_demostratifs",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "pairs": [
+          {
+            "id": "a2_u03_ex06_p1",
+            "left": "ces élèves",
+            "right": "ceux-ci",
+            "explanationVi": "Ces élèves (đực số nhiều) tương ứng với 'ceux-ci'."
+          },
+          {
+            "id": "a2_u03_ex06_p2",
+            "left": "cet aéroport",
+            "right": "celui-là",
+            "explanationVi": "Cet aéroport (đực số ít) tương ứng với 'celui-là'."
+          },
+          {
+            "id": "a2_u03_ex06_p3",
+            "left": "ces amis",
+            "right": "ceux-là",
+            "explanationVi": "Ces amis (đực số nhiều) tương ứng với 'ceux-là'."
+          },
+          {
+            "id": "a2_u03_ex06_p4",
+            "left": "ce garçon",
+            "right": "celui-là",
+            "explanationVi": "Ce garçon (đực số ít) tương ứng với 'celui-là'."
+          },
+          {
+            "id": "a2_u03_ex06_p5",
+            "left": "cette lettre",
+            "right": "celle-ci",
+            "explanationVi": "Cette lettre (cái số ít) tương ứng với 'celle-ci'."
+          },
+          {
+            "id": "a2_u03_ex06_p6",
+            "left": "ces dictées",
+            "right": "celles-ci",
+            "explanationVi": "Ces dictées (cái số nhiều) tương ứng với 'celles-ci'."
+          },
+          {
+            "id": "a2_u03_ex06_p7",
+            "left": "ce journal",
+            "right": "celui-ci",
+            "explanationVi": "Ce journal (đực số ít) tương ứng với 'celui-ci'."
+          },
+          {
+            "id": "a2_u03_ex06_p8",
+            "left": "cette émission",
+            "right": "celle-ci",
+            "explanationVi": "Cette émission (cái số ít) tương ứng với 'celle-ci'."
+          },
+          {
+            "id": "a2_u03_ex06_p9",
+            "left": "ces chaises",
+            "right": "celles-là",
+            "explanationVi": "Ces chaises (cái số nhiều) tương ứng với 'celles-là'."
+          },
+          {
+            "id": "a2_u03_ex06_p10",
+            "left": "ce verre",
+            "right": "celui-ci",
+            "explanationVi": "Ce verre (đực số ít) tương ứng với 'celui-ci'."
+          }
+        ]
+      },
+      "points": 10
+    }
+  ]
+}

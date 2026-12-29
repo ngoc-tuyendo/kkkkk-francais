@@ -3,37 +3,952 @@
   "levelId": "a2",
   "cefrLevel": "A2",
   "bookTitle": "Grammaire active A2",
-  "author": "ELI Collection (Sẵn sàng nạp từ PDF A2)",
+  "author": "Carine Mercier-Pontec",
   "modules": [
     {
       "id": "a2_m01",
       "order": 1,
-      "titleFr": "Les temps du passé et du futur",
-      "titleVi": "Các thì Quá khứ & Tương lai",
-      "descriptionVi": "Passé composé, Imparfait, đối chiếu kể chuyện và Futur simple.",
+      "titleFr": "Pronoms, présents irréguliers & articulateurs",
+      "titleVi": "Đại từ sở hữu/chỉ định, Hiện tại nhóm 3 & Từ nối",
+      "descriptionVi": "Đại từ sở hữu, nghi vấn, chỉ định, động từ nhóm 3 (-endre/-oir/-oire) và liên từ logic cơ bản.",
       "accentHex": "#0F766E"
     },
     {
       "id": "a2_m02",
       "order": 2,
-      "titleFr": "Articles, pronoms & négations",
-      "titleVi": "Mạo từ mở rộng, Đại từ COD/COI & Phủ định",
-      "descriptionVi": "Mạo từ bộ phận nâng cao, đại từ bổ ngữ trực tiếp/gián tiếp, y/en và phủ định đặc biệt.",
+      "titleFr": "Pronoms compléments, passé composé & relatifs",
+      "titleVi": "Đại từ COD/COI, Passé composé & Đại từ quan hệ",
+      "descriptionVi": "Đại từ bổ ngữ trực tiếp/gián tiếp, quá khứ kép, hợp giống số phân từ quá khứ, đại từ quan hệ và gérondif.",
       "accentHex": "#0284C7"
+    },
+    {
+      "id": "a2_m03",
+      "order": 3,
+      "titleFr": "Négation complexe, en/y & indéfinis",
+      "titleVi": "Phủ định mở rộng, Đại từ en/y & Từ bất định",
+      "descriptionVi": "Phủ định nâng cao, đại từ en/y và hệ thống từ bất định (tout, chaque, aucun, quelque, n'importe).",
+      "accentHex": "#7C3AED"
+    },
+    {
+      "id": "a2_m04",
+      "order": 4,
+      "titleFr": "Verbes pronominaux, temps, adverbes & comparaisons",
+      "titleVi": "Động từ phản thân, Thời gian, Trạng từ & So sánh",
+      "descriptionVi": "Động từ phản thân, so sánh hơn/nhất, mốc thời gian (il y a, depuis, pendant...) và trạng từ tần suất/cách thức.",
+      "accentHex": "#B45309"
+    },
+    {
+      "id": "a2_m05",
+      "order": 5,
+      "titleFr": "Imparfait, futur, voix passive & discours indirect",
+      "titleVi": "Imparfait, Tương lai, Bị động & Câu gián tiếp",
+      "descriptionVi": "Kể chuyện quá khứ (Imparfait vs Passé composé), Futur simple, thể bị động, tường thuật gián tiếp và vị trí tính từ.",
+      "accentHex": "#9F1239"
     }
   ],
   "unitsIndex": [
-    { "id": "a2_u01", "unitNumber": 1, "levelId": "a2", "moduleId": "a2_m01", "titleFr": "Le passé composé (avoir et être)", "titleVi": "Quá khứ kép với avoir và être", "sourcePage": 1, "isAvailable": false, "conceptIds": ["concept_verbs_aux", "concept_tenses", "concept_gender_number"], "prerequisiteUnitIds": ["a1_u01", "a1_u06", "a1_u31"], "nextInSpiralUnitIds": ["a2_u02", "b1_u03"] },
-    { "id": "a2_u02", "unitNumber": 2, "levelId": "a2", "moduleId": "a2_m01", "titleFr": "L'imparfait et le contraste passé composé / imparfait", "titleVi": "Quá khứ chưa hoàn thành & phân biệt với Passé composé", "sourcePage": 1, "isAvailable": false, "conceptIds": ["concept_tenses"], "prerequisiteUnitIds": ["a2_u01"], "nextInSpiralUnitIds": ["b1_u03", "b2_u01"] },
-    { "id": "a2_u03", "unitNumber": 3, "levelId": "a2", "moduleId": "a2_m01", "titleFr": "Le futur simple", "titleVi": "Thì tương lai đơn", "sourcePage": 1, "isAvailable": false, "conceptIds": ["concept_tenses"], "prerequisiteUnitIds": ["a1_u09", "a1_u31"], "nextInSpiralUnitIds": ["b1_u02"] },
-    { "id": "a2_u04", "unitNumber": 4, "levelId": "a2", "moduleId": "a2_m02", "titleFr": "Les articles partitifs et la négation (pas de)", "titleVi": "Mạo từ bộ phận & biến đổi sang 'de' khi phủ định", "sourcePage": 1, "isAvailable": false, "conceptIds": ["concept_articles"], "prerequisiteUnitIds": ["a1_u02", "a1_u28"], "nextInSpiralUnitIds": ["b1_u05"] },
-    { "id": "a2_u05", "unitNumber": 5, "levelId": "a2", "moduleId": "a2_m02", "titleFr": "Les pronoms compléments COD, COI, y et en", "titleVi": "Đại từ bổ ngữ trực tiếp, gián tiếp, y và en", "sourcePage": 1, "isAvailable": false, "conceptIds": ["concept_pronouns"], "prerequisiteUnitIds": ["a1_u14", "a1_u25", "a1_u29"], "nextInSpiralUnitIds": ["b1_u04", "b2_u03"] },
-    { "id": "a2_u06", "unitNumber": 6, "levelId": "a2", "moduleId": "a2_m02", "titleFr": "La négation complexe (ne... jamais, plus, rien, personne)", "titleVi": "Các cấu trúc phủ định nâng cao", "sourcePage": 1, "isAvailable": false, "conceptIds": ["concept_sentences"], "prerequisiteUnitIds": ["a1_u11"], "nextInSpiralUnitIds": ["b2_u04"] },
-    { "id": "a2_u07", "unitNumber": 7, "levelId": "a2", "moduleId": "a2_m02", "titleFr": "Les marqueurs temporels (depuis, pendant, il y a, dans)", "titleVi": "Giới từ chỉ khoảng thời gian", "sourcePage": 1, "isAvailable": false, "conceptIds": ["concept_prepositions"], "prerequisiteUnitIds": ["a1_u18"], "nextInSpiralUnitIds": ["b2_u01"] }
+    {
+      "id": "a2_u01",
+      "unitNumber": 1,
+      "levelId": "a2",
+      "moduleId": "a2_m01",
+      "titleFr": "Les pronoms possessifs",
+      "titleVi": "Đại từ sở hữu (le mien, la tienne...)",
+      "sourcePage": 3,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_pronouns",
+        "concept_gender_number"
+      ],
+      "prerequisiteUnitIds": [
+        "a1_u14",
+        "a1_u03",
+        "a1_u04"
+      ],
+      "nextInSpiralUnitIds": [
+        "a2_u03"
+      ]
+    },
+    {
+      "id": "a2_u02",
+      "unitNumber": 2,
+      "levelId": "a2",
+      "moduleId": "a2_m01",
+      "titleFr": "Les adjectifs et les pronoms interrogatifs",
+      "titleVi": "Tính từ và đại từ nghi vấn (quel, lequel...)",
+      "sourcePage": 5,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_pronouns",
+        "concept_articles",
+        "concept_sentences"
+      ],
+      "prerequisiteUnitIds": [
+        "a1_u10",
+        "a1_u03",
+        "a1_u04"
+      ],
+      "nextInSpiralUnitIds": [
+        "a2_u18",
+        "b2_u03"
+      ]
+    },
+    {
+      "id": "a2_u03",
+      "unitNumber": 3,
+      "levelId": "a2",
+      "moduleId": "a2_m01",
+      "titleFr": "Les pronoms démonstratifs",
+      "titleVi": "Đại từ chỉ định (celui, celle, ceux, celles)",
+      "sourcePage": 7,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_pronouns",
+        "concept_gender_number"
+      ],
+      "prerequisiteUnitIds": [
+        "a1_u14",
+        "a2_u01"
+      ],
+      "nextInSpiralUnitIds": [
+        "a2_u11"
+      ]
+    },
+    {
+      "id": "a2_u04",
+      "unitNumber": 4,
+      "levelId": "a2",
+      "moduleId": "a2_m01",
+      "titleFr": "Le présent des verbes en -endre, -ondre, -andre, -eindre, -oindre, -aindre (3ème groupe)",
+      "titleVi": "Thì hiện tại động từ nhóm 3 đuôi -endre, -ondre, -eindre...",
+      "sourcePage": 9,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_tenses",
+        "concept_verbs_aux"
+      ],
+      "prerequisiteUnitIds": [
+        "a1_u27"
+      ],
+      "nextInSpiralUnitIds": [
+        "a2_u05",
+        "a2_u09"
+      ]
+    },
+    {
+      "id": "a2_u05",
+      "unitNumber": 5,
+      "levelId": "a2",
+      "moduleId": "a2_m01",
+      "titleFr": "Le présent des verbes en -oir et -oire (3ème groupe)",
+      "titleVi": "Thì hiện tại động từ nhóm 3 đuôi -oir và -oire",
+      "sourcePage": 12,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_tenses",
+        "concept_verbs_aux"
+      ],
+      "prerequisiteUnitIds": [
+        "a1_u24",
+        "a1_u27",
+        "a2_u04"
+      ],
+      "nextInSpiralUnitIds": [
+        "a2_u09",
+        "a2_u27"
+      ]
+    },
+    {
+      "id": "a2_u06",
+      "unitNumber": 6,
+      "levelId": "a2",
+      "moduleId": "a2_m01",
+      "titleFr": "Quelques articulateurs logiques simples",
+      "titleVi": "Các từ nối logic cơ bản (d'abord, ensuite, parce que, mais...)",
+      "sourcePage": 13,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_sentences",
+        "concept_communication"
+      ],
+      "prerequisiteUnitIds": [
+        "a1_u21"
+      ],
+      "nextInSpiralUnitIds": [
+        "b2_u04"
+      ]
+    },
+    {
+      "id": "a2_u07",
+      "unitNumber": 7,
+      "levelId": "a2",
+      "moduleId": "a2_m02",
+      "titleFr": "Les pronoms COD",
+      "titleVi": "Đại từ bổ ngữ trực tiếp COD (le, la, l', les)",
+      "sourcePage": 15,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_pronouns"
+      ],
+      "prerequisiteUnitIds": [
+        "a1_u02",
+        "a1_u29"
+      ],
+      "nextInSpiralUnitIds": [
+        "a2_u08",
+        "a2_u10",
+        "a2_u14",
+        "b2_u03"
+      ]
+    },
+    {
+      "id": "a2_u08",
+      "unitNumber": 8,
+      "levelId": "a2",
+      "moduleId": "a2_m02",
+      "titleFr": "Les pronoms COI",
+      "titleVi": "Đại từ bổ ngữ gián tiếp COI (lui, leur...)",
+      "sourcePage": 17,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_pronouns"
+      ],
+      "prerequisiteUnitIds": [
+        "a2_u07",
+        "a1_u29"
+      ],
+      "nextInSpiralUnitIds": [
+        "a2_u14",
+        "b2_u03"
+      ]
+    },
+    {
+      "id": "a2_u09",
+      "unitNumber": 9,
+      "levelId": "a2",
+      "moduleId": "a2_m02",
+      "titleFr": "Le participe passé et le passé composé",
+      "titleVi": "Phân từ quá khứ và thì Passé composé",
+      "sourcePage": 19,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_verbs_aux",
+        "concept_tenses"
+      ],
+      "prerequisiteUnitIds": [
+        "a1_u01",
+        "a1_u06",
+        "a1_u31"
+      ],
+      "nextInSpiralUnitIds": [
+        "a2_u10",
+        "a2_u26",
+        "b1_u03"
+      ]
+    },
+    {
+      "id": "a2_u10",
+      "unitNumber": 10,
+      "levelId": "a2",
+      "moduleId": "a2_m02",
+      "titleFr": "L'accord du participe passé avec être et avoir",
+      "titleVi": "Hợp giống và số của phân từ quá khứ với être và avoir",
+      "sourcePage": 23,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_gender_number",
+        "concept_tenses"
+      ],
+      "prerequisiteUnitIds": [
+        "a2_u07",
+        "a2_u09",
+        "a1_u03",
+        "a1_u04"
+      ],
+      "nextInSpiralUnitIds": [
+        "a2_u19",
+        "a2_u28",
+        "b1_u03"
+      ]
+    },
+    {
+      "id": "a2_u11",
+      "unitNumber": 11,
+      "levelId": "a2",
+      "moduleId": "a2_m02",
+      "titleFr": "Les pronoms relatifs simples : qui, que, où, dont",
+      "titleVi": "Đại từ quan hệ đơn: qui, que, où, dont",
+      "sourcePage": 25,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_pronouns",
+        "concept_sentences"
+      ],
+      "prerequisiteUnitIds": [
+        "a2_u03",
+        "a2_u07"
+      ],
+      "nextInSpiralUnitIds": [
+        "b1_u04",
+        "b2_u03"
+      ]
+    },
+    {
+      "id": "a2_u12",
+      "unitNumber": 12,
+      "levelId": "a2",
+      "moduleId": "a2_m02",
+      "titleFr": "Le participe présent et le gérondif",
+      "titleVi": "Hiện tại phân từ và Gérondif (en + V-ant)",
+      "sourcePage": 28,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_tenses",
+        "concept_sentences"
+      ],
+      "prerequisiteUnitIds": [
+        "a1_u08",
+        "a1_u22",
+        "a2_u04"
+      ],
+      "nextInSpiralUnitIds": [
+        "b2_u04"
+      ]
+    },
+    {
+      "id": "a2_u13",
+      "unitNumber": 13,
+      "levelId": "a2",
+      "moduleId": "a2_m03",
+      "titleFr": "La négation (ne... pas, plus, guère, jamais, personne, rien)",
+      "titleVi": "Các cấu trúc phủ định nâng cao",
+      "sourcePage": 30,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_sentences"
+      ],
+      "prerequisiteUnitIds": [
+        "a1_u11",
+        "a1_u12"
+      ],
+      "nextInSpiralUnitIds": [
+        "a2_u16",
+        "b2_u04"
+      ]
+    },
+    {
+      "id": "a2_u14",
+      "unitNumber": 14,
+      "levelId": "a2",
+      "moduleId": "a2_m03",
+      "titleFr": "Les pronoms en et y",
+      "titleVi": "Đại từ thay thế en và y",
+      "sourcePage": 33,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_pronouns",
+        "concept_articles"
+      ],
+      "prerequisiteUnitIds": [
+        "a1_u02",
+        "a1_u28",
+        "a2_u07",
+        "a2_u08"
+      ],
+      "nextInSpiralUnitIds": [
+        "b1_u05",
+        "b2_u03"
+      ]
+    },
+    {
+      "id": "a2_u15",
+      "unitNumber": 15,
+      "levelId": "a2",
+      "moduleId": "a2_m03",
+      "titleFr": "Tout",
+      "titleVi": "Cách dùng Tout (tout, toute, tous, toutes)",
+      "sourcePage": 36,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_articles",
+        "concept_gender_number"
+      ],
+      "prerequisiteUnitIds": [
+        "a1_u03",
+        "a1_u04",
+        "a1_u28"
+      ],
+      "nextInSpiralUnitIds": [
+        "a2_u16",
+        "b1_u05"
+      ]
+    },
+    {
+      "id": "a2_u16",
+      "unitNumber": 16,
+      "levelId": "a2",
+      "moduleId": "a2_m03",
+      "titleFr": "Chaque, chacun(e), aucun(e), certain(e)s",
+      "titleVi": "Từ bất định: chaque, chacun(e), aucun(e), certain(e)s",
+      "sourcePage": 38,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_articles",
+        "concept_pronouns"
+      ],
+      "prerequisiteUnitIds": [
+        "a2_u13",
+        "a2_u15"
+      ],
+      "nextInSpiralUnitIds": [
+        "a2_u17",
+        "b1_u05"
+      ]
+    },
+    {
+      "id": "a2_u17",
+      "unitNumber": 17,
+      "levelId": "a2",
+      "moduleId": "a2_m03",
+      "titleFr": "Quelque(s), quelqu'un, quelque chose, quelque part, quelque temps, quelques-un(e)s",
+      "titleVi": "Các từ bất định họ Quelque",
+      "sourcePage": 41,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_articles",
+        "concept_pronouns"
+      ],
+      "prerequisiteUnitIds": [
+        "a2_u16"
+      ],
+      "nextInSpiralUnitIds": [
+        "a2_u18",
+        "b1_u05"
+      ]
+    },
+    {
+      "id": "a2_u18",
+      "unitNumber": 18,
+      "levelId": "a2",
+      "moduleId": "a2_m03",
+      "titleFr": "N'importe (qui, quoi, quel, lequel, quand, où, comment)",
+      "titleVi": "Cấu trúc N'importe (bất cứ ai, gì, lúc nào, ở đâu...)",
+      "sourcePage": 43,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_pronouns",
+        "concept_communication"
+      ],
+      "prerequisiteUnitIds": [
+        "a2_u02",
+        "a2_u17"
+      ],
+      "nextInSpiralUnitIds": []
+    },
+    {
+      "id": "a2_u19",
+      "unitNumber": 19,
+      "levelId": "a2",
+      "moduleId": "a2_m04",
+      "titleFr": "Les verbes pronominaux",
+      "titleVi": "Động từ phản thân (hiện tại, mệnh lệnh & quá khứ)",
+      "sourcePage": 45,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_tenses",
+        "concept_pronouns",
+        "concept_gender_number"
+      ],
+      "prerequisiteUnitIds": [
+        "a1_u25",
+        "a2_u09",
+        "a2_u10"
+      ],
+      "nextInSpiralUnitIds": [
+        "a2_u25"
+      ]
+    },
+    {
+      "id": "a2_u20",
+      "unitNumber": 20,
+      "levelId": "a2",
+      "moduleId": "a2_m04",
+      "titleFr": "Les comparatifs de qualité et de quantité",
+      "titleVi": "So sánh chất lượng và số lượng (plus/moins/aussi/autant... que)",
+      "sourcePage": 47,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_sentences",
+        "concept_communication"
+      ],
+      "prerequisiteUnitIds": [
+        "a1_u07",
+        "a1_u28"
+      ],
+      "nextInSpiralUnitIds": [
+        "a2_u24"
+      ]
+    },
+    {
+      "id": "a2_u21",
+      "unitNumber": 21,
+      "levelId": "a2",
+      "moduleId": "a2_m04",
+      "titleFr": "Situer dans le temps (il y a, depuis, dans, pendant, en, pour)",
+      "titleVi": "Định vị thời gian (il y a, depuis, dans, pendant, en, pour)",
+      "sourcePage": 49,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_prepositions"
+      ],
+      "prerequisiteUnitIds": [
+        "a1_u18",
+        "a2_u09"
+      ],
+      "nextInSpiralUnitIds": [
+        "a2_u26",
+        "b2_u01"
+      ]
+    },
+    {
+      "id": "a2_u22",
+      "unitNumber": 22,
+      "levelId": "a2",
+      "moduleId": "a2_m04",
+      "titleFr": "Les adverbes de fréquence",
+      "titleVi": "Trạng từ chỉ tần suất (toujours, souvent, parfois, rarement...)",
+      "sourcePage": 52,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_prepositions",
+        "concept_communication"
+      ],
+      "prerequisiteUnitIds": [
+        "a1_u18",
+        "a2_u13"
+      ],
+      "nextInSpiralUnitIds": [
+        "a2_u23",
+        "a2_u25"
+      ]
+    },
+    {
+      "id": "a2_u23",
+      "unitNumber": 23,
+      "levelId": "a2",
+      "moduleId": "a2_m04",
+      "titleFr": "Les adverbes de manière",
+      "titleVi": "Trạng từ chỉ cách thức (-ment, bien, mal, vite...)",
+      "sourcePage": 54,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_gender_number",
+        "concept_communication"
+      ],
+      "prerequisiteUnitIds": [
+        "a1_u03",
+        "a2_u22"
+      ],
+      "nextInSpiralUnitIds": [
+        "a2_u24"
+      ]
+    },
+    {
+      "id": "a2_u24",
+      "unitNumber": 24,
+      "levelId": "a2",
+      "moduleId": "a2_m04",
+      "titleFr": "Les superlatifs",
+      "titleVi": "So sánh nhất (le/la/les plus, le moins, le meilleur...)",
+      "sourcePage": 56,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_sentences",
+        "concept_communication"
+      ],
+      "prerequisiteUnitIds": [
+        "a2_u20",
+        "a2_u23"
+      ],
+      "nextInSpiralUnitIds": []
+    },
+    {
+      "id": "a2_u25",
+      "unitNumber": 25,
+      "levelId": "a2",
+      "moduleId": "a2_m05",
+      "titleFr": "L'imparfait",
+      "titleVi": "Thì quá khứ chưa hoàn thành (Imparfait)",
+      "sourcePage": 58,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_tenses"
+      ],
+      "prerequisiteUnitIds": [
+        "a1_u08",
+        "a2_u09",
+        "a2_u22"
+      ],
+      "nextInSpiralUnitIds": [
+        "a2_u26",
+        "b1_u02",
+        "b1_u03"
+      ]
+    },
+    {
+      "id": "a2_u26",
+      "unitNumber": 26,
+      "levelId": "a2",
+      "moduleId": "a2_m05",
+      "titleFr": "Raconter au passé : imparfait et passé composé",
+      "titleVi": "Kể chuyện trong quá khứ: phối hợp Imparfait & Passé composé",
+      "sourcePage": 61,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_tenses",
+        "concept_communication"
+      ],
+      "prerequisiteUnitIds": [
+        "a2_u09",
+        "a2_u21",
+        "a2_u25"
+      ],
+      "nextInSpiralUnitIds": [
+        "b1_u03",
+        "b2_u01"
+      ]
+    },
+    {
+      "id": "a2_u27",
+      "unitNumber": 27,
+      "levelId": "a2",
+      "moduleId": "a2_m05",
+      "titleFr": "Le futur simple",
+      "titleVi": "Thì tương lai đơn (Futur simple)",
+      "sourcePage": 64,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_tenses"
+      ],
+      "prerequisiteUnitIds": [
+        "a1_u09",
+        "a1_u31",
+        "a2_u05"
+      ],
+      "nextInSpiralUnitIds": [
+        "a2_u30",
+        "b1_u02"
+      ]
+    },
+    {
+      "id": "a2_u28",
+      "unitNumber": 28,
+      "levelId": "a2",
+      "moduleId": "a2_m05",
+      "titleFr": "La voix passive",
+      "titleVi": "Thể bị động (être + participe passé + par/de)",
+      "sourcePage": 68,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_verbs_aux",
+        "concept_sentences",
+        "concept_gender_number"
+      ],
+      "prerequisiteUnitIds": [
+        "a1_u01",
+        "a2_u10"
+      ],
+      "nextInSpiralUnitIds": [
+        "b2_u01"
+      ]
+    },
+    {
+      "id": "a2_u29",
+      "unitNumber": 29,
+      "levelId": "a2",
+      "moduleId": "a2_m05",
+      "titleFr": "Le discours indirect au présent",
+      "titleVi": "Câu tường thuật gián tiếp ở thì hiện tại",
+      "sourcePage": 70,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_sentences",
+        "concept_communication"
+      ],
+      "prerequisiteUnitIds": [
+        "a1_u10",
+        "a1_u25"
+      ],
+      "nextInSpiralUnitIds": [
+        "b1_u04"
+      ]
+    },
+    {
+      "id": "a2_u30",
+      "unitNumber": 30,
+      "levelId": "a2",
+      "moduleId": "a2_m05",
+      "titleFr": "Les verbes impersonnels au présent, passé, futur",
+      "titleVi": "Động từ vô nhân xưng ở hiện tại, quá khứ và tương lai",
+      "sourcePage": 73,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_verbs_aux",
+        "concept_tenses"
+      ],
+      "prerequisiteUnitIds": [
+        "a1_u20",
+        "a2_u09",
+        "a2_u25",
+        "a2_u27"
+      ],
+      "nextInSpiralUnitIds": [
+        "b1_u01"
+      ]
+    },
+    {
+      "id": "a2_u31",
+      "unitNumber": 31,
+      "levelId": "a2",
+      "moduleId": "a2_m05",
+      "titleFr": "Les adjectifs à double forme et la place des adjectifs",
+      "titleVi": "Tính từ có hai dạng (beau/bel, vieux/vieil...) và vị trí tính từ",
+      "sourcePage": 76,
+      "isAvailable": true,
+      "conceptIds": [
+        "concept_gender_number",
+        "concept_sentences"
+      ],
+      "prerequisiteUnitIds": [
+        "a1_u03",
+        "a1_u07"
+      ],
+      "nextInSpiralUnitIds": []
+    }
   ],
   "autoEvaluation": [
-    { "id": "a2_ae_01", "order": 1, "statementFr": "Je sais raconter un événement au passé (passé composé / imparfait).", "statementVi": "Tôi biết kể lại một sự kiện trong quá khứ.", "linkedUnitIds": ["a2_u01", "a2_u02"] },
-    { "id": "a2_ae_02", "order": 2, "statementFr": "Je sais exprimer mes projets au futur simple.", "statementVi": "Tôi biết diễn đạt kế hoạch tương lai bằng Futur simple.", "linkedUnitIds": ["a2_u03"] },
-    { "id": "a2_ae_03", "order": 3, "statementFr": "J'utilise les pronoms COD, COI, y et en pour éviter les répétitions.", "statementVi": "Tôi biết dùng đại từ COD, COI, y, en để tránh lặp từ.", "linkedUnitIds": ["a2_u05"] }
+    {
+      "id": "a2_ae_01",
+      "order": 1,
+      "statementFr": "Je sais me présenter et présenter quelqu'un.",
+      "statementVi": "Tôi biết giới thiệu bản thân và giới thiệu người khác.",
+      "linkedUnitIds": [
+        "a1_u13",
+        "a2_u01",
+        "a2_u11"
+      ]
+    },
+    {
+      "id": "a2_ae_02",
+      "order": 2,
+      "statementFr": "Je sais me décrire et décrire quelqu'un.",
+      "statementVi": "Tôi biết miêu tả bản thân và miêu tả người khác.",
+      "linkedUnitIds": [
+        "a1_u07",
+        "a2_u11",
+        "a2_u31"
+      ]
+    },
+    {
+      "id": "a2_ae_03",
+      "order": 3,
+      "statementFr": "Je sais parler de ma famille.",
+      "statementVi": "Tôi biết nói về gia đình mình.",
+      "linkedUnitIds": [
+        "a2_u01",
+        "a2_u19",
+        "a2_u31"
+      ]
+    },
+    {
+      "id": "a2_ae_04",
+      "order": 4,
+      "statementFr": "Je sais décrire des objets.",
+      "statementVi": "Tôi biết miêu tả các đồ vật.",
+      "linkedUnitIds": [
+        "a2_u03",
+        "a2_u11",
+        "a2_u31"
+      ]
+    },
+    {
+      "id": "a2_ae_05",
+      "order": 5,
+      "statementFr": "Je sais décrire un lieu.",
+      "statementVi": "Tôi biết miêu tả một địa điểm.",
+      "linkedUnitIds": [
+        "a2_u11",
+        "a2_u14",
+        "a2_u31"
+      ]
+    },
+    {
+      "id": "a2_ae_06",
+      "order": 6,
+      "statementFr": "Je sais parler de ma routine.",
+      "statementVi": "Tôi biết nói về thói quen hàng ngày của mình.",
+      "linkedUnitIds": [
+        "a2_u19",
+        "a2_u22"
+      ]
+    },
+    {
+      "id": "a2_ae_07",
+      "order": 7,
+      "statementFr": "Je sais exprimer mes goûts.",
+      "statementVi": "Tôi biết diễn đạt sở thích của mình.",
+      "linkedUnitIds": [
+        "a2_u07",
+        "a2_u14",
+        "a2_u20"
+      ]
+    },
+    {
+      "id": "a2_ae_08",
+      "order": 8,
+      "statementFr": "Je sais dire pourquoi j'aime quelque chose ou pas.",
+      "statementVi": "Tôi biết giải thích lý do vì sao mình thích hoặc không thích điều gì đó.",
+      "linkedUnitIds": [
+        "a2_u06",
+        "a2_u13"
+      ]
+    },
+    {
+      "id": "a2_ae_09",
+      "order": 9,
+      "statementFr": "Je parle simplement de mes expériences personnelles.",
+      "statementVi": "Tôi kể đơn giản về những trải nghiệm cá nhân của mình.",
+      "linkedUnitIds": [
+        "a2_u09",
+        "a2_u10",
+        "a2_u26"
+      ]
+    },
+    {
+      "id": "a2_ae_10",
+      "order": 10,
+      "statementFr": "Je sais raconter un fait passé.",
+      "statementVi": "Tôi biết kể lại một sự kiện trong quá khứ.",
+      "linkedUnitIds": [
+        "a2_u09",
+        "a2_u25",
+        "a2_u26"
+      ]
+    },
+    {
+      "id": "a2_ae_11",
+      "order": 11,
+      "statementFr": "Je sais parler de mes projets.",
+      "statementVi": "Tôi biết nói về các dự định tương lai của mình.",
+      "linkedUnitIds": [
+        "a2_u27"
+      ]
+    },
+    {
+      "id": "a2_ae_12",
+      "order": 12,
+      "statementFr": "J'utilise les articulateurs logiques dans mes discours.",
+      "statementVi": "Tôi biết sử dụng các từ nối logic trong bài nói và viết.",
+      "linkedUnitIds": [
+        "a2_u06"
+      ]
+    },
+    {
+      "id": "a2_ae_13",
+      "order": 13,
+      "statementFr": "Je sais exprimer la possession.",
+      "statementVi": "Tôi biết diễn đạt sự sở hữu.",
+      "linkedUnitIds": [
+        "a2_u01"
+      ]
+    },
+    {
+      "id": "a2_ae_14",
+      "order": 14,
+      "statementFr": "Je sais poser des questions sur des faits ou des personnes.",
+      "statementVi": "Tôi biết đặt câu hỏi về sự việc hoặc con người.",
+      "linkedUnitIds": [
+        "a2_u02"
+      ]
+    },
+    {
+      "id": "a2_ae_15",
+      "order": 15,
+      "statementFr": "Je réponds spontanément aux questions.",
+      "statementVi": "Tôi phản xạ trả lời các câu hỏi một cách tự nhiên.",
+      "linkedUnitIds": [
+        "a2_u07",
+        "a2_u08",
+        "a2_u13",
+        "a2_u14"
+      ]
+    },
+    {
+      "id": "a2_ae_16",
+      "order": 16,
+      "statementFr": "Je sais situer dans l'espace.",
+      "statementVi": "Tôi biết xác định và chỉ vị trí trong không gian.",
+      "linkedUnitIds": [
+        "a1_u17",
+        "a2_u14",
+        "a2_u17"
+      ]
+    },
+    {
+      "id": "a2_ae_17",
+      "order": 17,
+      "statementFr": "Je sais situer dans le temps.",
+      "statementVi": "Tôi biết xác định mốc và khoảng thời gian.",
+      "linkedUnitIds": [
+        "a2_u21"
+      ]
+    },
+    {
+      "id": "a2_ae_18",
+      "order": 18,
+      "statementFr": "Je sais exprimer une fréquence.",
+      "statementVi": "Tôi biết diễn đạt tần suất lặp lại của hành động.",
+      "linkedUnitIds": [
+        "a2_u22"
+      ]
+    },
+    {
+      "id": "a2_ae_19",
+      "order": 19,
+      "statementFr": "Je sais exprimer la manière.",
+      "statementVi": "Tôi biết diễn đạt cách thức thực hiện hành động.",
+      "linkedUnitIds": [
+        "a2_u12",
+        "a2_u23"
+      ]
+    },
+    {
+      "id": "a2_ae_20",
+      "order": 20,
+      "statementFr": "Je sais faire des comparaisons de qualité et de quantité.",
+      "statementVi": "Tôi biết so sánh về chất lượng và số lượng.",
+      "linkedUnitIds": [
+        "a2_u20",
+        "a2_u24"
+      ]
+    },
+    {
+      "id": "a2_ae_21",
+      "order": 21,
+      "statementFr": "Je sais rapporter un discours au présent.",
+      "statementVi": "Tôi biết tường thuật lại lời nói gián tiếp ở thì hiện tại.",
+      "linkedUnitIds": [
+        "a2_u29"
+      ]
+    },
+    {
+      "id": "a2_ae_22",
+      "order": 22,
+      "statementFr": "Je sais dire le temps qu'il a fait ou qu'il fera.",
+      "statementVi": "Tôi biết nói về thời tiết trong quá khứ và tương lai.",
+      "linkedUnitIds": [
+        "a2_u30"
+      ]
+    }
   ]
 }

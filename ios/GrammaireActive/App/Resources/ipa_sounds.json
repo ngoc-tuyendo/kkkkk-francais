@@ -316,6 +316,57 @@
           ]
         }
       ]
+    },
+    {
+      "id": "mp_a2_tenses",
+      "label": "A2 [e]/[ɛ]",
+      "titleFr": "Passé composé [e] vs Imparfait [ɛ]",
+      "titleVi": "Phân biệt thì A2 qua đuôi -é [e] và -ais [ɛ]",
+      "tipVi": "Ở A2, phân từ quá khứ (-é) và ngôi 'je' Futur (-ai) đọc khép [e], còn Imparfait (-ais/-ait/-aient) đọc mở rộng miệng [ɛ]. Nghe kỹ để nhận ra đúng thì khi làm bài nghe!",
+      "items": [
+        {
+          "id": "mp_a2_tenses_1",
+          "options": [
+            { "word": "j'ai mangé", "ipa": "[ʒemɑ̃ʒe]", "targetSound": "[e]", "meaningVi": "tôi đã ăn (Passé composé)" },
+            { "word": "je mangeais", "ipa": "[ʒəmɑ̃ʒɛ]", "targetSound": "[ɛ]", "meaningVi": "tôi từng/đang ăn (Imparfait)" }
+          ]
+        },
+        {
+          "id": "mp_a2_tenses_2",
+          "options": [
+            { "word": "j'ai parlé", "ipa": "[ʒepaʀle]", "targetSound": "[e]", "meaningVi": "tôi đã nói (Passé composé)" },
+            { "word": "je parlais", "ipa": "[ʒəpaʀlɛ]", "targetSound": "[ɛ]", "meaningVi": "tôi từng/đang nói (Imparfait)" }
+          ]
+        },
+        {
+          "id": "mp_a2_tenses_3",
+          "options": [
+            { "word": "j'ai acheté", "ipa": "[ʒeaʃte]", "targetSound": "[e]", "meaningVi": "tôi đã mua (Passé composé)" },
+            { "word": "j'achetais", "ipa": "[ʒaʃtɛ]", "targetSound": "[ɛ]", "meaningVi": "tôi từng/đang mua (Imparfait)" }
+          ]
+        },
+        {
+          "id": "mp_a2_tenses_4",
+          "options": [
+            { "word": "j'ai regardé", "ipa": "[ʒeʀəɡaʀde]", "targetSound": "[e]", "meaningVi": "tôi đã xem (Passé composé)" },
+            { "word": "je regardais", "ipa": "[ʒəʀəɡaʀdɛ]", "targetSound": "[ɛ]", "meaningVi": "tôi từng/đang xem (Imparfait)" }
+          ]
+        },
+        {
+          "id": "mp_a2_tenses_5",
+          "options": [
+            { "word": "j'ai travaillé", "ipa": "[ʒetʀavaje]", "targetSound": "[e]", "meaningVi": "tôi đã làm việc (Passé composé)" },
+            { "word": "je travaillais", "ipa": "[ʒətʀavajɛ]", "targetSound": "[ɛ]", "meaningVi": "tôi từng/đang làm việc (Imparfait)" }
+          ]
+        },
+        {
+          "id": "mp_a2_tenses_6",
+          "options": [
+            { "word": "je parlerai", "ipa": "[ʒəpaʀləʀe]", "targetSound": "[e]", "meaningVi": "tôi sẽ nói (Futur simple)" },
+            { "word": "je parlais", "ipa": "[ʒəpaʀlɛ]", "targetSound": "[ɛ]", "meaningVi": "tôi từng nói (Imparfait)" }
+          ]
+        }
+      ]
     }
   ]
 }

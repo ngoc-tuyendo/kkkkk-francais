@@ -1,0 +1,1035 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u10",
+  "unitNumber": 10,
+  "moduleId": "a2_m02",
+  "titleFr": "L'accord du participe passé avec être et avoir",
+  "titleVi": "Hợp giống và số của phân từ quá khứ với être và avoir",
+  "subtitleVi": "Nắm vững quy tắc hợp giống và số của phân từ quá khứ đi với trợ động từ être và avoir.",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    23,
+    24,
+    93
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_gender_number",
+    "concept_tenses"
+  ],
+  "prerequisiteUnitIds": [
+    "a2_u07",
+    "a2_u09",
+    "a1_u03",
+    "a1_u04"
+  ],
+  "nextInSpiralUnitIds": [
+    "a2_u19",
+    "a2_u28",
+    "b1_u03"
+  ],
+  "autoEvaluationIds": [
+    "a2_ae_09"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Phân từ quá khứ đi với être luôn hợp giống và số với chủ ngữ. Đi với avoir, phân từ không hợp giống và số với chủ ngữ, nhưng sẽ hợp giống và số với bổ ngữ trực tiếp (COD) nếu COD đứng trước động từ.",
+    "tables": [],
+    "rules": [
+      {
+        "id": "a2_u10_rule_01",
+        "kind": "rule",
+        "bodyFr": "Le participe passé conjugué avec l'auxiliaire être s'accorde toujours avec le sujet.",
+        "bodyVi": "Phân từ quá khứ chia với trợ động từ être luôn luôn hợp giống và số với chủ ngữ.",
+        "titleFr": "Avec ÊTRE",
+        "titleVi": "Với trợ động từ ÊTRE",
+        "examples": [
+          {
+            "fr": "Il est venu ; Il sont venus",
+            "vi": "Anh ấy đã đến; Họ (nam) đã đến"
+          },
+          {
+            "fr": "Elle est venue ; Elles sont venues",
+            "vi": "Cô ấy đã đến; Họ (nữ) đã đến"
+          }
+        ]
+      },
+      {
+        "id": "a2_u10_rule_02",
+        "kind": "rule",
+        "bodyFr": "Si on a le sens de nous, il s'accordera au féminin et au pluriel si nécessaire.",
+        "bodyVi": "Nếu đại từ 'on' mang nghĩa là 'nous' (chúng tôi/chúng ta), phân từ sẽ hợp theo giống cái và số nhiều nếu cần thiết.",
+        "titleFr": "Attention au pronom ON",
+        "titleVi": "Lưu ý với đại từ ON",
+        "examples": [
+          {
+            "fr": "On est allés au cinéma.",
+            "vi": "Chúng tôi đã đi đến rạp chiếu phim."
+          }
+        ]
+      },
+      {
+        "id": "a2_u10_rule_03",
+        "kind": "rule",
+        "bodyFr": "Le participe passé conjugué avec l'auxiliaire avoir ne s'accorde jamais avec le sujet. Il s'accorde avec le COD seulement s'il est placé avant le verbe.",
+        "bodyVi": "Phân từ quá khứ chia với avoir không bao giờ hợp với chủ ngữ. Nó chỉ hợp với bổ ngữ trực tiếp (COD) khi COD đứng trước động từ.",
+        "titleFr": "Avec AVOIR",
+        "titleVi": "Với trợ động từ AVOIR",
+        "examples": [
+          {
+            "fr": "Hier, ils ont vu Marianne.",
+            "vi": "Hôm qua, họ đã gặp Marianne."
+          },
+          {
+            "fr": "Marianne ? Ils l'ont vue hier.",
+            "vi": "Marianne ư? Họ đã gặp cô ấy hôm qua."
+          }
+        ]
+      },
+      {
+        "id": "a2_u10_rule_04",
+        "kind": "rule",
+        "bodyFr": "Le participe passé des verbes impersonnels est toujours invariable.",
+        "bodyVi": "Phân từ quá khứ của các động từ vô nhân xưng luôn luôn bất biến.",
+        "titleFr": "Verbes impersonnels",
+        "titleVi": "Động từ vô nhân xưng",
+        "examples": [
+          {
+            "fr": "Quels orages il y a eu !",
+            "vi": "Đã có những cơn giông bão nào làm sao!"
+          }
+        ]
+      },
+      {
+        "id": "a2_u10_rule_05",
+        "kind": "tip_vi",
+        "bodyFr": "En vietnamien il n'y a pas d'accord de genre ou de nombre. Faites bien attention à rajouter -e pour le féminin et -s pour le pluriel avec être, ou quand le COD précède l'auxiliaire avoir.",
+        "bodyVi": "Trong tiếng Việt không có hiện tượng hợp giống hay số. Hãy luôn nhớ thêm '-e' cho giống cái và '-s' cho số nhiều khi dùng 'être' hoặc khi đại từ thay thế COD đứng trước 'avoir'.",
+        "titleFr": "Conseil pour les apprenants vietnamiens",
+        "titleVi": "Mẹo cho người Việt học tiếng Pháp"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u10_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Accorde (si nécessaire) le participe passé.",
+      "instructionVi": "Chia hợp giống và số phân từ quá khứ (nếu cần thiết).",
+      "sourcePage": 23,
+      "grammarTag": "pp_accord_etre",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u10_ex01_i01",
+            "template": "Ils sont devenu ___ célèbres en très peu de temps.",
+            "blanks": [
+              {
+                "accepted": [
+                  "devenus"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Ils' ở giống đực số nhiều nên thêm '-s' thành 'devenus'."
+          },
+          {
+            "id": "a2_u10_ex01_i02",
+            "template": "Sa fille est tombé ___ de la chaise.",
+            "blanks": [
+              {
+                "accepted": [
+                  "tombée",
+                  "tombee"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Sa fille' ở giống cái số ít nên thêm '-e' thành 'tombée'."
+          },
+          {
+            "id": "a2_u10_ex01_i03",
+            "template": "Nos amis sont allé ___ en vacances à la mer.",
+            "blanks": [
+              {
+                "accepted": [
+                  "allés",
+                  "alles"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Nos amis' ở giống đực số nhiều nên thêm '-s' thành 'allés'."
+          },
+          {
+            "id": "a2_u10_ex01_i04",
+            "template": "Elles ne sont jamais arrivé ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "arrivées",
+                  "arrivees"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Elles' ở giống cái số nhiều nên thêm '-es' thành 'arrivées'."
+          },
+          {
+            "id": "a2_u10_ex01_i05",
+            "template": "Tous les enfants sont entré ___ dans la salle.",
+            "blanks": [
+              {
+                "accepted": [
+                  "entrés",
+                  "entres"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Tous les enfants' ở giống đực số nhiều nên thêm '-s' thành 'entrés'."
+          },
+          {
+            "id": "a2_u10_ex01_i06",
+            "template": "Marine est né ___ le 17 juillet.",
+            "blanks": [
+              {
+                "accepted": [
+                  "née",
+                  "nee"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Marine' là nữ (giống cái số ít) nên thêm '-e' thành 'née'."
+          },
+          {
+            "id": "a2_u10_ex01_i07",
+            "template": "Ses enfants sont né ___ en France.",
+            "blanks": [
+              {
+                "accepted": [
+                  "nés",
+                  "nes"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Ses enfants' số nhiều nên thêm '-s' thành 'nés'."
+          },
+          {
+            "id": "a2_u10_ex01_i08",
+            "template": "Nous sommes sorti ___ sans lui dire au revoir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "sortis",
+                  "sorties"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Nous' có thể là nam hoặc nữ số nhiều, chấp nhận 'sortis' hoặc 'sorties'."
+          },
+          {
+            "id": "a2_u10_ex01_i09",
+            "template": "Les filles, vous êtes venu ___ en train ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "venues"
+                ]
+              }
+            ],
+            "explanationVi": "'Les filles' chỉ phái nữ số nhiều nên thêm '-es' thành 'venues'."
+          },
+          {
+            "id": "a2_u10_ex01_i10",
+            "template": "Nous sommes monté ___ au sommet de la montagne.",
+            "blanks": [
+              {
+                "accepted": [
+                  "montés",
+                  "montées",
+                  "montes",
+                  "montees"
+                ]
+              }
+            ],
+            "explanationVi": "'Nous' có thể là nam hoặc nữ số nhiều, chấp nhận 'montés' hoặc 'montées'."
+          },
+          {
+            "id": "a2_u10_ex01_i11",
+            "template": "Manon est sorti ___ sans son parapluie.",
+            "blanks": [
+              {
+                "accepted": [
+                  "sortie"
+                ]
+              }
+            ],
+            "explanationVi": "'Manon' là tên nữ, giống cái số ít nên thêm '-e' thành 'sortie'."
+          },
+          {
+            "id": "a2_u10_ex01_i12",
+            "template": "Ils ne sont pas encore rentré ___ de vacances.",
+            "blanks": [
+              {
+                "accepted": [
+                  "rentrés",
+                  "rentres"
+                ]
+              }
+            ],
+            "explanationVi": "'Ils' là giống đực số nhiều nên thêm '-s' thành 'rentrés'."
+          },
+          {
+            "id": "a2_u10_ex01_i13",
+            "template": "Pierre est descendu ___ au village.",
+            "blanks": [
+              {
+                "accepted": [
+                  "descendu"
+                ]
+              }
+            ],
+            "explanationVi": "'Pierre' là nam, giống đực số ít nên giữ nguyên 'descendu'."
+          },
+          {
+            "id": "a2_u10_ex01_i14",
+            "template": "Camille, tu es monté ___ toute seule ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "montée",
+                  "monté",
+                  "montee"
+                ]
+              }
+            ],
+            "explanationVi": "Vì có chữ 'toute seule' (giống cái), 'Camille' ở đây là nữ nên phân từ là 'montée' (hoặc 'monté' nếu là nam)."
+          }
+        ]
+      },
+      "points": 14
+    },
+    {
+      "id": "a2_u10_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Accorde (si nécessaire) le participe passé.",
+      "instructionVi": "Chia hợp giống và số phân từ quá khứ (nếu cần thiết).",
+      "sourcePage": 23,
+      "grammarTag": "pp_accord_avoir",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u10_ex02_i01",
+            "template": "Vous avez mangé ___ toutes les bananes.",
+            "blanks": [
+              {
+                "accepted": [
+                  "mangé",
+                  "mange"
+                ]
+              }
+            ],
+            "explanationVi": "Trợ động từ avoir, COD 'toutes les bananes' đứng sau động từ nên phân từ không hợp giống/số."
+          },
+          {
+            "id": "a2_u10_ex02_i02",
+            "template": "La maison qu'ils ont acheté ___ est splendide.",
+            "blanks": [
+              {
+                "accepted": [
+                  "achetée",
+                  "achetee"
+                ]
+              }
+            ],
+            "explanationVi": "COD 'qu'' (thay cho 'La maison', giống cái số ít) đứng trước động từ avoir nên phân từ thêm '-e'."
+          },
+          {
+            "id": "a2_u10_ex02_i03",
+            "template": "Il a posé ___ beaucoup de questions.",
+            "blanks": [
+              {
+                "accepted": [
+                  "posé",
+                  "pose"
+                ]
+              }
+            ],
+            "explanationVi": "COD đứng sau động từ nên không hợp giống/số."
+          },
+          {
+            "id": "a2_u10_ex02_i04",
+            "template": "Les questions qu'elle a préparé ___ sont intéressantes.",
+            "blanks": [
+              {
+                "accepted": [
+                  "préparées",
+                  "preparees"
+                ]
+              }
+            ],
+            "explanationVi": "COD 'qu'' (thay cho 'Les questions', giống cái số nhiều) đứng trước avoir nên thêm '-es'."
+          },
+          {
+            "id": "a2_u10_ex02_i05",
+            "template": "Tu as déjà pris ___ les places pour le concert ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "pris"
+                ]
+              }
+            ],
+            "explanationVi": "COD 'les places' đứng sau động từ nên giữ nguyên."
+          },
+          {
+            "id": "a2_u10_ex02_i06",
+            "template": "Les places, je les ai pris ___ hier après-midi.",
+            "blanks": [
+              {
+                "accepted": [
+                  "prises"
+                ]
+              }
+            ],
+            "explanationVi": "COD 'les' (thay cho 'Les places', giống cái số nhiều) đứng trước avoir nên thêm '-es'."
+          },
+          {
+            "id": "a2_u10_ex02_i07",
+            "template": "Les chaussures que tu as acheté ___ sont trop petites.",
+            "blanks": [
+              {
+                "accepted": [
+                  "achetées",
+                  "achetees"
+                ]
+              }
+            ],
+            "explanationVi": "COD 'que' (thay cho 'Les chaussures', giống cái số nhiều) đứng trước avoir nên thêm '-es'."
+          },
+          {
+            "id": "a2_u10_ex02_i08",
+            "template": "Mes boucles d'oreille, je les ai perdu ___ dans la salle de sport.",
+            "blanks": [
+              {
+                "accepted": [
+                  "perdues"
+                ]
+              }
+            ],
+            "explanationVi": "COD 'les' (thay cho 'Mes boucles d'oreille', giống cái số nhiều) đứng trước avoir nên thêm '-es'."
+          },
+          {
+            "id": "a2_u10_ex02_i09",
+            "template": "La tarte qu'elle a préparé ___ sent bon.",
+            "blanks": [
+              {
+                "accepted": [
+                  "préparée",
+                  "preparee"
+                ]
+              }
+            ],
+            "explanationVi": "COD 'qu'' (thay cho 'La tarte', giống cái số ít) đứng trước avoir nên thêm '-e'."
+          },
+          {
+            "id": "a2_u10_ex02_i10",
+            "template": "Ces amis, nous les avons revu ___ la semaine dernière.",
+            "blanks": [
+              {
+                "accepted": [
+                  "revus"
+                ]
+              }
+            ],
+            "explanationVi": "COD 'les' (thay cho 'Ces amis', giống đực số nhiều) đứng trước avoir nên thêm '-s'."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a2_u10_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Accorde les participes passés, seulement si nécessaire.",
+      "instructionVi": "Chia hợp giống và số phân từ quá khứ, chỉ khi cần thiết.",
+      "sourcePage": 23,
+      "grammarTag": "pp_accord_mixte",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u10_ex03_i01",
+            "template": "Les gens que j'ai vu ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vus"
+                ]
+              }
+            ],
+            "explanationVi": "COD 'que' (thay cho 'Les gens', số nhiều) đứng trước avoir nên thêm '-s'."
+          },
+          {
+            "id": "a2_u10_ex03_i02",
+            "template": "Elles sont tombé ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "tombées"
+                ]
+              }
+            ],
+            "explanationVi": "Đi với être ('Elles sont'), phân từ hợp theo chủ ngữ nữ số nhiều (-ées)."
+          },
+          {
+            "id": "a2_u10_ex03_i03",
+            "template": "Elle a puni ___ les élèves.",
+            "blanks": [
+              {
+                "accepted": [
+                  "puni"
+                ]
+              }
+            ],
+            "explanationVi": "Avoir với COD 'les élèves' đứng sau nên không hợp giống/số."
+          },
+          {
+            "id": "a2_u10_ex03_i04",
+            "template": "Les élèves puni ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "punis"
+                ]
+              }
+            ],
+            "explanationVi": "Phân từ rút gọn bổ nghĩa cho 'Les élèves' (đực số nhiều), thêm '-s'."
+          },
+          {
+            "id": "a2_u10_ex03_i05",
+            "template": "Les leçons appris ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "apprises"
+                ]
+              }
+            ],
+            "explanationVi": "Phân từ rút gọn bổ nghĩa cho 'Les leçons' (cái số nhiều), thêm '-es'."
+          },
+          {
+            "id": "a2_u10_ex03_i06",
+            "template": "La ville qu'il a visité ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "visitée",
+                  "visitee"
+                ]
+              }
+            ],
+            "explanationVi": "COD 'qu'' (thay cho 'La ville', cái số ít) đứng trước avoir nên thêm '-e'."
+          },
+          {
+            "id": "a2_u10_ex03_i07",
+            "template": "Elle est arrivé ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "arrivée",
+                  "arrivee"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ đi với être, chủ ngữ 'Elle' số ít giống cái nên thêm '-e'."
+          },
+          {
+            "id": "a2_u10_ex03_i08",
+            "template": "La lettre envoyé ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "envoyée",
+                  "envoyee"
+                ]
+              }
+            ],
+            "explanationVi": "Phân từ rút gọn bổ nghĩa cho 'La lettre' (cái số ít), thêm '-e'."
+          },
+          {
+            "id": "a2_u10_ex03_i09",
+            "template": "Les nouvelles entendu ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "entendues"
+                ]
+              }
+            ],
+            "explanationVi": "Phân từ rút gọn bổ nghĩa cho 'Les nouvelles' (cái số nhiều), thêm '-es'."
+          },
+          {
+            "id": "a2_u10_ex03_i10",
+            "template": "Ils ont rendu les clés ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "rendu"
+                ]
+              }
+            ],
+            "explanationVi": "Avoir với COD 'les clés' đứng sau nên giữ nguyên."
+          },
+          {
+            "id": "a2_u10_ex03_i11",
+            "template": "On est descendu ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "descendu",
+                  "descendus",
+                  "descendue",
+                  "descendues"
+                ]
+              }
+            ],
+            "explanationVi": "'On' thường chia số ít giống đực ('descendu'), nhưng có thể hợp theo ngữ nghĩa số nhiều/giống cái tùy ngữ cảnh."
+          },
+          {
+            "id": "a2_u10_ex03_i12",
+            "template": "Ils nous ont appelé ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "appelés",
+                  "appelées",
+                  "appeles",
+                  "appelees"
+                ]
+              }
+            ],
+            "explanationVi": "COD 'nous' đứng trước avoir nên hợp với 'nous' (nam số nhiều hoặc nữ số nhiều)."
+          }
+        ]
+      },
+      "points": 12
+    },
+    {
+      "id": "a2_u10_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Transforme la phrase avec un COD et fais l'accord si nécessaire.",
+      "instructionVi": "Biến đổi câu với đại từ COD và chia hợp giống/số nếu cần.",
+      "sourcePage": 24,
+      "grammarTag": "pp_cod_pronoun",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u10_ex04_i01",
+            "template": "Tu as mis ton écharpe ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu l'as mise.",
+                  "Tu l’as mise.",
+                  "Tu l as mise."
+                ]
+              }
+            ],
+            "explanationVi": "COD 'ton écharpe' (giống cái số ít) được thay bằng 'l'' đứng trước trợ động từ avoir nên 'mis' thành 'mise'."
+          },
+          {
+            "id": "a2_u10_ex04_i02",
+            "template": "Il a reçu ses parents.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il les a reçus.",
+                  "Il les a recus."
+                ]
+              }
+            ],
+            "explanationVi": "COD 'ses parents' (giống đực số nhiều) được thay bằng 'les' đứng trước avoir nên 'reçu' thành 'reçus'."
+          },
+          {
+            "id": "a2_u10_ex04_i03",
+            "template": "Le professeur a interrogé les élèves.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Le professeur les a interrogés.",
+                  "Le professeur les a interroges."
+                ]
+              }
+            ],
+            "explanationVi": "COD 'les élèves' thay bằng 'les' đứng trước avoir nên 'interrogé' thành 'interrogés'."
+          },
+          {
+            "id": "a2_u10_ex04_i04",
+            "template": "Il a offert ces fleurs ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il les a offertes.",
+                  "Il les a offertes"
+                ]
+              }
+            ],
+            "explanationVi": "COD 'ces fleurs' (giống cái số nhiều) thay bằng 'les' đứng trước avoir nên 'offert' thành 'offertes'."
+          },
+          {
+            "id": "a2_u10_ex04_i05",
+            "template": "Avez-vous transmis ce mail ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "L'avez-vous transmis ?",
+                  "L’avez-vous transmis ?"
+                ]
+              }
+            ],
+            "explanationVi": "COD 'ce mail' (giống đực số ít) thay bằng 'l'' đứng trước avoir, không đổi."
+          },
+          {
+            "id": "a2_u10_ex04_i06",
+            "template": "Avez-vous transmis cette lettre ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "L'avez-vous transmise ?",
+                  "L’avez-vous transmise ?"
+                ]
+              }
+            ],
+            "explanationVi": "COD 'cette lettre' (giống cái số ít) thay bằng 'l'' đứng trước avoir nên thêm '-e' thành 'transmise'."
+          },
+          {
+            "id": "a2_u10_ex04_i07",
+            "template": "Ils ont regardé ce film ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils l'ont regardé ?",
+                  "Ils l’ont regardé ?"
+                ]
+              }
+            ],
+            "explanationVi": "COD 'ce film' thay bằng 'l'' đứng trước avoir, không đổi."
+          }
+        ]
+      },
+      "points": 8,
+      "example": {
+        "promptFr": "Tu as mis tes nouvelles chaussures ? -> Tu les as mises.",
+        "answerFr": "Tu les as mises.",
+        "noteVi": "Ví dụ mẫu trong sách."
+      }
+    },
+    {
+      "id": "a2_u10_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Conjugue les verbes au passé composé.",
+      "instructionVi": "Chia các động từ ở thì quá khứ kép (passé composé).",
+      "sourcePage": 24,
+      "grammarTag": "passe_compose_biography",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u10_ex05_i01",
+            "template": "Gabrielle Chanel ___ (apprendre) la couture très jeune.",
+            "blanks": [
+              {
+                "accepted": [
+                  "a appris"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'Gabrielle Chanel' (số ít) đi với avoir: 'a appris'."
+          },
+          {
+            "id": "a2_u10_ex05_i02",
+            "template": "Elle ___ (ouvrir) en 1909 une boutique de chapeaux à Paris.",
+            "blanks": [
+              {
+                "accepted": [
+                  "a ouvert"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'ouvrir' chia với avoir: 'a ouvert'."
+          },
+          {
+            "id": "a2_u10_ex05_i03",
+            "template": "Très vite, le succès de ses chapeaux ___ (permettre) d'ouvrir d'autres boutiques en France.",
+            "blanks": [
+              {
+                "accepted": [
+                  "a permis"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ 'le succès' số ít đi với avoir: 'a permis'."
+          },
+          {
+            "id": "a2_u10_ex05_i04",
+            "template": "Sa première vraie maison de couture ___ (arriver) en 1915 à Biarritz.",
+            "blanks": [
+              {
+                "accepted": [
+                  "est arrivée"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'arriver' đi với être, chủ ngữ 'maison' giống cái số ít nên thêm '-ée'."
+          },
+          {
+            "id": "a2_u10_ex05_i05",
+            "template": "Elle ___ (inventer) un style nouveau :",
+            "blanks": [
+              {
+                "accepted": [
+                  "a inventé",
+                  "a invente"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'inventer' chia với avoir: 'a inventé'."
+          },
+          {
+            "id": "a2_u10_ex05_i06",
+            "template": "elle ___ (fait) des jupes plus courtes",
+            "blanks": [
+              {
+                "accepted": [
+                  "a fait"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'faire' chia với avoir: 'a fait'."
+          },
+          {
+            "id": "a2_u10_ex05_i07",
+            "template": "et ___ (proposer) aux femmes des vêtements simples et pratiques.",
+            "blanks": [
+              {
+                "accepted": [
+                  "a proposé",
+                  "a propose"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'proposer' chia với avoir: 'a proposé'."
+          },
+          {
+            "id": "a2_u10_ex05_i08",
+            "template": "Elle ___ (innover) également dans les tissus",
+            "blanks": [
+              {
+                "accepted": [
+                  "a innové",
+                  "a innove"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'innover' chia với avoir: 'a innové'."
+          },
+          {
+            "id": "a2_u10_ex05_i09",
+            "template": "et ___ (créer) l'image d'une femme sportive et dynamique.",
+            "blanks": [
+              {
+                "accepted": [
+                  "a créé",
+                  "a cree"
+                ]
+              }
+            ],
+            "explanationVi": "Động từ 'créer' chia với avoir: 'a créé'."
+          }
+        ]
+      },
+      "points": 9
+    },
+    {
+      "id": "a2_u10_ex06",
+      "exerciseNumber": 6,
+      "type": "fill_in_blank",
+      "instructionFr": "Écris les phrases que tu entends.",
+      "instructionVi": "Viết lại các câu bạn nghe được.",
+      "sourcePage": 24,
+      "grammarTag": "listening_dictation",
+      "difficulty": 3,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u10_ex06_i01",
+            "template": "___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous sommes allé(e)s au cinéma.",
+                  "Nous sommes alles au cinema."
+                ]
+              }
+            ],
+            "explanationVi": "Câu số 1 trong bài nghe.",
+            "audioTranscriptFr": "Nous sommes allé(e)s au cinéma.",
+            "audioStartSec": 8.64,
+            "audioEndSec": 11.56
+          },
+          {
+            "id": "a2_u10_ex06_i02",
+            "template": "___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous avez vu quel film ?"
+                ]
+              }
+            ],
+            "explanationVi": "Câu số 2 trong bài nghe.",
+            "audioTranscriptFr": "Vous avez vu quel film ?",
+            "audioStartSec": 13.7,
+            "audioEndSec": 16.62
+          },
+          {
+            "id": "a2_u10_ex06_i03",
+            "template": "___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Cette fille est devenue très belle.",
+                  "Cette fille est devenue tres belle."
+                ]
+              }
+            ],
+            "explanationVi": "Câu số 3 trong bài nghe.",
+            "audioTranscriptFr": "Cette fille est devenue très belle.",
+            "audioStartSec": 23.16,
+            "audioEndSec": 31
+          },
+          {
+            "id": "a2_u10_ex06_i04",
+            "template": "___",
+            "blanks": [
+              {
+                "accepted": [
+                  "La maison a été achetée.",
+                  "La maison a ete achetee."
+                ]
+              }
+            ],
+            "explanationVi": "Câu số 4 trong bài nghe.",
+            "audioTranscriptFr": "La maison a été achetée.",
+            "audioStartSec": 36.92,
+            "audioEndSec": 40.6
+          },
+          {
+            "id": "a2_u10_ex06_i05",
+            "template": "___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les filles sont venues nous voir."
+                ]
+              }
+            ],
+            "explanationVi": "Câu số 5 trong bài nghe.",
+            "audioTranscriptFr": "Les filles sont venues nous voir.",
+            "audioStartSec": 42.92,
+            "audioEndSec": 46.6
+          },
+          {
+            "id": "a2_u10_ex06_i06",
+            "template": "___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Les professeurs ont dit de travailler."
+                ]
+              }
+            ],
+            "explanationVi": "Câu số 6 trong bài nghe.",
+            "audioTranscriptFr": "Les professeurs ont dit de travailler.",
+            "audioStartSec": 53.22,
+            "audioEndSec": 56.56
+          },
+          {
+            "id": "a2_u10_ex06_i07",
+            "template": "___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elles ont attendu Martine."
+                ]
+              }
+            ],
+            "explanationVi": "Câu số 7 trong bài nghe.",
+            "audioTranscriptFr": "Elles ont attendu Martine.",
+            "audioStartSec": 58.7,
+            "audioEndSec": 62.04
+          },
+          {
+            "id": "a2_u10_ex06_i08",
+            "template": "___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tes livres ? Je les ai vus sur la table !"
+                ]
+              }
+            ],
+            "explanationVi": "Câu số 8 trong bài nghe.",
+            "audioTranscriptFr": "Tes livres ? Je les ai vus sur la table !",
+            "audioStartSec": 68.52,
+            "audioEndSec": 72.2
+          },
+          {
+            "id": "a2_u10_ex06_i09",
+            "template": "___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ma sœur a parlé de son voyage en Afrique.",
+                  "Ma soeur a parle de son voyage en Afrique."
+                ]
+              }
+            ],
+            "explanationVi": "Câu số 9 trong bài nghe.",
+            "audioTranscriptFr": "Ma sœur a parlé de son voyage en Afrique.",
+            "audioStartSec": 84.8,
+            "audioEndSec": 89.22
+          },
+          {
+            "id": "a2_u10_ex06_i10",
+            "template": "___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle a dormi."
+                ]
+              }
+            ],
+            "explanationVi": "Câu số 10 trong bài nghe.",
+            "audioTranscriptFr": "Elle a dormi.",
+            "audioStartSec": 91.62,
+            "audioEndSec": 96.02
+          }
+        ]
+      },
+      "points": 10,
+      "cdTrackNumber": 17,
+      "audioFile": "a2_cd_17.mp3"
+    }
+  ]
+}

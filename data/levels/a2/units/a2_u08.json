@@ -1,0 +1,1198 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u08",
+  "unitNumber": 8,
+  "moduleId": "a2_m02",
+  "titleFr": "Les pronoms COI",
+  "titleVi": "Đại từ bổ ngữ gián tiếp COI (lui, leur...)",
+  "subtitleVi": "Tìm hiểu và luyện tập các đại từ bổ ngữ gián tiếp (COI) trong tiếng Pháp.",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    17,
+    18,
+    92
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_pronouns"
+  ],
+  "prerequisiteUnitIds": [
+    "a2_u07",
+    "a1_u29"
+  ],
+  "nextInSpiralUnitIds": [
+    "a2_u14",
+    "b2_u03"
+  ],
+  "autoEvaluationIds": [
+    "a2_ae_15"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Unit này giới thiệu các đại từ bổ ngữ gián tiếp (COI) như lui, leur, me, te, nous, vous dùng để thay thế cho danh từ chỉ người đi sau giới từ à.",
+    "tables": [
+      {
+        "id": "a2_u08_tbl_01",
+        "titleFr": "Les pronoms COI",
+        "titleVi": "Các đại từ COI",
+        "headers": [
+          "Đại từ COI",
+          "Ví dụ",
+          "Nghĩa tiếng Việt"
+        ],
+        "rows": [
+          [
+            "me",
+            "Il me parle.",
+            "Anh ấy nói chuyện với tôi."
+          ],
+          [
+            "m'",
+            "Il m'écrit.",
+            "Anh ấy viết thư cho tôi. (trước nguyên âm / h câm)"
+          ],
+          [
+            "te",
+            "Je te téléphone.",
+            "Tôi gọi điện cho bạn."
+          ],
+          [
+            "t'",
+            "Je t'envoie un mail.",
+            "Tôi gửi email cho bạn. (trước nguyên âm / h câm)"
+          ],
+          [
+            "lui",
+            "Je lui parle.",
+            "Tôi nói chuyện với anh ấy. (ngôi 3 số ít — nam)"
+          ],
+          [
+            "lui",
+            "Je lui écris.",
+            "Tôi viết thư cho cô ấy. (ngôi 3 số ít — nữ)"
+          ],
+          [
+            "nous",
+            "Il nous répond.",
+            "Anh ấy trả lời chúng tôi."
+          ],
+          [
+            "vous",
+            "Je vous écris.",
+            "Tôi viết thư cho các bạn / ngài."
+          ],
+          [
+            "leur",
+            "Je leur téléphone.",
+            "Tôi gọi điện cho họ. (ngôi 3 số nhiều — nam/nữ)"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a2_u08_rule_01",
+        "kind": "rule",
+        "bodyFr": "Les pronoms COI remplacent un nom et répondent à la question À qui / À quoi ? Ils se placent avant le verbe.",
+        "bodyVi": "Đại từ COI thay thế cho danh từ trả lời cho câu hỏi À qui / À quoi ? (Đến ai / Cái gì?) và được đặt trước động từ.",
+        "titleFr": "Emplacement et fonction",
+        "titleVi": "Vị trí và chức năng",
+        "examples": [
+          {
+            "fr": "Je téléphone à mes parents → Je leur téléphone",
+            "vi": "Tôi gọi điện cho bố mẹ tôi → Tôi gọi điện cho họ",
+            "highlight": "leur"
+          },
+          {
+            "fr": "Je ne parle pas à Sophie → je ne lui parle pas",
+            "vi": "Tôi không nói chuyện với Sophie → Tôi không nói chuyện với cô ấy",
+            "highlight": "lui"
+          }
+        ]
+      },
+      {
+        "id": "a2_u08_rule_02",
+        "kind": "tip_vi",
+        "bodyFr": "Attention à bien placer le pronom COI directement avant le verbe conjugué (ou avant l'auxiliaire aux temps composés), contrairement au vietnamien où le pronom reste souvent après le verbe.",
+        "bodyVi": "Hãy chú ý đặt đại từ COI trực tiếp trước động từ được chia (hoặc trước trợ động từ ở các thì ghép), khác với tiếng Việt là đại từ thường đứng sau động từ.",
+        "titleFr": "Conseil pour les Vietnamiens",
+        "titleVi": "Mẹo cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u08_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Réponds aux questions, comme dans l'exemple.",
+      "instructionVi": "Trả lời các câu hỏi theo ví dụ mẫu.",
+      "sourcePage": 17,
+      "grammarTag": "coi_affirmative",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u08_ex01_i01",
+            "template": "« Tu ressembles à ta sœur ? » ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, je lui ressemble.",
+                  "oui, je lui ressemble."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'lui' thay cho 'à ta sœur'."
+          },
+          {
+            "id": "a2_u08_ex01_i02",
+            "template": "« Tu téléphones à tes copains ? » ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, je leur téléphone.",
+                  "oui, je leur téléphone."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'leur' thay cho 'à tes copains' (số nhiều)."
+          },
+          {
+            "id": "a2_u08_ex01_i03",
+            "template": "« Tu obéis à ton père ? » ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, je lui obéis.",
+                  "oui, je lui obéis."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'lui' thay cho 'à ton père'."
+          },
+          {
+            "id": "a2_u08_ex01_i04",
+            "template": "« Tu parles à Jacques ? » ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, je lui parle.",
+                  "oui, je lui parle."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'lui' thay cho 'à Jacques'."
+          },
+          {
+            "id": "a2_u08_ex01_i05",
+            "template": "« Tu offres un cadeau à Michèle ? » ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, je lui offre un cadeau.",
+                  "oui, je lui offre un cadeau."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'lui' thay cho 'à Michèle'."
+          },
+          {
+            "id": "a2_u08_ex01_i06",
+            "template": "« Tu dis à Pierre de venir ? » ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, je lui dis de venir.",
+                  "oui, je lui dis de venir."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'lui' thay cho 'à Pierre'."
+          },
+          {
+            "id": "a2_u08_ex01_i07",
+            "template": "« Tu demandes à tes parents de sortir ? » ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, je leur demande de sortir.",
+                  "oui, je leur demande de sortir."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'leur' thay cho 'à tes parents'."
+          },
+          {
+            "id": "a2_u08_ex01_i08",
+            "template": "« Tu écris à tes amis ? » ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, je leur écris.",
+                  "oui, je leur écris."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'leur' thay cho 'à tes amis'."
+          },
+          {
+            "id": "a2_u08_ex01_i09",
+            "template": "« Tu écris à ton grand-père ? » ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, je lui écris.",
+                  "oui, je lui écris."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'lui' thay cho 'à ton grand-père'."
+          },
+          {
+            "id": "a2_u08_ex01_i10",
+            "template": "« Tu rends ces livres à tes amis ? » ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, je leur rends ces livres.",
+                  "oui, je leur rends ces livres."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'leur' thay cho 'à tes amis'."
+          },
+          {
+            "id": "a2_u08_ex01_i11",
+            "template": "« Tu empruntes ce disque à Arnaud ? » ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, je lui emprunte ce disque.",
+                  "oui, je lui emprunte ce disque."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'lui' thay cho 'à Arnaud'."
+          },
+          {
+            "id": "a2_u08_ex01_i12",
+            "template": "« Tu prêtes ton stylo à Sophie ? » ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, je lui prête mon stylo.",
+                  "oui, je lui prête mon stylo."
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'lui' thay cho 'à Sophie'."
+          }
+        ]
+      },
+      "points": 12,
+      "example": {
+        "promptFr": "« Tu ressembles à ta sœur ? »",
+        "answerFr": "« Oui, je lui ressemble. »",
+        "noteVi": "Thay thế \"à ta sœur\" bằng đại từ COI \"lui\"."
+      }
+    },
+    {
+      "id": "a2_u08_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Réponds aux questions de l'exercice 1 à la forme négative.",
+      "instructionVi": "Trả lời các câu hỏi ở bài tập 1 ở dạng phủ định.",
+      "sourcePage": 17,
+      "grammarTag": "coi_negative",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u08_ex02_i01",
+            "template": "1 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, je ne lui ressemble pas.",
+                  "non, je ne lui ressemble pas."
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định của 'je lui ressemble'."
+          },
+          {
+            "id": "a2_u08_ex02_i02",
+            "template": "2 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, je ne leur téléphone pas.",
+                  "non, je ne leur téléphone pas."
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định với 'leur'."
+          },
+          {
+            "id": "a2_u08_ex02_i03",
+            "template": "3 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, je ne lui obéis pas.",
+                  "non, je ne lui obéis pas."
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định với 'lui'."
+          },
+          {
+            "id": "a2_u08_ex02_i04",
+            "template": "4 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, je ne lui parle pas.",
+                  "non, je ne lui parle pas."
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định với 'lui'."
+          },
+          {
+            "id": "a2_u08_ex02_i05",
+            "template": "5 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, je ne lui offre pas un cadeau.",
+                  "non, je ne lui offre pas un cadeau."
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định với 'lui'."
+          },
+          {
+            "id": "a2_u08_ex02_i06",
+            "template": "6 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, je ne lui dis pas de venir.",
+                  "non, je ne lui dis pas de venir."
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định với 'lui'."
+          },
+          {
+            "id": "a2_u08_ex02_i07",
+            "template": "7 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, je ne leur demande pas de sortir.",
+                  "non, je ne leur demande pas de sortir."
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định với 'leur'."
+          },
+          {
+            "id": "a2_u08_ex02_i08",
+            "template": "8 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, je ne leur écris pas.",
+                  "non, je ne leur écris pas."
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định với 'leur'."
+          },
+          {
+            "id": "a2_u08_ex02_i09",
+            "template": "9 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, je ne lui écris pas.",
+                  "non, je ne lui écris pas."
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định với 'lui'."
+          },
+          {
+            "id": "a2_u08_ex02_i10",
+            "template": "10 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, je ne leur rends pas ces livres.",
+                  "non, je ne leur rends pas ces livres."
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định với 'leur'."
+          },
+          {
+            "id": "a2_u08_ex02_i11",
+            "template": "11 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, je ne lui emprunte pas ce disque.",
+                  "non, je ne lui emprunte pas ce disque."
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định với 'lui'."
+          },
+          {
+            "id": "a2_u08_ex02_i12",
+            "template": "12 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Non, je ne lui prête pas mon stylo.",
+                  "non, je ne lui prête pas mon stylo."
+                ]
+              }
+            ],
+            "explanationVi": "Phủ định với 'lui'."
+          }
+        ]
+      },
+      "points": 12,
+      "example": {
+        "promptFr": "1 « Non, je ne lui ressemble pas. »",
+        "answerFr": "Non, je ne lui ressemble pas.",
+        "noteVi": "Cấu trúc phủ định ne ... pas đặt quanh cụm đại từ COI và động từ."
+      }
+    },
+    {
+      "id": "a2_u08_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Réponds, comme dans l'exemple.",
+      "instructionVi": "Trả lời theo ví dụ mẫu.",
+      "sourcePage": 18,
+      "grammarTag": "object_pronouns_exchange",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u08_ex03_i01",
+            "template": "1 « Tu nous téléphones samedi ? » ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, je vous téléphone.",
+                  "oui, je vous téléphone."
+                ]
+              }
+            ],
+            "explanationVi": "Đại từ 'nous' chuyển thành 'vous'."
+          },
+          {
+            "id": "a2_u08_ex03_i02",
+            "template": "2 « Nous devons te téléphoner ? » ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, vous devez me téléphoner.",
+                  "oui, vous devez me téléphoner."
+                ]
+              }
+            ],
+            "explanationVi": "'te' chuyển thành 'me' và 'nous' thành 'vous'."
+          },
+          {
+            "id": "a2_u08_ex03_i03",
+            "template": "3 « Vous m'offrez des jouets ? » ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, nous t’offrons des jouets.",
+                  "Oui, nous t'offrons des jouets.",
+                  "oui, nous t'offrons des jouets."
+                ]
+              }
+            ],
+            "explanationVi": "'me/m'' chuyển thành 'te/t'' và 'vous' thành 'nous'."
+          },
+          {
+            "id": "a2_u08_ex03_i04",
+            "template": "4 « Ils te proposent un travail ? » ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, ils me proposent un travail.",
+                  "oui, ils me proposent un travail."
+                ]
+              }
+            ],
+            "explanationVi": "'te' chuyển thành 'me'."
+          },
+          {
+            "id": "a2_u08_ex03_i05",
+            "template": "5 « Tu nous expliques le problème ? » ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, je vous explique le problème.",
+                  "oui, je vous explique le problème."
+                ]
+              }
+            ],
+            "explanationVi": "'nous' chuyển thành 'vous'."
+          },
+          {
+            "id": "a2_u08_ex03_i06",
+            "template": "6 « Vous me parlez ? » ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, nous te parlons.",
+                  "oui, nous te parlons."
+                ]
+              }
+            ],
+            "explanationVi": "'me' chuyển thành 'te' và 'vous' thành 'nous'."
+          },
+          {
+            "id": "a2_u08_ex03_i07",
+            "template": "7 « Tu me réponds ce soir ? » ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, je te réponds ce soir.",
+                  "oui, je te réponds ce soir."
+                ]
+              }
+            ],
+            "explanationVi": "'me' chuyển thành 'te'."
+          },
+          {
+            "id": "a2_u08_ex03_i08",
+            "template": "8 « Tu nous expliques la situation demain ? » ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, tu nous expliques la situation demain.",
+                  "oui, tu nous expliques la situation demain."
+                ]
+              }
+            ],
+            "explanationVi": "Giữ nguyên 'nous'."
+          },
+          {
+            "id": "a2_u08_ex03_i09",
+            "template": "9 « Tu nous prêtes tes revues ? » ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, je vous prête mes revues.",
+                  "oui, je vous prête mes revues."
+                ]
+              }
+            ],
+            "explanationVi": "'nous' chuyển thành 'vous', 'tes' thành 'mes'."
+          },
+          {
+            "id": "a2_u08_ex03_i10",
+            "template": "10 « Nous te disons la vérité ? » ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui, vous me dites la vérité.",
+                  "oui, vous me dites la vérité."
+                ]
+              }
+            ],
+            "explanationVi": "'nous' thành 'vous', 'te' thành 'me'."
+          }
+        ]
+      },
+      "points": 10,
+      "example": {
+        "promptFr": "« Tu nous téléphones samedi ? »",
+        "answerFr": "« Oui, je vous téléphone. »",
+        "noteVi": "Đổi ngôi 'nous' thành 'vous'."
+      }
+    },
+    {
+      "id": "a2_u08_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Souligne les compléments d'objet des phrases suivantes, puis dis s'il s'agit de COD ou de COI, comme dans l'exemple.",
+      "instructionVi": "Gạch chân các bổ ngữ tân ngữ trong các câu sau, sau đó cho biết đó là COD hay COI theo ví dụ mẫu.",
+      "sourcePage": 18,
+      "grammarTag": "cod_vs_coi",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u08_ex04_i01",
+            "template": "1 Je sais ma leçon. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "COD",
+                  "cod"
+                ]
+              }
+            ],
+            "explanationVi": "'ma leçon' là bổ ngữ trực tiếp (không có giới từ)."
+          },
+          {
+            "id": "a2_u08_ex04_i02",
+            "template": "2 Je vous comprends. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "COD",
+                  "cod"
+                ]
+              }
+            ],
+            "explanationVi": "'vous' là đại từ bổ ngữ trực tiếp."
+          },
+          {
+            "id": "a2_u08_ex04_i03",
+            "template": "3 Elisabeth apporte du café. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "COD",
+                  "cod"
+                ]
+              }
+            ],
+            "explanationVi": "'du café' là bổ ngữ trực tiếp."
+          },
+          {
+            "id": "a2_u08_ex04_i04",
+            "template": "4 Monsieur Maillet parle à mon père. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "COI",
+                  "coi"
+                ]
+              }
+            ],
+            "explanationVi": "'à mon père' có giới từ 'à' nên là COI."
+          },
+          {
+            "id": "a2_u08_ex04_i05",
+            "template": "5 J’aime l’école. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "COD",
+                  "cod"
+                ]
+              }
+            ],
+            "explanationVi": "'l'école' là bổ ngữ trực tiếp."
+          },
+          {
+            "id": "a2_u08_ex04_i06",
+            "template": "6 Le professeur met une bonne note à Jacques. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "COD/COI",
+                  "COD / COI",
+                  "cod/coi"
+                ]
+              }
+            ],
+            "explanationVi": "'une bonne note' là COD, 'à Jacques' là COI."
+          },
+          {
+            "id": "a2_u08_ex04_i07",
+            "template": "7 L’homme offre des fleurs à sa femme. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "COD/COI",
+                  "COD / COI",
+                  "cod/coi"
+                ]
+              }
+            ],
+            "explanationVi": "'des fleurs' là COD, 'à sa femme' là COI."
+          },
+          {
+            "id": "a2_u08_ex04_i08",
+            "template": "8 Les parents expliquent la règle du jeu. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "COD",
+                  "cod"
+                ]
+              }
+            ],
+            "explanationVi": "'la règle du jeu' là COD."
+          },
+          {
+            "id": "a2_u08_ex04_i09",
+            "template": "9 Les grands-parents adorent leurs petits enfants. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "COD",
+                  "cod"
+                ]
+              }
+            ],
+            "explanationVi": "'leurs petits enfants' là COD."
+          },
+          {
+            "id": "a2_u08_ex04_i10",
+            "template": "10 Le chien obéit à son maître. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "COI",
+                  "coi"
+                ]
+              }
+            ],
+            "explanationVi": "'à son maître' có giới từ 'à' nên là COI."
+          },
+          {
+            "id": "a2_u08_ex04_i11",
+            "template": "11 La voisine répond à sa fille. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "COI",
+                  "coi"
+                ]
+              }
+            ],
+            "explanationVi": "'à sa fille' là COI."
+          },
+          {
+            "id": "a2_u08_ex04_i12",
+            "template": "12 Nous prenons le bus de 18h00. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "COD",
+                  "cod"
+                ]
+              }
+            ],
+            "explanationVi": "'le bus de 18h00' là COD."
+          },
+          {
+            "id": "a2_u08_ex04_i13",
+            "template": "13 Vous nous dites des choses intéressantes. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "COI/COD",
+                  "COI / COD",
+                  "coi/cod"
+                ]
+              }
+            ],
+            "explanationVi": "'nous' là COI, 'des choses intéressantes' là COD."
+          },
+          {
+            "id": "a2_u08_ex04_i14",
+            "template": "14 Le coiffeur me coupe les cheveux. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "COI/COD",
+                  "COI / COD",
+                  "coi/cod"
+                ]
+              }
+            ],
+            "explanationVi": "'me' là COI, 'les cheveux' là COD."
+          },
+          {
+            "id": "a2_u08_ex04_i15",
+            "template": "15 Je t’écoute. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "COD",
+                  "cod"
+                ]
+              }
+            ],
+            "explanationVi": "'t'' là đại từ bổ ngữ trực tiếp (COD)."
+          },
+          {
+            "id": "a2_u08_ex04_i16",
+            "template": "16 Vincent leur envoie un mail. ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "COI",
+                  "coi"
+                ]
+              }
+            ],
+            "explanationVi": "'leur' là đại từ bổ ngữ gián tiếp (COI)."
+          }
+        ]
+      },
+      "points": 16,
+      "example": {
+        "promptFr": "1 Je sais ma leçon. COD",
+        "answerFr": "Je sais ma leçon. COD",
+        "noteVi": "Xác định tân ngữ trực tiếp (COD) hay gián tiếp (COI)."
+      }
+    },
+    {
+      "id": "a2_u08_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases avec un COD ou un COI, comme dans l'exemple, puis écoute le CD pour vérifier.",
+      "instructionVi": "Điền một đại từ COD hoặc COI vào câu theo ví dụ mẫu, sau đó nghe CD để kiểm tra.",
+      "sourcePage": 18,
+      "grammarTag": "cod_coi_mixed",
+      "difficulty": 3,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u08_ex05_i01",
+            "template": "1 Mon frère ? Je ___ garde souvent.",
+            "blanks": [
+              {
+                "accepted": [
+                  "le",
+                  "Le"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế 'mon frère' (noun masculine singular) bằng đại từ COD 'le'.",
+            "audioTranscriptFr": "Mon frère ? Je le garde souvent.",
+            "audioStartSec": 8.5,
+            "audioEndSec": 11.26
+          },
+          {
+            "id": "a2_u08_ex05_i02",
+            "template": "2 À mes amis ? Je ___ téléphone, je ne veux pas ___ écrire.",
+            "blanks": [
+              {
+                "accepted": [
+                  "leur"
+                ]
+              },
+              {
+                "accepted": [
+                  "leur"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'leur' vì động từ 'téléphoner' và 'écrire' đi với giới từ 'à' (COI số nhiều).",
+            "audioTranscriptFr": "À mes amis ? Je leur téléphone, je ne veux pas leur écrire.",
+            "audioStartSec": 15.6,
+            "audioEndSec": 20.34
+          },
+          {
+            "id": "a2_u08_ex05_i03",
+            "template": "3 Nos grands-parents ? Nous ___ invitons le dimanche.",
+            "blanks": [
+              {
+                "accepted": [
+                  "les",
+                  "Les"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế 'Nos grands-parents' (plural) bằng đại từ COD 'les'.",
+            "audioTranscriptFr": "Nos grands-parents ? Nous les invitons le dimanche.",
+            "audioStartSec": 24.64,
+            "audioEndSec": 28.62
+          },
+          {
+            "id": "a2_u08_ex05_i04",
+            "template": "4 Bernard ? Vous ___ rencontrez tous les jours à l'école.",
+            "blanks": [
+              {
+                "accepted": [
+                  "le",
+                  "Le"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế 'Bernard' bằng đại từ COD 'le'.",
+            "audioTranscriptFr": "Bernard ? Vous le rencontrez tous les jours à l'école.",
+            "audioStartSec": 33.14,
+            "audioEndSec": 37.02
+          },
+          {
+            "id": "a2_u08_ex05_i05",
+            "template": "5 Christelle ? Tu ___ vois demain.",
+            "blanks": [
+              {
+                "accepted": [
+                  "la",
+                  "La"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế 'Christelle' (feminine singular) bằng đại từ COD 'la'.",
+            "audioTranscriptFr": "Christelle ? Tu la vois demain.",
+            "audioStartSec": 41.42,
+            "audioEndSec": 44.0
+          },
+          {
+            "id": "a2_u08_ex05_i06",
+            "template": "6 À mon copain ? Je ___ offre un Cd pour son anniversaire.",
+            "blanks": [
+              {
+                "accepted": [
+                  "lui",
+                  "Lui"
+                ]
+              }
+            ],
+            "explanationVi": "'offrir à quelqu'un' dùng đại từ COI 'lui'.",
+            "audioTranscriptFr": "À mon copain ? Je lui offre un CD pour son anniversaire.",
+            "audioStartSec": 48.18,
+            "audioEndSec": 52.46
+          },
+          {
+            "id": "a2_u08_ex05_i07",
+            "template": "7 À Marc et Charles ? Nous ___ donnons une réponse demain.",
+            "blanks": [
+              {
+                "accepted": [
+                  "leur",
+                  "Leur"
+                ]
+              }
+            ],
+            "explanationVi": "'donner à quelqu'un' (số nhiều) dùng 'leur'.",
+            "audioTranscriptFr": "À Marc et Charles ? Nous leur donnons une réponse demain.",
+            "audioStartSec": 57.06,
+            "audioEndSec": 61.8
+          },
+          {
+            "id": "a2_u08_ex05_i08",
+            "template": "8 Ton vélo ? Je vais l'___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "essayer",
+                  "Essayer"
+                ]
+              }
+            ],
+            "explanationVi": "Câu này đã có 'l'', phần điền là nguyên thể 'essayer' (Je vais l'essayer).",
+            "audioTranscriptFr": "Ton vélo ? Je vais l'essayer.",
+            "audioStartSec": 65.78,
+            "audioEndSec": 68.38
+          },
+          {
+            "id": "a2_u08_ex05_i09",
+            "template": "9 Aux enfants ? Nous allons ___ offrir un voyage au Parc d'Astérix.",
+            "blanks": [
+              {
+                "accepted": [
+                  "leur",
+                  "Leur"
+                ]
+              }
+            ],
+            "explanationVi": "'offrir à' (số nhiều) dùng 'leur' đứng trước động từ nguyên thể 'offrir'.",
+            "audioTranscriptFr": "Aux enfants ? Nous allons leur offrir un voyage au Parc d'Astérix.",
+            "audioStartSec": 72.88,
+            "audioEndSec": 76.84
+          },
+          {
+            "id": "a2_u08_ex05_i10",
+            "template": "10 Ma nouvelle robe ? Je ___ mets dans l'armoire.",
+            "blanks": [
+              {
+                "accepted": [
+                  "la",
+                  "La"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế 'ma nouvelle robe' bằng đại từ COD 'la'.",
+            "audioTranscriptFr": "Ma nouvelle robe ? Je la mets dans l'armoire.",
+            "audioStartSec": 81.34,
+            "audioEndSec": 84.6
+          },
+          {
+            "id": "a2_u08_ex05_i11",
+            "template": "11 Mon petit chat ? Je l'___ beaucoup !",
+            "blanks": [
+              {
+                "accepted": [
+                  "aime",
+                  "Aime"
+                ]
+              }
+            ],
+            "explanationVi": "Câu này điền động từ 'aime' để tạo thành 'Je l'aime beaucoup'.",
+            "audioTranscriptFr": "Mon petit chat ? Je l'aime beaucoup !",
+            "audioStartSec": 88.94,
+            "audioEndSec": 91.64
+          },
+          {
+            "id": "a2_u08_ex05_i12",
+            "template": "12 À notre tante ? Nous ___ téléphonons tous les dimanches.",
+            "blanks": [
+              {
+                "accepted": [
+                  "lui",
+                  "Lui"
+                ]
+              }
+            ],
+            "explanationVi": "'téléphoner à quelqu'un' dùng đại từ COI 'lui'.",
+            "audioTranscriptFr": "À notre tante ? Nous lui téléphonons tous les dimanches.",
+            "audioStartSec": 95.92,
+            "audioEndSec": 99.78
+          }
+        ]
+      },
+      "points": 12,
+      "cdTrackNumber": 13,
+      "example": {
+        "promptFr": "1 Mon frère ? Je le garde souvent.",
+        "answerFr": "le",
+        "noteVi": "Dùng đại từ COD 'le' thay cho 'mon frère'."
+      },
+      "audioFile": "a2_cd_13.mp3"
+    },
+    {
+      "id": "a2_u08_ex06",
+      "exerciseNumber": 6,
+      "type": "fill_in_blank",
+      "instructionFr": "Écoute le CD, puis écris les phrases que tu entends.",
+      "instructionVi": "Nghe CD, sau đó viết lại các câu bạn nghe được.",
+      "sourcePage": 18,
+      "grammarTag": "dictation_pronouns",
+      "difficulty": 3,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u08_ex06_i01",
+            "template": "1 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu lui donnes des livres.",
+                  "tu lui donnes des livres."
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và chép lại câu.",
+            "audioTranscriptFr": "Tu lui donnes des livres.",
+            "audioStartSec": 8.4,
+            "audioEndSec": 12
+          },
+          {
+            "id": "a2_u08_ex06_i02",
+            "template": "2 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous leur téléphonons.",
+                  "nous leur téléphonons."
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và chép lại câu.",
+            "audioTranscriptFr": "Nous leur téléphonons.",
+            "audioStartSec": 24.4,
+            "audioEndSec": 30.46
+          },
+          {
+            "id": "a2_u08_ex06_i03",
+            "template": "3 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle lui dit bonjour.",
+                  "elle lui dit bonjour."
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và chép lại câu.",
+            "audioTranscriptFr": "Elle lui dit bonjour.",
+            "audioStartSec": 38.1,
+            "audioEndSec": 44.26
+          },
+          {
+            "id": "a2_u08_ex06_i04",
+            "template": "4 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Je t’offre un CD.",
+                  "Je t'offre un CD.",
+                  "je t'offre un cd."
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và chép lại câu.",
+            "audioTranscriptFr": "Je t'offre un CD.",
+            "audioStartSec": 52.32,
+            "audioEndSec": 58.5
+          },
+          {
+            "id": "a2_u08_ex06_i05",
+            "template": "5 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Vous nous téléphonez ce soir.",
+                  "vous nous téléphonez ce soir."
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và chép lại câu.",
+            "audioTranscriptFr": "Vous nous téléphonez ce soir.",
+            "audioStartSec": 66.62,
+            "audioEndSec": 73.92
+          },
+          {
+            "id": "a2_u08_ex06_i06",
+            "template": "6 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Mes parents m’interdisent de sortir.",
+                  "Mes parents m'interdisent de sortir.",
+                  "mes parents m'interdisent de sortir."
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và chép lại câu.",
+            "audioTranscriptFr": "Mes parents m'interdisent de sortir.",
+            "audioStartSec": 82.38,
+            "audioEndSec": 91.82
+          }
+        ]
+      },
+      "points": 6,
+      "cdTrackNumber": 14,
+      "audioFile": "a2_cd_14.mp3"
+    }
+  ]
+}

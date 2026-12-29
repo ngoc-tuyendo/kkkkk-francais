@@ -1,0 +1,1089 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u18",
+  "unitNumber": 18,
+  "moduleId": "a2_m03",
+  "titleFr": "N'importe (qui, quoi, quel, lequel, quand, où, comment)",
+  "titleVi": "Cấu trúc N'importe (bất cứ ai, gì, lúc nào, ở đâu...)",
+  "subtitleVi": "Cấu trúc N'importe (bất cứ ai, gì, lúc nào, ở đâu...)",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    43,
+    44
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_pronouns",
+    "concept_communication"
+  ],
+  "prerequisiteUnitIds": [
+    "a2_u02",
+    "a2_u17"
+  ],
+  "nextInSpiralUnitIds": [],
+  "autoEvaluationIds": [],
+  "grammarLesson": {
+    "summaryVi": "Unit này hướng dẫn cách sử dụng các đại từ, tính từ và trạng từ đi kèm với 'n'importe' để chỉ sự bất định (bất cứ ai, bất cứ cái gì, bất cứ đâu...).",
+    "tables": [],
+    "rules": [
+      {
+        "id": "a2_u18_rule_01",
+        "kind": "rule",
+        "bodyFr": "N'importe qui désigne une personne indéfinie (tout le monde). N'importe quoi désigne une chose ou une autre et se met toujours après le verbe.",
+        "bodyVi": "'N'importe qui' chỉ một người bất kỳ (mọi người). 'N'importe quoi' chỉ một vật bất kỳ và luôn đứng sau động từ.",
+        "titleFr": "N'importe qui / quoi",
+        "titleVi": "N'importe qui / quoi (Đại từ bất định)",
+        "examples": [
+          {
+            "fr": "La porte n'est pas fermé, n'importe qui peut entendre.",
+            "vi": "Cửa không khóa, bất cứ ai cũng có thể nghe thấy."
+          },
+          {
+            "fr": "Je peux manger n'importe quoi je ne suis jamais malade.",
+            "vi": "Tôi có thể ăn bất cứ thứ gì, tôi chẳng bao giờ bị ốm."
+          }
+        ]
+      },
+      {
+        "id": "a2_u18_rule_02",
+        "kind": "rule",
+        "bodyFr": "Ils s'accordent avec le nom qu'ils désignent.",
+        "bodyVi": "Các tính từ này hòa hợp giống và số với danh từ đi sau.",
+        "titleFr": "N'importe quel / quelle / quels / quelles",
+        "titleVi": "N'importe quel... (Tính từ bất định)",
+        "examples": [
+          {
+            "fr": "Tu peux venir à n'importe quelle heure.",
+            "vi": "Bạn có thể đến vào bất cứ giờ nào."
+          }
+        ]
+      },
+      {
+        "id": "a2_u18_rule_03",
+        "kind": "rule",
+        "bodyFr": "Ils remplacent un nom qui précède.",
+        "bodyVi": "Chúng thay thế cho một danh từ đã nhắc đến trước đó.",
+        "titleFr": "N'importe lequel / laquelle / lesquels / lesquelles",
+        "titleVi": "N'importe lequel... (Đại từ bất định thay thế)",
+        "examples": [
+          {
+            "fr": "Ces deux bus vont en ville, tu peux prendre n'importe lequel.",
+            "vi": "Hai xe buýt này đều vào thành phố, bạn có thể đi bất cứ chiếc nào."
+          }
+        ]
+      },
+      {
+        "id": "a2_u18_rule_04",
+        "kind": "rule",
+        "bodyFr": "N'importe quand indique un temps indéfini, n'importe où un lieu indéfini, n'importe comment une manière indéfini.",
+        "bodyVi": "Chỉ thời gian, địa điểm hoặc cách thức không xác định.",
+        "titleFr": "N'importe quand / où / comment",
+        "titleVi": "N'importe quand / où / comment (Trạng từ bất định)",
+        "examples": [
+          {
+            "fr": "Il ne sait pas nager, il nage n'importe comment.",
+            "vi": "Anh ấy không biết bơi, anh ấy bơi một cách bừa bãi."
+          }
+        ]
+      },
+      {
+        "id": "a2_u18_rule_05",
+        "kind": "tip_vi",
+        "bodyFr": "Attention à bien accorder 'n'importe quel/le/s' avec le genre et le nombre du nom qui suit, et à utiliser 'n'importe lequel/laquelle' pour remplacer un nom déjà mentionné.",
+        "bodyVi": "Hãy chú ý sự hòa hợp giống số của tính từ 'n'importe quel' với danh từ theo sau, tránh nhầm lẫn với đại từ thay thế 'n'importe lequel'.",
+        "titleFr": "Conseil pour les Vietnamiens",
+        "titleVi": "Mẹo ghi nhớ cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u18_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec n'importe qui ou n'importe quoi.",
+      "instructionVi": "Hoàn thành các câu với n'importe qui hoặc n'importe quoi.",
+      "sourcePage": 43,
+      "grammarTag": "n_importe_qui_quoi",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u18_ex01_i01",
+            "template": "Il achète vraiment ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe quoi",
+                  "n’importe quoi"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'n'importe quoi' vì chỉ vật mua bừa bãi."
+          },
+          {
+            "id": "a2_u18_ex01_i02",
+            "template": "___ peut entrer ici.",
+            "blanks": [
+              {
+                "accepted": [
+                  "N'importe qui",
+                  "N’importe qui"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'n'importe qui' làm chủ ngữ chỉ người."
+          },
+          {
+            "id": "a2_u18_ex01_i03",
+            "template": "Marc ne parle pas avec ___ devant les enfants.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe qui",
+                  "n’importe qui"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'n'importe qui' chỉ người."
+          },
+          {
+            "id": "a2_u18_ex01_i04",
+            "template": "Ils ne disent pas ___ devant les enfants.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe quoi",
+                  "n’importe quoi"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'n'importe quoi' chỉ lời nói vô căn cứ."
+          },
+          {
+            "id": "a2_u18_ex01_i05",
+            "template": "Elle peut inviter ___ à cette soirée.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe qui",
+                  "n’importe qui"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'n'importe qui' chỉ người được mời."
+          },
+          {
+            "id": "a2_u18_ex01_i06",
+            "template": "Elle fait ___ pour se rendre intéressante.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe quoi",
+                  "n’importe quoi"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'n'importe quoi' chỉ hành động vô nghĩa."
+          },
+          {
+            "id": "a2_u18_ex01_i07",
+            "template": "Ils répondent ___ au professeur.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe quoi",
+                  "n’importe quoi"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'n'importe quoi' chỉ câu trả lời bừa bãi."
+          },
+          {
+            "id": "a2_u18_ex01_i08",
+            "template": "C'est vraiment ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe quoi",
+                  "n’importe quoi"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'n'importe quoi' để cảm thán một điều vô lý."
+          }
+        ]
+      },
+      "points": 8
+    },
+    {
+      "id": "a2_u18_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases avec n'importe quand, n'importe comment, n'importe où, n'importe qui ou n'importe quoi.",
+      "instructionVi": "Hoàn thành câu với n'importe quand, n'importe comment, n'importe où, n'importe qui hoặc n'importe quoi.",
+      "sourcePage": 43,
+      "grammarTag": "n_importe_adverbs",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u18_ex02_i01",
+            "template": "Tu peux venir ___, je suis toujours à la maison.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe quand",
+                  "n’importe quand"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'n'importe quand' chỉ thời gian bất kỳ."
+          },
+          {
+            "id": "a2_u18_ex02_i02",
+            "template": "Il dort ___ sans problème.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe où",
+                  "n’importe où"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'n'importe où' chỉ địa điểm ngủ bất kỳ."
+          },
+          {
+            "id": "a2_u18_ex02_i03",
+            "template": "Il ne travaille bien, il fait les choses ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe comment",
+                  "n’importe comment"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'n'importe comment' chỉ cách thức làm việc cẩu thả."
+          },
+          {
+            "id": "a2_u18_ex02_i04",
+            "template": "Il sort et il va ___ avec ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe où",
+                  "n’importe où"
+                ]
+              },
+              {
+                "accepted": [
+                  "n'importe qui",
+                  "n’importe qui"
+                ]
+              }
+            ],
+            "explanationVi": "Kết hợp 'n'importe où' (địa điểm) và 'n'importe qui' (người đồng hành)."
+          },
+          {
+            "id": "a2_u18_ex02_i05",
+            "template": "Tu peux lui demander ___, il sera toujours d'accord.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe quoi",
+                  "n’importe quoi"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'n'importe quoi' chỉ việc hỏi bất cứ điều gì."
+          },
+          {
+            "id": "a2_u18_ex02_i06",
+            "template": "Je suis libre ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe quand",
+                  "n’importe quand"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'n'importe quand' chỉ thời gian rảnh."
+          },
+          {
+            "id": "a2_u18_ex02_i07",
+            "template": "On peut se voir ___ car je peux venir en voiture.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe où",
+                  "n’importe où"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'n'importe où' chỉ địa điểm gặp mặt."
+          },
+          {
+            "id": "a2_u18_ex02_i08",
+            "template": "Elle s'habille ___ et ne s'intéresse pas à la mode.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe comment",
+                  "n’importe comment"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'n'importe comment' chỉ cách ăn mặc tùy tiện."
+          }
+        ]
+      },
+      "points": 8
+    },
+    {
+      "id": "a2_u18_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases avec n'importe quel / quels / quelle / quelles.",
+      "instructionVi": "Hoàn thành câu với n'importe quel / quels / quelle / quelles.",
+      "sourcePage": 43,
+      "grammarTag": "n_importe_quel",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u18_ex03_i01",
+            "template": "Vous pouvez demander à ___ vendeur.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe quel",
+                  "n’importe quel"
+                ]
+              }
+            ],
+            "explanationVi": "'vendeur' là danh từ giống đực số ít nên dùng 'n'importe quel'."
+          },
+          {
+            "id": "a2_u18_ex03_i02",
+            "template": "Il est difficile et ne mange pas ___ plat.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe quel",
+                  "n’importe quel"
+                ]
+              }
+            ],
+            "explanationVi": "'plat' là danh từ giống đực số ít."
+          },
+          {
+            "id": "a2_u18_ex03_i03",
+            "template": "Les filles achètent ___ journaux.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe quels",
+                  "n’importe quels"
+                ]
+              }
+            ],
+            "explanationVi": "'journaux' là danh từ giống đực số nhiều."
+          },
+          {
+            "id": "a2_u18_ex03_i04",
+            "template": "Vous pouvez acheter vos billets dans ___ agence.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe quelle",
+                  "n’importe quelle"
+                ]
+              }
+            ],
+            "explanationVi": "'agence' là danh từ giống cái số ít."
+          },
+          {
+            "id": "a2_u18_ex03_i05",
+            "template": "Prends ___ assiettes !",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe quelles",
+                  "n’importe quelles"
+                ]
+              }
+            ],
+            "explanationVi": "'assiettes' là danh từ giống cái số nhiều."
+          },
+          {
+            "id": "a2_u18_ex03_i06",
+            "template": "Elles achètent ___ produits.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe quels",
+                  "n’importe quels"
+                ]
+              }
+            ],
+            "explanationVi": "'produits' là danh từ giống đực số nhiều."
+          },
+          {
+            "id": "a2_u18_ex03_i07",
+            "template": "Tu ne peux pas mettre ___ veste.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe quelle",
+                  "n’importe quelle"
+                ]
+              }
+            ],
+            "explanationVi": "'veste' là danh từ giống cái số ít."
+          },
+          {
+            "id": "a2_u18_ex03_i08",
+            "template": "Offre-lui ___ livre, il adore lire !",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe quel",
+                  "n’importe quel"
+                ]
+              }
+            ],
+            "explanationVi": "'livre' là danh từ giống đực số ít."
+          },
+          {
+            "id": "a2_u18_ex03_i09",
+            "template": "Ils ne veulent pas acheter ___ maison !",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe quelle",
+                  "n’importe quelle"
+                ]
+              }
+            ],
+            "explanationVi": "'maison' là danh từ giống cái số ít."
+          },
+          {
+            "id": "a2_u18_ex03_i10",
+            "template": "Choisis ___ hôtel.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe quel",
+                  "n’importe quel"
+                ]
+              }
+            ],
+            "explanationVi": "'hôtel' là danh từ giống đực số ít bắt đầu bằng nguyên âm."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a2_u18_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Réécris les phrases de l'exercice 3 avec n'importe lequel / lesquels / laquelle / lesquelles, comme dans l'exemple.",
+      "instructionVi": "Viết lại các câu ở bài tập 3 sử dụng n'importe lequel / lesquels / laquelle / lesquelles giống như ví dụ.",
+      "sourcePage": 44,
+      "grammarTag": "n_importe_lequel",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u18_ex04_i01",
+            "template": "Vous pouvez demander à ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe lequel",
+                  "n’importe lequel"
+                ]
+              }
+            ],
+            "explanationVi": "Thay cho 'vendeur' (mục 1 bài 3)."
+          },
+          {
+            "id": "a2_u18_ex04_i02",
+            "template": "Il est difficile et ne mange pas ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe lequel",
+                  "n’importe lequel"
+                ]
+              }
+            ],
+            "explanationVi": "Thay cho 'plat' (mục 2 bài 3)."
+          },
+          {
+            "id": "a2_u18_ex04_i03",
+            "template": "Les filles achètent ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe lesquels",
+                  "n’importe lesquels"
+                ]
+              }
+            ],
+            "explanationVi": "Thay cho 'journaux' (mục 3 bài 3)."
+          },
+          {
+            "id": "a2_u18_ex04_i04",
+            "template": "Vous pouvez acheter vos billets dans ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe laquelle",
+                  "n’importe laquelle"
+                ]
+              }
+            ],
+            "explanationVi": "Thay cho 'agence' (mục 4 bài 3)."
+          },
+          {
+            "id": "a2_u18_ex04_i05",
+            "template": "Prends ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe lesquelles",
+                  "n’importe lesquelles"
+                ]
+              }
+            ],
+            "explanationVi": "Thay cho 'assiettes' (mục 5 bài 3)."
+          },
+          {
+            "id": "a2_u18_ex04_i06",
+            "template": "Elles achètent ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe lesquels",
+                  "n’importe lesquels"
+                ]
+              }
+            ],
+            "explanationVi": "Thay cho 'produits' (mục 6 bài 3)."
+          },
+          {
+            "id": "a2_u18_ex04_i07",
+            "template": "Tu ne peux pas mettre ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe laquelle",
+                  "n’importe laquelle"
+                ]
+              }
+            ],
+            "explanationVi": "Thay cho 'veste' (mục 7 bài 3)."
+          },
+          {
+            "id": "a2_u18_ex04_i08",
+            "template": "Offre-lui ___, il adore lire !",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe lequel",
+                  "n’importe lequel"
+                ]
+              }
+            ],
+            "explanationVi": "Thay cho 'livre' (mục 8 bài 3)."
+          },
+          {
+            "id": "a2_u18_ex04_i09",
+            "template": "Ils ne veulent pas acheter ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe laquelle",
+                  "n’importe laquelle"
+                ]
+              }
+            ],
+            "explanationVi": "Thay cho 'maison' (mục 9 bài 3)."
+          },
+          {
+            "id": "a2_u18_ex04_i10",
+            "template": "Choisis ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe lequel",
+                  "n’importe lequel"
+                ]
+              }
+            ],
+            "explanationVi": "Thay cho 'hôtel' (mục 10 bài 3)."
+          }
+        ]
+      },
+      "points": 10,
+      "example": {
+        "promptFr": "Vous pouvez demander à n'importe quel vendeur.",
+        "answerFr": "Vous pouvez demander à n'importe lequel.",
+        "noteVi": "Thay thế danh từ 'vendeur' (giống đực số ít) bằng đại từ 'n'importe lequel'."
+      }
+    },
+    {
+      "id": "a2_u18_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec n'importe lequel / lesquels / laquelle / lesquelles.",
+      "instructionVi": "Hoàn thành câu với n'importe lequel / lesquels / laquelle / lesquelles.",
+      "sourcePage": 44,
+      "grammarTag": "n_importe_lequel_practice",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u18_ex05_i01",
+            "template": "Il veut un chien, mais il ne veut pas ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe lequel",
+                  "n’importe lequel"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'chien' (giống đực số ít)."
+          },
+          {
+            "id": "a2_u18_ex05_i02",
+            "template": "J'achète des romans policiers mais pas ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe lesquels",
+                  "n’importe lesquels"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'romans policiers' (giống đực số nhiều)."
+          },
+          {
+            "id": "a2_u18_ex05_i03",
+            "template": "Tu peux prendre ___, elle va la mettre.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe laquelle",
+                  "n’importe laquelle"
+                ]
+              }
+            ],
+            "explanationVi": "Dựa vào đại từ 'la' phía sau chỉ danh từ giống cái số ít."
+          },
+          {
+            "id": "a2_u18_ex05_i04",
+            "template": "Elle a pris rendez-vous chez le dentiste, mais pas ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe lequel",
+                  "n’importe lequel"
+                ]
+              }
+            ],
+            "explanationVi": "Thay cho 'rendez-vous' hoặc chỉ nha sĩ cụ thể."
+          },
+          {
+            "id": "a2_u18_ex05_i05",
+            "template": "Ce matin, elle n'a pas eu le temps de choisir ses gants, elle a mis ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe lesquels",
+                  "n’importe lesquels"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'ses gants' (giống đực số nhiều)."
+          },
+          {
+            "id": "a2_u18_ex05_i06",
+            "template": "N'oublie pas les biscottes ! Prends ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe lesquelles",
+                  "n’importe lesquelles"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'biscottes' (giống cái số nhiều)."
+          },
+          {
+            "id": "a2_u18_ex05_i07",
+            "template": "Je veux regarder un film, choisis ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe lequel",
+                  "n’importe lequel"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'un film' (giống đực số ít)."
+          },
+          {
+            "id": "a2_u18_ex05_i08",
+            "template": "Béatrice veut acheter une voiture mais pas ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe laquelle",
+                  "n’importe laquelle"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'voiture' (giống cái số ít)."
+          },
+          {
+            "id": "a2_u18_ex05_i09",
+            "template": "Ils ont pris ___ mais je leur avais dit pas ceux-là.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe lesquels",
+                  "n’importe lesquels"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng đại từ số nhiều giống đực."
+          },
+          {
+            "id": "a2_u18_ex05_i10",
+            "template": "Ouvre la fenêtre s'il te plaît... ___, merci.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe laquelle",
+                  "n’importe laquelle"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'la fenêtre' (giống cái số ít)."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a2_u18_ex06",
+      "exerciseNumber": 6,
+      "type": "fill_in_blank",
+      "instructionFr": "Répondez aux questions avec les mots proposés.",
+      "instructionVi": "Trả lời các câu hỏi bằng các từ cho sẵn.",
+      "sourcePage": 44,
+      "grammarTag": "n_importe_responses",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u18_ex06_i01",
+            "template": "Quelles fleurs lui font plaisir ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe lesquelles",
+                  "N’importe lesquelles",
+                  "n’importe lesquelles"
+                ]
+              }
+            ],
+            "explanationVi": "Trả lời cho 'Quelles fleurs' (giống cái số nhiều)."
+          },
+          {
+            "id": "a2_u18_ex06_i02",
+            "template": "Je téléphone à l'accueil, dois-je demander à parler à quelqu'un en particulier ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe qui",
+                  "N’importe qui",
+                  "n’importe qui"
+                ]
+              }
+            ],
+            "explanationVi": "Trả lời về người ('quelqu'un')."
+          },
+          {
+            "id": "a2_u18_ex06_i03",
+            "template": "Que veux-tu manger ce soir ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe quoi",
+                  "N’importe quoi",
+                  "n’importe quoi"
+                ]
+              }
+            ],
+            "explanationVi": "Trả lời cho câu hỏi 'Que veux-tu' (vật/đồ ăn)."
+          },
+          {
+            "id": "a2_u18_ex06_i04",
+            "template": "Quel film choisissons-nous de voir ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe lequel",
+                  "N’importe lequel",
+                  "n’importe lequel"
+                ]
+              }
+            ],
+            "explanationVi": "Trả lời cho 'Quel film' (giống đực số ít)."
+          },
+          {
+            "id": "a2_u18_ex06_i05",
+            "template": "Quels fruits voulez-vous acheter ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe lesquels",
+                  "N’importe lesquels",
+                  "n’importe lesquels"
+                ]
+              }
+            ],
+            "explanationVi": "Trả lời cho 'Quels fruits' (giống đực số nhiều)."
+          },
+          {
+            "id": "a2_u18_ex06_i06",
+            "template": "Laquelle de ces voiture de courses veux-tu conduire ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe laquelle",
+                  "N’importe laquelle",
+                  "n’importe laquelle"
+                ]
+              }
+            ],
+            "explanationVi": "Trả lời cho 'Laquelle' (giống cái số ít)."
+          }
+        ]
+      },
+      "points": 6
+    },
+    {
+      "id": "a2_u18_ex07",
+      "exerciseNumber": 7,
+      "type": "fill_in_blank",
+      "instructionFr": "Complétez les phrases avec les adjectifs et pronoms vus dans cette unité.",
+      "instructionVi": "Hoàn thành các câu với tính từ và đại từ đã học trong bài.",
+      "sourcePage": 44,
+      "grammarTag": "n_importe_review",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u18_ex07_i01",
+            "template": "Il fait ___ sans penser aux conséquences.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe quoi",
+                  "n’importe quoi"
+                ]
+              }
+            ],
+            "explanationVi": "Hành động bừa bãi, không suy nghĩ."
+          },
+          {
+            "id": "a2_u18_ex07_i02",
+            "template": "Je ne veux pas lire ___ livre.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe quel",
+                  "n’importe quel"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ bổ nghĩa cho 'livre' (giống đực số ít)."
+          },
+          {
+            "id": "a2_u18_ex07_i03",
+            "template": "Elle aime les livres, elle lit ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe lesquels",
+                  "n’importe lesquels"
+                ]
+              }
+            ],
+            "explanationVi": "Đại từ thay thế cho 'les livres' (giống đực số nhiều)."
+          },
+          {
+            "id": "a2_u18_ex07_i04",
+            "template": "Nous n'avons pas d'horaire, vous pouvez venir ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe quand",
+                  "n’importe quand"
+                ]
+              }
+            ],
+            "explanationVi": "Trạng từ chỉ thời gian bất kỳ."
+          },
+          {
+            "id": "a2_u18_ex07_i05",
+            "template": "Tu peux les ranger ___, l'ordre n'a aucune importance.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe comment",
+                  "n’importe comment"
+                ]
+              }
+            ],
+            "explanationVi": "Trạng từ chỉ cách thức tùy tiện."
+          },
+          {
+            "id": "a2_u18_ex07_i06",
+            "template": "___ peut réussir, il suffit de le vouloir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "N'importe qui",
+                  "N’importe qui"
+                ]
+              }
+            ],
+            "explanationVi": "Chủ ngữ chỉ người."
+          },
+          {
+            "id": "a2_u18_ex07_i07",
+            "template": "Elle achète ___ sans réfléchir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe quoi",
+                  "n’importe quoi"
+                ]
+              }
+            ],
+            "explanationVi": "Mua sắm vô tội vạ."
+          },
+          {
+            "id": "a2_u18_ex07_i08",
+            "template": "Ils n'ont pas envie d'aller ___ en vacances.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe où",
+                  "n’importe où"
+                ]
+              }
+            ],
+            "explanationVi": "Trạng từ chỉ địa điểm."
+          },
+          {
+            "id": "a2_u18_ex07_i09",
+            "template": "Ils invitent seulement des gens bien, ils n'invitent pas ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe qui",
+                  "n’importe qui"
+                ]
+              }
+            ],
+            "explanationVi": "Chỉ người không quen biết/bừa bãi."
+          },
+          {
+            "id": "a2_u18_ex07_i10",
+            "template": "Vous pouvez prendre ___ voiture d'occasion, vous aurez toujours des problèmes.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe quelle",
+                  "n’importe quelle"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ bổ nghĩa cho 'voiture' (giống cái số ít)."
+          },
+          {
+            "id": "a2_u18_ex07_i11",
+            "template": "Elle collectionne les bouteilles mais pas ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe lesquelles",
+                  "n’importe lesquelles"
+                ]
+              }
+            ],
+            "explanationVi": "Đại từ thay thế cho 'les bouteilles' (giống cái số nhiều)."
+          },
+          {
+            "id": "a2_u18_ex07_i12",
+            "template": "Avec ce billet vous pouvez voyager ___ en Europe pendant deux semaines.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe où",
+                  "n’importe où"
+                ]
+              }
+            ],
+            "explanationVi": "Đi bất cứ đâu ở châu Âu."
+          },
+          {
+            "id": "a2_u18_ex07_i13",
+            "template": "Il faut bien choisir les plantes à mettre dans ton jardin, tu ne peux pas y mettre ___.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe lesquelles",
+                  "n’importe lesquelles"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'les plantes' (giống cái số nhiều)."
+          },
+          {
+            "id": "a2_u18_ex07_i14",
+            "template": "Tu m'achètes une revue ? ___ !",
+            "blanks": [
+              {
+                "accepted": [
+                  "n'importe laquelle",
+                  "N’importe laquelle",
+                  "n’importe laquelle"
+                ]
+              }
+            ],
+            "explanationVi": "Đại từ thay thế cho 'une revue' (giống cái số ít)."
+          }
+        ]
+      },
+      "points": 14
+    }
+  ]
+}

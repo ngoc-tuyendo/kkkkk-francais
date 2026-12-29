@@ -1,0 +1,835 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u26",
+  "unitNumber": 26,
+  "moduleId": "a2_m05",
+  "titleFr": "Raconter au passé : imparfait et passé composé",
+  "titleVi": "Kể chuyện trong quá khứ: phối hợp Imparfait & Passé composé",
+  "subtitleVi": "Ôn tập và sử dụng kết hợp giữa thì Quá khứ chưa hoàn thành (imparfait) và Quá khứ hoàn thành (passé composé) để kể chuyện.",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    61,
+    62,
+    63,
+    95
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_tenses",
+    "concept_communication"
+  ],
+  "prerequisiteUnitIds": [
+    "a2_u09",
+    "a2_u21",
+    "a2_u25"
+  ],
+  "nextInSpiralUnitIds": [
+    "b1_u03",
+    "b2_u01"
+  ],
+  "autoEvaluationIds": [
+    "a2_ae_09",
+    "a2_ae_10"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Để kể lại một sự việc trong quá khứ, chúng ta thường kết hợp passé composé và imparfait. Passé composé dùng để kể các hành động chính, trong khi imparfait dùng để tạo bối cảnh, hoàn cảnh hoặc thói quen.",
+    "tables": [],
+    "rules": [
+      {
+        "id": "a2_u26_rule_01",
+        "kind": "rule",
+        "bodyFr": "Il raconte des actions. Ex: Il a allumé la radio et il s'est assis.",
+        "bodyVi": "Dùng để kể lại các hành động chính xảy ra và kết thúc trong quá khứ.",
+        "titleFr": "Le passé-composé",
+        "titleVi": "Thì Quá khứ hoàn thành (Passé composé)",
+        "examples": [
+          {
+            "fr": "Il a allumé la radio et il s'est assis.",
+            "vi": "Anh ấy đã bật đài lên và ngồi xuống.",
+            "highlight": "a allumé"
+          }
+        ]
+      },
+      {
+        "id": "a2_u26_rule_02",
+        "kind": "rule",
+        "bodyFr": "Il donne les circonstances, le cadre de l'action ou décrit une habitude.",
+        "bodyVi": "Dùng để đưa ra bối cảnh, hoàn cảnh của hành động hoặc miêu tả một thói quen trong quá khứ.",
+        "titleFr": "L'imparfait",
+        "titleVi": "Thì Quá khứ chưa hoàn thành (Imparfait)",
+        "examples": [
+          {
+            "fr": "Ce jour-là il faisait beau et j'étais content.",
+            "vi": "Hôm đó trời đẹp và tôi rất vui.",
+            "highlight": "faisait"
+          },
+          {
+            "fr": "Quand j'étais jeune, j'allais tous les ans en vacances chez mon oncle Jules.",
+            "vi": "Khi tôi còn trẻ, năm nào tôi cũng đi nghỉ hè ở nhà chú Jules.",
+            "highlight": "j'allais"
+          }
+        ]
+      },
+      {
+        "id": "a2_u26_rule_03",
+        "kind": "tip_vi",
+        "bodyFr": "En règle générale, les actions principales sont décrites au passé composé et les actions secondaires (cadre, météo, sentiments) sont décrites à l'imparfait.",
+        "bodyVi": "Quy tắc vàng: Hành động chính (cắt đứt dòng thời gian) dùng Passé composé; bối cảnh, thời tiết, trạng thái cảm xúc, thói quen dùng Imparfait.",
+        "titleFr": "Conseil pour les Vietnamiens",
+        "titleVi": "Mẹo ghi nhớ cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u26_ex01",
+      "exerciseNumber": 1,
+      "type": "categorize",
+      "instructionFr": "Souligne les verbes au passé composé et à l'imparfait, puis classe-les dans la bonne colonne.",
+      "instructionVi": "Gạch chân các động từ ở thì passé composé và imparfait, sau đó phân loại vào đúng cột.",
+      "sourcePage": 61,
+      "grammarTag": "imparfait_vs_passe_compose",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "categories": [
+          {
+            "id": "action",
+            "titleFr": "ACTION",
+            "subtitleVi": "Hành động chính (Passé composé)"
+          },
+          {
+            "id": "cadre",
+            "titleFr": "CADRE",
+            "subtitleVi": "Bối cảnh / Trạng thái (Imparfait)"
+          }
+        ],
+        "items": [
+          {
+            "id": "a2_u26_ex01_i01",
+            "text": "est allée",
+            "categoryId": "action",
+            "explanationVi": "Động từ chỉ hành động di chuyển cụ thể."
+          },
+          {
+            "id": "a2_u26_ex01_i02",
+            "text": "a allumé",
+            "categoryId": "action",
+            "explanationVi": "Hành động bật lò sưởi hoàn tất."
+          },
+          {
+            "id": "a2_u26_ex01_i03",
+            "text": "s’est préparé",
+            "categoryId": "action",
+            "explanationVi": "Hành động chuẩn bị."
+          },
+          {
+            "id": "a2_u26_ex01_i04",
+            "text": "s’est installé",
+            "categoryId": "action",
+            "explanationVi": "Hành động ngồi vào bàn."
+          },
+          {
+            "id": "a2_u26_ex01_i05",
+            "text": "a pris",
+            "categoryId": "action",
+            "explanationVi": "Hành động cầm lấy."
+          },
+          {
+            "id": "a2_u26_ex01_i06",
+            "text": "a ouvert",
+            "categoryId": "action",
+            "explanationVi": "Hành động mở tờ báo."
+          },
+          {
+            "id": "a2_u26_ex01_i07",
+            "text": "a lu",
+            "categoryId": "action",
+            "explanationVi": "Hành động đọc báo."
+          },
+          {
+            "id": "a2_u26_ex01_i08",
+            "text": "s’est habillé",
+            "categoryId": "action",
+            "explanationVi": "Hành động mặc quần áo."
+          },
+          {
+            "id": "a2_u26_ex01_i09",
+            "text": "a sonné",
+            "categoryId": "action",
+            "explanationVi": "Hành động chuông reo (cắt ngang)."
+          },
+          {
+            "id": "a2_u26_ex01_i10",
+            "text": "a regardé",
+            "categoryId": "action",
+            "explanationVi": "Hành động nhìn ra cửa sổ."
+          },
+          {
+            "id": "a2_u26_ex01_i11",
+            "text": "a décidé",
+            "categoryId": "action",
+            "explanationVi": "Hành động đưa ra quyết định."
+          },
+          {
+            "id": "a2_u26_ex01_i12",
+            "text": "s’est mise",
+            "categoryId": "action",
+            "explanationVi": "Hành động bắt đầu làm việc."
+          },
+          {
+            "id": "a2_u26_ex01_i13",
+            "text": "faisait",
+            "categoryId": "cadre",
+            "explanationVi": "Miêu tả thời tiết (bối cảnh)."
+          },
+          {
+            "id": "a2_u26_ex01_i14",
+            "text": "était",
+            "categoryId": "cadre",
+            "explanationVi": "Miêu tả trạng thái quần áo / màu sắc."
+          },
+          {
+            "id": "a2_u26_ex01_i15",
+            "text": "étaient",
+            "categoryId": "cadre",
+            "explanationVi": "Miêu tả vị trí đồ vật ở quá khứ."
+          },
+          {
+            "id": "a2_u26_ex01_i16",
+            "text": "avait",
+            "categoryId": "cadre",
+            "explanationVi": "Miêu tả đặc điểm của bầu trời."
+          }
+        ]
+      },
+      "points": 12
+    },
+    {
+      "id": "a2_u26_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Souligne les verbes au présent, puis réécris le texte au passé en choisissant pour chaque verbe l'imparfait ou le passé composé.",
+      "instructionVi": "Gạch chân các động từ ở thì hiện tại, sau đó viết lại đoạn văn ở quá khứ, chọn imparfait hoặc passé composé cho phù hợp.",
+      "sourcePage": 61,
+      "grammarTag": "rewrite_past_tense",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u26_ex02_i01",
+            "template": "___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Martine est sortie du taxi avec deux grosses valises. Elle est entrée dans son immeuble et a appelé l’ascenseur. Ce jour-là, elle était très fatiguée mais ressentait de la joie à être de nouveau chez elle. Pendant qu’elle attendait l’ascenseur, elle a entendu crié. Puis, des gens ont commencé à déplacer des meubles, à parler fort… puis un bébé s’est mis à hurler… Enfin elle a compris : ses voisins déménageaient. Elle a pris ses valises et est montée à pied par l’escalier. En croisant ses voisins qui habitaient là depuis vingt ans, elle a éprouvé un peu de tristesse…"
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển toàn bộ đoạn văn từ hiện tại sang quá khứ: hành động chính dùng passé composé, trạng thái và hành động kéo dài dùng imparfait."
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "a2_u26_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Mets le texte au passé.",
+      "instructionVi": "Chuyển đoạn văn sang thì quá khứ.",
+      "sourcePage": 62,
+      "grammarTag": "text_transformation",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u26_ex03_i01",
+            "template": "___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Monsieur Dupond était un vieil homme qui habitait seul dans un immeuble du Marais. Il était courtois et avait beaucoup d’amis. Il n’était pas grand. Un jour, pendant qu’il faisait ses courses, il a eu un idée. Il a décidé d’acheter un billet de loterie. Il est allé l’acheter et est rentré chez lui. Il a mangé. Quand il a entendu le résultat du tirage, il a réalisé qu’il avait le billet gagnant. À ce moment, il a décidé d’acheter une île et d’y passer la fin de ses jours."
+                ]
+              }
+            ],
+            "explanationVi": "Các miêu tả tính chất, thói quen dùng imparfait (était, habitait, avait), còn các hành động xảy ra tiếp nối dùng passé composé (a eu, a décidé, est allé)."
+          }
+        ]
+      },
+      "points": 1,
+      "example": {
+        "promptFr": "Monsieur Dupond est un vieil homme...",
+        "answerFr": "Monsieur Dupond était un vieil homme...",
+        "noteVi": "Ví dụ mẫu chuyển động từ đầu tiên sang imparfait."
+      }
+    },
+    {
+      "id": "a2_u26_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases comme dans l'exemple.",
+      "instructionVi": "Hoàn thành các câu theo ví dụ.",
+      "sourcePage": 62,
+      "grammarTag": "fill_blanks_past",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u26_ex04_i01",
+            "template": "Ce matin, ___ (prendre) le métro parce qu'il ___ (avoir) trop de circulation.",
+            "blanks": [
+              {
+                "accepted": [
+                  "j’ai pris",
+                  "j'ai pris"
+                ]
+              },
+              {
+                "accepted": [
+                  "avait"
+                ]
+              }
+            ],
+            "explanationVi": "Hành động đi metro dùng passé composé (j'ai pris), lý do giao thông đông đúc dùng imparfait (avait)."
+          },
+          {
+            "id": "a2_u26_ex04_i02",
+            "template": "Hier soir, ___ (aller) au lit tôt parce qu'il ___ (être) fatigué.",
+            "blanks": [
+              {
+                "accepted": [
+                  "il est allé",
+                  "est allé",
+                  "je suis allé",
+                  "tu es allé"
+                ]
+              },
+              {
+                "accepted": [
+                  "il était",
+                  "j'étais",
+                  "tu étais",
+                  "était"
+                ]
+              }
+            ],
+            "explanationVi": "Hành động đi ngủ dùng passé composé, trạng thái dùng imparfait."
+          },
+          {
+            "id": "a2_u26_ex04_i03",
+            "template": "Elle ___ (mettre) une belle robe parce qu'elle ___ (vouloir) se faire remarquer.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle a mis",
+                  "a mis"
+                ]
+              },
+              {
+                "accepted": [
+                  "elle voulait",
+                  "voulait"
+                ]
+              }
+            ],
+            "explanationVi": "Hành động mặc váy dùng passé composé, ý định dùng imparfait."
+          },
+          {
+            "id": "a2_u26_ex04_i04",
+            "template": "Ils ___ (regarder) ce film parce qu'ils ___ (être) à la maison.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils ont regardé",
+                  "ont regardé"
+                ]
+              },
+              {
+                "accepted": [
+                  "ils étaient",
+                  "étaient"
+                ]
+              }
+            ],
+            "explanationVi": "Hành động xem phim dùng passé composé, trạng thái dùng imparfait."
+          },
+          {
+            "id": "a2_u26_ex04_i05",
+            "template": "Nous ___ (habiter) dans le même immeuble, c'est pourquoi nous ___ (se connaître).",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous habitions",
+                  "habitions"
+                ]
+              },
+              {
+                "accepted": [
+                  "nous nous sommes connus",
+                  "nous sommes connus"
+                ]
+              }
+            ],
+            "explanationVi": "Việc ở chung nhà kéo dài dùng imparfait, sự kiện quen nhau dùng passé composé."
+          },
+          {
+            "id": "a2_u26_ex04_i06",
+            "template": "Nous ___ (avoir) beaucoup de travail et nous ___ (rester) au bureau.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Nous avions",
+                  "avions"
+                ]
+              },
+              {
+                "accepted": [
+                  "nous sommes restés",
+                  "sommes restés"
+                ]
+              }
+            ],
+            "explanationVi": "Trạng thái có việc dùng imparfait, hành động ở lại dùng passé composé."
+          },
+          {
+            "id": "a2_u26_ex04_i07",
+            "template": "Il ___ (partir) parce qu'il ne ___ (vouloir) plus parler avec lui.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il est parti",
+                  "est parti"
+                ]
+              },
+              {
+                "accepted": [
+                  "il ne voulait",
+                  "ne voulait"
+                ]
+              }
+            ],
+            "explanationVi": "Hành động rời đi dùng passé composé, trạng thái ý muốn dùng imparfait."
+          },
+          {
+            "id": "a2_u26_ex04_i08",
+            "template": "Il ___ (faire) mauvais temps, alors elles ne ___ (pas sortir).",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il faisait",
+                  "faisait"
+                ]
+              },
+              {
+                "accepted": [
+                  "elles ne sont pas sorties",
+                  "ne sont pas sorties"
+                ]
+              }
+            ],
+            "explanationVi": "Thời tiết dùng imparfait, việc không ra ngoài dùng passé composé."
+          }
+        ]
+      },
+      "points": 16,
+      "example": {
+        "promptFr": "Ce matin, ___ (prendre) le métro parce qu'il ___ (avoir) trop de circulation.",
+        "answerFr": "j'ai pris / avait",
+        "noteVi": "Hành động hoàn tất dùng passé composé, nguyên nhân/trạng thái dùng imparfait."
+      }
+    },
+    {
+      "id": "a2_u26_ex05",
+      "exerciseNumber": 5,
+      "type": "inline_choice",
+      "instructionFr": "Écoute l'enregistrement, puis réponds aux questions.",
+      "instructionVi": "Nghe đoạn băng ghi âm, sau đó trả lời các câu hỏi.",
+      "sourcePage": 62,
+      "grammarTag": "listening_comprehension",
+      "difficulty": 2,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u26_ex05_i01",
+            "beforeBlank": "1 Ce jour-là, Bruno :",
+            "options": [
+              "passait son permis de conduire donc il était anxieux.",
+              "Il passait son examen oral à l’université donc s’est levé tôt.",
+              "passait une journée importante donc n'allait pas à l'Université."
+            ],
+            "correctOption": "Il passait son examen oral à l’université donc s’est levé tôt.",
+            "afterBlank": "",
+            "explanationVi": "Theo Corrigés: 'Il passait son examen oral à l’université donc s’est levé tôt'.",
+            "audioStartSec": 8.08,
+            "audioEndSec": 117.38,
+            "audioTranscriptFr": "Ce jour-là, Bruno s'est levé tôt car c'était une journée importante pour lui. À 9h00 il passait son examen oral à l'université et il était très anxieux. Il s'est préparé, a déjeuné, puis est sorti en avance pour se rendre à son rendez-vous. Il est monté dans le premier bus qui passait à l'endroit habituel et s'est assis. Au bout d'un moment, il a vu que le bus ne prenait pas la direction du centre ville... Il a demandé au chauffeur de lui confirmer qu'il était dans le bon bus et le chauffeur a rit ! Non, nous n'allons pas en ville, a répondu le chauffeur... Bruno est descendu du bus et a attendu que passe un autre bus qui le ramène en ville. Il était impatient et agité, « Comment j'ai pu monter dans le mauvais bus ! quel imbécile ! » Il regardait sa montre mais aucun bus n'arrivait... D'un seul coup, il a tonné et s'est mis à pleuvoir ! Bruno n'avait rien pour se protéger de la pluie et était tout mouillé... Puis un bus est arrivé, il retournait en ville... Bruno avait froid et regardait encore sa montre... il avait déjà 30 mn de retard ! Une fois en ville, il a couru jusqu'à l'Université, a sauté dans l'ascenseur et s'est présenté à la secrétaire avec ... 45 mn de retard..."
+          },
+          {
+            "id": "a2_u26_ex05_i02",
+            "beforeBlank": "2 Bruno :",
+            "options": [
+              "Il s’est trompé de bus ! quel imbécile.",
+              "a attendu son bus longtemps et a été en retard.",
+              "a du aller à son rendez-vous à pied."
+            ],
+            "correctOption": "Il s’est trompé de bus ! quel imbécile.",
+            "afterBlank": "",
+            "explanationVi": "Theo Corrigés: 'Il s’est trompé de bus ! quel imbécile'.",
+            "audioStartSec": 119.5,
+            "audioEndSec": 139.58,
+            "audioTranscriptFr": "Celle-ci le regardait gentiment et était certainement triste pour lui... elle lui a demandé son nom, puis a vérifié le dossier... Elle l'a regardé de nouveau avec un sourire :"
+          },
+          {
+            "id": "a2_u26_ex05_i03",
+            "beforeBlank": "3 Quel temps faisait-il ce jour-là ?",
+            "options": [
+              "Il faisait beau.",
+              "Il pleuvait.",
+              "Il neigeait."
+            ],
+            "correctOption": "Il pleuvait.",
+            "afterBlank": "",
+            "explanationVi": "Theo Corrigés: 'Il pleuvait'.",
+            "audioStartSec": 141.18,
+            "audioEndSec": 156.26,
+            "audioTranscriptFr": "Votre examen est demain Monsieur, vous vous êtes trompé de date."
+          },
+          {
+            "id": "a2_u26_ex05_i04",
+            "beforeBlank": "4 Bruno était :",
+            "options": [
+              "satisfait, il arrivait à l'heure à son rendez-vous.",
+              "triste, la secrétaire n'était pas très gentille.",
+              "Anxieux, cette journée s’annonçait mal."
+            ],
+            "correctOption": "Anxieux, cette journée s’annonçait mal.",
+            "afterBlank": "",
+            "explanationVi": "Theo Corrigés: 'Anxieux, cette journée s’annonçait mal'."
+          },
+          {
+            "id": "a2_u26_ex05_i05",
+            "beforeBlank": "5 Bruno :",
+            "options": [
+              "n'a pas passé son examen parce qu'il avait 45 mn de retard.",
+              "N’a pas passé son examen parce qu’il s’est trompé de jour.",
+              "n'a pas passé son examen parce qu'il n'était pas inscrit."
+            ],
+            "correctOption": "N’a pas passé son examen parce qu’il s’est trompé de jour.",
+            "afterBlank": "",
+            "explanationVi": "Theo Corrigés: 'N’a pas passé son examen parce qu’il s’est trompé de jour'."
+          },
+          {
+            "id": "a2_u26_ex05_i06",
+            "beforeBlank": "6 Bruno devait revenir demain car :",
+            "options": [
+              "il y avait les inscriptions.",
+              "Il avait les examens.",
+              "il y avait les résultats."
+            ],
+            "correctOption": "Il avait les examens.",
+            "afterBlank": "",
+            "explanationVi": "Theo Corrigés: 'Il avait les examens'."
+          }
+        ]
+      },
+      "points": 6,
+      "cdTrackNumber": 29,
+      "audioFile": "a2_cd_29.mp3"
+    },
+    {
+      "id": "a2_u26_ex06",
+      "exerciseNumber": 6,
+      "type": "fill_in_blank",
+      "instructionFr": "Lis l'article et réponds aux questions.",
+      "instructionVi": "Đọc bài báo và trả lời các câu hỏi.",
+      "sourcePage": 63,
+      "grammarTag": "reading_comprehension",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u26_ex06_i01",
+            "template": "1 Quels sont les éléments qui font de Céline Dion un phénomène ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle est une considérée un phénomène parce qu’elle a enregistré 10 albums en français, 3 disques en anglais et elle a une voix très puissante, émouvante et expressive."
+                ]
+              }
+            ],
+            "explanationVi": "Theo Corrigés: 'Elle est une considérée un phénomène parce qu’elle a enregistré 10 albums en français, 3 disques en anglais et elle a une voix très puissante, émouvante et expressive.'"
+          },
+          {
+            "id": "a2_u26_ex06_i02",
+            "template": "2 Que faisait-elle quand elle était jeune ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Quand elle était petite, elle a commencé en faisant des petits concerts et des pubs."
+                ]
+              }
+            ],
+            "explanationVi": "Theo Corrigés: 'Quand elle était petite, elle a commencé en faisant des petits concerts et des pubs.'"
+          },
+          {
+            "id": "a2_u26_ex06_i03",
+            "template": "3 Son succès professionnel est-il égal à son succès privé ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Oui parce qu’elle a affronté brillamment tous les moments difficiles de sa vie."
+                ]
+              }
+            ],
+            "explanationVi": "Theo Corrigés: 'Oui parce qu’elle a affronté brillamment tous les moments difficiles de sa vie.'"
+          },
+          {
+            "id": "a2_u26_ex06_i04",
+            "template": "4 Pour quel film a-t-elle chanté ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle a chanté pour le film Titanic."
+                ]
+              }
+            ],
+            "explanationVi": "Theo Corrigés: 'Elle a chanté pour le film Titanic.'"
+          },
+          {
+            "id": "a2_u26_ex06_i05",
+            "template": "5 Combien d'enfants étaient-ils ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Ils étaient quatorze enfants."
+                ]
+              }
+            ],
+            "explanationVi": "Theo Corrigés: 'Ils étaient quatorze enfants.'"
+          },
+          {
+            "id": "a2_u26_ex06_i06",
+            "template": "6 De quelle nationalité est-elle ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Elle est française."
+                ]
+              }
+            ],
+            "explanationVi": "Theo Corrigés: 'Elle est française.'"
+          }
+        ]
+      },
+      "points": 6
+    },
+    {
+      "id": "a2_u26_ex07",
+      "exerciseNumber": 7,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases en employant le temps qui convient (imparfait ou passé composé).",
+      "instructionVi": "Hoàn thành các câu bằng cách sử dụng thì phù hợp (imparfait hoặc passé composé).",
+      "sourcePage": 63,
+      "grammarTag": "imparfait_vs_passe_compose_advanced",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u26_ex07_i01",
+            "template": "Cette nuit, je ___ (faire) un rêve étrange : je ___ (avoir) les cheveux bleus, je ___ (voler) et me ___ (déplacer) sur tous les continents, et je ___ (savoir) parler tellement de langues diverses que je ___ (réussir) à me faire comprendre partout.",
+            "blanks": [
+              {
+                "accepted": [
+                  "J’ai fait",
+                  "ai fait"
+                ]
+              },
+              {
+                "accepted": [
+                  "j’avais",
+                  "j'avais",
+                  "avais"
+                ]
+              },
+              {
+                "accepted": [
+                  "je volais",
+                  "volais"
+                ]
+              },
+              {
+                "accepted": [
+                  "me déplaçais"
+                ]
+              },
+              {
+                "accepted": [
+                  "je savais",
+                  "savais"
+                ]
+              },
+              {
+                "accepted": [
+                  "je réussissais",
+                  "réussissais"
+                ]
+              }
+            ],
+            "explanationVi": "Theo Corrigés: J’ai fait / j’avais / je volais / je me déplaçais / je savais / je réussissais."
+          },
+          {
+            "id": "a2_u26_ex07_i02",
+            "template": "Ils ___ (se rencontrer) à l'université, ils ___ (se marier) cinq ans plus tard et ___ (décider) d'ouvrir une librairie au Japon, parce qu'ils ___ (être) tous deux passionnés par ce pays et en ___ (connaître) la langue.",
+            "blanks": [
+              {
+                "accepted": [
+                  "se sont rencontré",
+                  "se sont rencontrés"
+                ]
+              },
+              {
+                "accepted": [
+                  "se sont marié",
+                  "se sont mariés"
+                ]
+              },
+              {
+                "accepted": [
+                  "ont décidé"
+                ]
+              },
+              {
+                "accepted": [
+                  "étaient"
+                ]
+              },
+              {
+                "accepted": [
+                  "connaissaient"
+                ]
+              }
+            ],
+            "explanationVi": "Theo Corrigés: Ils se sont rencontré / ils se sont marié / ils ont décidé / ils étaient / connaissaient."
+          },
+          {
+            "id": "a2_u26_ex07_i03",
+            "template": "Marc ___ (partir) en vacances : il en ___ (avoir) besoin parce qu'il ___ (être) très stressé par son travail.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il est parti",
+                  "est parti"
+                ]
+              },
+              {
+                "accepted": [
+                  "il en avait",
+                  "en avait",
+                  "avait"
+                ]
+              },
+              {
+                "accepted": [
+                  "était"
+                ]
+              }
+            ],
+            "explanationVi": "Theo Corrigés: Il est parti / il en avait / était."
+          },
+          {
+            "id": "a2_u26_ex07_i04",
+            "template": "Le téléphone ___ (sonner) à plusieurs reprises, mais elle ___ (passer) l'aspirateur : elle ___ (ne rien entendre) et c'est pourquoi elle ___ (ne pas répondre).",
+            "blanks": [
+              {
+                "accepted": [
+                  "Il a sonné",
+                  "a sonné"
+                ]
+              },
+              {
+                "accepted": [
+                  "elle passait",
+                  "passait"
+                ]
+              },
+              {
+                "accepted": [
+                  "elle n’a rien entendu",
+                  "n’a rien entendu",
+                  "n'a rien entendu"
+                ]
+              },
+              {
+                "accepted": [
+                  "elle n’a pas répondu",
+                  "n’a pas répondu",
+                  "n'a pas répondu"
+                ]
+              }
+            ],
+            "explanationVi": "Theo Corrigés: Il a sonné / elle passait / elle n’a rien entendu / elle n’a pas répondu."
+          },
+          {
+            "id": "a2_u26_ex07_i05",
+            "template": "Il est furieux : son client ___ (ne pas recevoir) son colis parce que la poste ___ (être) en grève.",
+            "blanks": [
+              {
+                "accepted": [
+                  "n’ont pas reçu",
+                  "n'ont pas reçu",
+                  "n’a pas reçu",
+                  "n'a pas reçu",
+                  "Ils n’ont pas reçu",
+                  "Ils n'ont pas reçu"
+                ]
+              },
+              {
+                "accepted": [
+                  "elle était",
+                  "était"
+                ]
+              }
+            ],
+            "explanationVi": "Theo Corrigés: Ils n’ont pas reçu / elle était."
+          },
+          {
+            "id": "a2_u26_ex07_i06",
+            "template": "Martine, pourquoi tu ___ (ne pas venir) hier ? Je ___ (avoir) la grippe et je ___ (rester) au lit toute la journée.",
+            "blanks": [
+              {
+                "accepted": [
+                  "tu n’es pas venue",
+                  "n’es pas venue",
+                  "n'es pas venue",
+                  "tu n'es pas venue"
+                ]
+              },
+              {
+                "accepted": [
+                  "j’avais",
+                  "j'avais",
+                  "avais"
+                ]
+              },
+              {
+                "accepted": [
+                  "je suis restée",
+                  "suis restée"
+                ]
+              }
+            ],
+            "explanationVi": "Theo Corrigés: Tu n’es pas venue / j’avais / je suis restée."
+          }
+        ]
+      },
+      "points": 18
+    }
+  ]
+}

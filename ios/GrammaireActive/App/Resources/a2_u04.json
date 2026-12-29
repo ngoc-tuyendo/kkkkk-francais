@@ -1,0 +1,1143 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u04",
+  "unitNumber": 4,
+  "moduleId": "a2_m01",
+  "titleFr": "Le présent des verbes en -endre, -ondre, -andre, -eindre, -oindre, -aindre (3ème groupe)",
+  "titleVi": "Thì hiện tại động từ nhóm 3 đuôi -endre, -ondre, -eindre...",
+  "subtitleVi": "Cách chia thì hiện tại của các động từ nhóm 3 kết thúc bằng -endre, -ondre, -eindre, -oindre, -aindre.",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    9,
+    10,
+    11,
+    91
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_tenses",
+    "concept_verbs_aux"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u27"
+  ],
+  "nextInSpiralUnitIds": [
+    "a2_u05",
+    "a2_u09"
+  ],
+  "autoEvaluationIds": [],
+  "grammarLesson": {
+    "summaryVi": "Học cách chia thì hiện tại (présent de l'indicatif) của các động từ nhóm 3 tận cùng bằng -endre, -ondre, -andre, -eindre, -oindre, -aindre.",
+    "tables": [
+      {
+        "id": "a2_u04_tbl_01",
+        "titleFr": "ENTENDRE",
+        "titleVi": "Động từ ENTENDRE",
+        "headers": [
+          "Tiếng Pháp",
+          "Nghĩa tiếng Việt"
+        ],
+        "rows": [
+          [
+            "J'entends",
+            "Tôi nghe thấy"
+          ],
+          [
+            "Tu entends",
+            "Bạn nghe thấy"
+          ],
+          [
+            "Il entend",
+            "Anh ấy nghe thấy"
+          ],
+          [
+            "Elle entend",
+            "Cô ấy nghe thấy"
+          ],
+          [
+            "On entend",
+            "Chúng ta / Người ta nghe thấy"
+          ],
+          [
+            "Nous entendons",
+            "Chúng tôi nghe thấy"
+          ],
+          [
+            "Vous entendez",
+            "Các bạn / Ngài nghe thấy"
+          ],
+          [
+            "Ils entendent",
+            "Họ (nam) nghe thấy"
+          ],
+          [
+            "Elles entendent",
+            "Họ (nữ) nghe thấy"
+          ]
+        ]
+      },
+      {
+        "id": "a2_u04_tbl_02",
+        "titleFr": "PEINDRE",
+        "titleVi": "Động từ PEINDRE",
+        "headers": [
+          "Tiếng Pháp",
+          "Nghĩa tiếng Việt"
+        ],
+        "rows": [
+          [
+            "Je peins",
+            "Tôi vẽ / sơn"
+          ],
+          [
+            "Tu peins",
+            "Bạn vẽ / sơn"
+          ],
+          [
+            "Il peint",
+            "Anh ấy vẽ / sơn"
+          ],
+          [
+            "Elle peint",
+            "Cô ấy vẽ / sơn"
+          ],
+          [
+            "On peint",
+            "Chúng ta / Người ta vẽ / sơn"
+          ],
+          [
+            "Nous peignons",
+            "Chúng tôi vẽ / sơn"
+          ],
+          [
+            "Vous peignez",
+            "Các bạn / Ngài vẽ / sơn"
+          ],
+          [
+            "Ils peignent",
+            "Họ (nam) vẽ / sơn"
+          ],
+          [
+            "Elles peignent",
+            "Họ (nữ) vẽ / sơn"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a2_u04_rule_01",
+        "kind": "rule",
+        "bodyFr": "Les verbes en -endre, -ondre, -andre se terminent au présent de l'indicatif par -ds, -ds, -d, -dons, -dez, -dent.",
+        "bodyVi": "Các động từ tận cùng bằng -endre, -ondre, -andre chia ở thì hiện tại với các đuôi: -ds, -ds, -d, -dons, -dez, -dent.",
+        "titleFr": "Verbes en -endre, -ondre, -andre",
+        "titleVi": "Động từ tận cùng bằng -endre, -ondre, -andre",
+        "examples": [
+          {
+            "fr": "Je réponds, tu réponds, il répond...",
+            "vi": "Tôi trả lời, bạn trả lời, anh ấy trả lời..."
+          }
+        ]
+      },
+      {
+        "id": "a2_u04_rule_02",
+        "kind": "attention",
+        "bodyFr": "Le verbe perdre suit cette règle. Il n'existe que deux verbes en -andre : épandre et répandre. Le verbe prendre et tous ses composés ne suivent pas cette règle.",
+        "bodyVi": "Động từ perdre theo quy tắc này. Chỉ có hai động từ kết thúc bằng -andre là épandre và répandre. Động từ prendre và các hợp từ của nó không theo quy tắc này.",
+        "titleFr": "Attention !",
+        "titleVi": "Chú ý !"
+      },
+      {
+        "id": "a2_u04_rule_03",
+        "kind": "tip_vi",
+        "bodyFr": "Faites attention aux terminaisons au singulier (-ds, -ds, -d) où le 's' ou 'd' final ne se prononce pas, mais s'écrit obligatoirement.",
+        "bodyVi": "Hãy chú ý các đuôi ở ngôi số ít (-ds, -ds, -d) mặc dù phụ âm cuối không phát âm nhưng bắt buộc phải viết đúng chính tả.",
+        "titleFr": "Mẹo cho người Việt",
+        "titleVi": "Mẹo cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u04_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Transforme les phrases à la personne indiquée, selon le modèle.",
+      "instructionVi": "Biến đổi các câu sang ngôi chỉ định theo mẫu.",
+      "sourcePage": 9,
+      "grammarTag": "present_endre_ondre",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u04_ex01_i01",
+            "template": "1 Je réponds. Ils ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "répondent"
+                ]
+              }
+            ],
+            "explanationVi": "Ngôi ils của động từ répondre thêm đuôi -ent."
+          },
+          {
+            "id": "a2_u04_ex01_i02",
+            "template": "2 Je descends. Nous ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "descendons"
+                ]
+              }
+            ],
+            "explanationVi": "Ngôi nous của động từ descendre thêm đuôi -ons."
+          },
+          {
+            "id": "a2_u04_ex01_i03",
+            "template": "3 J'attends. Vous ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "attendez"
+                ]
+              }
+            ],
+            "explanationVi": "Ngôi vous của động từ attendre thêm đuôi -ez."
+          },
+          {
+            "id": "a2_u04_ex01_i04",
+            "template": "4 J'entends. Tu ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "entends"
+                ]
+              }
+            ],
+            "explanationVi": "Ngôi tu của động từ entendre thêm đuôi -ds."
+          },
+          {
+            "id": "a2_u04_ex01_i05",
+            "template": "5 Je vends. On ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "vend"
+                ]
+              }
+            ],
+            "explanationVi": "Ngôi on chia giống ngôi il/elle, thêm đuôi -d."
+          },
+          {
+            "id": "a2_u04_ex01_i06",
+            "template": "6 Je perds. Elles ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "perdent"
+                ]
+              }
+            ],
+            "explanationVi": "Ngôi elles của động từ perdre thêm đuôi -ent."
+          },
+          {
+            "id": "a2_u04_ex01_i07",
+            "template": "7 Je rends. Nous ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "rendons"
+                ]
+              }
+            ],
+            "explanationVi": "Ngôi nous của động từ rendre thêm đuôi -ons."
+          },
+          {
+            "id": "a2_u04_ex01_i08",
+            "template": "8 Je prétends. Vous ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "prétendez"
+                ]
+              }
+            ],
+            "explanationVi": "Ngôi vous của động từ prétendre thêm đuôi -ez."
+          }
+        ]
+      },
+      "points": 8,
+      "example": {
+        "promptFr": "Je réponds. Ils",
+        "answerFr": "répondent",
+        "noteVi": "Chuyển từ ngôi je sang ils."
+      }
+    },
+    {
+      "id": "a2_u04_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Conjugue les verbes au présent.",
+      "instructionVi": "Chia các động từ ở thì hiện tại.",
+      "sourcePage": 9,
+      "grammarTag": "present_endre_ondre",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u04_ex02_i01",
+            "template": "1 Nous ___ (vendre) notre maison.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vendons"
+                ]
+              }
+            ],
+            "explanationVi": "Nous vendons (vendre)."
+          },
+          {
+            "id": "a2_u04_ex02_i02",
+            "template": "2 Ces amis ___ (prétendre) avoir raison.",
+            "blanks": [
+              {
+                "accepted": [
+                  "prétendent"
+                ]
+              }
+            ],
+            "explanationVi": "Ces amis (ils) prétendent."
+          },
+          {
+            "id": "a2_u04_ex02_i03",
+            "template": "3 Vous ___ (tendre) la main pour prendre le sel.",
+            "blanks": [
+              {
+                "accepted": [
+                  "tendez"
+                ]
+              }
+            ],
+            "explanationVi": "Vous tendez."
+          },
+          {
+            "id": "a2_u04_ex02_i04",
+            "template": "4 Les élèves ne ___ (répondre) pas aux questions du professeur.",
+            "blanks": [
+              {
+                "accepted": [
+                  "répondent"
+                ]
+              }
+            ],
+            "explanationVi": "Les élèves répondent."
+          },
+          {
+            "id": "a2_u04_ex02_i05",
+            "template": "5 Nous ___ (étendre) les vêtements propres.",
+            "blanks": [
+              {
+                "accepted": [
+                  "étendons"
+                ]
+              }
+            ],
+            "explanationVi": "Nous étendons."
+          },
+          {
+            "id": "a2_u04_ex02_i06",
+            "template": "6 Les chocolats ___ (fondre) au soleil.",
+            "blanks": [
+              {
+                "accepted": [
+                  "fondent"
+                ]
+              }
+            ],
+            "explanationVi": "Les chocolats fondent."
+          },
+          {
+            "id": "a2_u04_ex02_i07",
+            "template": "7 Ces poules ___ (pondre) très peu d'œufs.",
+            "blanks": [
+              {
+                "accepted": [
+                  "pondent"
+                ]
+              }
+            ],
+            "explanationVi": "Ces poules pondent."
+          },
+          {
+            "id": "a2_u04_ex02_i08",
+            "template": "8 Nous vous ___ (attendre) depuis une heure !",
+            "blanks": [
+              {
+                "accepted": [
+                  "attendons"
+                ]
+              }
+            ],
+            "explanationVi": "Nous attendons."
+          },
+          {
+            "id": "a2_u04_ex02_i09",
+            "template": "9 Quand ils vont à la campagne, ils se ___ (détendre) beaucoup.",
+            "blanks": [
+              {
+                "accepted": [
+                  "détendent"
+                ]
+              }
+            ],
+            "explanationVi": "Ils se détendent."
+          },
+          {
+            "id": "a2_u04_ex02_i10",
+            "template": "10 Nous vous ___ (confondre) toujours les deux frères.",
+            "blanks": [
+              {
+                "accepted": [
+                  "confondons"
+                ]
+              }
+            ],
+            "explanationVi": "Nous confondons."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a2_u04_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Mets les phrases de l'exercice précédent au singulier.",
+      "instructionVi": "Chuyển các câu ở bài tập trước sang số ít.",
+      "sourcePage": 10,
+      "grammarTag": "present_endre_ondre",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u04_ex03_i01",
+            "template": "1 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Je vends ma maison."
+                ]
+              }
+            ],
+            "explanationVi": "Ví dụ mẫu."
+          },
+          {
+            "id": "a2_u04_ex03_i02",
+            "template": "2 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Cet ami prétend avoir raison."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển chủ ngữ số nhiều sang số ít."
+          },
+          {
+            "id": "a2_u04_ex03_i03",
+            "template": "3 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tu tends la main pour prendre le sel."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển sang ngôi tu."
+          },
+          {
+            "id": "a2_u04_ex03_i04",
+            "template": "4 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "L'élève ne répond pas aux questions du professeur."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển les élèves thành l'élève."
+          },
+          {
+            "id": "a2_u04_ex03_i05",
+            "template": "5 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "J'étends les vêtements propres."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển nous thành je."
+          },
+          {
+            "id": "a2_u04_ex03_i06",
+            "template": "6 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Le chocolat fond au soleil."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển les chocolats thành le chocolat."
+          },
+          {
+            "id": "a2_u04_ex03_i07",
+            "template": "7 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Cette poule pond très peu d'œufs."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển ces poules thành cette poule."
+          },
+          {
+            "id": "a2_u04_ex03_i08",
+            "template": "8 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Je t'attends depuis une heure !",
+                  "Je vous attends depuis une heure !"
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển chúng tôi đợi bạn thành tôi đợi bạn."
+          },
+          {
+            "id": "a2_u04_ex03_i09",
+            "template": "9 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Quand il va à la campagne, il se détend beaucoup."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển ils thành il."
+          },
+          {
+            "id": "a2_u04_ex03_i10",
+            "template": "10 ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Je confonds toujours les deux frères."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển nous thành je."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a2_u04_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète les phrases en conjuguant les verbes entre parenthèses au présent.",
+      "instructionVi": "Hoàn thành các câu bằng cách chia động từ trong ngoặc ở thì hiện tại.",
+      "sourcePage": 10,
+      "grammarTag": "present_eindre_oindre",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u04_ex04_i01",
+            "template": "1 Je ___ (teindre) ma veste en bleu.",
+            "blanks": [
+              {
+                "accepted": [
+                  "teins"
+                ]
+              }
+            ],
+            "explanationVi": "Je teins (verbe teindre)."
+          },
+          {
+            "id": "a2_u04_ex04_i02",
+            "template": "2 Camille se ___ (plaindre) d'avoir mal au ventre.",
+            "blanks": [
+              {
+                "accepted": [
+                  "plaint"
+                ]
+              }
+            ],
+            "explanationVi": "Camille se plaint."
+          },
+          {
+            "id": "a2_u04_ex04_i03",
+            "template": "3 Avant de partir, nous ___ (éteindre) la lumière.",
+            "blanks": [
+              {
+                "accepted": [
+                  "éteignons"
+                ]
+              }
+            ],
+            "explanationVi": "Nous éteignons."
+          },
+          {
+            "id": "a2_u04_ex04_i04",
+            "template": "4 Ces enfants ___ (peindre) un paysage.",
+            "blanks": [
+              {
+                "accepted": [
+                  "peignent"
+                ]
+              }
+            ],
+            "explanationVi": "Ces enfants peignent."
+          },
+          {
+            "id": "a2_u04_ex04_i05",
+            "template": "5 Ma tante ___ (craindre) de ne pas pouvoir venir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "craint"
+                ]
+              }
+            ],
+            "explanationVi": "Ma tante craint."
+          },
+          {
+            "id": "a2_u04_ex04_i06",
+            "template": "6 Nous ___ (rejoindre) des amis à la plage.",
+            "blanks": [
+              {
+                "accepted": [
+                  "rejoignons"
+                ]
+              }
+            ],
+            "explanationVi": "Nous rejoignons."
+          },
+          {
+            "id": "a2_u04_ex04_i07",
+            "template": "7 Les montagnards ___ (atteindre) difficilement le sommet.",
+            "blanks": [
+              {
+                "accepted": [
+                  "atteignent"
+                ]
+              }
+            ],
+            "explanationVi": "Les montagnards atteignent."
+          },
+          {
+            "id": "a2_u04_ex04_i08",
+            "template": "8 Béatrice et Julien ___ (repeindre) leur cuisine.",
+            "blanks": [
+              {
+                "accepted": [
+                  "repeignent"
+                ]
+              }
+            ],
+            "explanationVi": "Béatrice et Julien repeignent."
+          },
+          {
+            "id": "a2_u04_ex04_i09",
+            "template": "9 Ils ___ (rejoindre) Marie à la piscine.",
+            "blanks": [
+              {
+                "accepted": [
+                  "rejoignent"
+                ]
+              }
+            ],
+            "explanationVi": "Ils rejoignent."
+          },
+          {
+            "id": "a2_u04_ex04_i10",
+            "template": "10 Ces filles ___ (feindre) de ne pas nous voir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "feignent"
+                ]
+              }
+            ],
+            "explanationVi": "Ces filles feignent."
+          },
+          {
+            "id": "a2_u04_ex04_i11",
+            "template": "11 Attention, ces pulls ___ (déteindre) quand tu les laves.",
+            "blanks": [
+              {
+                "accepted": [
+                  "déteignent"
+                ]
+              }
+            ],
+            "explanationVi": "Ces pulls déteignent."
+          },
+          {
+            "id": "a2_u04_ex04_i12",
+            "template": "12 Ce sont des élèves terribles qui ___ (enfreindre) toujours les règlements.",
+            "blanks": [
+              {
+                "accepted": [
+                  "enfreignent"
+                ]
+              }
+            ],
+            "explanationVi": "Qui enfreignent."
+          }
+        ]
+      },
+      "points": 12
+    },
+    {
+      "id": "a2_u04_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Écoute le CD, puis écris le verbe que tu entends.",
+      "instructionVi": "Nghe CD và viết động từ bạn nghe được.",
+      "sourcePage": 10,
+      "grammarTag": "listening_verbs",
+      "difficulty": 2,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u04_ex05_i01",
+            "template": "1 Nous ___ le linge dehors.",
+            "blanks": [
+              {
+                "accepted": [
+                  "étendons"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được étendons.",
+            "audioTranscriptFr": "Nous étendons le linge dehors.",
+            "audioStartSec": 8.52,
+            "audioEndSec": 11.44
+          },
+          {
+            "id": "a2_u04_ex05_i02",
+            "template": "2 Ils ___ une nouvelle crise.",
+            "blanks": [
+              {
+                "accepted": [
+                  "craignent"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được craignent.",
+            "audioTranscriptFr": "Ils craignent une nouvelle crise.",
+            "audioStartSec": 16.12,
+            "audioEndSec": 18.94
+          },
+          {
+            "id": "a2_u04_ex05_i03",
+            "template": "3 Tu nous ___ après ton entraînement ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "rejoins"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được rejoins.",
+            "audioTranscriptFr": "Tu nous rejoins après ton entraînement ?",
+            "audioStartSec": 23.64,
+            "audioEndSec": 25.68
+          },
+          {
+            "id": "a2_u04_ex05_i04",
+            "template": "4 Elles ___ les chaises de jardin en blanc.",
+            "blanks": [
+              {
+                "accepted": [
+                  "repeignent"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được repeignent.",
+            "audioTranscriptFr": "Elles repeignent les chaises de jardin en blanc.",
+            "audioStartSec": 30.32,
+            "audioEndSec": 33.98
+          },
+          {
+            "id": "a2_u04_ex05_i05",
+            "template": "5 Ces matières ___ facilement au soleil.",
+            "blanks": [
+              {
+                "accepted": [
+                  "fondent"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được fondent.",
+            "audioTranscriptFr": "Ces matières fondent facilement au soleil.",
+            "audioStartSec": 38.9,
+            "audioEndSec": 42.36
+          },
+          {
+            "id": "a2_u04_ex05_i06",
+            "template": "6 Ils ne s'___ pas bien.",
+            "blanks": [
+              {
+                "accepted": [
+                  "entendent"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được entendent.",
+            "audioTranscriptFr": "Ils ne s'entendent pas bien.",
+            "audioStartSec": 47.26,
+            "audioEndSec": 49.04
+          }
+        ]
+      },
+      "points": 6,
+      "cdTrackNumber": 7,
+      "audioFile": "a2_cd_07.mp3"
+    },
+    {
+      "id": "a2_u04_ex06",
+      "exerciseNumber": 6,
+      "type": "fill_in_blank",
+      "instructionFr": "Écoute le CD et écris le verbe que tu entends.",
+      "instructionVi": "Nghe CD và viết động từ bạn nghe được.",
+      "sourcePage": 11,
+      "grammarTag": "listening_verbs",
+      "difficulty": 2,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u04_ex06_i01",
+            "template": "1 Tu ___ le bus pour rentrer ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "reprends"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được reprends.",
+            "audioTranscriptFr": "Tu reprends le bus pour rentrer ?",
+            "audioStartSec": 7.86,
+            "audioEndSec": 9.52
+          },
+          {
+            "id": "a2_u04_ex06_i02",
+            "template": "2 Nous ne ___ pas ce qu'il raconte.",
+            "blanks": [
+              {
+                "accepted": [
+                  "comprenons"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được comprenons.",
+            "audioTranscriptFr": "Nous ne comprenons pas ce qu'il raconte.",
+            "audioStartSec": 16.24,
+            "audioEndSec": 18.24
+          },
+          {
+            "id": "a2_u04_ex06_i03",
+            "template": "3 Vous ___ du thé ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "reprenez"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được reprenez.",
+            "audioTranscriptFr": "Vous reprenez du thé ?",
+            "audioStartSec": 24.82,
+            "audioEndSec": 25.98
+          },
+          {
+            "id": "a2_u04_ex06_i04",
+            "template": "4 Les filles de Julie ___ les langues avec facilité.",
+            "blanks": [
+              {
+                "accepted": [
+                  "apprennent"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được apprennent.",
+            "audioTranscriptFr": "Les filles de Julie apprennent les langues avec facilité.",
+            "audioStartSec": 32.8,
+            "audioEndSec": 36.38
+          },
+          {
+            "id": "a2_u04_ex06_i05",
+            "template": "5 Vous me ___ toujours !",
+            "blanks": [
+              {
+                "accepted": [
+                  "surprenez"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được surprenez.",
+            "audioTranscriptFr": "Vous me surprenez toujours !",
+            "audioStartSec": 43.3,
+            "audioEndSec": 44.9
+          },
+          {
+            "id": "a2_u04_ex06_i06",
+            "template": "6 J'___ mes maths.",
+            "blanks": [
+              {
+                "accepted": [
+                  "apprends"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được apprends.",
+            "audioTranscriptFr": "J'apprends mes maths.",
+            "audioStartSec": 51.66,
+            "audioEndSec": 52.84
+          },
+          {
+            "id": "a2_u04_ex06_i07",
+            "template": "7 Elle ___ l'allemand ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "comprend"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được comprend.",
+            "audioTranscriptFr": "Elle comprend l'allemand ?",
+            "audioStartSec": 59.64,
+            "audioEndSec": 60.78
+          },
+          {
+            "id": "a2_u04_ex06_i08",
+            "template": "8 Vous ___ à conduire ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "apprenez"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được apprenez.",
+            "audioTranscriptFr": "Vous apprenez à conduire ?",
+            "audioStartSec": 67.7,
+            "audioEndSec": 69.04
+          },
+          {
+            "id": "a2_u04_ex06_i09",
+            "template": "9 Elles ___ du temps pour leurs parents.",
+            "blanks": [
+              {
+                "accepted": [
+                  "prennent"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được prennent.",
+            "audioTranscriptFr": "Elles prennent du temps pour leurs parents.",
+            "audioStartSec": 76.04,
+            "audioEndSec": 77.88
+          },
+          {
+            "id": "a2_u04_ex06_i10",
+            "template": "10 Vous me ___ ?",
+            "blanks": [
+              {
+                "accepted": [
+                  "comprenez"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe được comprenez.",
+            "audioTranscriptFr": "Vous me comprenez ?",
+            "audioStartSec": 84.54,
+            "audioEndSec": 85.46
+          }
+        ]
+      },
+      "points": 10,
+      "cdTrackNumber": 8,
+      "audioFile": "a2_cd_08.mp3"
+    },
+    {
+      "id": "a2_u04_ex07",
+      "exerciseNumber": 7,
+      "type": "crossword_grid",
+      "instructionFr": "Complète la grille.",
+      "instructionVi": "Hoàn thành ô chữ.",
+      "sourcePage": 11,
+      "grammarTag": "crossword_verbs",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "rows": 18,
+        "cols": 24,
+        "words": [
+          {
+            "id": "h1",
+            "direction": "across",
+            "row": 1,
+            "col": 2,
+            "answer": "CONFONDONS",
+            "clueVi": "H1 · confondre (ngôi 1 số nhiều, hiện tại)"
+          },
+          {
+            "id": "h2",
+            "direction": "across",
+            "row": 2,
+            "col": 14,
+            "answer": "ATTEIGNENT",
+            "clueVi": "H2 · atteindre (ngôi 3 số nhiều, hiện tại)"
+          },
+          {
+            "id": "h3",
+            "direction": "across",
+            "row": 4,
+            "col": 0,
+            "answer": "REPOND",
+            "clueVi": "H3 · répondre (ngôi 3 số ít, hiện tại)"
+          },
+          {
+            "id": "h4",
+            "direction": "across",
+            "row": 4,
+            "col": 11,
+            "answer": "PEIGNENT",
+            "clueVi": "H4 · peindre (ngôi 3 số nhiều, hiện tại)"
+          },
+          {
+            "id": "h5",
+            "direction": "across",
+            "row": 8,
+            "col": 2,
+            "answer": "DETENDS",
+            "clueVi": "H5 · détendre (ngôi 1 số ít, hiện tại)"
+          },
+          {
+            "id": "h6",
+            "direction": "across",
+            "row": 8,
+            "col": 13,
+            "answer": "ETEINT",
+            "clueVi": "H6 · éteindre (ngôi 3 số ít, hiện tại)"
+          },
+          {
+            "id": "h7",
+            "direction": "across",
+            "row": 10,
+            "col": 3,
+            "answer": "DETENDENT",
+            "clueVi": "H7 · détendre (ngôi 3 số nhiều, hiện tại)"
+          },
+          {
+            "id": "h8",
+            "direction": "across",
+            "row": 12,
+            "col": 1,
+            "answer": "VEND",
+            "clueVi": "H8 · vendre (ngôi 3 số ít, hiện tại)"
+          },
+          {
+            "id": "h9",
+            "direction": "across",
+            "row": 13,
+            "col": 8,
+            "answer": "PEIGNENT",
+            "clueVi": "H9 · peindre (ngôi 3 số nhiều, hiện tại)"
+          },
+          {
+            "id": "h10",
+            "direction": "across",
+            "row": 16,
+            "col": 9,
+            "answer": "FOND",
+            "clueVi": "H10 · fondre (ngôi 3 số ít, hiện tại)"
+          },
+          {
+            "id": "v1",
+            "direction": "down",
+            "row": 1,
+            "col": 2,
+            "answer": "COMPREND",
+            "clueVi": "V1 · comprendre (ngôi 3 số ít, hiện tại)"
+          },
+          {
+            "id": "v2",
+            "direction": "down",
+            "row": 1,
+            "col": 5,
+            "answer": "FEND",
+            "clueVi": "V2 · fendre (ngôi 3 số ít, hiện tại)"
+          },
+          {
+            "id": "v3",
+            "direction": "down",
+            "row": 1,
+            "col": 11,
+            "answer": "SURPREND",
+            "clueVi": "V3 · surprendre (ngôi 3 số ít, hiện tại)"
+          },
+          {
+            "id": "v4",
+            "direction": "down",
+            "row": 0,
+            "col": 14,
+            "answer": "CRAIGNENT",
+            "clueVi": "V4 · craindre (ngôi 3 số nhiều, hiện tại)"
+          },
+          {
+            "id": "v5",
+            "direction": "down",
+            "row": 1,
+            "col": 22,
+            "answer": "ENTENDENT",
+            "clueVi": "V5 · entendre (ngôi 3 số nhiều, hiện tại)"
+          },
+          {
+            "id": "v6",
+            "direction": "down",
+            "row": 7,
+            "col": 4,
+            "answer": "ATTENDS",
+            "clueVi": "V6 · attendre (ngôi 2 số ít, hiện tại)"
+          },
+          {
+            "id": "v7",
+            "direction": "down",
+            "row": 10,
+            "col": 11,
+            "answer": "TEIGNONS",
+            "clueVi": "V7 · teindre (ngôi 1 số nhiều, hiện tại)"
+          }
+        ],
+        "prefilledCells": []
+      },
+      "points": 17
+    }
+  ]
+}

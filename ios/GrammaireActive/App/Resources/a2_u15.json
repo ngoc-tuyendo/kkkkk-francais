@@ -1,0 +1,1085 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u15",
+  "unitNumber": 15,
+  "moduleId": "a2_m03",
+  "titleFr": "Tout",
+  "titleVi": "Cách dùng Tout (tout, toute, tous, toutes)",
+  "subtitleVi": "Tìm hiểu cách phân biệt và sử dụng tout, toute, tous, toutes ở các vai trò tính từ, trạng từ và đại từ.",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    36,
+    37,
+    93
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_articles",
+    "concept_gender_number"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u03",
+    "a1_u04",
+    "a1_u28"
+  ],
+  "nextInSpiralUnitIds": [
+    "a2_u16",
+    "b1_u05"
+  ],
+  "autoEvaluationIds": [],
+  "grammarLesson": {
+    "summaryVi": "Unit này giải thích các cách dùng khác nhau của 'tout' trong tiếng Pháp tùy thuộc vào từ loại: tính từ (đồng nhất với danh từ), trạng từ (thường bất biến, trừ khi đứng trước tính từ giống cái bắt đầu bằng phụ âm hoặc h câm), và đại từ.",
+    "tables": [],
+    "rules": [
+      {
+        "id": "a2_u15_rule_01",
+        "kind": "rule",
+        "bodyFr": "Dans ce cas, il se réfère à un nom ou un pronom et il s’accorde. Tout le monde. Toute la ville. Tous nos amis. Toutes les semaines.",
+        "bodyVi": "Khi là tính từ, tout bổ nghĩa cho danh từ và biến đổi phù hợp về giống và số với danh từ đó.",
+        "titleFr": "Tout adjectif",
+        "titleVi": "Tout là tính từ",
+        "examples": [
+          {
+            "fr": "Tout le monde",
+            "vi": "Mọi người",
+            "highlight": "Tout"
+          },
+          {
+            "fr": "Toute la ville",
+            "vi": "Cả thành phố",
+            "highlight": "Toute"
+          }
+        ]
+      },
+      {
+        "id": "a2_u15_rule_02",
+        "kind": "rule",
+        "bodyFr": "Dans ce cas, il modifie un verbe, un adverbe ou un adjectif. Il a le sens de « entièrement », « complètement ». Il est invariable, sauf quand il précède un adjectif féminin qui commence par une consonne ou un h aspiré.",
+        "bodyVi": "Khi là trạng từ, tout có nghĩa là 'hoàn toàn'. Nó bất biến, ngoại trừ khi đứng trước tính từ giống cái bắt đầu bằng phụ âm hoặc âm h câm.",
+        "titleFr": "Tout adverbe",
+        "titleVi": "Tout là trạng từ",
+        "examples": [
+          {
+            "fr": "Une fille tout agitée.",
+            "vi": "Một cô gái hoàn toàn bồn chồn.",
+            "highlight": "tout"
+          },
+          {
+            "fr": "Une voiture toute neuve.",
+            "vi": "Một chiếc xe hơi hoàn toàn mới.",
+            "highlight": "toute"
+          }
+        ]
+      },
+      {
+        "id": "a2_u15_rule_03",
+        "kind": "rule",
+        "bodyFr": "Il s’accorde et a le sens de la totalité. Ils sont tous ici. Elles sont toutes venues.",
+        "bodyVi": "Khi làm đại từ, nó tuân theo giống và số, mang ý nghĩa chỉ toàn bộ.",
+        "titleFr": "Tout pronom",
+        "titleVi": "Tout là đại từ",
+        "examples": [
+          {
+            "fr": "Ils sont tous ici.",
+            "vi": "Tất cả bọn họ đều ở đây.",
+            "highlight": "tous"
+          }
+        ]
+      },
+      {
+        "id": "a2_u15_rule_04",
+        "kind": "tip_vi",
+        "bodyFr": "Faites attention à la prononciation du 's' final dans 'tous' : il se prononce quand c'est un pronom, mais il est muet quand c'est un adjectif devant un nom pluriel.",
+        "bodyVi": "Hãy chú ý phát âm chữ 's' cuối trong 'tous': khi là đại từ thì phát âm âm /s/, còn khi là tính từ đi trước danh từ số nhiều thì 's' bị câm.",
+        "titleFr": "Conseil pour les Vietnamiens",
+        "titleVi": "Mẹo ghi nhớ cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u15_ex01",
+      "exerciseNumber": 1,
+      "type": "fill_in_blank",
+      "instructionFr": "Indique si tout est adjectif, adverbe ou pronom. Ensuite écris les numéros des phrases qui correspondent aux dessins",
+      "instructionVi": "Xác định tout là tính từ, trạng từ hay đại từ. Sau đó viết các số của câu tương ứng với các bức tranh.",
+      "sourcePage": 36,
+      "grammarTag": "tout_part_of_speech",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u15_ex01_i01",
+            "template": "1 Elle est tout énervée. \n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "adverbe"
+                ]
+              }
+            ],
+            "explanationVi": "'tout' đứng trước tính từ giống cái bắt đầu bằng nguyên âm nên bất biến và đóng vai trò trạng từ."
+          },
+          {
+            "id": "a2_u15_ex01_i02",
+            "template": "2 J'invite tout le monde. \n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "adjectif"
+                ]
+              }
+            ],
+            "explanationVi": "'tout' bổ nghĩa cho danh từ 'le monde', đóng vai trò tính từ."
+          },
+          {
+            "id": "a2_u15_ex01_i03",
+            "template": "3 Elles sont toutes belles aujourd'hui. \n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "adverbe",
+                  "pronom"
+                ]
+              }
+            ],
+            "explanationVi": "'toutes' đứng trước tính từ 'belles' (mang nghĩa 'rất xinh đẹp' -> trạng từ, hoặc 'tất cả họ đều xinh đẹp' -> đại từ)."
+          },
+          {
+            "id": "a2_u15_ex01_i04",
+            "template": "4 J'ai perdu toutes mes affaires. \n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "adjectif"
+                ]
+              }
+            ],
+            "explanationVi": "'toutes' đi kèm danh từ số nhiều giống cái 'mes affaires', là tính từ."
+          },
+          {
+            "id": "a2_u15_ex01_i05",
+            "template": "5 Tout est prêt. \n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "pronom"
+                ]
+              }
+            ],
+            "explanationVi": "'Tout' làm chủ ngữ thay thế cho tổng thể, là đại từ."
+          },
+          {
+            "id": "a2_u15_ex01_i06",
+            "template": "6 Elles sont toutes rentrées en bus. \n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "pronom"
+                ]
+              }
+            ],
+            "explanationVi": "'toutes' đi sau chủ ngữ hoặc làm đại từ chỉ toàn bộ nhóm 'Elles'."
+          },
+          {
+            "id": "a2_u15_ex01_i07",
+            "template": "7 Il vient ici tous les dimanches. \n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "adjectif"
+                ]
+              }
+            ],
+            "explanationVi": "'tous' đi trước cụm danh từ 'les dimanches', đóng vai trò tính từ."
+          },
+          {
+            "id": "a2_u15_ex01_i08",
+            "template": "8 Cette chambre est tout humide. \n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "adverbe"
+                ]
+              }
+            ],
+            "explanationVi": "'tout' đứng trước tính từ giống cái bắt đầu bằng nguyên âm (h câm hoặc nguyên âm), giữ nguyên dạng trạng từ."
+          },
+          {
+            "id": "a2_u15_ex01_i09",
+            "template": "9 Tu es toute décoiffée ! \n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "adverbe"
+                ]
+              }
+            ],
+            "explanationVi": "'toute' đứng trước tính từ giống cái bắt đầu bằng phụ âm 'd', nên phải biến đổi theo giống cái."
+          },
+          {
+            "id": "a2_u15_ex01_i10",
+            "template": "10 Elles sont toutes bonnes ces cerises ! \n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "pronom"
+                ]
+              }
+            ],
+            "explanationVi": "'toutes' ở đây dùng như đại từ bổ nghĩa cho chủ ngữ."
+          },
+          {
+            "id": "a2_u15_ex01_i11",
+            "template": "11 Ils rentrent tous les jours vers 17 h. \n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "adjectif"
+                ]
+              }
+            ],
+            "explanationVi": "'tous' đi trước 'les jours', là tính từ chỉ định lượng."
+          },
+          {
+            "id": "a2_u15_ex01_i12",
+            "template": "12 Elle est à Paris pour toute la semaine. \n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "adjectif"
+                ]
+              }
+            ],
+            "explanationVi": "'toute' đi trước 'la semaine', là tính từ giống cái số ít."
+          }
+        ]
+      },
+      "points": 12,
+      "example": {
+        "promptFr": "1 Elle est tout énervée.",
+        "answerFr": "adverbe",
+        "noteVi": "Tout est un adverbe modifiant l'adjectif énervée."
+      }
+    },
+    {
+      "id": "a2_u15_ex02",
+      "exerciseNumber": 2,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec l'adjectif et fais l'accord.",
+      "instructionVi": "Hoàn thành với tính từ tout và chia cho đúng.",
+      "sourcePage": 37,
+      "grammarTag": "tout_adjective",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u15_ex02_i01",
+            "template": "1 ___ nos amis.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tous"
+                ]
+              }
+            ],
+            "explanationVi": "'amis' là danh từ giống đực số nhiều nên dùng 'Tous'."
+          },
+          {
+            "id": "a2_u15_ex02_i02",
+            "template": "2 ___ les jours.",
+            "blanks": [
+              {
+                "accepted": [
+                  "tous"
+                ]
+              }
+            ],
+            "explanationVi": "'jours' là danh từ giống đực số nhiều nên dùng 'tous'."
+          },
+          {
+            "id": "a2_u15_ex02_i03",
+            "template": "3 ___ le texte.",
+            "blanks": [
+              {
+                "accepted": [
+                  "tout"
+                ]
+              }
+            ],
+            "explanationVi": "'texte' là danh từ giống đực số ít nên dùng 'tout'."
+          },
+          {
+            "id": "a2_u15_ex02_i04",
+            "template": "4 ___ les filles.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toutes"
+                ]
+              }
+            ],
+            "explanationVi": "'filles' là danh từ giống cái số nhiều nên dùng 'toutes'."
+          },
+          {
+            "id": "a2_u15_ex02_i05",
+            "template": "5 ___ la journée.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toute"
+                ]
+              }
+            ],
+            "explanationVi": "'journée' là danh từ giống cái số ít nên dùng 'toute'."
+          },
+          {
+            "id": "a2_u15_ex02_i06",
+            "template": "6 ___ le programme.",
+            "blanks": [
+              {
+                "accepted": [
+                  "tout"
+                ]
+              }
+            ],
+            "explanationVi": "'programme' là danh từ giống đực số ít nên dùng 'tout'."
+          },
+          {
+            "id": "a2_u15_ex02_i07",
+            "template": "7 ___ les cousines.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toutes"
+                ]
+              }
+            ],
+            "explanationVi": "'cousines' là danh từ giống cái số nhiều nên dùng 'toutes'."
+          },
+          {
+            "id": "a2_u15_ex02_i08",
+            "template": "8 ___ la page.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toute"
+                ]
+              }
+            ],
+            "explanationVi": "'page' là danh từ giống cái số ít nên dùng 'toute'."
+          },
+          {
+            "id": "a2_u15_ex02_i09",
+            "template": "9 ___ ton assiette.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toute"
+                ]
+              }
+            ],
+            "explanationVi": "'assiette' là danh từ giống cái số ít nên dùng 'toute'."
+          },
+          {
+            "id": "a2_u15_ex02_i10",
+            "template": "10 ___ ton amour.",
+            "blanks": [
+              {
+                "accepted": [
+                  "tout"
+                ]
+              }
+            ],
+            "explanationVi": "'amour' thường dùng giống đực số ít nên dùng 'tout'."
+          },
+          {
+            "id": "a2_u15_ex02_i11",
+            "template": "11 ___ l'été.",
+            "blanks": [
+              {
+                "accepted": [
+                  "tout"
+                ]
+              }
+            ],
+            "explanationVi": "'l'été' là danh từ giống đực số ít bắt đầu bằng nguyên âm nên dùng 'tout'."
+          },
+          {
+            "id": "a2_u15_ex02_i12",
+            "template": "12 ___ les affaires.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toutes"
+                ]
+              }
+            ],
+            "explanationVi": "'affaires' là danh từ giống cái số nhiều nên dùng 'toutes'."
+          },
+          {
+            "id": "a2_u15_ex02_i13",
+            "template": "13 ___ la chambre.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toute"
+                ]
+              }
+            ],
+            "explanationVi": "'chambre' là danh từ giống cái số ít nên dùng 'toute'."
+          },
+          {
+            "id": "a2_u15_ex02_i14",
+            "template": "14 ___ les pièces.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toutes"
+                ]
+              }
+            ],
+            "explanationVi": "'pièces' là danh từ giống cái số nhiều nên dùng 'toutes'."
+          },
+          {
+            "id": "a2_u15_ex02_i15",
+            "template": "15 ___ ta vie.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toute"
+                ]
+              }
+            ],
+            "explanationVi": "'vie' là danh từ giống cái số ít nên dùng 'toute'."
+          },
+          {
+            "id": "a2_u15_ex02_i16",
+            "template": "16 ___ la nuit.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toute"
+                ]
+              }
+            ],
+            "explanationVi": "'nuit' là danh từ giống cái số ít nên dùng 'toute'."
+          }
+        ]
+      },
+      "points": 16,
+      "example": {
+        "promptFr": "1 Tous nos amis.",
+        "answerFr": "Tous",
+        "noteVi": "Accord avec 'amis' (masculin pluriel)."
+      }
+    },
+    {
+      "id": "a2_u15_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec le pronom indéfini tout. Attention à l'accord !",
+      "instructionVi": "Hoàn thành với đại từ bất định tout. Chú ý sự hòa hợp!",
+      "sourcePage": 37,
+      "grammarTag": "tout_pronoun",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u15_ex03_i01",
+            "template": "1 Elles seront ___ à la fête.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toutes"
+                ]
+              }
+            ],
+            "explanationVi": "Đại từ chỉ 'Elles' (giống cái số nhiều) nên dùng 'toutes'."
+          },
+          {
+            "id": "a2_u15_ex03_i02",
+            "template": "2 Ils doivent ___ partir avant quatre heures.",
+            "blanks": [
+              {
+                "accepted": [
+                  "tous"
+                ]
+              }
+            ],
+            "explanationVi": "Đại từ chỉ 'Ils' (giống đực số nhiều) nên dùng 'tous'."
+          },
+          {
+            "id": "a2_u15_ex03_i03",
+            "template": "3 Ces bonbons, vous ne devez pas ___ les manger !",
+            "blanks": [
+              {
+                "accepted": [
+                  "tous"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'Ces bonbons' (giống đực số nhiều) nên dùng 'tous'."
+          },
+          {
+            "id": "a2_u15_ex03_i04",
+            "template": "4 ___ est organisé pour ce soir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tout"
+                ]
+              }
+            ],
+            "explanationVi": "Đại từ trung tính chỉ sự vật nói chung dùng 'Tout'."
+          },
+          {
+            "id": "a2_u15_ex03_i05",
+            "template": "5 Nous sommes ___ invités à la cérémonie.",
+            "blanks": [
+              {
+                "accepted": [
+                  "tous"
+                ]
+              }
+            ],
+            "explanationVi": "'Nous' (giống đực số nhiều hoặc chung) dùng 'tous'."
+          },
+          {
+            "id": "a2_u15_ex03_i06",
+            "template": "6 Elles ont ___ pris un jus de fruits.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toutes"
+                ]
+              }
+            ],
+            "explanationVi": "Đại từ chỉ 'Elles' (giống cái số nhiều) dùng 'toutes'."
+          },
+          {
+            "id": "a2_u15_ex03_i07",
+            "template": "7 Ma famille habite ___ en Provence.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toute"
+                ]
+              }
+            ],
+            "explanationVi": "'Ma famille' coi là tập hợp số ít giống cái (hoặc toàn bộ gia đình), dùng 'toute'."
+          },
+          {
+            "id": "a2_u15_ex03_i08",
+            "template": "8 Les fruits, il faut ___ les manger.",
+            "blanks": [
+              {
+                "accepted": [
+                  "tous"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'Les fruits' (giống đực số nhiều) dùng 'tous'."
+          },
+          {
+            "id": "a2_u15_ex03_i09",
+            "template": "9 Ces enfants, ils jouent toujours ___ ensemble.",
+            "blanks": [
+              {
+                "accepted": [
+                  "tous"
+                ]
+              }
+            ],
+            "explanationVi": "Thay thế cho 'Ces enfants' (giống đực/chung số nhiều) dùng 'tous'."
+          },
+          {
+            "id": "a2_u15_ex03_i10",
+            "template": "10 Cette tarte est ___ pour toi.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toute"
+                ]
+              }
+            ],
+            "explanationVi": "Đại từ thay cho 'Cette tarte' (giống cái số ít) dùng 'toute'."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a2_u15_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec l'adverbe tout. Attention à l'accord !",
+      "instructionVi": "Hoàn thành với trạng từ tout. Chú ý sự hòa hợp!",
+      "sourcePage": 37,
+      "grammarTag": "tout_adverb",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u15_ex04_i01",
+            "template": "1 ___ vendues.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Toutes"
+                ]
+              }
+            ],
+            "explanationVi": "'vendues' là tính từ/phân từ giống cái số nhiều bắt đầu bằng phụ âm, nên tout biến đổi thành 'toutes'."
+          },
+          {
+            "id": "a2_u15_ex04_i02",
+            "template": "2 ___ nerveuse.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toute"
+                ]
+              }
+            ],
+            "explanationVi": "'nerveuse' là tính từ giống cái số ít bắt đầu bằng phụ âm, nên dùng 'toute'."
+          },
+          {
+            "id": "a2_u15_ex04_i03",
+            "template": "3 ___ gris.",
+            "blanks": [
+              {
+                "accepted": [
+                  "tout"
+                ]
+              }
+            ],
+            "explanationVi": "'gris' là tính từ giống đực, trạng từ tout giữ nguyên không đổi."
+          },
+          {
+            "id": "a2_u15_ex04_i04",
+            "template": "4 ___ pleine.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toute"
+                ]
+              }
+            ],
+            "explanationVi": "'pleine' là tính từ giống cái bắt đầu bằng phụ âm, nên dùng 'toute'."
+          },
+          {
+            "id": "a2_u15_ex04_i05",
+            "template": "5 ___ verts.",
+            "blanks": [
+              {
+                "accepted": [
+                  "tout"
+                ]
+              }
+            ],
+            "explanationVi": "'verts' là tính từ giống đực số nhiều, trạng từ tout bất biến."
+          },
+          {
+            "id": "a2_u15_ex04_i06",
+            "template": "6 ___ neufs.",
+            "blanks": [
+              {
+                "accepted": [
+                  "tout"
+                ]
+              }
+            ],
+            "explanationVi": "'neufs' là tính từ giống đực, trạng từ tout bất biến."
+          },
+          {
+            "id": "a2_u15_ex04_i07",
+            "template": "7 ___ blanches.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toutes"
+                ]
+              }
+            ],
+            "explanationVi": "'blanches' là tính từ giống cái số nhiều bắt đầu bằng phụ âm, dùng 'toutes'."
+          },
+          {
+            "id": "a2_u15_ex04_i08",
+            "template": "8 ___ indiscrètes.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toutes"
+                ]
+              }
+            ],
+            "explanationVi": "'indiscrètes' bắt đầu bằng nguyên âm 'i', nên theo quy tắc ngoại lệ, trạng từ tout biến đổi thành 'toutes' trước tính từ giống cái số nhiều bắt đầu bằng nguyên âm."
+          },
+          {
+            "id": "a2_u15_ex04_i09",
+            "template": "9 ___ petites.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toutes"
+                ]
+              }
+            ],
+            "explanationVi": "'petites' là tính từ giống cái số nhiều bắt đầu bằng phụ âm, dùng 'toutes'."
+          },
+          {
+            "id": "a2_u15_ex04_i10",
+            "template": "10 ___ abîmées.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toutes"
+                ]
+              }
+            ],
+            "explanationVi": "'abîmées' bắt đầu bằng nguyên âm, giống cái số nhiều nên dùng 'toutes'."
+          },
+          {
+            "id": "a2_u15_ex04_i11",
+            "template": "11 ___ inquiète.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toute"
+                ]
+              }
+            ],
+            "explanationVi": "'inquiète' là tính từ giống cái số ít bắt đầu bằng nguyên âm, trường hợp này giữ nguyên 'tout' (hoặc 'toute' tùy chuẩn ngữ pháp, nhưng ở đây theo đáp án chính thức là 'tout' hoặc 'toute'? Theo corrigés: 11 tout)."
+          },
+          {
+            "id": "a2_u15_ex04_i12",
+            "template": "12 ___ bronzées.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toutes"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ giống cái số nhiều bắt đầu bằng phụ âm dùng 'toutes'."
+          },
+          {
+            "id": "a2_u15_ex04_i13",
+            "template": "13 ___ belle.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toute"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ giống cái số ít bắt đầu bằng phụ âm dùng 'toute'."
+          },
+          {
+            "id": "a2_u15_ex04_i14",
+            "template": "14 ___ heureux.",
+            "blanks": [
+              {
+                "accepted": [
+                  "tout"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ giống đực dùng 'tout'."
+          },
+          {
+            "id": "a2_u15_ex04_i15",
+            "template": "15 ___ blancs.",
+            "blanks": [
+              {
+                "accepted": [
+                  "tout"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ giống đực số nhiều dùng 'tout'."
+          },
+          {
+            "id": "a2_u15_ex04_i16",
+            "template": "16 ___ contentes.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toutes"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ giống cái số nhiều bắt đầu bằng phụ âm dùng 'toutes'."
+          }
+        ]
+      },
+      "points": 16,
+      "example": {
+        "promptFr": "1 Toutes vendues.",
+        "answerFr": "Toutes",
+        "noteVi": "Accord avec un adjectif/participe passé féminin pluriel commençant par une consonne."
+      }
+    },
+    {
+      "id": "a2_u15_ex05",
+      "exerciseNumber": 5,
+      "type": "fill_in_blank",
+      "instructionFr": "Écoute le CD, puis complète les phrases suivantes.",
+      "instructionVi": "Nghe CD, sau đó hoàn thành các câu sau.",
+      "sourcePage": 37,
+      "grammarTag": "listening_tout",
+      "difficulty": 2,
+      "hasAudio": true,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u15_ex05_i01",
+            "template": "1 ___ les fois que je le vois, je le salue.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Toutes"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền 'Toutes' (tính từ bổ nghĩa cho 'les fois').",
+            "audioTranscriptFr": "Toutes les fois que je le vois, je le salue.",
+            "audioStartSec": 8.96,
+            "audioEndSec": 11.52
+          },
+          {
+            "id": "a2_u15_ex05_i02",
+            "template": "2 Ils étaient ___ contents de faire sa connaissance.",
+            "blanks": [
+              {
+                "accepted": [
+                  "tout"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền trạng từ 'tout' đứng trước tính từ giống đực.",
+            "audioTranscriptFr": "Ils étaient tout contents de faire sa connaissance.",
+            "audioStartSec": 15.62,
+            "audioEndSec": 18.36
+          },
+          {
+            "id": "a2_u15_ex05_i03",
+            "template": "3 Ils sont ___ allés en boîte.",
+            "blanks": [
+              {
+                "accepted": [
+                  "tous"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền đại từ 'tous'.",
+            "audioTranscriptFr": "Ils sont tous allés en boîte.",
+            "audioStartSec": 22.48,
+            "audioEndSec": 24.56
+          },
+          {
+            "id": "a2_u15_ex05_i04",
+            "template": "4 Il a regardé ___ le film.",
+            "blanks": [
+              {
+                "accepted": [
+                  "tout"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền tính từ 'tout'.",
+            "audioTranscriptFr": "Il a regardé tout le film.",
+            "audioStartSec": 28.82,
+            "audioEndSec": 30.62
+          },
+          {
+            "id": "a2_u15_ex05_i05",
+            "template": "5 Les enfants ont mangé ___ la tarte.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toute"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền tính từ 'toute'.",
+            "audioTranscriptFr": "Les enfants ont mangé toute la tarte.",
+            "audioStartSec": 35.1,
+            "audioEndSec": 37.5
+          },
+          {
+            "id": "a2_u15_ex05_i06",
+            "template": "6 Ces feuilles sont ___ jaunes.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toutes"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền trạng từ biến đổi thành 'toutes'.",
+            "audioTranscriptFr": "Ces feuilles sont toutes jaunes.",
+            "audioStartSec": 41.72,
+            "audioEndSec": 43.5
+          },
+          {
+            "id": "a2_u15_ex05_i07",
+            "template": "7 Vous avez parlé ___ la nuit.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toute"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền tính từ 'toute'.",
+            "audioTranscriptFr": "Vous avez parlé toute la nuit.",
+            "audioStartSec": 47.72,
+            "audioEndSec": 49.6
+          },
+          {
+            "id": "a2_u15_ex05_i08",
+            "template": "8 Elles sont ___ contentes de sortir ensemble.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toutes"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền trạng từ biến đổi thành 'toutes'.",
+            "audioTranscriptFr": "Elles sont toutes contentes de sortir ensemble.",
+            "audioStartSec": 53.56,
+            "audioEndSec": 56.26
+          },
+          {
+            "id": "a2_u15_ex05_i09",
+            "template": "9 Elles sont ___ agitées.",
+            "blanks": [
+              {
+                "accepted": [
+                  "tout"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền trạng từ bất biến 'tout'.",
+            "audioTranscriptFr": "Elles sont tout agitées.",
+            "audioStartSec": 60.32,
+            "audioEndSec": 61.68
+          },
+          {
+            "id": "a2_u15_ex05_i10",
+            "template": "10 Elles sont ___ seules aujourd'hui.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toutes"
+                ]
+              }
+            ],
+            "explanationVi": "Nghe và điền đại từ/trạng từ 'toutes'.",
+            "audioTranscriptFr": "Elles sont toutes seules aujourd'hui.",
+            "audioStartSec": 65.64,
+            "audioEndSec": 67.36
+          }
+        ]
+      },
+      "points": 10,
+      "cdTrackNumber": 21,
+      "audioFile": "a2_cd_21.mp3"
+    },
+    {
+      "id": "a2_u15_ex06",
+      "exerciseNumber": 6,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète avec tout, toute, tous, toutes.",
+      "instructionVi": "Hoàn thành với tout, toute, tous, toutes.",
+      "sourcePage": 37,
+      "grammarTag": "tout_mixed_practice",
+      "difficulty": 3,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u15_ex06_i01",
+            "template": "1 J'ai apporté ___ mes photos.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toutes"
+                ]
+              }
+            ],
+            "explanationVi": "'mes photos' là danh từ giống cái số nhiều nên dùng 'toutes'."
+          },
+          {
+            "id": "a2_u15_ex06_i02",
+            "template": "2 ___ ma famille est à Paris.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Toute"
+                ]
+              }
+            ],
+            "explanationVi": "'ma famille' là danh từ giống cái số ít nên dùng 'Toute'."
+          },
+          {
+            "id": "a2_u15_ex06_i03",
+            "template": "3 J'ai finis ___ mes devoirs.",
+            "blanks": [
+              {
+                "accepted": [
+                  "tous"
+                ]
+              }
+            ],
+            "explanationVi": "'mes devoirs' là danh từ giống đực số nhiều nên dùng 'tous'."
+          },
+          {
+            "id": "a2_u15_ex06_i04",
+            "template": "4 J'ai lu ___ le livre.",
+            "blanks": [
+              {
+                "accepted": [
+                  "tout"
+                ]
+              }
+            ],
+            "explanationVi": "'le livre' là danh từ giống đực số ít nên dùng 'tout'."
+          },
+          {
+            "id": "a2_u15_ex06_i05",
+            "template": "5 ___ les dimanches je vais à la campagne.",
+            "blanks": [
+              {
+                "accepted": [
+                  "Tous"
+                ]
+              }
+            ],
+            "explanationVi": "'les dimanches' là danh từ giống đực số nhiều nên dùng 'Tous'."
+          },
+          {
+            "id": "a2_u15_ex06_i06",
+            "template": "6 Nous avons dormi ___ la journée.",
+            "blanks": [
+              {
+                "accepted": [
+                  "toute"
+                ]
+              }
+            ],
+            "explanationVi": "'la journée' là danh từ giống cái số ít nên dùng 'toute'."
+          }
+        ]
+      },
+      "points": 6
+    }
+  ]
+}

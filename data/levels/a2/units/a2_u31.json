@@ -1,0 +1,675 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "a2_u31",
+  "unitNumber": 31,
+  "moduleId": "a2_m05",
+  "titleFr": "Les adjectifs à double forme et la place des adjectifs",
+  "titleVi": "Tính từ có hai dạng (beau/bel, vieux/vieil...) và vị trí tính từ",
+  "subtitleVi": "Học cách sử dụng các tính từ có hai dạng ở giống đực số ít (beau/bel, vieux/vieil...) và quy tắc vị trí của tính từ trong câu.",
+  "cefrLevel": "A2",
+  "sourcePages": [
+    76,
+    77
+  ],
+  "estimatedMinutes": 15,
+  "conceptIds": [
+    "concept_gender_number",
+    "concept_sentences"
+  ],
+  "prerequisiteUnitIds": [
+    "a1_u03",
+    "a1_u07"
+  ],
+  "nextInSpiralUnitIds": [],
+  "autoEvaluationIds": [
+    "a2_ae_02",
+    "a2_ae_03",
+    "a2_ae_04",
+    "a2_ae_05"
+  ],
+  "grammarLesson": {
+    "summaryVi": "Unit này giới thiệu 5 tính từ có dạng đặc biệt khi đứng trước danh từ giống đực bắt đầu bằng nguyên âm hoặc h câm, đồng thời ôn tập vị trí đặt tính từ (trước hay sau danh từ).",
+    "tables": [
+      {
+        "id": "a2_u31_tbl_01",
+        "titleFr": "MASCULIN SINGULIER",
+        "titleVi": "Giống đực số ít",
+        "headers": [
+          "Devant une consonne",
+          "Devant une voyelle ou un h muet"
+        ],
+        "rows": [
+          [
+            "Beau",
+            "Bel"
+          ],
+          [
+            "Nouveau",
+            "Nouvel"
+          ],
+          [
+            "Vieux",
+            "Vieil"
+          ],
+          [
+            "Fou",
+            "Fol"
+          ],
+          [
+            "Mou",
+            "Mol"
+          ]
+        ]
+      },
+      {
+        "id": "a2_u31_tbl_02",
+        "titleFr": "FÉMININ SINGULIER",
+        "titleVi": "Giống cái số ít",
+        "headers": [
+          "Forme unique"
+        ],
+        "rows": [
+          [
+            "Belle"
+          ],
+          [
+            "Nouvelle"
+          ],
+          [
+            "Vieille"
+          ],
+          [
+            "Folle"
+          ],
+          [
+            "Molle"
+          ]
+        ]
+      },
+      {
+        "id": "a2_u31_tbl_03",
+        "titleFr": "FÉMININ PLURIEL",
+        "titleVi": "Giống cái số nhiều",
+        "headers": [
+          "Forme unique"
+        ],
+        "rows": [
+          [
+            "Belles"
+          ],
+          [
+            "Nouvelles"
+          ],
+          [
+            "Vieilles"
+          ],
+          [
+            "Folles"
+          ],
+          [
+            "Molles"
+          ]
+        ]
+      },
+      {
+        "id": "a2_u31_tbl_04",
+        "titleFr": "MASCULIN PLURIEL",
+        "titleVi": "Giống đực số nhiều",
+        "headers": [
+          "Forme unique"
+        ],
+        "rows": [
+          [
+            "Beaux"
+          ],
+          [
+            "Nouveaux"
+          ],
+          [
+            "Vieux"
+          ],
+          [
+            "Fous"
+          ],
+          [
+            "Mous"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "a2_u31_rule_01",
+        "kind": "rule",
+        "bodyFr": "Il existe 5 adjectifs qui ont deux formes au masculin singulier selon que le nom commence par une consonne ou par une voyelle / un h muet.",
+        "bodyVi": "Có 5 tính từ có hai dạng ở giống đực số ít tùy thuộc vào việc danh từ bắt đầu bằng phụ âm hay nguyên âm / chữ h câm.",
+        "titleFr": "Les adjectifs à double forme",
+        "titleVi": "Tính từ có hai dạng ở giống đực số ít",
+        "examples": [
+          {
+            "fr": "Un beau livre.",
+            "vi": "Một cuốn sách đẹp (trước phụ âm)."
+          },
+          {
+            "fr": "Un bel appartement.",
+            "vi": "Một căn hộ đẹp (trước nguyên âm)."
+          }
+        ]
+      },
+      {
+        "id": "a2_u31_rule_02",
+        "kind": "rule",
+        "bodyFr": "En règle générale, les adjectifs qualificatifs se placent après le nom. Cependant, certains adjectifs (courts, fréquents comme les nombres, beau, vieux...) se placent avant.",
+        "bodyVi": "Nói chung, tính từ miêu tả đứng sau danh từ. Tuy nhiên, một số tính từ ngắn hoặc phổ biến (số đếm, thứ tự, beau, vieux...) đứng trước danh từ.",
+        "titleFr": "La place des adjectifs",
+        "titleVi": "Vị trí của tính từ",
+        "examples": [
+          {
+            "fr": "Une veste verte.",
+            "vi": "Một chiếc áo khoác xanh lá."
+          },
+          {
+            "fr": "Un grand appartement.",
+            "vi": "Một căn hộ lớn."
+          }
+        ]
+      },
+      {
+        "id": "a2_u31_rule_03",
+        "kind": "attention",
+        "bodyFr": "Certains adjectifs d'appréciation ont un sens différents si on les met devant ou après le nom (petit, grand, curieux).",
+        "bodyVi": "Một số tính từ thay đổi ý nghĩa tùy thuộc vào việc chúng đứng trước hay sau danh từ.",
+        "titleFr": "Attention !",
+        "titleVi": "Chú ý nghĩa thay đổi theo vị trí",
+        "examples": [
+          {
+            "fr": "Un petit enfant.",
+            "vi": "Một đứa trẻ nhỏ tuổi."
+          },
+          {
+            "fr": "Un enfant petit.",
+            "vi": "Một đứa trẻ có vóc dáng thấp/nhỏ."
+          }
+        ]
+      },
+      {
+        "id": "a2_u31_rule_04",
+        "kind": "tip_vi",
+        "bodyFr": "Attention à bien lier (faire la liaison) avec la deuxième forme (bel ami, nouvel an) et rappelez-vous que la plupart des adjectifs en français se placent après le nom, contrairement au vietnamien.",
+        "bodyVi": "Hãy chú ý nối âm khi dùng dạng thứ hai (bel ami, nouvel an) và nhớ rằng phần lớn tính từ tiếng Pháp đứng sau danh từ, ngược lại với tiếng Việt.",
+        "titleFr": "Mẹo cho người Việt",
+        "titleVi": "Mẹo ghi nhớ cho người Việt"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2_u31_ex01",
+      "exerciseNumber": 1,
+      "type": "inline_choice",
+      "instructionFr": "Souligne l'adjectif qu'il est correct d'employer.",
+      "instructionVi": "Gạch chân tính từ đúng cần dùng.",
+      "sourcePage": 77,
+      "grammarTag": "double_form_adjectives",
+      "difficulty": 1,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u31_ex01_i01",
+            "beforeBlank": "Ce bonbon est",
+            "options": [
+              "mou",
+              "mol"
+            ],
+            "correctOption": "mou",
+            "afterBlank": ".",
+            "explanationVi": "Dùng 'mou' vì đứng ở cuối câu hoặc trước phụ âm (bonbon commence par b)."
+          },
+          {
+            "id": "a2_u31_ex01_i02",
+            "beforeBlank": "Elles ont inventé un",
+            "options": [
+              "nouveau",
+              "nouvel"
+            ],
+            "correctOption": "nouveau",
+            "afterBlank": "jeu.",
+            "explanationVi": "Dùng 'nouveau' vì 'jeu' bắt đầu bằng phụ âm j."
+          },
+          {
+            "id": "a2_u31_ex01_i03",
+            "beforeBlank": "Mon voisin est un",
+            "options": [
+              "vieux",
+              "vieil"
+            ],
+            "correctOption": "vieux",
+            "afterBlank": "monsieur.",
+            "explanationVi": "Dùng 'vieux' vì 'monsieur' bắt đầu bằng phụ âm m."
+          },
+          {
+            "id": "a2_u31_ex01_i04",
+            "beforeBlank": "C'est mon",
+            "options": [
+              "nouveau",
+              "nouvel"
+            ],
+            "correctOption": "nouvel",
+            "afterBlank": "appartement.",
+            "explanationVi": "Dùng 'nouvel' vì 'appartement' bắt đầu bằng nguyên âm a."
+          },
+          {
+            "id": "a2_u31_ex01_i05",
+            "beforeBlank": "As-tu un",
+            "options": [
+              "vieux",
+              "vieil"
+            ],
+            "correctOption": "vieux",
+            "afterBlank": "sac à me prêter ?",
+            "explanationVi": "Dùng 'vieux' vì 'sac' bắt đầu bằng phụ âm s."
+          },
+          {
+            "id": "a2_u31_ex01_i06",
+            "beforeBlank": "Quel",
+            "options": [
+              "beau",
+              "bel"
+            ],
+            "correctOption": "bel",
+            "afterBlank": "enfant !",
+            "explanationVi": "Dùng 'bel' vì 'enfant' bắt đầu bằng nguyên âm e."
+          },
+          {
+            "id": "a2_u31_ex01_i07",
+            "beforeBlank": "Elle a un",
+            "options": [
+              "nouveau",
+              "nouvel"
+            ],
+            "correctOption": "nouvel",
+            "afterBlank": "ami.",
+            "explanationVi": "Dùng 'nouvel' vì 'ami' bắt đầu bằng nguyên âm a."
+          },
+          {
+            "id": "a2_u31_ex01_i08",
+            "beforeBlank": "Nous lui avons offert un",
+            "options": [
+              "beau",
+              "bel"
+            ],
+            "correctOption": "beau",
+            "afterBlank": "cadeau.",
+            "explanationVi": "Dùng 'beau' vì 'cadeau' bắt đầu bằng phụ âm c."
+          },
+          {
+            "id": "a2_u31_ex01_i09",
+            "beforeBlank": "Mon grand-père est un",
+            "options": [
+              "vieux",
+              "vieil"
+            ],
+            "correctOption": "vieil",
+            "afterBlank": "homme.",
+            "explanationVi": "Dùng 'vieil' vì 'homme' bắt đầu bằng h câm."
+          },
+          {
+            "id": "a2_u31_ex01_i10",
+            "beforeBlank": "Ceci est un",
+            "options": [
+              "fou",
+              "fol"
+            ],
+            "correctOption": "fol",
+            "afterBlank": "événement.",
+            "explanationVi": "Dùng 'fol' vì 'événement' bắt đầu bằng nguyên âm é."
+          }
+        ]
+      },
+      "points": 10
+    },
+    {
+      "id": "a2_u31_ex02",
+      "exerciseNumber": 2,
+      "type": "sentence_transform",
+      "instructionFr": "Réécris les phrases en utilisant le mot entre parenthèses.",
+      "instructionVi": "Viết lại các câu sử dụng từ trong ngoặc.",
+      "sourcePage": 77,
+      "grammarTag": "double_form_adjectives",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u31_ex02_i01",
+            "template": "C'est ton nouveau CD ?\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "C'est ton nouvel ordinateur.",
+                  "C’est ton nouvel ordinateur."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển 'nouveau' thành 'nouvel' vì 'ordinateur' bắt đầu bằng nguyên âm o."
+          },
+          {
+            "id": "a2_u31_ex02_i02",
+            "template": "Quel beau dessin !\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Quel bel appareil photo.",
+                  "Quel bel appareil photo!"
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển 'beau' thành 'bel' vì 'appareil' bắt đầu bằng nguyên âm a."
+          },
+          {
+            "id": "a2_u31_ex02_i03",
+            "template": "Voici notre nouvel album.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Voici notre nouveau livre."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển 'nouvel' thành 'nouveau' vì 'livre' bắt đầu bằng phụ âm l."
+          },
+          {
+            "id": "a2_u31_ex02_i04",
+            "template": "Marc est un nouvel étudiant.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Marc est un nouvel élève."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển 'étudiant' sang 'élève' giữ nguyên dạng 'nouvel' vì bắt đầu bằng nguyên âm é."
+          },
+          {
+            "id": "a2_u31_ex02_i05",
+            "template": "C'est vraiment un bel hôtel.\n___",
+            "blanks": [
+              {
+                "accepted": [
+                  "C'est vraiment un beau restaurant.",
+                  "C’est vraiment un beau restaurant."
+                ]
+              }
+            ],
+            "explanationVi": "Chuyển 'bel' thành 'beau' vì 'restaurant' bắt đầu bằng phụ âm r."
+          }
+        ]
+      },
+      "points": 6,
+      "example": {
+        "promptFr": "J'habite dans un vieil appartement. -> (studio)",
+        "answerFr": "J'habite dans un vieux studio.",
+        "noteVi": "Chuyển từ vieil (trước nguyên âm) sang vieux (trước phụ âm s)."
+      }
+    },
+    {
+      "id": "a2_u31_ex03",
+      "exerciseNumber": 3,
+      "type": "fill_in_blank",
+      "instructionFr": "Complète en accordant correctement l'adjectif entre parenthèses.",
+      "instructionVi": "Hoàn thành bằng cách chia đúng tính từ trong ngoặc.",
+      "sourcePage": 77,
+      "grammarTag": "adjective_agreement",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u31_ex03_i01",
+            "template": "Ma mère a retrouvé une ___ (vieux) photo de classe.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vieille"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'vieille' (giống cái số ít) phù hợp với 'photo'."
+          },
+          {
+            "id": "a2_u31_ex03_i02",
+            "template": "Cette femme est un peu ___ (fou).",
+            "blanks": [
+              {
+                "accepted": [
+                  "folle"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'folle' (giống cái số ít) phù hợp với chủ ngữ 'Cette femme'."
+          },
+          {
+            "id": "a2_u31_ex03_i03",
+            "template": "Il a un grand jardin avec de ___ (beau) arbres.",
+            "blanks": [
+              {
+                "accepted": [
+                  "beaux"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'beaux' (giống đực số nhiều) phù hợp với 'arbres'."
+          },
+          {
+            "id": "a2_u31_ex03_i04",
+            "template": "Depuis hier, il y a un ___ (nouveau) programme.",
+            "blanks": [
+              {
+                "accepted": [
+                  "nouveau"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'nouveau' (giống đực số ít trước phụ âm) phù hợp với 'programme'."
+          },
+          {
+            "id": "a2_u31_ex03_i05",
+            "template": "Elle vit avec le ___ (fou) espoir de le revoir.",
+            "blanks": [
+              {
+                "accepted": [
+                  "fol"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'fol' (dạng đặc biệt trước nguyên âm/h câm) phù hợp với 'espoir'."
+          },
+          {
+            "id": "a2_u31_ex03_i06",
+            "template": "Il y a des ___ (nouveau) filles dans le groupe.",
+            "blanks": [
+              {
+                "accepted": [
+                  "nouvelles"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'nouvelles' (giống cái số nhiều) phù hợp với 'filles'."
+          },
+          {
+            "id": "a2_u31_ex03_i07",
+            "template": "Derrière cette colline, il y a une très ___ (beau) maison.",
+            "blanks": [
+              {
+                "accepted": [
+                  "belle"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'belle' (giống cái số ít) phù hợp với 'maison'."
+          },
+          {
+            "id": "a2_u31_ex03_i08",
+            "template": "Nous avons acheté des ___ (vieux) chaises que nous avons repeintes.",
+            "blanks": [
+              {
+                "accepted": [
+                  "vieilles"
+                ]
+              }
+            ],
+            "explanationVi": "Dùng 'vieilles' (giống cái số nhiều) phù hợp với 'chaises'."
+          }
+        ]
+      },
+      "points": 8
+    },
+    {
+      "id": "a2_u31_ex04",
+      "exerciseNumber": 4,
+      "type": "fill_in_blank",
+      "instructionFr": "Mets l'adjectif à la bonne place. N'oublie pas de mettre l'article devant le nom.",
+      "instructionVi": "Đặt tính từ vào đúng vị trí. Đừng quên đặt mạo từ trước danh từ.",
+      "sourcePage": 77,
+      "grammarTag": "adjective_placement",
+      "difficulty": 2,
+      "hasAudio": false,
+      "payload": {
+        "items": [
+          {
+            "id": "a2_u31_ex04_i01",
+            "template": "pantalon / noir -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Le pantalon noir.",
+                  "le pantalon noir"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ chỉ màu sắc (noir) luôn đứng sau danh từ."
+          },
+          {
+            "id": "a2_u31_ex04_i02",
+            "template": "film / américain -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Le film américain.",
+                  "le film américain"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ chỉ quốc tịch (américain) đứng sau danh từ."
+          },
+          {
+            "id": "a2_u31_ex04_i03",
+            "template": "week-end / prochain -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Le week-end prochain.",
+                  "le week-end prochain"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ chỉ thời gian (prochain) thường đứng sau danh từ."
+          },
+          {
+            "id": "a2_u31_ex04_i04",
+            "template": "pain / bon -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Le bon pain.",
+                  "le bon pain"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ ngắn phổ biến 'bon' đứng trước danh từ."
+          },
+          {
+            "id": "a2_u31_ex04_i05",
+            "template": "voyage / long -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Le long voyage.",
+                  "le long voyage"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ chỉ kích thước/chiều dài 'long' đứng trước danh từ."
+          },
+          {
+            "id": "a2_u31_ex04_i06",
+            "template": "pull / gros -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Le gros pull.",
+                  "le gros pull"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ 'gros' đứng trước danh từ."
+          },
+          {
+            "id": "a2_u31_ex04_i07",
+            "template": "clé / ronde -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Une clé ronde.",
+                  "une clé ronde"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ chỉ hình dáng (ronde) đứng sau danh từ."
+          },
+          {
+            "id": "a2_u31_ex04_i08",
+            "template": "hôtel / grand -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Un grand hôtel.",
+                  "un grand hôtel"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ 'grand' đứng trước danh từ."
+          },
+          {
+            "id": "a2_u31_ex04_i09",
+            "template": "écrivain / musulman -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Un écrivain musulman.",
+                  "un écrivain musulman"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ chỉ tôn giáo (musulman) đứng sau danh từ."
+          },
+          {
+            "id": "a2_u31_ex04_i10",
+            "template": "touriste / grec -> ___",
+            "blanks": [
+              {
+                "accepted": [
+                  "Un touriste grec.",
+                  "un touriste grec"
+                ]
+              }
+            ],
+            "explanationVi": "Tính từ chỉ quốc tịch (grec) đứng sau danh từ."
+          }
+        ]
+      },
+      "points": 10
+    }
+  ]
+}

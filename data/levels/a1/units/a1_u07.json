@@ -97,30 +97,61 @@
         "titleFr": "Les caractéristiques et l'habillement : avoir / porter + nom",
         "titleVi": "Đặc điểm tóc, mắt & trang phục : avoir / porter + danh từ",
         "headers": [
-          "Structure",
-          "Vocabulaire",
+          "Câu tiếng Pháp",
           "Nghĩa tiếng Việt"
         ],
         "rows": [
           [
-            "Il / Elle a les cheveux...",
-            "blonds, bruns, roux, châtains",
-            "tóc vàng, nâu/đen, đỏ hung, nâu hạt dẻ"
+            "Il a les cheveux blonds.",
+            "Anh ấy có mái tóc vàng."
           ],
           [
-            "Il / Elle a les cheveux...",
-            "longs, courts, frisés, raides",
-            "tóc dài, ngắn, xoăn, thẳng"
+            "Elle a les cheveux bruns.",
+            "Cô ấy có mái tóc nâu đậm / đen."
           ],
           [
-            "Il / Elle a les yeux...",
-            "bleus, verts, marron",
-            "mắt xanh dương, xanh lá, nâu"
+            "Il a les cheveux roux.",
+            "Anh ấy có mái tóc đỏ hung."
           ],
           [
-            "Il / Elle a / porte...",
-            "un pull rouge ; un pantalon gris",
-            "mặc một chiếc áo len đỏ ; mặc một chiếc quần dài xám"
+            "Elle a les cheveux châtains.",
+            "Cô ấy có mái tóc nâu hạt dẻ."
+          ],
+          [
+            "Elle a les cheveux longs.",
+            "Cô ấy có mái tóc dài."
+          ],
+          [
+            "Il a les cheveux courts.",
+            "Anh ấy có mái tóc ngắn."
+          ],
+          [
+            "Elle a les cheveux frisés.",
+            "Cô ấy có mái tóc xoăn."
+          ],
+          [
+            "Il a les cheveux raides.",
+            "Anh ấy có mái tóc thẳng."
+          ],
+          [
+            "Il a les yeux bleus.",
+            "Anh ấy có đôi mắt xanh dương."
+          ],
+          [
+            "Elle a les yeux verts.",
+            "Cô ấy có đôi mắt xanh lá."
+          ],
+          [
+            "Il a les yeux marron.",
+            "Anh ấy có đôi mắt nâu."
+          ],
+          [
+            "Il porte un pull rouge.",
+            "Anh ấy mặc một chiếc áo len đỏ."
+          ],
+          [
+            "Elle porte un pantalon gris.",
+            "Cô ấy mặc một chiếc quần dài xám."
           ]
         ]
       },
@@ -129,60 +160,60 @@
         "titleFr": "La description du caractère : être / avoir l'air + adjectif",
         "titleVi": "Miêu tả tính cách : être / avoir l'air + tính từ",
         "headers": [
-          "Masculin (Il est...)",
-          "Féminin (Elle a l'air...)",
+          "Masculin (être)",
+          "Féminin (avoir l'air)",
           "Nghĩa tiếng Việt"
         ],
         "rows": [
           [
-            "joyeux",
-            "joyeuse",
-            "vui vẻ, hân hoan"
+            "Il est joyeux.",
+            "Elle a l'air joyeuse.",
+            "Anh ấy vui vẻ. / Cô ấy trông có vẻ vui vẻ."
           ],
           [
-            "triste",
-            "triste",
-            "buồn bã"
+            "Il est triste.",
+            "Elle a l'air triste.",
+            "Anh ấy buồn bã. / Cô ấy trông có vẻ buồn bã."
           ],
           [
-            "sympathique",
-            "sympathique",
-            "thân thiện, dễ mến"
+            "Il est sympathique.",
+            "Elle a l'air sympathique.",
+            "Anh ấy thân thiện. / Cô ấy trông có vẻ dễ mến."
           ],
           [
-            "antipathique",
-            "antipathique",
-            "khó ưa, không thân thiện"
+            "Il est antipathique.",
+            "Elle a l'air antipathique.",
+            "Anh ấy khó ưa. / Cô ấy trông có vẻ khó gần."
           ],
           [
-            "gentil",
-            "gentille",
-            "tốt bụng, hiền lành"
+            "Il est gentil.",
+            "Elle a l'air gentille.",
+            "Anh ấy tốt bụng. / Cô ấy trông có vẻ hiền lành."
           ],
           [
-            "méchant",
-            "méchante",
-            "xấu tính, dữ tợn"
+            "Il est méchant.",
+            "Elle a l'air méchante.",
+            "Anh ấy xấu tính. / Cô ấy trông có vẻ dữ tợn."
           ],
           [
-            "timide",
-            "timide",
-            "rụt rè, nhút nhát"
+            "Il est timide.",
+            "Elle a l'air timide.",
+            "Anh ấy rụt rè. / Cô ấy trông có vẻ nhút nhát."
           ],
           [
-            "ouvert",
-            "ouverte",
-            "cởi mở"
+            "Il est ouvert.",
+            "Elle a l'air ouverte.",
+            "Anh ấy cởi mở. / Cô ấy trông có vẻ cởi mở."
           ],
           [
-            "calme",
-            "calme",
-            "điềm tĩnh, bình tĩnh"
+            "Il est calme.",
+            "Elle a l'air calme.",
+            "Anh ấy điềm tĩnh. / Cô ấy trông có vẻ bình tĩnh."
           ],
           [
-            "vif",
-            "vive",
-            "nhanh nhẹn, hoạt bát"
+            "Il est vif.",
+            "Elle a l'air vive.",
+            "Anh ấy nhanh nhẹn. / Cô ấy trông có vẻ hoạt bát."
           ]
         ]
       }
@@ -197,19 +228,14 @@
         "bodyVi": "Để miêu tả ngoại hình, ta dùng: động từ être + tính từ (vóc dáng, độ tuổi, diện mạo chung), động từ avoir + danh từ (đặc điểm tóc, mắt) và động từ avoir / porter + tên trang phục hoặc phụ kiện/đặc điểm (un pull, des lunettes, une barbe, une moustache).",
         "examples": [
           {
-            "fr": "Il est grand. / Elle est grande.",
-            "vi": "Anh ấy cao. / Cô ấy cao.",
+            "fr": "Il est grand.",
+            "vi": "Anh ấy cao.",
             "highlight": "est"
           },
           {
-            "fr": "Elle a les cheveux longs et frisés.",
-            "vi": "Cô ấy có mái tóc dài và xoăn.",
-            "highlight": "a les cheveux"
-          },
-          {
-            "fr": "Il a un pull rouge ; Elle porte un pantalon gris.",
-            "vi": "Anh ấy mặc áo len đỏ ; Cô ấy mặc quần dài xám.",
-            "highlight": "porte"
+            "fr": "Elle est grande.",
+            "vi": "Cô ấy cao.",
+            "highlight": "est"
           }
         ]
       },

@@ -32,7 +32,7 @@
       "unitPageOverrides": {}
     },
     "a2": {
-      "status": "needs_toc",
+      "status": "ready",
       "cefrLevel": "A2",
       "bookTitle": "Grammaire active A2",
       "pdfPath": "books/Grammaire active A2.pdf",
@@ -47,12 +47,12 @@
       "cdTranscriptsPath": "data/levels/a2/cd_transcripts.json",
       "pageOffset": 0,
       "tocPages": [2],
-      "lastUnitEndPage": 0,
-      "bilanPages": [],
-      "autoEvaluationPages": [],
-      "ipaPages": [],
-      "conjugationPages": [],
-      "cdTranscriptPages": [],
+      "lastUnitEndPage": 77,
+      "bilanPages": [78, 79, 80, 81, 82, 83],
+      "autoEvaluationPages": [84],
+      "ipaPages": [85],
+      "conjugationPages": [86, 87, 88, 89, 90],
+      "cdTranscriptPages": [91, 92, 93, 94, 95],
       "unitPageOverrides": {}
     },
     "b1": {

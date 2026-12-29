@@ -24,20 +24,47 @@
         "titleFr": "Les articles définis",
         "titleVi": "Mạo từ xác định (le, la, l', les)",
         "headers": [
-          "Số",
-          "Masculin (Giống đực)",
-          "Féminin (Giống cái)"
+          "Loại",
+          "Mạo từ",
+          "Ví dụ",
+          "Nghĩa tiếng Việt"
         ],
         "rows": [
           [
-            "Singulier",
-            "le (le stylo) / l' (l'ami)",
-            "la (la gomme) / l' (l'école)"
+            "Đực số ít (phụ âm)",
+            "le",
+            "le stylo",
+            "cái bút"
           ],
           [
-            "Pluriel",
-            "les (les stylos)",
-            "les (les gommes)"
+            "Đực số ít (nguyên âm / h câm)",
+            "l'",
+            "l'ami",
+            "người bạn (nam)"
+          ],
+          [
+            "Cái số ít (phụ âm)",
+            "la",
+            "la gomme",
+            "cục tẩy"
+          ],
+          [
+            "Cái số ít (nguyên âm / h câm)",
+            "l'",
+            "l'école",
+            "ngôi trường"
+          ],
+          [
+            "Đực số nhiều",
+            "les",
+            "les stylos",
+            "những cái bút"
+          ],
+          [
+            "Cái số nhiều",
+            "les",
+            "les gommes",
+            "những cục tẩy"
           ]
         ]
       },
@@ -46,20 +73,47 @@
         "titleFr": "Les articles indéfinis",
         "titleVi": "Mạo từ bất định (un, une, des)",
         "headers": [
-          "Số",
-          "Masculin (Giống đực)",
-          "Féminin (Giống cái)"
+          "Loại",
+          "Mạo từ",
+          "Ví dụ",
+          "Nghĩa tiếng Việt"
         ],
         "rows": [
           [
-            "Singulier",
-            "un (un cahier, un homme)",
-            "une (une règle, une amie)"
+            "Đực số ít (phụ âm)",
+            "un",
+            "un cahier",
+            "một quyển vở"
           ],
           [
-            "Pluriel",
-            "des (des cahiers, des hommes)",
-            "des (des règles, des amies)"
+            "Đực số ít (h câm)",
+            "un",
+            "un homme",
+            "một người đàn ông"
+          ],
+          [
+            "Cái số ít (phụ âm)",
+            "une",
+            "une règle",
+            "một cây thước"
+          ],
+          [
+            "Cái số ít (nguyên âm)",
+            "une",
+            "une amie",
+            "một người bạn (nữ)"
+          ],
+          [
+            "Đực số nhiều",
+            "des",
+            "des cahiers",
+            "những quyển vở"
+          ],
+          [
+            "Cái số nhiều",
+            "des",
+            "des règles",
+            "những cây thước"
           ]
         ]
       }

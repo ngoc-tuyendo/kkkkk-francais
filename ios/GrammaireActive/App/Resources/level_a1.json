@@ -62,7 +62,8 @@
       "prerequisiteUnitIds": [],
       "nextInSpiralUnitIds": [
         "a1_u06",
-        "a2_u01"
+        "a2_u09",
+        "a2_u28"
       ]
     },
     {
@@ -80,7 +81,8 @@
       "prerequisiteUnitIds": [],
       "nextInSpiralUnitIds": [
         "a1_u28",
-        "a2_u04"
+        "a2_u07",
+        "a2_u14"
       ]
     },
     {
@@ -99,7 +101,9 @@
         "a1_u02"
       ],
       "nextInSpiralUnitIds": [
-        "a1_u04"
+        "a1_u04",
+        "a2_u10",
+        "a2_u31"
       ]
     },
     {
@@ -119,7 +123,8 @@
         "a1_u03"
       ],
       "nextInSpiralUnitIds": [
-        "a2_u01"
+        "a2_u01",
+        "a2_u10"
       ]
     },
     {
@@ -159,7 +164,7 @@
         "a1_u01"
       ],
       "nextInSpiralUnitIds": [
-        "a2_u01"
+        "a2_u09"
       ]
     },
     {
@@ -219,7 +224,7 @@
       ],
       "nextInSpiralUnitIds": [
         "a1_u31",
-        "a2_u03"
+        "a2_u27"
       ]
     },
     {
@@ -239,7 +244,8 @@
       ],
       "nextInSpiralUnitIds": [
         "a1_u12",
-        "b1_u04"
+        "a2_u02",
+        "a2_u29"
       ]
     },
     {
@@ -259,7 +265,7 @@
       ],
       "nextInSpiralUnitIds": [
         "a1_u12",
-        "a2_u06"
+        "a2_u13"
       ]
     },
     {
@@ -314,7 +320,8 @@
         "a1_u03"
       ],
       "nextInSpiralUnitIds": [
-        "a2_u05"
+        "a2_u01",
+        "a2_u03"
       ]
     },
     {
@@ -388,7 +395,8 @@
         "a1_u16"
       ],
       "nextInSpiralUnitIds": [
-        "a2_u07"
+        "a2_u21",
+        "a2_u22"
       ]
     },
     {
@@ -426,6 +434,7 @@
         "a1_u19"
       ],
       "nextInSpiralUnitIds": [
+        "a2_u30",
         "b1_u01"
       ]
     },
@@ -517,7 +526,8 @@
         "a1_u08"
       ],
       "nextInSpiralUnitIds": [
-        "a2_u05"
+        "a2_u19",
+        "a2_u29"
       ]
     },
     {
@@ -556,7 +566,8 @@
         "a1_u22"
       ],
       "nextInSpiralUnitIds": [
-        "a2_u01"
+        "a2_u04",
+        "a2_u05"
       ]
     },
     {
@@ -575,7 +586,9 @@
         "a1_u02"
       ],
       "nextInSpiralUnitIds": [
-        "a2_u04"
+        "a2_u14",
+        "a2_u15",
+        "a2_u20"
       ]
     },
     {
@@ -594,7 +607,8 @@
         "a1_u01"
       ],
       "nextInSpiralUnitIds": [
-        "a2_u05"
+        "a2_u07",
+        "a2_u08"
       ]
     },
     {
@@ -633,8 +647,8 @@
         "a1_u19"
       ],
       "nextInSpiralUnitIds": [
-        "a2_u01",
-        "a2_u03"
+        "a2_u09",
+        "a2_u27"
       ]
     },
     {

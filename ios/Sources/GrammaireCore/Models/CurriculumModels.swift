@@ -207,14 +207,71 @@ public struct ConjugationCatalog: Codable, Sendable {
 }
 
 public struct VerbConjugation: Codable, Identifiable, Sendable {
+    public enum Tense: String, CaseIterable, Identifiable, Sendable {
+        case present
+        case passeCompose
+        case imparfait
+        case futur
+
+        public var id: String { rawValue }
+
+        public var shortLabelFr: String {
+            switch self {
+            case .present: return "Présent"
+            case .passeCompose: return "Passé comp."
+            case .imparfait: return "Imparfait"
+            case .futur: return "Futur"
+            }
+        }
+
+        public var fullLabelFr: String {
+            switch self {
+            case .present: return "Indicatif Présent"
+            case .passeCompose: return "Indicatif Passé composé"
+            case .imparfait: return "Indicatif Imparfait"
+            case .futur: return "Indicatif Futur simple"
+            }
+        }
+    }
+
     public var id: String { infinitive }
     public let infinitive: String
     public let group: Int
+    public let minLevel: String?
+    public let relatedVerbs: [String]?
     public let meaningVi: String
     public let unitRef: Int
+    public let auxiliary: String?
+    public let participePasse: String?
     public let present: PresentForms
+    public let futur: PresentForms?
+    public let imparfait: PresentForms?
+    public let passeCompose: PresentForms?
     public let imperatif: [String]
     public let notesVi: String
+
+    public var effectiveLevel: CEFRLevel {
+        guard let raw = minLevel else { return .a1 }
+        return CEFRLevel(rawValue: raw.uppercased()) ?? .a1
+    }
+
+    public var isPronominal: Bool {
+        let lower = infinitive.lowercased()
+        return lower.hasPrefix("se ") || lower.hasPrefix("s'") || lower.hasPrefix("s’")
+    }
+
+    public func forms(for tense: Tense) -> PresentForms? {
+        switch tense {
+        case .present: return present
+        case .passeCompose: return passeCompose
+        case .imparfait: return imparfait
+        case .futur: return futur
+        }
+    }
+
+    public var availableTenses: [Tense] {
+        Tense.allCases.filter { forms(for: $0) != nil }
+    }
 
     public struct PresentForms: Codable, Sendable {
         public let je: String
@@ -223,6 +280,134 @@ public struct VerbConjugation: Codable, Identifiable, Sendable {
         public let nous: String
         public let vous: String
         public let ils: String
+
+        public struct DisplayRow: Identifiable, Sendable, Hashable {
+            public let id: String
+            public let pronounVi: String
+            public let form: String
+        }
+
+        /// Expanded per-pronoun conjugation rows with no merged slashes (`il / elle / on`)
+        /// or optional agreement parentheses (`(e)`, `(s)`), suitable for natural TTS playback
+        /// and Vietnamese learner display. Preserves `orderedRows` untouched for drill engines.
+        public var expandedDisplayRows: [DisplayRow] {
+            let clean: (String) -> String = { $0.trimmingCharacters(in: .whitespacesAndNewlines) }
+            let jeVal = clean(je)
+            let tuVal = clean(tu)
+            let ilVal = clean(il)
+            let nousVal = clean(nous)
+            let vousVal = clean(vous)
+            let ilsVal = clean(ils)
+
+            let isImpersonal = jeVal.isEmpty && tuVal.isEmpty && nousVal.isEmpty && vousVal.isEmpty && ilsVal.isEmpty
+            if isImpersonal && !ilVal.isEmpty {
+                return [DisplayRow(id: "il", pronounVi: "Vô nhân xưng", form: ilVal)]
+            }
+
+            func mascSg(_ s: String) -> String {
+                s.replacingOccurrences(of: "(e)(s)", with: "")
+                    .replacingOccurrences(of: "(e)s", with: "")
+                    .replacingOccurrences(of: "(es)", with: "")
+                    .replacingOccurrences(of: "(e)", with: "")
+            }
+
+            func femSg(_ s: String) -> String {
+                s.replacingOccurrences(of: "(e)(s)", with: "e")
+                    .replacingOccurrences(of: "(e)s", with: "es")
+                    .replacingOccurrences(of: "(es)", with: "e")
+                    .replacingOccurrences(of: "(e)", with: "e")
+            }
+
+            func mascPl(_ s: String) -> String {
+                s.replacingOccurrences(of: "s(e)(s)", with: "s")
+                    .replacingOccurrences(of: "(e)(s)", with: "s")
+                    .replacingOccurrences(of: "(e)s", with: "s")
+                    .replacingOccurrences(of: "(es)", with: "")
+                    .replacingOccurrences(of: "(e)", with: "")
+            }
+
+            func femPl(_ s: String) -> String {
+                s.replacingOccurrences(of: "(e)(s)", with: "es")
+                    .replacingOccurrences(of: "(e)s", with: "es")
+                    .replacingOccurrences(of: "(es)", with: "es")
+                    .replacingOccurrences(of: "(e)", with: "es")
+            }
+
+            func stripPrefix(_ s: String, prefixes: [String]) -> String? {
+                for p in prefixes {
+                    if s.lowercased().hasPrefix(p) {
+                        return String(s.dropFirst(p.count)).trimmingCharacters(in: .whitespaces)
+                    }
+                }
+                return nil
+            }
+
+            var result: [DisplayRow] = []
+
+            if !jeVal.isEmpty {
+                if jeVal.contains("(") {
+                    result.append(DisplayRow(id: "je_m", pronounVi: "Tôi (nam)", form: mascSg(jeVal)))
+                    result.append(DisplayRow(id: "je_f", pronounVi: "Tôi (nữ)", form: femSg(jeVal)))
+                } else {
+                    result.append(DisplayRow(id: "je", pronounVi: "Tôi", form: jeVal))
+                }
+            }
+
+            if !tuVal.isEmpty {
+                if tuVal.contains("(") {
+                    result.append(DisplayRow(id: "tu_m", pronounVi: "Bạn (nam)", form: mascSg(tuVal)))
+                    result.append(DisplayRow(id: "tu_f", pronounVi: "Bạn (nữ)", form: femSg(tuVal)))
+                } else {
+                    result.append(DisplayRow(id: "tu", pronounVi: "Bạn", form: tuVal))
+                }
+            }
+
+            if !ilVal.isEmpty {
+                if let rest = stripPrefix(ilVal, prefixes: ["il / elle / on ", "il/elle/on "]) {
+                    result.append(DisplayRow(id: "il", pronounVi: "Anh ấy", form: "il " + mascSg(rest)))
+                    result.append(DisplayRow(id: "elle", pronounVi: "Cô ấy", form: "elle " + femSg(rest)))
+                    result.append(DisplayRow(id: "on", pronounVi: "Chúng ta / Người ta", form: "on " + mascPl(rest)))
+                } else {
+                    result.append(DisplayRow(id: "il", pronounVi: "Anh ấy / Nó", form: mascSg(ilVal)))
+                }
+            }
+
+            if !nousVal.isEmpty {
+                if nousVal.contains("(") {
+                    result.append(DisplayRow(id: "nous_m", pronounVi: "Chúng tôi (nam)", form: mascPl(nousVal)))
+                    result.append(DisplayRow(id: "nous_f", pronounVi: "Chúng tôi (nữ)", form: femPl(nousVal)))
+                } else {
+                    result.append(DisplayRow(id: "nous", pronounVi: "Chúng tôi", form: nousVal))
+                }
+            }
+
+            if !vousVal.isEmpty {
+                if vousVal.contains("(") {
+                    let sg = mascSg(vousVal)
+                    let pl = mascPl(vousVal)
+                    if sg != pl {
+                        result.append(DisplayRow(id: "vous_sg", pronounVi: "Ngài (1 người)", form: sg))
+                        result.append(DisplayRow(id: "vous_pl", pronounVi: "Các bạn (số nhiều)", form: pl))
+                    } else {
+                        result.append(DisplayRow(id: "vous_m", pronounVi: "Các bạn / Ngài (nam)", form: pl))
+                        result.append(DisplayRow(id: "vous_f", pronounVi: "Các bạn (nữ)", form: femPl(vousVal)))
+                    }
+                } else {
+                    result.append(DisplayRow(id: "vous", pronounVi: "Các bạn / Ngài", form: vousVal))
+                }
+            }
+
+            if !ilsVal.isEmpty {
+                if let rest = stripPrefix(ilsVal, prefixes: ["ils / elles ", "ils/elles "]) {
+                    result.append(DisplayRow(id: "ils", pronounVi: "Họ (nam)", form: "ils " + mascPl(rest)))
+                    result.append(DisplayRow(id: "elles", pronounVi: "Họ (nữ)", form: "elles " + femPl(rest)))
+                } else {
+                    result.append(DisplayRow(id: "ils", pronounVi: "Họ", form: mascPl(ilsVal)))
+                }
+            }
+
+            return result
+        }
 
         public var orderedRows: [(pronoun: String, form: String)] {
             let isImpersonal = je.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
@@ -311,5 +496,145 @@ public struct CDTrackItemTiming: Codable, Identifiable, Sendable, Hashable {
 
     public var durationSec: Double {
         max(0, endSec - startSec)
+    }
+}
+
+// MARK: - Level Bilan Exam Models (data/levels/<lvl>/bilan.json)
+
+public struct BilanExam: Codable, Identifiable, Sendable {
+    public let schemaVersion: String
+    public let id: String
+    public let levelId: String
+    public let cefrLevel: String
+    public let titleFr: String
+    public let titleVi: String
+    public let sourcePages: [Int]
+    public let totalPoints: Int
+    public let sections: [BilanSection]
+
+    public var cefr: CEFRLevel {
+        CEFRLevel(rawValue: cefrLevel) ?? .a2
+    }
+
+    public var totalItemCount: Int {
+        sections.reduce(0) { $0 + $1.itemCount }
+    }
+}
+
+public struct BilanSection: Codable, Identifiable, Sendable {
+    public let id: String
+    public let exerciseNumber: Int
+    public let sourcePage: Int
+    public let maxPoints: Int
+    public let titleFr: String
+    public let titleVi: String
+    public let instructionFr: String
+    public let instructionVi: String
+    public let linkedUnitIds: [String]
+    public let type: ExerciseType
+    public let payload: ExercisePayload
+
+    private enum CodingKeys: String, CodingKey {
+        case id, exerciseNumber, sourcePage, maxPoints
+        case titleFr, titleVi, instructionFr, instructionVi
+        case linkedUnitIds, type, payload
+    }
+
+    public init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        self.id = try c.decode(String.self, forKey: .id)
+        self.exerciseNumber = try c.decode(Int.self, forKey: .exerciseNumber)
+        self.sourcePage = try c.decode(Int.self, forKey: .sourcePage)
+        self.maxPoints = try c.decode(Int.self, forKey: .maxPoints)
+        self.titleFr = try c.decode(String.self, forKey: .titleFr)
+        self.titleVi = try c.decode(String.self, forKey: .titleVi)
+        self.instructionFr = try c.decode(String.self, forKey: .instructionFr)
+        self.instructionVi = try c.decode(String.self, forKey: .instructionVi)
+        self.linkedUnitIds = try c.decode([String].self, forKey: .linkedUnitIds)
+        self.type = try c.decode(ExerciseType.self, forKey: .type)
+
+        switch type {
+        case .matchingPairs:
+            self.payload = .matchingPairs(try c.decode(MatchingPairsPayload.self, forKey: .payload))
+        case .inlineChoice, .connectorCloze:
+            self.payload = .inlineChoice(try c.decode(InlineChoicePayload.self, forKey: .payload))
+        case .fillInBlank, .dialogueFillBlank, .imagePromptFill, .listeningFillBlank, .sentenceTransform, .errorCorrection:
+            self.payload = .fillInBlank(try c.decode(FillInBlankPayload.self, forKey: .payload))
+        case .wordOrder:
+            self.payload = .wordOrder(try c.decode(WordOrderPayload.self, forKey: .payload))
+        case .crosswordGrid:
+            self.payload = .crosswordGrid(try c.decode(CrosswordGridPayload.self, forKey: .payload))
+        case .categorize:
+            self.payload = .categorize(try c.decode(CategorizePayload.self, forKey: .payload))
+        case .listeningLiaison:
+            self.payload = .listeningLiaison(try c.decode(ListeningLiaisonPayload.self, forKey: .payload))
+        case .listeningClozePassage:
+            self.payload = .listeningClozePassage(try c.decode(ListeningClozePassagePayload.self, forKey: .payload))
+        case .freeWriting:
+            self.payload = .freeWriting(try c.decode(FreeWritingPayload.self, forKey: .payload))
+        case .labelDiagram:
+            self.payload = .labelDiagram(try c.decode(LabelDiagramPayload.self, forKey: .payload))
+        }
+    }
+
+    public func encode(to encoder: Encoder) throws {
+        var c = encoder.container(keyedBy: CodingKeys.self)
+        try c.encode(id, forKey: .id)
+        try c.encode(exerciseNumber, forKey: .exerciseNumber)
+        try c.encode(sourcePage, forKey: .sourcePage)
+        try c.encode(maxPoints, forKey: .maxPoints)
+        try c.encode(titleFr, forKey: .titleFr)
+        try c.encode(titleVi, forKey: .titleVi)
+        try c.encode(instructionFr, forKey: .instructionFr)
+        try c.encode(instructionVi, forKey: .instructionVi)
+        try c.encode(linkedUnitIds, forKey: .linkedUnitIds)
+        try c.encode(type, forKey: .type)
+        switch payload {
+        case .matchingPairs(let p): try c.encode(p, forKey: .payload)
+        case .inlineChoice(let p): try c.encode(p, forKey: .payload)
+        case .fillInBlank(let p): try c.encode(p, forKey: .payload)
+        case .wordOrder(let p): try c.encode(p, forKey: .payload)
+        case .crosswordGrid(let p): try c.encode(p, forKey: .payload)
+        case .categorize(let p): try c.encode(p, forKey: .payload)
+        case .listeningLiaison(let p): try c.encode(p, forKey: .payload)
+        case .listeningClozePassage(let p): try c.encode(p, forKey: .payload)
+        case .freeWriting(let p): try c.encode(p, forKey: .payload)
+        case .labelDiagram(let p): try c.encode(p, forKey: .payload)
+        }
+    }
+
+    public var itemCount: Int {
+        switch payload {
+        case .fillInBlank(let p): return p.items.count
+        case .inlineChoice(let p): return p.items.count
+        case .matchingPairs(let p): return p.pairs.count
+        case .wordOrder(let p): return p.items.count
+        case .crosswordGrid(let p): return p.words.count
+        case .categorize(let p): return p.items.count
+        case .listeningLiaison(let p): return p.promptsFr.count
+        case .listeningClozePassage(let p): return p.promptsFr.count
+        case .freeWriting(let p): return p.promptsFr.count
+        case .labelDiagram(let p): return (p.clockItems?.count ?? 0) + (p.postcardSlots?.count ?? 0)
+        }
+    }
+
+    /// Adapts this Bilan section into a standard `Exercise` so existing interactive views render it directly.
+    public func asExercise() -> Exercise {
+        Exercise(
+            id: id,
+            exerciseNumber: exerciseNumber,
+            type: type,
+            instructionFr: instructionFr,
+            instructionVi: instructionVi,
+            sourcePage: sourcePage,
+            grammarTag: linkedUnitIds.first ?? id,
+            difficulty: 2,
+            points: maxPoints,
+            hasAudio: false,
+            cdTrackNumber: nil,
+            audioFile: nil,
+            example: nil,
+            payload: payload
+        )
     }
 }
