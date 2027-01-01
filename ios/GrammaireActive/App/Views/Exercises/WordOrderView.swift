@@ -24,6 +24,14 @@ struct WordOrderView: View {
         selectedIndices.map { currentItem.tokens[$0] }.joined(separator: " ")
     }
 
+    private var formattedLivePreview: String {
+        var s = builtSentence.replacingOccurrences(of: "' ", with: "'")
+        if let first = s.first {
+            s = first.uppercased() + s.dropFirst()
+        }
+        return s
+    }
+
     var body: some View {
         ResettableScrollView(trigger: index) {
             VStack(spacing: 14) {
@@ -33,29 +41,66 @@ struct WordOrderView: View {
                     counterText: "\(index + 1)/\(payload.items.count)"
                 )
 
-                // Live Output Builder Card (Blueprint 4)
+                // Live Output Builder Card
                 VStack(alignment: .leading, spacing: 10) {
-                    HStack {
+                    HStack(spacing: 8) {
                         Text("YOUR SENTENCE")
                             .font(AppTheme.FontStyle.microHeader)
                             .foregroundStyle(AppTheme.textMuted)
                         Spacer()
-                        if !selectedIndices.isEmpty && evaluation == nil {
-                            Button {
-                                withAnimation(AppTheme.Motion.quick) {
-                                    selectedIndices.removeAll()
+                        if evaluation == nil {
+                            if selectedIndices.count < currentItem.tokens.count {
+                                Button {
+                                    applyNextWordHint()
+                                } label: {
+                                    HStack(spacing: 3) {
+                                        Image(systemName: "lightbulb.fill")
+                                            .font(.system(size: 10, weight: .bold))
+                                        Text("Hint")
+                                            .font(AppTheme.FontStyle.micro)
+                                    }
+                                    .foregroundStyle(DomainPalette.amber.text)
+                                    .padding(.horizontal, 8)
+                                    .padding(.vertical, 4)
+                                    .background(Capsule().fill(DomainPalette.amber.softBg))
                                 }
-                            } label: {
-                                Text("Clear")
-                                    .font(AppTheme.FontStyle.control)
-                                    .foregroundStyle(AppTheme.danger)
+                                .buttonStyle(.plain)
                             }
-                            .buttonStyle(.plain)
+                            if !selectedIndices.isEmpty {
+                                Button {
+                                    withAnimation(AppTheme.Motion.quick) {
+                                        _ = selectedIndices.popLast()
+                                    }
+                                } label: {
+                                    HStack(spacing: 3) {
+                                        Image(systemName: "delete.left")
+                                            .font(.system(size: 10, weight: .semibold))
+                                        Text("Undo")
+                                            .font(AppTheme.FontStyle.micro)
+                                    }
+                                    .foregroundStyle(AppTheme.textMuted)
+                                    .padding(.horizontal, 8)
+                                    .padding(.vertical, 4)
+                                    .background(Capsule().fill(AppTheme.subtleBg))
+                                }
+                                .buttonStyle(.plain)
+
+                                Button {
+                                    withAnimation(AppTheme.Motion.quick) {
+                                        selectedIndices.removeAll()
+                                    }
+                                } label: {
+                                    Text("Clear")
+                                        .font(AppTheme.FontStyle.micro)
+                                        .foregroundStyle(AppTheme.danger)
+                                }
+                                .buttonStyle(.plain)
+                            }
                         }
                     }
 
                     if selectedIndices.isEmpty {
-                        Text("Tap words below")
+                        Text("Chạm các từ bên dưới theo đúng thứ tự câu")
                             .font(AppTheme.FontStyle.caption)
                             .foregroundStyle(AppTheme.textSubtle)
                             .frame(maxWidth: .infinity, minHeight: 56)
@@ -69,26 +114,33 @@ struct WordOrderView: View {
                                     .foregroundStyle(AppTheme.inputBorder)
                             )
                     } else {
-                        FlowChipLayout(spacing: 8) {
-                            ForEach(Array(selectedIndices.enumerated()), id: \.offset) { pos, tokenIndex in
-                                Button {
-                                    guard evaluation == nil else { return }
-                                    withAnimation(AppTheme.Motion.quick) {
-                                        _ = selectedIndices.remove(at: pos)
+                        VStack(alignment: .leading, spacing: 8) {
+                            FlowChipLayout(spacing: 8) {
+                                ForEach(Array(selectedIndices.enumerated()), id: \.offset) { pos, tokenIndex in
+                                    Button {
+                                        guard evaluation == nil else { return }
+                                        withAnimation(AppTheme.Motion.quick) {
+                                            _ = selectedIndices.remove(at: pos)
+                                        }
+                                    } label: {
+                                        Text(currentItem.tokens[tokenIndex])
+                                            .font(AppTheme.FontStyle.bodyMedium)
+                                            .padding(.horizontal, 12)
+                                            .frame(minHeight: 36)
+                                            .background(
+                                                RoundedRectangle(cornerRadius: AppTheme.Radius.sm, style: .continuous)
+                                                    .fill(AppTheme.activePillBg)
+                                            )
+                                            .foregroundStyle(AppTheme.activePillText)
                                     }
-                                } label: {
-                                    Text(currentItem.tokens[tokenIndex])
-                                        .font(AppTheme.FontStyle.bodyMedium)
-                                        .padding(.horizontal, 12)
-                                        .frame(height: 36)
-                                        .background(
-                                            RoundedRectangle(cornerRadius: AppTheme.Radius.sm, style: .continuous)
-                                                .fill(AppTheme.activePillBg)
-                                        )
-                                        .foregroundStyle(AppTheme.activePillText)
+                                    .buttonStyle(.plain)
                                 }
-                                .buttonStyle(.plain)
                             }
+
+                            Text(formattedLivePreview)
+                                .font(AppTheme.FontStyle.caption)
+                                .foregroundStyle(AppTheme.textMuted)
+                                .padding(.top, 2)
                         }
                         .padding(10)
                         .frame(maxWidth: .infinity, minHeight: 56, alignment: .leading)
@@ -114,9 +166,15 @@ struct WordOrderView: View {
 
                 // Word Bank
                 VStack(alignment: .leading, spacing: 10) {
-                    Text("WORD BANK")
-                        .font(AppTheme.FontStyle.microHeader)
-                        .foregroundStyle(AppTheme.textMuted)
+                    HStack {
+                        Text("WORD BANK")
+                            .font(AppTheme.FontStyle.microHeader)
+                            .foregroundStyle(AppTheme.textMuted)
+                        Spacer()
+                        Text("\(selectedIndices.count)/\(currentItem.tokens.count)")
+                            .font(.system(size: 11, weight: .bold).monospacedDigit())
+                            .foregroundStyle(AppTheme.textSubtle)
+                    }
 
                     FlowChipLayout(spacing: 8) {
                         ForEach(Array(currentItem.tokens.enumerated()), id: \.offset) { idx, token in
@@ -130,7 +188,7 @@ struct WordOrderView: View {
                                 Text(token)
                                     .font(AppTheme.FontStyle.bodyMedium)
                                     .padding(.horizontal, 12)
-                                    .frame(height: 36)
+                                    .frame(minHeight: 36)
                                     .background(
                                         RoundedRectangle(cornerRadius: AppTheme.Radius.sm, style: .continuous)
                                             .fill(isUsed ? AppTheme.subtleBg : AppTheme.cardBg)
@@ -185,8 +243,45 @@ struct WordOrderView: View {
         }
     }
 
+    /// Places the next expected unused token from the canonical sentence to help stuck learners.
+    private func applyNextWordHint() {
+        guard let canonical = currentItem.acceptedSentences.first else { return }
+        let targetNorm = AnswerEvaluator.normalizeForWordOrder(canonical)
+
+        // Find the longest valid prefix of already-selected tokens that matches targetNorm,
+        // otherwise keep valid prefix and drop misplaced tail before inserting the next right chip.
+        var validPrefix: [Int] = []
+        for idx in selectedIndices {
+            let candidate = (validPrefix + [idx])
+                .map { currentItem.tokens[$0] }
+                .joined(separator: " ")
+            let candNorm = AnswerEvaluator.normalizeForWordOrder(candidate)
+            if targetNorm == candNorm || targetNorm.hasPrefix(candNorm + " ") || targetNorm.hasPrefix(candNorm) {
+                validPrefix.append(idx)
+            } else {
+                break
+            }
+        }
+
+        let usedSet = Set(validPrefix)
+        let unusedIndices = currentItem.tokens.indices.filter { !usedSet.contains($0) }
+        let nextMatch = unusedIndices.first { candIdx in
+            let candidate = (validPrefix + [candIdx])
+                .map { currentItem.tokens[$0] }
+                .joined(separator: " ")
+            let candNorm = AnswerEvaluator.normalizeForWordOrder(candidate)
+            return targetNorm == candNorm || targetNorm.hasPrefix(candNorm + " ") || targetNorm.hasPrefix(candNorm)
+        }
+
+        if let nextMatch {
+            withAnimation(AppTheme.Motion.quick) {
+                selectedIndices = validPrefix + [nextMatch]
+            }
+        }
+    }
+
     private func checkOrder() {
-        let result = AnswerEvaluator.evaluateSentence(
+        let result = AnswerEvaluator.evaluateWordOrder(
             userSentence: builtSentence,
             acceptedSentences: currentItem.acceptedSentences,
             explanationVi: currentItem.explanationVi
@@ -205,7 +300,7 @@ struct WordOrderView: View {
         }
         if !hasAttemptedCurrentItem {
             hasAttemptedCurrentItem = true
-            if result.status == .correct {
+            if result.status != .incorrect {
                 correctCount += 1
             }
             onItemEvaluated(currentItem.id, currentItem.tokens.joined(separator: " – "), builtSentence, result)

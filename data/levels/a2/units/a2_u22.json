@@ -411,156 +411,70 @@
     {
       "id": "a2_u22_ex03",
       "exerciseNumber": 3,
-      "type": "error_correction",
+      "type": "free_writing",
       "instructionFr": "Voici des questions sur ta ville. Réponds aux questions avec des adverbes de fréquence.",
-      "instructionVi": "Dưới đây là các câu hỏi về thành phố của bạn. Hãy trả lời bằng cách dùng trạng từ tần suất.",
+      "instructionVi": "Dưới đây là 8 câu hỏi về thành phố của bạn. Hãy trả lời tự do bằng cách dùng các trạng từ tần suất (toujours, habituellement, souvent, parfois, quelquefois, rarement, ne ... jamais).",
       "sourcePage": 53,
-      "grammarTag": "production_libre",
+      "grammarTag": "adverbes_frequence_writing",
       "difficulty": 3,
       "hasAudio": false,
       "payload": {
-        "items": [
-          {
-            "id": "a2_u22_ex03_i01",
-            "template": "1. Dans ta ville... Il neige en hiver ? \n___",
-            "blanks": [
-              {
-                "accepted": [
-                  "Il neige rarement en hiver.",
-                  "Il neige parfois en hiver.",
-                  "Il ne neige jamais en hiver."
-                ]
-              }
-            ],
-            "explanationVi": "Câu trả lời mang tính cá nhân về thời tiết nơi sinh sống."
-          },
-          {
-            "id": "a2_u22_ex03_i02",
-            "template": "2. Les enfants vont à l'école l'après-midi ? \n___",
-            "blanks": [
-              {
-                "accepted": [
-                  "Les enfants vont souvent à l'école l'après-midi.",
-                  "Les enfants vont rarement à l'école l'après-midi."
-                ]
-              }
-            ],
-            "explanationVi": "Tự do diễn đạt theo thực tế."
-          },
-          {
-            "id": "a2_u22_ex03_i03",
-            "template": "3. Il pleut ? \n___",
-            "blanks": [
-              {
-                "accepted": [
-                  "Il pleut souvent.",
-                  "Il pleut parfois."
-                ]
-              }
-            ],
-            "explanationVi": "Tự do diễn đạt."
-          },
-          {
-            "id": "a2_u22_ex03_i04",
-            "template": "4. Il y a des manifestations culturelles ? \n___",
-            "blanks": [
-              {
-                "accepted": [
-                  "Il y a souvent des manifestations culturelles.",
-                  "Il y a parfois des manifestations culturelles."
-                ]
-              }
-            ],
-            "explanationVi": "Tự do diễn đạt."
-          },
-          {
-            "id": "a2_u22_ex03_i05",
-            "template": "5. Il y a des concerts ? \n___",
-            "blanks": [
-              {
-                "accepted": [
-                  "Il y a souvent des concerts.",
-                  "Il y a parfois des concerts."
-                ]
-              }
-            ],
-            "explanationVi": "Tự do diễn đạt."
-          },
-          {
-            "id": "a2_u22_ex03_i06",
-            "template": "6. Les magasins ouvrent le dimanche ? \n___",
-            "blanks": [
-              {
-                "accepted": [
-                  "Les magasins ouvrent parfois le dimanche.",
-                  "Les magasins n'ouvrent jamais le dimanche."
-                ]
-              }
-            ],
-            "explanationVi": "Tự do diễn đạt."
-          },
-          {
-            "id": "a2_u22_ex03_i07",
-            "template": "7. Il y a du brouillard ? \n___",
-            "blanks": [
-              {
-                "accepted": [
-                  "Il y a rarement du brouillard.",
-                  "Il y a parfois du brouillard."
-                ]
-              }
-            ],
-            "explanationVi": "Tự do diễn đạt."
-          },
-          {
-            "id": "a2_u22_ex03_i08",
-            "template": "8. Les gens se déplacent en vélo ? \n___",
-            "blanks": [
-              {
-                "accepted": [
-                  "Les gens se déplacent souvent en vélo.",
-                  "Les gens se déplacent rarement en vélo."
-                ]
-              }
-            ],
-            "explanationVi": "Tự do diễn đạt."
-          }
-        ]
+        "promptsFr": [
+          "1. Dans ta ville... Il neige en hiver ?",
+          "2. Les enfants vont à l'école l'après-midi ?",
+          "3. Il pleut ?",
+          "4. Il y a des manifestations culturelles ?",
+          "5. Il y a des concerts ?",
+          "6. Les magasins ouvrent le dimanche ?",
+          "7. Il y a du brouillard ?",
+          "8. Les gens se déplacent en vélo ?"
+        ],
+        "referenceAnswersFr": [
+          "1. Dans ma ville, il ne neige jamais en hiver.",
+          "2. Les enfants vont souvent à l'école l'après-midi.",
+          "3. Il pleut parfois, surtout en été.",
+          "4. Il y a souvent des manifestations culturelles.",
+          "5. Il y a quelquefois des concerts en plein air.",
+          "6. Les magasins ouvrent habituellement le dimanche.",
+          "7. Il y a rarement du brouillard.",
+          "8. Les gens se déplacent parfois en vélo."
+        ],
+        "rubricVi": "Kiểm tra: (1) Mỗi câu dùng đúng 1 trạng từ tần suất (toujours, souvent, parfois, rarement, ne ... jamais...); (2) Đặt trạng từ ngay sau động từ chia ở thì hiện tại (hoặc đầu câu với parfois / quelquefois / habituellement); (3) Với 'jamais', nhớ có 'ne' trước động từ (il ne neige jamais)."
       },
       "points": 8
     },
     {
       "id": "a2_u22_ex04",
       "exerciseNumber": 4,
-      "type": "error_correction",
+      "type": "free_writing",
       "instructionFr": "Pour chaque adverbe de fréquence, écris deux phrases qui correspondent à tes activités personnelles.",
-      "instructionVi": "Với mỗi trạng từ tần suất, hãy viết hai câu ứng với hoạt động cá nhân của bạn.",
+      "instructionVi": "Với mỗi trạng từ tần suất (7 trạng từ), hãy viết hai câu mô tả hoạt động cá nhân của bạn.",
       "sourcePage": 53,
-      "grammarTag": "production_libre",
+      "grammarTag": "adverbes_frequence_personal",
       "difficulty": 3,
       "hasAudio": false,
       "payload": {
-        "items": [
-          {
-            "id": "a2_u22_ex04_i01",
-            "template": "Toujours : \n1. ___\n2. ___",
-            "blanks": [
-              {
-                "accepted": [
-                  "Je prends toujours le petit déjeuner."
-                ]
-              },
-              {
-                "accepted": [
-                  "Je fais toujours mes devoirs."
-                ]
-              }
-            ],
-            "explanationVi": "Sử dụng 'toujours' để viết câu cá nhân."
-          }
-        ]
+        "promptsFr": [
+          "Toujours (viết 2 câu)",
+          "Habituellement (viết 2 câu)",
+          "Souvent (viết 2 câu)",
+          "Quelquefois (viết 2 câu)",
+          "Parfois (viết 2 câu)",
+          "Rarement (viết 2 câu)",
+          "Jamais (viết 2 câu với ne ... jamais)"
+        ],
+        "referenceAnswersFr": [
+          "Toujours : Je prends toujours le petit déjeuner. Je me brosse toujours les dents le matin.",
+          "Habituellement : Habituellement, je me lève à 7 heures. Je dîne habituellement en famille.",
+          "Souvent : Je fais souvent du sport. Je lis souvent le soir.",
+          "Quelquefois : Je vais quelquefois au cinéma. Quelquefois, je cuisine des plats français.",
+          "Parfois : Parfois, je sors avec mes amis. Je regarde parfois des séries en français.",
+          "Rarement : Je regarde rarement la télévision. Je bois rarement du café le soir.",
+          "Jamais : Je ne fume jamais. Je ne vais jamais à l'école le dimanche."
+        ],
+        "rubricVi": "Kiểm tra: (1) Viết đủ 2 câu cho từng trạng từ tần suất; (2) Chia đúng động từ ở ngôi 'je'; (3) Với 'jamais' bắt buộc dùng cấu trúc phủ định 'Je ne + động từ + jamais' (không dùng thêm 'pas')."
       },
-      "points": 2
+      "points": 7
     }
   ]
 }

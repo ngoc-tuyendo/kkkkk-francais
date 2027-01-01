@@ -157,7 +157,6 @@ struct QuickDictionarySheetView: View {
     @Environment(VocabularyStore.self) private var vocab
     @Environment(SpeechService.self) private var speech
     @Environment(AppSettingsStore.self) private var settings
-    @Environment(ToastCenter.self) private var toast
 
     #if MAC_PREVIEW
     @Environment(LocalProgressStore.self) private var modelContext
@@ -178,6 +177,8 @@ struct QuickDictionarySheetView: View {
     @State private var aiResult: DictionaryEntry?
     @State private var showKeyInput: Bool = false
     @State private var tempApiKey: String = ""
+    @State private var manuallyUnsavedIds: Set<String> = []
+    @State private var sheetToast = ToastCenter()
     @FocusState private var isInputFocused: Bool
 
     private var trimmedQuery: String {
@@ -383,7 +384,16 @@ struct QuickDictionarySheetView: View {
             .background(AppTheme.pageBg)
         }
         .background(AppTheme.pageBg)
+        .overlay(alignment: .bottom) {
+            ToastOverlay()
+                .environment(sheetToast)
+                .padding(.bottom, 12)
+        }
         .preferredColorScheme(settings.theme.colorScheme)
+        .edgeSwipeBack {
+            speech.stop()
+            dismiss()
+        }
         .onAppear {
             isInputFocused = true
         }
@@ -621,17 +631,17 @@ struct QuickDictionarySheetView: View {
 
                 HStack(spacing: 6) {
                     IconActionButton(systemName: "speaker.wave.2", label: "Listen", size: 32) {
-                        _ = vocab.recordLookup(entry, contextUnitCode: settings.activeStudyUnitCode)
+                        autoSaveIfAllowed(entry)
                         speech.speakFrench(entry.displayFrench, slow: settings.slowSpeechDefault)
                     }
 
                     IconActionButton(
                         systemName: alreadyInVocab ? "bookmark.fill" : "bookmark",
-                        label: alreadyInVocab ? "Saved in Vocab" : "Save to Vocab",
+                        label: alreadyInVocab ? "Remove from Vocab" : "Save to Vocab",
                         isActive: alreadyInVocab,
                         size: 32
                     ) {
-                        saveEntryToVocab(entry)
+                        toggleEntryInVocab(entry)
                     }
                 }
             }
@@ -695,11 +705,6 @@ struct QuickDictionarySheetView: View {
             RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
                 .stroke(isHighlightedAI ? DomainPalette.violet.border : AppTheme.border, lineWidth: isHighlightedAI ? 1.4 : 1)
         )
-        .onTapGesture {
-            if !alreadyInVocab {
-                _ = vocab.recordLookup(entry, contextUnitCode: settings.activeStudyUnitCode)
-            }
-        }
     }
 
     // MARK: - Actions
@@ -708,7 +713,7 @@ struct QuickDictionarySheetView: View {
         guard !trimmedQuery.isEmpty else { return }
         dictionary.recordRecentQuery(trimmedQuery)
         if let exactHit = localMatches.first, hasExactLocalMatch {
-            _ = vocab.recordLookup(exactHit, contextUnitCode: settings.activeStudyUnitCode)
+            autoSaveIfAllowed(exactHit)
         }
         // If user typed a multi-word sentence or no exact offline match, auto-call Gemini if key is available
         if (!hasExactLocalMatch || trimmedQuery.contains(" ")) && resolvedKey != nil {
@@ -725,7 +730,7 @@ struct QuickDictionarySheetView: View {
         }
         Task {
             if let entry = await dictionary.translateWithGemini(query: trimmedQuery, direction: direction, apiKey: key) {
-                _ = vocab.recordLookup(entry, contextUnitCode: settings.activeStudyUnitCode)
+                autoSaveIfAllowed(entry)
                 withAnimation(AppTheme.Motion.spring) {
                     aiResult = entry
                 }
@@ -733,18 +738,36 @@ struct QuickDictionarySheetView: View {
         }
     }
 
-    private func saveEntryToVocab(_ entry: DictionaryEntry) {
-        let alreadySaved = vocab.contains(entry)
-        let saved = vocab.recordLookup(
-            entry,
-            contextUnitCode: settings.activeStudyUnitCode,
-            pinIfNew: true
-        )
-        if alreadySaved {
-            vocab.togglePin(wordId: saved.id)
-            toast.show("Updated « \(entry.displayFrench) » in Vocab")
+    private func autoSaveIfAllowed(_ entry: DictionaryEntry) {
+        let wordId = SavedVocabWord.canonicalId(for: entry)
+        guard !manuallyUnsavedIds.contains(wordId) else { return }
+        withAnimation(AppTheme.Motion.quick) {
+            _ = vocab.recordLookup(entry, contextUnitCode: settings.activeStudyUnitCode)
+        }
+    }
+
+    private func toggleEntryInVocab(_ entry: DictionaryEntry) {
+        let wordId = SavedVocabWord.canonicalId(for: entry)
+        if vocab.contains(entry) {
+            guard let removed = withAnimation(AppTheme.Motion.quick, {
+                vocab.remove(entry)
+            }) else { return }
+            manuallyUnsavedIds.insert(wordId)
+            sheetToast.show("Removed « \(entry.displayFrench) » from Vocab", undoLabel: "Undo") {
+                manuallyUnsavedIds.remove(wordId)
+                withAnimation(AppTheme.Motion.quick) {
+                    vocab.restoreWord(removed)
+                }
+            }
         } else {
-            toast.show("Saved « \(entry.displayFrench) » to Vocab")
+            manuallyUnsavedIds.remove(wordId)
+            withAnimation(AppTheme.Motion.quick) {
+                _ = vocab.recordLookup(
+                    entry,
+                    contextUnitCode: settings.activeStudyUnitCode
+                )
+            }
+            sheetToast.show("Saved « \(entry.displayFrench) » to Vocab")
         }
     }
 }

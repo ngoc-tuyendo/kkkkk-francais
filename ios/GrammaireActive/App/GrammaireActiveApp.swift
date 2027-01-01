@@ -18,6 +18,10 @@ final class MacAppDelegate: NSObject, NSApplicationDelegate {
 
 @main
 struct GrammaireActiveApp: App {
+    #if MAC_PREVIEW
+    // Run before @State stores initialize so settings/high scores from bare `GrammairePreview` carry over to `.app`.
+    private let _legacyDefaultsMigrated: Void = GrammaireActiveApp.migrateLegacyPreviewDefaultsIfNeeded()
+    #endif
     #if os(macOS)
     @NSApplicationDelegateAdaptor(MacAppDelegate.self) private var appDelegate
     #endif
@@ -35,32 +39,59 @@ struct GrammaireActiveApp: App {
     init() {
         #if os(macOS)
         NSApplication.shared.setActivationPolicy(.regular)
-        let iconURL = URL(fileURLWithPath: #filePath)
-            .deletingLastPathComponent()
-            .appendingPathComponent("Assets.xcassets/AppIcon.appiconset/AppIcon.png")
-        if let rawIcon = NSImage(contentsOf: iconURL) {
-            let canvas = NSSize(width: 512, height: 512)
-            let rounded = NSImage(size: canvas, flipped: false) { rect in
-                let inset = rect.insetBy(dx: 42, dy: 42)
-                let path = NSBezierPath(roundedRect: inset, xRadius: 96, yRadius: 96)
-                NSGraphicsContext.saveGraphicsState()
-                let shadow = NSShadow()
-                shadow.shadowColor = NSColor.black.withAlphaComponent(0.28)
-                shadow.shadowOffset = NSSize(width: 0, height: -8)
-                shadow.shadowBlurRadius = 18
-                shadow.set()
-                NSColor.white.setFill()
-                path.fill()
-                NSGraphicsContext.restoreGraphicsState()
-                path.addClip()
-                rawIcon.draw(in: inset)
-                return true
+        // Only synthesize runtime Dock icon when running as a bare SwiftPM executable (not a .app bundle with AppIcon.icns).
+        if Bundle.main.url(forResource: "AppIcon", withExtension: "icns") == nil {
+            let iconURL = URL(fileURLWithPath: #filePath)
+                .deletingLastPathComponent()
+                .appendingPathComponent("Assets.xcassets/AppIcon.appiconset/AppIcon.png")
+            if let rawIcon = NSImage(contentsOf: iconURL) {
+                let canvas = NSSize(width: 512, height: 512)
+                let rounded = NSImage(size: canvas, flipped: false) { rect in
+                    let inset = rect.insetBy(dx: 42, dy: 42)
+                    let path = NSBezierPath(roundedRect: inset, xRadius: 96, yRadius: 96)
+                    NSGraphicsContext.saveGraphicsState()
+                    let shadow = NSShadow()
+                    shadow.shadowColor = NSColor.black.withAlphaComponent(0.28)
+                    shadow.shadowOffset = NSSize(width: 0, height: -8)
+                    shadow.shadowBlurRadius = 18
+                    shadow.set()
+                    NSColor.white.setFill()
+                    path.fill()
+                    NSGraphicsContext.restoreGraphicsState()
+                    path.addClip()
+                    rawIcon.draw(in: inset)
+                    return true
+                }
+                NSApplication.shared.applicationIconImage = rounded
             }
-            NSApplication.shared.applicationIconImage = rounded
         }
         NSApplication.shared.activate(ignoringOtherApps: true)
         #endif
     }
+
+    #if MAC_PREVIEW
+    private static func migrateLegacyPreviewDefaultsIfNeeded() {
+        let defaults = UserDefaults.standard
+        let migrationKey = "did_migrate_legacy_grammaire_preview_defaults_v1"
+        guard !defaults.bool(forKey: migrationKey) else { return }
+        guard let bundleID = Bundle.main.bundleIdentifier,
+              !bundleID.isEmpty,
+              bundleID != "GrammairePreview" else {
+            return
+        }
+        if let legacy = defaults.persistentDomain(forName: "GrammairePreview"), !legacy.isEmpty {
+            for (key, value) in legacy {
+                if key.hasPrefix("NS") || key.hasPrefix("Apple") || key.hasPrefix("com.apple") {
+                    continue
+                }
+                if defaults.object(forKey: key) == nil {
+                    defaults.set(value, forKey: key)
+                }
+            }
+        }
+        defaults.set(true, forKey: migrationKey)
+    }
+    #endif
 
     var body: some Scene {
         WindowGroup("Grammaire Active") {

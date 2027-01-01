@@ -28,7 +28,7 @@ ALL_EXERCISE_TYPES = (
     FILL_LIKE_TYPES
     | INLINE_CHOICE_TYPES
     | PLACEHOLDER_TYPES
-    | {"matching_pairs", "word_order", "crossword_grid", "categorize"}
+    | {"matching_pairs", "word_order", "crossword_grid", "categorize", "label_diagram"}
 )
 
 
@@ -386,6 +386,17 @@ def validate_unit_dict(unit: dict[str, Any], expected_id: str | None = None) -> 
                 seen_ids.add(iid)
                 if item.get("categoryId") not in cat_ids:
                     issues.append(f"{ex_id}/{iid}: categoryId {item.get('categoryId')!r} not in {sorted(cat_ids)}")
+
+        elif ex_type == "label_diagram":
+            kind = payload.get("diagramKind")
+            if kind == "clock":
+                if not payload.get("clockItems"):
+                    issues.append(f"{ex_id}: label_diagram(clock) has 0 clockItems")
+            elif kind == "postcard":
+                if not payload.get("postcardSlots"):
+                    issues.append(f"{ex_id}: label_diagram(postcard) has 0 postcardSlots")
+            else:
+                issues.append(f"{ex_id}: label_diagram has invalid diagramKind {kind!r}")
 
     return issues
 

@@ -291,6 +291,75 @@ struct GrammaireValidator {
         let u21PostcardCount = u21.exercises.compactMap(\.resolvedLabelDiagramPayload).filter { $0.diagramKind == .postcard }.count
         check(u21PostcardCount == 2, "U21 resolves 2 interactive postcard diagram exercises (Ex 1 & Ex 2)")
 
+        // 8. Exercise Quality & Bug-Fix Regression Checks (WordOrder, MatchingPairs, Multi-Blank Transform, A2 U9/U22)
+        let a2u02 = try ContentLoader.load(GrammarUnit.self, from: dataRoot.appendingPathComponent("levels/a2/units/a2_u02.json"))
+        if let ex5 = a2u02.exercises.first(where: { $0.exerciseNumber == 5 }),
+           case .wordOrder(let wo) = ex5.payload {
+            let allSolvable = wo.items.allSatisfy { item in
+                let tokNorm = AnswerEvaluator.normalizeForWordOrder(item.tokens.joined(separator: " "))
+                    .split(separator: " ").sorted()
+                return item.acceptedSentences.contains { acc in
+                    let accNorm = AnswerEvaluator.normalizeForWordOrder(acc).split(separator: " ").sorted()
+                    return tokNorm == accNorm
+                }
+            }
+            check(allSolvable, "A2 U2 Ex 5 word_order: all \(wo.items.count) items solvable from tokens via evaluateWordOrder")
+            check(AnswerEvaluator.evaluateWordOrder(
+                userSentence: "dans quelle rue habite t il",
+                acceptedSentences: ["Dans quelle rue habite-t-il ?"],
+                explanationVi: ""
+            ).status == .correct, "evaluateWordOrder accepts hyphenated inversion ('habite t il' == 'habite-t-il')")
+            check(AnswerEvaluator.evaluateWordOrder(
+                userSentence: "tu as beaucoup de jeux lequel préfères tu",
+                acceptedSentences: ["Tu as beaucoup de jeux, lequel préfères-tu ?"],
+                explanationVi: ""
+            ).status == .correct, "evaluateWordOrder accepts internal comma & hyphenated inversion")
+        } else {
+            check(false, "A2 U2 Ex 5 word_order missing")
+        }
+
+        let a2u21 = try ContentLoader.load(GrammarUnit.self, from: dataRoot.appendingPathComponent("levels/a2/units/a2_u21.json"))
+        if let ex4 = a2u21.exercises.first(where: { $0.exerciseNumber == 4 }),
+           case .fillInBlank(let fib) = ex4.payload,
+           let item1 = fib.items.first {
+            check(item1.blanks.count == 2, "A2 U21 Ex 4 sentence_transform item has 2 blanks")
+            let swappedEvals = SentenceDiffEngine.evaluateMultiple(
+                userInputs: [
+                    "Ça fait de nombreuses années que Juliette travaille dans cette entreprise.",
+                    "Il y a de nombreuses années que Juliette travaille dans cette entreprise."
+                ],
+                blanks: item1.blanks,
+                explanationVi: item1.explanationVi
+            )
+            check(swappedEvals.count == 2 && swappedEvals.allSatisfy { $0.result.status == .correct },
+                  "SentenceDiffEngine.evaluateMultiple grades 2-blank rewrites accurately even in swapped order")
+        } else {
+            check(false, "A2 U21 Ex 4 missing")
+        }
+
+        let a2u09 = try ContentLoader.load(GrammarUnit.self, from: dataRoot.appendingPathComponent("levels/a2/units/a2_u09.json"))
+        if let ex3 = a2u09.exercises.first(where: { $0.exerciseNumber == 3 }),
+           case .categorize(let cat) = ex3.payload {
+            check(cat.categories.count == 2 && cat.items.count == 18,
+                  "A2 U9 Ex 3 upgraded cleanly to categorize (18 email verb phrases)")
+        } else {
+            check(false, "A2 U9 Ex 3 should be categorize")
+        }
+
+        let a2u22 = try ContentLoader.load(GrammarUnit.self, from: dataRoot.appendingPathComponent("levels/a2/units/a2_u22.json"))
+        if let ex3 = a2u22.exercises.first(where: { $0.exerciseNumber == 3 }),
+           let ex4 = a2u22.exercises.first(where: { $0.exerciseNumber == 4 }),
+           case .freeWriting(let fw3) = ex3.payload,
+           case .freeWriting(let fw4) = ex4.payload {
+            check(fw3.promptsFr.count == 8 && fw4.promptsFr.count == 7,
+                  "A2 U22 Ex 3 (8 prompts) & Ex 4 (7 adverbs) upgraded cleanly to free_writing")
+        } else {
+            check(false, "A2 U22 Ex 3 & Ex 4 should be free_writing")
+        }
+
+        check(AnswerEvaluator.matchesPairValue("finis", "finis") && AnswerEvaluator.matchesPairValue("celui-là", "celui-là"),
+              "AnswerEvaluator.matchesPairValue handles duplicate right-column matching cards")
+
         print("\nALL MULTI-LEVEL (A1–B2) VALIDATIONS PASSED!")
     }
 

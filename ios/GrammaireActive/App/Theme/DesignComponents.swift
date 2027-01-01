@@ -51,6 +51,10 @@ struct AppBrandIconView: View {
 
     private var brandImage: Image {
         #if MAC_PREVIEW
+        if let bundledURL = Bundle.main.url(forResource: "BrandIcon", withExtension: "png"),
+           let ns = NSImage(contentsOf: bundledURL) {
+            return Image(nsImage: ns)
+        }
         let url = URL(fileURLWithPath: #filePath)
             .deletingLastPathComponent() // Theme
             .deletingLastPathComponent() // App
@@ -72,6 +76,10 @@ struct AppBackgroundView: View {
 
     #if MAC_PREVIEW
     private static let cachedMacImage: NSImage? = {
+        if let bundledURL = Bundle.main.url(forResource: "AppBackground", withExtension: "jpg"),
+           let ns = NSImage(contentsOf: bundledURL) {
+            return ns
+        }
         let url = URL(fileURLWithPath: #filePath)
             .deletingLastPathComponent() // Theme
             .deletingLastPathComponent() // App
@@ -1258,6 +1266,16 @@ struct SettingsSheetView: View {
         }
         .background(AppTheme.cardBg)
         .preferredColorScheme(settings.theme.colorScheme)
+        .edgeSwipeBack {
+            if page == .data {
+                withAnimation(AppTheme.Motion.flip) {
+                    confirmingReset = false
+                    page = .main
+                }
+            } else {
+                dismiss()
+            }
+        }
         #if os(iOS)
         .fileExporter(
             isPresented: $isExportingBackup,

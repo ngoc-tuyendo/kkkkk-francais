@@ -316,6 +316,27 @@ struct BilanExamView: View {
 
     // MARK: - 2. Active Exam Section
 
+    private func syntheticBilanUnit(for section: BilanSection, exercise: Exercise) -> GrammarUnit {
+        GrammarUnit(
+            schemaVersion: "2.0.0",
+            id: "\(exam.levelId)_bilan_\(section.exerciseNumber)",
+            unitNumber: section.exerciseNumber,
+            moduleId: "\(exam.levelId)_bilan",
+            titleFr: section.titleFr,
+            titleVi: section.titleVi,
+            subtitleVi: exam.titleVi,
+            cefrLevel: exam.cefrLevel,
+            sourcePages: [section.sourcePage],
+            estimatedMinutes: 5,
+            conceptIds: nil,
+            prerequisiteUnitIds: nil,
+            nextInSpiralUnitIds: nil,
+            autoEvaluationIds: nil,
+            grammarLesson: GrammarLesson(summaryVi: section.titleVi, tables: [], rules: []),
+            exercises: [exercise]
+        )
+    }
+
     @ViewBuilder
     private func activeSectionContent(_ section: BilanSection) -> some View {
         let exercise = section.asExercise()
@@ -353,32 +374,98 @@ struct BilanExamView: View {
             .background(AppTheme.cardBg.opacity(0.6))
 
             Group {
-                switch section.payload {
-                case .inlineChoice(let payload):
-                    InlineChoiceView(
+                if let diagramPayload = exercise.resolvedLabelDiagramPayload {
+                    LabelDiagramView(
                         exercise: exercise,
-                        payload: payload,
+                        payload: diagramPayload,
                         onItemEvaluated: onItem,
                         onFinished: onFinish
                     )
-                case .fillInBlank(let payload):
-                    if section.type == .sentenceTransform {
-                        SentenceTransformView(
+                } else {
+                    switch section.payload {
+                    case .matchingPairs(let payload):
+                        MatchingPairsView(
                             exercise: exercise,
                             payload: payload,
                             onItemEvaluated: onItem,
                             onFinished: onFinish
                         )
-                    } else {
-                        FillInBlankView(
+                    case .inlineChoice(let payload):
+                        InlineChoiceView(
+                            exercise: exercise,
+                            payload: payload,
+                            onItemEvaluated: onItem,
+                            onFinished: onFinish
+                        )
+                    case .fillInBlank(let payload):
+                        if section.type == .sentenceTransform {
+                            SentenceTransformView(
+                                exercise: exercise,
+                                payload: payload,
+                                onItemEvaluated: onItem,
+                                onFinished: onFinish
+                            )
+                        } else {
+                            FillInBlankView(
+                                exercise: exercise,
+                                payload: payload,
+                                onItemEvaluated: onItem,
+                                onFinished: onFinish
+                            )
+                        }
+                    case .wordOrder(let payload):
+                        WordOrderView(
+                            exercise: exercise,
+                            payload: payload,
+                            onItemEvaluated: onItem,
+                            onFinished: onFinish
+                        )
+                    case .crosswordGrid(let payload):
+                        CrosswordGridView(
+                            exercise: exercise,
+                            payload: payload,
+                            onItemEvaluated: onItem,
+                            onFinished: onFinish
+                        )
+                    case .categorize(let payload):
+                        CategorizeView(
+                            exercise: exercise,
+                            payload: payload,
+                            onItemEvaluated: onItem,
+                            onFinished: onFinish
+                        )
+                    case .listeningLiaison(let payload):
+                        ListeningLiaisonView(
+                            unit: syntheticBilanUnit(for: section, exercise: exercise),
+                            exercise: exercise,
+                            payload: payload,
+                            onItemEvaluated: onItem,
+                            onFinished: onFinish
+                        )
+                    case .listeningClozePassage(let payload):
+                        ListeningClozePassageView(
+                            unit: syntheticBilanUnit(for: section, exercise: exercise),
+                            exercise: exercise,
+                            payload: payload,
+                            onItemEvaluated: onItem,
+                            onFinished: onFinish
+                        )
+                    case .freeWriting(let payload):
+                        FreeWritingView(
+                            unit: syntheticBilanUnit(for: section, exercise: exercise),
+                            exercise: exercise,
+                            payload: payload,
+                            onItemEvaluated: onItem,
+                            onFinished: onFinish
+                        )
+                    case .labelDiagram(let payload):
+                        LabelDiagramView(
                             exercise: exercise,
                             payload: payload,
                             onItemEvaluated: onItem,
                             onFinished: onFinish
                         )
                     }
-                default:
-                    EmptyView()
                 }
             }
             .id(section.id)

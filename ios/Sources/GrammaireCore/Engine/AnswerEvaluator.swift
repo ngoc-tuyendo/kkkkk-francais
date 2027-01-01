@@ -53,6 +53,28 @@ public enum AnswerEvaluator {
         text.folding(options: [.diacriticInsensitive, .caseInsensitive], locale: Locale(identifier: "fr_FR"))
     }
 
+    /// Normalizes French text for token-based word-order comparison:
+    /// expands hyphens into spaces (e.g. `mets-tu` -> `mets tu`, `habite-t-il` -> `habite t il`)
+    /// and strips punctuation so separated word chips match canonical French orthography.
+    public static func normalizeForWordOrder(_ text: String) -> String {
+        var result = normalize(text, stripTrailingPunctuation: true)
+            .replacingOccurrences(of: "-", with: " ")
+        for punct in [",", ";", ":", ".", "!", "?", "«", "»", "\""] {
+            result = result.replacingOccurrences(of: punct, with: " ")
+        }
+        while result.contains("  ") {
+            result = result.replacingOccurrences(of: "  ", with: " ")
+        }
+        result = result.replacingOccurrences(of: "' ", with: "'")
+        return result.trimmingCharacters(in: .whitespacesAndNewlines)
+    }
+
+    /// Compares two matching-pair right-column values for equivalence
+    /// so duplicate right texts (e.g. `je -> finis` and `tu -> finis`) both accept either card.
+    public static func matchesPairValue(_ lhs: String, _ rhs: String) -> Bool {
+        normalize(lhs, stripTrailingPunctuation: true) == normalize(rhs, stripTrailingPunctuation: true)
+    }
+
     /// Evaluates a user's single blank or short answer against accepted answers.
     public static func evaluateBlank(
         userInput: String,
@@ -70,7 +92,11 @@ public enum AnswerEvaluator {
         }
 
         let normalizedAccepted = acceptedAnswers.map { normalize($0) }
-        if normalizedAccepted.contains(normalizedInput) {
+        let strippedInput = normalize(userInput, stripTrailingPunctuation: true)
+        let strippedAccepted = acceptedAnswers.map { normalize($0, stripTrailingPunctuation: true) }
+
+        if normalizedAccepted.contains(normalizedInput)
+            || (!strippedInput.isEmpty && strippedAccepted.contains(strippedInput)) {
             return EvaluationResult(
                 status: .correct,
                 canonicalAnswer: canonical,
@@ -79,7 +105,9 @@ public enum AnswerEvaluator {
         }
 
         let foldedInput = foldDiacritics(normalizedInput)
-        if normalizedAccepted.contains(where: { foldDiacritics($0) == foldedInput }) {
+        let foldedStripped = foldDiacritics(strippedInput)
+        if normalizedAccepted.contains(where: { foldDiacritics($0) == foldedInput })
+            || (!foldedStripped.isEmpty && strippedAccepted.contains(where: { foldDiacritics($0) == foldedStripped })) {
             return EvaluationResult(
                 status: .accentWarning,
                 canonicalAnswer: canonical,
@@ -92,6 +120,46 @@ public enum AnswerEvaluator {
             canonicalAnswer: canonical,
             feedbackVi: "Chưa đúng. Đáp án đúng là « \(canonical) ». \(explanationVi)"
         )
+    }
+
+    /// Evaluates a token-arranged sentence (`word_order`), tolerating hyphenated inversions
+    /// (`mets-tu`, `habite-t-il`) and internal commas that are absent from individual word chips.
+    public static func evaluateWordOrder(
+        userSentence: String,
+        acceptedSentences: [String],
+        explanationVi: String
+    ) -> EvaluationResult {
+        let canonical = acceptedSentences.first ?? ""
+        let strictResult = evaluateSentence(
+            userSentence: userSentence,
+            acceptedSentences: acceptedSentences,
+            explanationVi: explanationVi
+        )
+        if strictResult.status == .correct {
+            return strictResult
+        }
+
+        let normalizedInput = normalizeForWordOrder(userSentence)
+        let normalizedAccepted = acceptedSentences.map { normalizeForWordOrder($0) }
+
+        if !normalizedInput.isEmpty && normalizedAccepted.contains(normalizedInput) {
+            return EvaluationResult(
+                status: .correct,
+                canonicalAnswer: canonical,
+                feedbackVi: "Tuyệt vời! Câu chuẩn: « \(canonical) ». \(explanationVi)"
+            )
+        }
+
+        let foldedInput = foldDiacritics(normalizedInput)
+        if !foldedInput.isEmpty && normalizedAccepted.contains(where: { foldDiacritics($0) == foldedInput }) {
+            return EvaluationResult(
+                status: .accentWarning,
+                canonicalAnswer: canonical,
+                feedbackVi: "Đúng trật tự từ nhưng lưu ý dấu tiếng Pháp: « \(canonical) »."
+            )
+        }
+
+        return strictResult
     }
 
     /// Evaluates an ordered sentence (word_order or sentence_transform).

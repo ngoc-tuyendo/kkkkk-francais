@@ -320,4 +320,68 @@ struct GrammaireCoreTests {
         #expect(pleuvoir.present.expandedDisplayRows.count == 1)
         #expect(pleuvoir.present.expandedDisplayRows[0].form == "il pleut")
     }
+
+    @Test("Word order hyphen/comma tolerance, multi-blank sentence transform, and duplicate matching pairs")
+    func testSmartExerciseGradingFixes() throws {
+        // 1. WordOrder hyphenated inversions & internal commas (A2 U2 Ex 5)
+        let a2u02 = try ContentLoader.load(GrammarUnit.self, from: dataRootURL.appendingPathComponent("levels/a2/units/a2_u02.json"))
+        let ex5 = try #require(a2u02.exercises.first { $0.exerciseNumber == 5 })
+        guard case .wordOrder(let wo) = ex5.payload else {
+            Issue.record("Expected wordOrder payload")
+            return
+        }
+        #expect(wo.items.count == 8)
+        let i8 = try #require(wo.items.first { $0.id == "a2_u02_ex05_i08" })
+        #expect(i8.tokens.contains("t"))
+        #expect(AnswerEvaluator.evaluateWordOrder(
+            userSentence: "dans quelle rue habite t il",
+            acceptedSentences: i8.acceptedSentences,
+            explanationVi: i8.explanationVi
+        ).status == .correct)
+        #expect(AnswerEvaluator.evaluateWordOrder(
+            userSentence: "tu as beaucoup de jeux lequel préfères tu",
+            acceptedSentences: ["Tu as beaucoup de jeux, lequel préfères-tu ?"],
+            explanationVi: ""
+        ).status == .correct)
+
+        // 2. Multi-blank sentence_transform with swapped rewrite order (A2 U21 Ex 4)
+        let a2u21 = try ContentLoader.load(GrammarUnit.self, from: dataRootURL.appendingPathComponent("levels/a2/units/a2_u21.json"))
+        let u21ex4 = try #require(a2u21.exercises.first { $0.exerciseNumber == 4 })
+        guard case .fillInBlank(let fib) = u21ex4.payload, let first = fib.items.first else {
+            Issue.record("Expected fillInBlank payload for A2 U21 Ex 4")
+            return
+        }
+        #expect(first.blanks.count == 2)
+        let evals = SentenceDiffEngine.evaluateMultiple(
+            userInputs: [
+                "Ça fait de nombreuses années que Juliette travaille dans cette entreprise.",
+                "Il y a de nombreuses années que Juliette travaille dans cette entreprise."
+            ],
+            blanks: first.blanks,
+            explanationVi: first.explanationVi
+        )
+        #expect(evals.count == 2)
+        #expect(evals.allSatisfy { $0.result.status == .correct })
+
+        // 3. MatchingPairs inferred column titles & duplicate right-value equivalence
+        let a2u03 = try ContentLoader.load(GrammarUnit.self, from: dataRootURL.appendingPathComponent("levels/a2/units/a2_u03.json"))
+        let u03ex6 = try #require(a2u03.exercises.first { $0.exerciseNumber == 6 })
+        guard case .matchingPairs(let mp) = u03ex6.payload else {
+            Issue.record("Expected matchingPairs payload")
+            return
+        }
+        let titles = mp.resolvedColumnTitles(for: u03ex6)
+        #expect(titles.left == "NOM" && titles.right == "PRONOM")
+        #expect(AnswerEvaluator.matchesPairValue("celui-là", "celui-là"))
+
+        // 4. Upgraded A2 U9 Ex 3 (categorize) and A2 U22 Ex 3 & 4 (free_writing)
+        let a2u09 = try ContentLoader.load(GrammarUnit.self, from: dataRootURL.appendingPathComponent("levels/a2/units/a2_u09.json"))
+        let u09ex3 = try #require(a2u09.exercises.first { $0.exerciseNumber == 3 })
+        #expect(u09ex3.type == .categorize)
+
+        let a2u22 = try ContentLoader.load(GrammarUnit.self, from: dataRootURL.appendingPathComponent("levels/a2/units/a2_u22.json"))
+        let u22ex3 = try #require(a2u22.exercises.first { $0.exerciseNumber == 3 })
+        let u22ex4 = try #require(a2u22.exercises.first { $0.exerciseNumber == 4 })
+        #expect(u22ex3.type == .freeWriting && u22ex4.type == .freeWriting)
+    }
 }

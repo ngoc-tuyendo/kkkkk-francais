@@ -135,6 +135,44 @@ public enum SentenceDiffEngine {
         )
     }
 
+    /// Evaluates multi-blank sentence transformations (e.g. rewriting a sentence in two equivalent forms
+    /// such as `Il y a ... que` and `Ça fait ... que`). For 2-blank prompts, automatically accepts either
+    /// ordering of the two rewrites so learners are never penalized for writing the second form first.
+    public static func evaluateMultiple(
+        userInputs: [String],
+        blanks: [FillInBlankPayload.BlankSpec],
+        explanationVi: String
+    ) -> [SentenceTransformEvaluation] {
+        guard !blanks.isEmpty else { return [] }
+        let padded = (0..<blanks.count).map { idx in
+            idx < userInputs.count ? userInputs[idx] : ""
+        }
+
+        func scoreValue(_ status: GradeStatus) -> Int {
+            switch status {
+            case .correct: return 3
+            case .accentWarning: return 2
+            case .incorrect: return 0
+            }
+        }
+
+        let direct = blanks.enumerated().map { idx, spec in
+            evaluate(userInput: padded[idx], acceptedAnswers: spec.accepted, explanationVi: explanationVi)
+        }
+
+        if blanks.count == 2 {
+            let swapped0 = evaluate(userInput: padded[0], acceptedAnswers: blanks[1].accepted, explanationVi: explanationVi)
+            let swapped1 = evaluate(userInput: padded[1], acceptedAnswers: blanks[0].accepted, explanationVi: explanationVi)
+            let directScore = scoreValue(direct[0].result.status) + scoreValue(direct[1].result.status)
+            let swappedScore = scoreValue(swapped0.result.status) + scoreValue(swapped1.result.status)
+            if swappedScore > directScore {
+                return [swapped0, swapped1]
+            }
+        }
+
+        return direct
+    }
+
     // MARK: - Tokenization & Candidate Selection
 
     /// Splits a French sentence into display words while stripping standalone sentence-end punctuation.

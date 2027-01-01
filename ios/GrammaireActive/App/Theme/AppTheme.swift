@@ -709,6 +709,32 @@ extension View {
 #if os(iOS)
 import UIKit
 
+private final class InteractivePopEnablerViewController: UIViewController {
+    weak var coordinator: NativeInteractivePopEnabler.Coordinator?
+
+    override func didMove(toParent parent: UIViewController?) {
+        super.didMove(toParent: parent)
+        enableInteractivePop()
+    }
+
+    override func viewWillAppear(_ animated: Bool) {
+        super.viewWillAppear(animated)
+        enableInteractivePop()
+    }
+
+    override func viewDidAppear(_ animated: Bool) {
+        super.viewDidAppear(animated)
+        enableInteractivePop()
+    }
+
+    func enableInteractivePop() {
+        guard let nav = navigationController, let coordinator else { return }
+        coordinator.navigationController = nav
+        nav.interactivePopGestureRecognizer?.isEnabled = true
+        nav.interactivePopGestureRecognizer?.delegate = coordinator
+    }
+}
+
 private struct NativeInteractivePopEnabler: UIViewControllerRepresentable {
     @MainActor
     final class Coordinator: NSObject, UIGestureRecognizerDelegate {
@@ -724,27 +750,341 @@ private struct NativeInteractivePopEnabler: UIViewControllerRepresentable {
         ) -> Bool {
             false
         }
+
+        func gestureRecognizer(
+            _ gestureRecognizer: UIGestureRecognizer,
+            shouldBeRequiredToFailBy otherGestureRecognizer: UIGestureRecognizer
+        ) -> Bool {
+            gestureRecognizer === navigationController?.interactivePopGestureRecognizer
+        }
     }
 
     func makeCoordinator() -> Coordinator {
         Coordinator()
     }
 
-    func makeUIViewController(context: Context) -> UIViewController {
-        let vc = UIViewController()
+    func makeUIViewController(context: Context) -> InteractivePopEnablerViewController {
+        let vc = InteractivePopEnablerViewController()
         vc.view.backgroundColor = .clear
         vc.view.isUserInteractionEnabled = false
+        vc.coordinator = context.coordinator
         return vc
     }
 
-    func updateUIViewController(_ uiViewController: UIViewController, context: Context) {
-        let coordinator = context.coordinator
-        Task { @MainActor in
-            guard let nav = uiViewController.navigationController else { return }
-            coordinator.navigationController = nav
-            nav.interactivePopGestureRecognizer?.isEnabled = true
-            nav.interactivePopGestureRecognizer?.delegate = coordinator
+    func updateUIViewController(_ uiViewController: InteractivePopEnablerViewController, context: Context) {
+        uiViewController.coordinator = context.coordinator
+        uiViewController.enableInteractivePop()
+    }
+}
+#endif
+
+#if os(macOS)
+import AppKit
+
+@MainActor
+private final class MacSwipeBackTarget {
+    let id = UUID()
+    weak var hostWindow: NSWindow?
+    var isEnabled: Bool
+    var onProgress: (CGFloat) -> Void
+    var onCommit: () -> Void
+    var onCancel: () -> Void
+
+    init(
+        isEnabled: Bool,
+        onProgress: @escaping (CGFloat) -> Void,
+        onCommit: @escaping () -> Void,
+        onCancel: @escaping () -> Void
+    ) {
+        self.isEnabled = isEnabled
+        self.onProgress = onProgress
+        self.onCommit = onCommit
+        self.onCancel = onCancel
+    }
+}
+
+@MainActor
+private final class MacSwipeBackCenter {
+    static let shared = MacSwipeBackCenter()
+
+    private enum GestureLock {
+        case undecided
+        case passthrough
+        case backSwipe
+    }
+
+    private var targets: [MacSwipeBackTarget] = []
+    private var monitor: Any?
+
+    private var lock: GestureLock = .undecided
+    private var activeTarget: MacSwipeBackTarget?
+    private var accX: CGFloat = 0
+    private var accY: CGFloat = 0
+    private var lastDeltaX: CGFloat = 0
+    private var pointerScrollView: NSScrollView?
+    private var lastCommittedAt: Date = .distantPast
+
+    func register(_ target: MacSwipeBackTarget) {
+        targets.removeAll { $0.id == target.id }
+        targets.append(target)
+        installMonitorIfNeeded()
+    }
+
+    func unregister(_ target: MacSwipeBackTarget) {
+        if activeTarget?.id == target.id {
+            activeTarget = nil
+            lock = .undecided
         }
+        targets.removeAll { $0.id == target.id }
+        if targets.isEmpty, let monitor {
+            NSEvent.removeMonitor(monitor)
+            self.monitor = nil
+        }
+    }
+
+    private func installMonitorIfNeeded() {
+        guard monitor == nil else { return }
+        monitor = NSEvent.addLocalMonitorForEvents(matching: [.scrollWheel, .swipe, .keyDown]) { event in
+            nonisolated(unsafe) let capturedEvent = event
+            let shouldConsume: Bool = MainActor.assumeIsolated {
+                MacSwipeBackCenter.shared.handle(capturedEvent) == nil
+            }
+            return shouldConsume ? nil : event
+        }
+    }
+
+    private func topTarget(for window: NSWindow) -> MacSwipeBackTarget? {
+        // Never trigger underlying window navigation while a modal sheet is presented on top
+        guard window.attachedSheet == nil else { return nil }
+        return targets.last { $0.isEnabled && $0.hostWindow === window }
+    }
+
+    private func enclosingHorizontalScrollView(at locationInWindow: NSPoint, in window: NSWindow) -> NSScrollView? {
+        guard let contentView = window.contentView else { return nil }
+        let localPoint = contentView.convert(locationInWindow, from: nil)
+        var current: NSView? = contentView.hitTest(localPoint)
+        while let view = current {
+            if let sv = view as? NSScrollView,
+               let docView = sv.documentView,
+               docView.bounds.width > sv.contentView.bounds.width + 2 {
+                return sv
+            }
+            current = view.superview
+        }
+        return nil
+    }
+
+    private func handle(_ event: NSEvent) -> NSEvent? {
+        guard let window = event.window else { return event }
+
+        switch event.type {
+        case .scrollWheel:
+            return handleScrollWheel(event, in: window)
+        case .swipe:
+            return handleThreeFingerSwipe(event, in: window)
+        case .keyDown:
+            return handleKeyDown(event, in: window)
+        default:
+            return event
+        }
+    }
+
+    private func handleScrollWheel(_ event: NSEvent, in window: NSWindow) -> NSEvent? {
+        guard event.hasPreciseScrollingDeltas else { return event }
+
+        // Suppress leftover horizontal momentum right after a committed swipe-back
+        if !event.momentumPhase.isEmpty {
+            if Date().timeIntervalSince(lastCommittedAt) < 0.35 &&
+                abs(event.scrollingDeltaX) > abs(event.scrollingDeltaY) {
+                return nil
+            }
+            return event
+        }
+
+        if event.phase == .mayBegin || event.phase == .began {
+            activeTarget?.onCancel()
+            activeTarget = topTarget(for: window)
+            lock = .undecided
+            accX = 0
+            accY = 0
+            lastDeltaX = 0
+            pointerScrollView = enclosingHorizontalScrollView(at: event.locationInWindow, in: window)
+        }
+
+        guard let target = activeTarget else { return event }
+
+        if event.phase == .began || event.phase == .changed {
+            let dx = event.scrollingDeltaX
+            let dy = event.scrollingDeltaY
+            accX += dx
+            accY += dy
+
+            if lock == .undecided {
+                let distance = hypot(accX, accY)
+                if distance >= 6 {
+                    // macOS `scrollingDeltaX > 0` already respects Natural Scrolling for standard Back
+                    let isHorizontalBack = accX > 0 && accX > abs(accY) * 1.45
+                    if isHorizontalBack {
+                        // Yield if cursor is over a horizontal ScrollView that still has content to scroll left
+                        if let sv = pointerScrollView, sv.contentView.bounds.origin.x > 1 {
+                            lock = .passthrough
+                        } else {
+                            lock = .backSwipe
+                        }
+                    } else {
+                        lock = .passthrough
+                    }
+                }
+            }
+
+            if lock == .backSwipe {
+                lastDeltaX = dx
+                let offset = max(0, min(320, accX * 1.25))
+                target.onProgress(offset)
+                return nil
+            }
+            return event
+        }
+
+        if event.phase == .ended {
+            defer {
+                lock = .undecided
+                activeTarget = nil
+                pointerScrollView = nil
+            }
+            if lock == .backSwipe {
+                let shouldCommit = accX >= 65 || (accX >= 32 && lastDeltaX >= 10)
+                if shouldCommit {
+                    lastCommittedAt = Date()
+                    target.onCommit()
+                } else {
+                    target.onCancel()
+                }
+                return nil
+            }
+            return event
+        }
+
+        if event.phase == .cancelled {
+            if lock == .backSwipe {
+                target.onCancel()
+                lock = .undecided
+                activeTarget = nil
+                pointerScrollView = nil
+                return nil
+            }
+            lock = .undecided
+            activeTarget = nil
+            pointerScrollView = nil
+        }
+
+        return event
+    }
+
+    private func handleThreeFingerSwipe(_ event: NSEvent, in window: NSWindow) -> NSEvent? {
+        guard let target = topTarget(for: window) else { return event }
+        // In NSEvent.EventType.swipe: deltaX == -1 is physical swipe right, +1 is physical swipe left.
+        let isBack = event.isDirectionInvertedFromDevice ? (event.deltaX < 0) : (event.deltaX > 0)
+        guard isBack else { return event }
+        lastCommittedAt = Date()
+        target.onCommit()
+        return nil
+    }
+
+    private func handleKeyDown(_ event: NSEvent, in window: NSWindow) -> NSEvent? {
+        let flags = event.modifierFlags.intersection(.deviceIndependentFlagsMask)
+        guard flags == .command else { return event }
+        guard let target = topTarget(for: window) else { return event }
+
+        // Cmd + [ (standard macOS Back shortcut)
+        if event.charactersIgnoringModifiers == "[" {
+            target.onCommit()
+            return nil
+        }
+
+        // Cmd + Left Arrow (only when not editing text so cursor jump to line start keeps working)
+        if event.keyCode == 123 {
+            let isEditingText = (window.firstResponder is NSTextView) || (window.firstResponder is NSTextField)
+            if !isEditingText {
+                target.onCommit()
+                return nil
+            }
+        }
+        return event
+    }
+}
+
+private final class SwipeBackAnchorNSView: NSView {
+    var onWindowChange: ((NSWindow?) -> Void)?
+
+    override func hitTest(_ point: NSPoint) -> NSView? {
+        nil
+    }
+
+    override func viewDidMoveToWindow() {
+        super.viewDidMoveToWindow()
+        onWindowChange?(window)
+    }
+}
+
+private struct MacSwipeBackWindowAnchor: NSViewRepresentable {
+    let isEnabled: Bool
+    let onProgress: (CGFloat) -> Void
+    let onCommit: () -> Void
+    let onCancel: () -> Void
+
+    final class Coordinator {
+        let target: MacSwipeBackTarget
+
+        @MainActor
+        init(
+            isEnabled: Bool,
+            onProgress: @escaping (CGFloat) -> Void,
+            onCommit: @escaping () -> Void,
+            onCancel: @escaping () -> Void
+        ) {
+            self.target = MacSwipeBackTarget(
+                isEnabled: isEnabled,
+                onProgress: onProgress,
+                onCommit: onCommit,
+                onCancel: onCancel
+            )
+        }
+    }
+
+    func makeCoordinator() -> Coordinator {
+        Coordinator(isEnabled: isEnabled, onProgress: onProgress, onCommit: onCommit, onCancel: onCancel)
+    }
+
+    func makeNSView(context: Context) -> SwipeBackAnchorNSView {
+        let view = SwipeBackAnchorNSView(frame: .zero)
+        let target = context.coordinator.target
+        view.onWindowChange = { window in
+            target.hostWindow = window
+            if window != nil {
+                MacSwipeBackCenter.shared.register(target)
+            } else {
+                MacSwipeBackCenter.shared.unregister(target)
+            }
+        }
+        return view
+    }
+
+    func updateNSView(_ nsView: SwipeBackAnchorNSView, context: Context) {
+        let target = context.coordinator.target
+        target.isEnabled = isEnabled
+        target.onProgress = onProgress
+        target.onCommit = onCommit
+        target.onCancel = onCancel
+        if let window = nsView.window, target.hostWindow !== window {
+            target.hostWindow = window
+            MacSwipeBackCenter.shared.register(target)
+        }
+    }
+
+    static func dismantleNSView(_ nsView: SwipeBackAnchorNSView, coordinator: Coordinator) {
+        nsView.onWindowChange = nil
+        MacSwipeBackCenter.shared.unregister(coordinator.target)
     }
 }
 #endif
@@ -755,10 +1095,16 @@ private struct InteractiveEdgeSwipeBackModifier: ViewModifier {
 
     @State private var dragOffset: CGFloat = 0
     @State private var isEdgeTracking: Bool = false
+    @State private var isCommitting: Bool = false
+    @State private var didPassThresholdHaptic: Bool = false
 
-    private let edgeWidth: CGFloat = 32
-    private let dismissThreshold: CGFloat = 90
-    private let predictedThreshold: CGFloat = 160
+    private let edgeWidth: CGFloat = 44
+    private let dismissThreshold: CGFloat = 84
+    private let predictedThreshold: CGFloat = 150
+
+    private var indicatorProgress: CGFloat {
+        min(1, max(0, dragOffset / dismissThreshold))
+    }
 
     func body(content: Content) -> some View {
         content
@@ -769,36 +1115,68 @@ private struct InteractiveEdgeSwipeBackModifier: ViewModifier {
                 x: -4,
                 y: 0
             )
+            .overlay(alignment: .leading) {
+                if dragOffset > 6 {
+                    backEdgeIndicator
+                        .padding(.leading, 10)
+                        .allowsHitTesting(false)
+                        .transition(.opacity)
+                }
+            }
+            #if os(macOS)
+            .background(
+                MacSwipeBackWindowAnchor(
+                    isEnabled: enabled && !isCommitting,
+                    onProgress: { offset in
+                        guard !isCommitting else { return }
+                        dragOffset = offset
+                    },
+                    onCommit: {
+                        commitBackDismissal()
+                    },
+                    onCancel: {
+                        guard !isCommitting else { return }
+                        withAnimation(AppTheme.Motion.spring) {
+                            dragOffset = 0
+                        }
+                    }
+                )
+            )
+            #endif
             .simultaneousGesture(
                 DragGesture(minimumDistance: 12, coordinateSpace: .local)
                     .onChanged { value in
-                        guard enabled else { return }
+                        guard enabled && !isCommitting else { return }
                         if !isEdgeTracking {
                             let startedAtLeftEdge = value.startLocation.x <= edgeWidth
                             let isHorizontalRight = value.translation.width > 0 &&
                                 value.translation.width > abs(value.translation.height) * 1.2
                             if startedAtLeftEdge && isHorizontalRight {
                                 isEdgeTracking = true
+                                didPassThresholdHaptic = false
                             } else {
                                 return
                             }
                         }
-                        dragOffset = max(0, value.translation.width)
+                        let nextOffset = max(0, value.translation.width)
+                        dragOffset = nextOffset
+                        #if os(iOS)
+                        if nextOffset >= dismissThreshold && !didPassThresholdHaptic {
+                            didPassThresholdHaptic = true
+                            UIImpactFeedbackGenerator(style: .light).impactOccurred()
+                        } else if nextOffset < dismissThreshold {
+                            didPassThresholdHaptic = false
+                        }
+                        #endif
                     }
                     .onEnded { value in
                         guard isEdgeTracking else { return }
                         isEdgeTracking = false
+                        didPassThresholdHaptic = false
                         let shouldDismiss = value.translation.width > dismissThreshold ||
                             value.predictedEndTranslation.width > predictedThreshold
                         if shouldDismiss {
-                            withAnimation(AppTheme.Motion.quick) {
-                                dragOffset = 420
-                            }
-                            Task { @MainActor in
-                                try? await Task.sleep(for: .milliseconds(140))
-                                dragOffset = 0
-                                onBack()
-                            }
+                            commitBackDismissal()
                         } else {
                             withAnimation(AppTheme.Motion.spring) {
                                 dragOffset = 0
@@ -806,5 +1184,38 @@ private struct InteractiveEdgeSwipeBackModifier: ViewModifier {
                         }
                     }
             )
+    }
+
+    private var backEdgeIndicator: some View {
+        let ready = indicatorProgress >= 1
+        return Image(systemName: "chevron.left")
+            .font(.system(size: 14, weight: .bold))
+            .foregroundStyle(ready ? Color.white : AppTheme.textPrimary)
+            .frame(width: 34, height: 34)
+            .background(
+                Circle()
+                    .fill(ready ? AppTheme.accent : AppTheme.cardBg.opacity(0.95))
+                    .shadow(color: Color.black.opacity(0.16), radius: 6, y: 2)
+            )
+            .overlay(
+                Circle()
+                    .stroke(ready ? AppTheme.accent : AppTheme.border, lineWidth: 1)
+            )
+            .scaleEffect(0.75 + indicatorProgress * 0.25)
+            .opacity(Double(min(1, indicatorProgress * 1.35)))
+    }
+
+    private func commitBackDismissal() {
+        guard !isCommitting else { return }
+        isCommitting = true
+        withAnimation(AppTheme.Motion.quick) {
+            dragOffset = 420
+        }
+        Task { @MainActor in
+            try? await Task.sleep(for: .milliseconds(130))
+            dragOffset = 0
+            isCommitting = false
+            onBack()
+        }
     }
 }

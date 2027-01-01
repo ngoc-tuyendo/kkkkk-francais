@@ -144,7 +144,8 @@
         "listening_cloze_passage",
         "error_correction",
         "connector_cloze",
-        "free_writing"
+        "free_writing",
+        "label_diagram"
       ]
     },
     "exercise": {

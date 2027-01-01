@@ -18,6 +18,42 @@ public struct GrammarUnit: Codable, Identifiable, Sendable {
     public let grammarLesson: GrammarLesson
     public let exercises: [Exercise]
 
+    public init(
+        schemaVersion: String,
+        id: String,
+        unitNumber: Int,
+        moduleId: String,
+        titleFr: String,
+        titleVi: String,
+        subtitleVi: String? = nil,
+        cefrLevel: String,
+        sourcePages: [Int],
+        estimatedMinutes: Int,
+        conceptIds: [String]? = nil,
+        prerequisiteUnitIds: [String]? = nil,
+        nextInSpiralUnitIds: [String]? = nil,
+        autoEvaluationIds: [String]? = nil,
+        grammarLesson: GrammarLesson,
+        exercises: [Exercise]
+    ) {
+        self.schemaVersion = schemaVersion
+        self.id = id
+        self.unitNumber = unitNumber
+        self.moduleId = moduleId
+        self.titleFr = titleFr
+        self.titleVi = titleVi
+        self.subtitleVi = subtitleVi
+        self.cefrLevel = cefrLevel
+        self.sourcePages = sourcePages
+        self.estimatedMinutes = estimatedMinutes
+        self.conceptIds = conceptIds
+        self.prerequisiteUnitIds = prerequisiteUnitIds
+        self.nextInSpiralUnitIds = nextInSpiralUnitIds
+        self.autoEvaluationIds = autoEvaluationIds
+        self.grammarLesson = grammarLesson
+        self.exercises = exercises
+    }
+
     public var levelId: String {
         cefrLevel.lowercased()
     }
@@ -31,6 +67,12 @@ public struct GrammarLesson: Codable, Sendable {
     public let summaryVi: String
     public let tables: [GrammarTable]
     public let rules: [GrammarRule]
+
+    public init(summaryVi: String, tables: [GrammarTable], rules: [GrammarRule]) {
+        self.summaryVi = summaryVi
+        self.tables = tables
+        self.rules = rules
+    }
 }
 
 public struct GrammarTable: Codable, Identifiable, Sendable {
@@ -259,6 +301,56 @@ public struct MatchingPairsPayload: Codable, Sendable {
         public let explanationVi: String
     }
     public let pairs: [Pair]
+    public let leftColumnTitle: String?
+    public let rightColumnTitle: String?
+
+    public init(
+        pairs: [Pair],
+        leftColumnTitle: String? = nil,
+        rightColumnTitle: String? = nil
+    ) {
+        self.pairs = pairs
+        self.leftColumnTitle = leftColumnTitle
+        self.rightColumnTitle = rightColumnTitle
+    }
+
+    /// Returns explicit column labels if present, otherwise infers accurate contextual headers
+    /// from `grammarTag` and `instructionFr` instead of hardcoding PRONOUN / VERB.
+    public func resolvedColumnTitles(for exercise: Exercise) -> (left: String, right: String) {
+        if let left = leftColumnTitle, !left.isEmpty,
+           let right = rightColumnTitle, !right.isEmpty {
+            return (left, right)
+        }
+        let tag = exercise.grammarTag.lowercased()
+        let inst = exercise.instructionFr.lowercased()
+
+        if tag.contains("participe_passe") || inst.contains("infinitifs") {
+            return ("INFINITIF", "PARTICIPE PASSÉ")
+        }
+        if tag.contains("demostratif") || tag.contains("demonstratif") || inst.contains("pronoms démonstratifs") {
+            return ("NOM", "PRONOM")
+        }
+        if tag.contains("possessif") || tag.contains("possessive") {
+            return ("POSSESSIF", "NOM")
+        }
+        if tag.contains("cod") || inst.contains("cod") {
+            return ("NOM", "PHRASE (COD)")
+        }
+        if tag.contains("collocation") || inst.contains("expression qui fait sens") {
+            return ("VERBE", "EXPRESSION")
+        }
+        if tag.contains("character") || inst.contains("personnages") {
+            return ("DESCRIPTION", "PERSONNAGE")
+        }
+        if tag.contains("time") || inst.contains("heure") {
+            return ("EXPRESSION", "CORRESPONDANCE")
+        }
+        if tag.contains("conjugation") || tag.contains("sujet") || tag.contains("subject")
+            || tag.contains("pronouns_future") || inst.contains("forme verbale") || inst.contains("pronom") {
+            return ("SUJET", "VERBE")
+        }
+        return ("COLONNE A", "COLONNE B")
+    }
 }
 
 public struct InlineChoicePayload: Codable, Sendable {

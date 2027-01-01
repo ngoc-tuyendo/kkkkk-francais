@@ -35,68 +35,336 @@
     "tables": [
       {
         "id": "a1_u08_tbl_01",
-        "titleFr": "Le présent des verbes en -er : PARLER & AIMER",
-        "titleVi": "Bảng chia động từ nhóm 1 (-er) ở thì hiện tại",
+        "titleFr": "Communication : PARLER & ÉCOUTER",
+        "titleVi": "Cặp giao tiếp (Nói ↔ Nghe) : PARLER & ÉCOUTER",
         "headers": [
           "Nghĩa ngôi",
           "Đuôi",
           "PARLER (nói)",
-          "AIMER (thích)"
+          "ÉCOUTER (nghe)"
         ],
         "rows": [
           [
             "Tôi",
             "-e",
             "Je parle",
-            "J'aime"
+            "J'écoute"
           ],
           [
             "Bạn",
             "-es",
             "Tu parles",
-            "Tu aimes"
+            "Tu écoutes"
           ],
           [
             "Anh ấy",
             "-e",
             "Il parle",
-            "Il aime"
+            "Il écoute"
           ],
           [
             "Cô ấy",
             "-e",
             "Elle parle",
-            "Elle aime"
+            "Elle écoute"
           ],
           [
             "Chúng ta / Người ta",
             "-e",
             "On parle",
-            "On aime"
+            "On écoute"
           ],
           [
             "Chúng tôi",
             "-ons",
             "Nous parlons",
-            "Nous aimons"
+            "Nous écoutons"
           ],
           [
             "Các bạn / Ngài",
             "-ez",
             "Vous parlez",
-            "Vous aimez"
+            "Vous écoutez"
           ],
           [
             "Họ (nam)",
             "-ent",
             "Ils parlent",
-            "Ils aiment"
+            "Ils écoutent"
           ],
           [
             "Họ (nữ)",
             "-ent",
             "Elles parlent",
-            "Elles aiment"
+            "Elles écoutent"
+          ]
+        ]
+      },
+      {
+        "id": "a1_u08_tbl_02",
+        "titleFr": "Loisirs : CHANTER & DANSER",
+        "titleVi": "Cặp giải trí (Hát & Nhảy) : CHANTER & DANSER",
+        "headers": [
+          "Nghĩa ngôi",
+          "Đuôi",
+          "CHANTER (hát)",
+          "DANSER (nhảy)"
+        ],
+        "rows": [
+          [
+            "Tôi",
+            "-e",
+            "Je chante",
+            "Je danse"
+          ],
+          [
+            "Bạn",
+            "-es",
+            "Tu chantes",
+            "Tu danses"
+          ],
+          [
+            "Anh ấy",
+            "-e",
+            "Il chante",
+            "Il danse"
+          ],
+          [
+            "Cô ấy",
+            "-e",
+            "Elle chante",
+            "Elle danse"
+          ],
+          [
+            "Chúng ta / Người ta",
+            "-e",
+            "On chante",
+            "On danse"
+          ],
+          [
+            "Chúng tôi",
+            "-ons",
+            "Nous chantons",
+            "Nous dansons"
+          ],
+          [
+            "Các bạn / Ngài",
+            "-ez",
+            "Vous chantez",
+            "Vous dansez"
+          ],
+          [
+            "Họ (nam)",
+            "-ent",
+            "Ils chantent",
+            "Ils dansent"
+          ],
+          [
+            "Họ (nữ)",
+            "-ent",
+            "Elles chantent",
+            "Elles dansent"
+          ]
+        ]
+      },
+      {
+        "id": "a1_u08_tbl_03",
+        "titleFr": "Observation & Études : REGARDER & ÉTUDIER",
+        "titleVi": "Cặp học tập (Xem & Học) : REGARDER & ÉTUDIER",
+        "headers": [
+          "Nghĩa ngôi",
+          "Đuôi",
+          "REGARDER (xem)",
+          "ÉTUDIER (học)"
+        ],
+        "rows": [
+          [
+            "Tôi",
+            "-e",
+            "Je regarde",
+            "J'étudie"
+          ],
+          [
+            "Bạn",
+            "-es",
+            "Tu regardes",
+            "Tu étudies"
+          ],
+          [
+            "Anh ấy",
+            "-e",
+            "Il regarde",
+            "Il étudie"
+          ],
+          [
+            "Cô ấy",
+            "-e",
+            "Elle regarde",
+            "Elle étudie"
+          ],
+          [
+            "Chúng ta / Người ta",
+            "-e",
+            "On regarde",
+            "On étudie"
+          ],
+          [
+            "Chúng tôi",
+            "-ons",
+            "Nous regardons",
+            "Nous étudions"
+          ],
+          [
+            "Các bạn / Ngài",
+            "-ez",
+            "Vous regardez",
+            "Vous étudiez"
+          ],
+          [
+            "Họ (nam)",
+            "-ent",
+            "Ils regardent",
+            "Ils étudient"
+          ],
+          [
+            "Họ (nữ)",
+            "-ent",
+            "Elles regardent",
+            "Elles étudient"
+          ]
+        ]
+      },
+      {
+        "id": "a1_u08_tbl_04",
+        "titleFr": "Lieu & Déplacement : HABITER & ARRIVER",
+        "titleVi": "Cặp nơi chốn (Sống ở ↔ Đến nơi · lược âm j' & nối âm) : HABITER & ARRIVER",
+        "headers": [
+          "Nghĩa ngôi",
+          "Đuôi",
+          "HABITER (sống)",
+          "ARRIVER (đến)"
+        ],
+        "rows": [
+          [
+            "Tôi",
+            "-e",
+            "J'habite",
+            "J'arrive"
+          ],
+          [
+            "Bạn",
+            "-es",
+            "Tu habites",
+            "Tu arrives"
+          ],
+          [
+            "Anh ấy",
+            "-e",
+            "Il habite",
+            "Il arrive"
+          ],
+          [
+            "Cô ấy",
+            "-e",
+            "Elle habite",
+            "Elle arrive"
+          ],
+          [
+            "Chúng ta / Người ta",
+            "-e",
+            "On habite",
+            "On arrive"
+          ],
+          [
+            "Chúng tôi",
+            "-ons",
+            "Nous habitons",
+            "Nous arrivons"
+          ],
+          [
+            "Các bạn / Ngài",
+            "-ez",
+            "Vous habitez",
+            "Vous arrivez"
+          ],
+          [
+            "Họ (nam)",
+            "-ent",
+            "Ils habitent",
+            "Ils arrivent"
+          ],
+          [
+            "Họ (nữ)",
+            "-ent",
+            "Elles habitent",
+            "Elles arrivent"
+          ]
+        ]
+      },
+      {
+        "id": "a1_u08_tbl_05",
+        "titleFr": "Goûts & Vie quotidienne : AIMER & MANGER",
+        "titleVi": "Cặp sở thích (Thích & Ăn · lưu ý -ger 'Nous mangeons') : AIMER & MANGER",
+        "headers": [
+          "Nghĩa ngôi",
+          "Đuôi",
+          "AIMER (thích)",
+          "MANGER (ăn)"
+        ],
+        "rows": [
+          [
+            "Tôi",
+            "-e",
+            "J'aime",
+            "Je mange"
+          ],
+          [
+            "Bạn",
+            "-es",
+            "Tu aimes",
+            "Tu manges"
+          ],
+          [
+            "Anh ấy",
+            "-e",
+            "Il aime",
+            "Il mange"
+          ],
+          [
+            "Cô ấy",
+            "-e",
+            "Elle aime",
+            "Elle mange"
+          ],
+          [
+            "Chúng ta / Người ta",
+            "-e",
+            "On aime",
+            "On mange"
+          ],
+          [
+            "Chúng tôi",
+            "-ons / -eons",
+            "Nous aimons",
+            "Nous mangeons"
+          ],
+          [
+            "Các bạn / Ngài",
+            "-ez",
+            "Vous aimez",
+            "Vous mangez"
+          ],
+          [
+            "Họ (nam)",
+            "-ent",
+            "Ils aiment",
+            "Ils mangent"
+          ],
+          [
+            "Họ (nữ)",
+            "-ent",
+            "Elles aiment",
+            "Elles mangent"
           ]
         ]
       }

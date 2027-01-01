@@ -11,22 +11,36 @@ struct SentenceTransformView: View {
     @Environment(AppSettingsStore.self) private var settings
 
     @State private var index: Int = 0
-    @State private var userInput: String = ""
-    @State private var evaluation: SentenceTransformEvaluation?
+    @State private var userInputs: [String] = [""]
+    @State private var activeBlankIndex: Int = 0
+    @State private var blankEvaluations: [SentenceTransformEvaluation] = []
+    @State private var combinedResult: EvaluationResult?
     @State private var correctCount: Int = 0
     @State private var hasAttemptedCurrentItem: Bool = false
+    @FocusState private var focusedBlank: Int?
 
     private var currentItem: FillInBlankPayload.Item {
         payload.items[index]
+    }
+
+    private var blankCount: Int {
+        max(1, currentItem.blanks.count)
+    }
+
+    private var isMultiBlank: Bool {
+        blankCount > 1
     }
 
     private var parsedPrompt: (sourcePrompt: String, prefix: String, suffix: String) {
         let raw = currentItem.template
         if let blankRange = raw.range(of: "___") {
             let before = String(raw[..<blankRange.lowerBound])
-            let after = String(raw[blankRange.upperBound...]).trimmingCharacters(in: .whitespacesAndNewlines)
+            let afterRaw = String(raw[blankRange.upperBound...])
+            // Strip any additional blank lines from suffix when multi-blank
+            let after = afterRaw
+                .replacingOccurrences(of: "___", with: "")
+                .trimmingCharacters(in: .whitespacesAndNewlines)
 
-            // Split lines if prompt is separated from blank by newline or arrow
             let lines = before.components(separatedBy: "\n").map { $0.trimmingCharacters(in: .whitespaces) }
             if lines.count >= 2 {
                 let source = lines.dropLast().filter { !$0.isEmpty }.joined(separator: "\n")
@@ -47,12 +61,16 @@ struct SentenceTransformView: View {
     }
 
     private var copyableSourceText: String {
-        let s = parsedPrompt.sourcePrompt
+        parsedPrompt.sourcePrompt
             .replacingOccurrences(of: #"^\d+[\.\)]\s*"#, with: "", options: .regularExpression)
+            .replacingOccurrences(of: #"^\d+\s+"#, with: "", options: .regularExpression)
             .replacingOccurrences(of: "«", with: "")
             .replacingOccurrences(of: "»", with: "")
             .trimmingCharacters(in: .whitespacesAndNewlines)
-        return s
+    }
+
+    private var canSubmit: Bool {
+        !userInputs.prefix(blankCount).contains(where: { $0.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty })
     }
 
     var body: some View {
@@ -60,7 +78,7 @@ struct SentenceTransformView: View {
             VStack(spacing: 14) {
                 ExerciseHeaderBanner(
                     exercise: exercise,
-                    progress: Double(index + (evaluation != nil ? 1 : 0)) / Double(max(1, payload.items.count)),
+                    progress: Double(index + (combinedResult != nil ? 1 : 0)) / Double(max(1, payload.items.count)),
                     counterText: "\(index + 1)/\(payload.items.count)"
                 )
 
@@ -100,96 +118,44 @@ struct SentenceTransformView: View {
                             .stroke(AppTheme.border, lineWidth: 1)
                     )
 
-                    // Rewrite Input Area
-                    VStack(alignment: .leading, spacing: 8) {
-                        HStack {
-                            Text("REWRITE")
-                                .font(AppTheme.FontStyle.microHeader)
-                                .foregroundStyle(AppTheme.textMuted)
-                            Spacer()
-                            if evaluation == nil {
-                                if userInput.isEmpty && !copyableSourceText.isEmpty {
-                                    Button {
-                                        userInput = copyableSourceText
-                                    } label: {
-                                        HStack(spacing: 4) {
-                                            Image(systemName: "doc.on.doc")
-                                                .font(.system(size: 10, weight: .semibold))
-                                            Text("Copy prompt")
-                                                .font(AppTheme.FontStyle.micro)
-                                        }
-                                        .foregroundStyle(DomainPalette.blue.text)
-                                        .padding(.horizontal, 8)
-                                        .padding(.vertical, 4)
-                                        .background(Capsule().fill(DomainPalette.blue.softBg))
-                                    }
-                                    .buttonStyle(.plain)
-                                } else if !userInput.isEmpty {
-                                    Button {
-                                        userInput = ""
-                                    } label: {
-                                        Text("Clear")
-                                            .font(AppTheme.FontStyle.micro)
-                                            .foregroundStyle(AppTheme.danger)
-                                    }
-                                    .buttonStyle(.plain)
-                                }
-                            }
+                    if isMultiBlank {
+                        HStack(spacing: 6) {
+                            Image(systemName: "text.badge.plus")
+                                .font(.system(size: 11, weight: .bold))
+                                .foregroundStyle(DomainPalette.blue.solid)
+                            Text("Câu này yêu cầu viết lại theo \(blankCount) cách (có thể viết theo thứ tự nào trước cũng được).")
+                                .font(AppTheme.FontStyle.micro)
+                                .foregroundStyle(DomainPalette.blue.text)
                         }
-
-                        if !parsedPrompt.prefix.isEmpty || !parsedPrompt.suffix.isEmpty {
-                            HStack(spacing: 6) {
-                                if !parsedPrompt.prefix.isEmpty {
-                                    Text(parsedPrompt.prefix)
-                                        .font(AppTheme.FontStyle.caption)
-                                        .foregroundStyle(AppTheme.textMuted)
-                                }
-                                Text("___")
-                                    .font(AppTheme.FontStyle.caption)
-                                    .foregroundStyle(DomainPalette.blue.text)
-                                if !parsedPrompt.suffix.isEmpty {
-                                    Text(parsedPrompt.suffix)
-                                        .font(AppTheme.FontStyle.caption)
-                                        .foregroundStyle(AppTheme.textMuted)
-                                }
-                            }
-                        }
-
-                        TextField("Write the transformed French sentence...", text: $userInput, axis: .vertical)
-                            .font(AppTheme.FontStyle.bodyMedium)
-                            .foregroundStyle(AppTheme.textPrimary)
-                            .lineLimit(2...5)
-                            .disableAutocapitalization()
-                            .autocorrectionDisabled()
-                            .textFieldStyle(.plain)
-                            .onSubmit {
-                                if evaluation == nil && !userInput.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
-                                    checkAnswer()
-                                }
-                            }
-                            .padding(.horizontal, 12)
-                            .padding(.vertical, 10)
-                            .background(
-                                RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
-                                    .fill(AppTheme.inputBg)
-                            )
-                            .overlay(
-                                RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
-                                    .stroke(evaluation == nil ? AppTheme.selectedBorder : AppTheme.border, lineWidth: evaluation == nil ? 1.5 : 1)
-                            )
-                            .disabled(evaluation != nil)
+                        .padding(.horizontal, 10)
+                        .padding(.vertical, 7)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .background(
+                            RoundedRectangle(cornerRadius: AppTheme.Radius.sm, style: .continuous)
+                                .fill(DomainPalette.blue.softBg)
+                        )
                     }
 
-                    if evaluation == nil {
+                    // Rewrite Input Boxes (supports both 1-blank and multi-blank sentence transforms!)
+                    VStack(alignment: .leading, spacing: 12) {
+                        ForEach(0..<blankCount, id: \.self) { bIdx in
+                            rewriteBox(for: bIdx)
+                        }
+                    }
+
+                    if combinedResult == nil {
                         FrenchAccentBar { char in
-                            userInput += char
+                            ensureInputsSize()
+                            let target = min(activeBlankIndex, userInputs.count - 1)
+                            userInputs[target] += char
+                            focusedBlank = target
                         }
 
                         PrimaryCTAButton(
                             title: "Check",
-                            isDisabled: userInput.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+                            isDisabled: !canSubmit
                         ) {
-                            checkAnswer()
+                            checkAnswers()
                         }
                     }
                 }
@@ -203,16 +169,20 @@ struct SentenceTransformView: View {
                         .stroke(AppTheme.border, lineWidth: 1)
                 )
 
-                // Word-Level Diff Highlight Card (shown whenever not exact match)
-                if let evaluation, evaluation.result.status != .correct {
-                    wordDiffCard(evaluation)
-                        .transition(.opacity.combined(with: .scale(scale: 0.985)))
+                // Word-Level Diff Highlight Cards (shown for every blank that isn't exact)
+                ForEach(Array(blankEvaluations.enumerated()), id: \.offset) { bIdx, eval in
+                    if eval.result.status != .correct {
+                        wordDiffCard(eval, label: isMultiBlank ? "WORD-LEVEL DIFF · #\(bIdx + 1)" : "WORD-LEVEL DIFF")
+                            .transition(.opacity.combined(with: .scale(scale: 0.985)))
+                    }
                 }
 
-                if let evaluation {
+                if let combinedResult {
+                    let speechText = currentItem.audioTranscriptFr
+                        ?? blankEvaluations.map(\.bestCanonicalAnswer).joined(separator: " ")
                     FeedbackCardView(
-                        result: evaluation.result,
-                        audioTranscript: currentItem.audioTranscriptFr ?? evaluation.bestCanonicalAnswer,
+                        result: combinedResult,
+                        audioTranscript: speechText,
                         audioFile: exercise.audioFile,
                         audioStartSec: currentItem.audioStartSec,
                         audioEndSec: currentItem.audioEndSec,
@@ -229,17 +199,168 @@ struct SentenceTransformView: View {
         .onAppear {
             resetForCurrentItem()
         }
+        .onChange(of: focusedBlank) { _, newFocus in
+            if let newFocus {
+                activeBlankIndex = newFocus
+            }
+        }
+    }
+
+    private func rewriteBox(for bIdx: Int) -> some View {
+        let currentText = bIdx < userInputs.count ? userInputs[bIdx] : ""
+        let evalForBox = bIdx < blankEvaluations.count ? blankEvaluations[bIdx] : nil
+        let isActive = combinedResult == nil && activeBlankIndex == bIdx
+
+        let borderColor: Color = {
+            if let eval = evalForBox {
+                switch eval.result.status {
+                case .correct: return DomainPalette.emerald.solid
+                case .accentWarning: return DomainPalette.amber.solid
+                case .incorrect: return DomainPalette.rose.solid
+                }
+            }
+            return isActive ? AppTheme.selectedBorder : AppTheme.inputBorder
+        }()
+
+        return VStack(alignment: .leading, spacing: 8) {
+            HStack(spacing: 8) {
+                Text(isMultiBlank ? "REWRITE #\(bIdx + 1)" : "REWRITE")
+                    .font(AppTheme.FontStyle.microHeader)
+                    .foregroundStyle(AppTheme.textMuted)
+
+                if let eval = evalForBox {
+                    Image(systemName: eval.result.status == .correct ? "checkmark.circle.fill" : "exclamationmark.circle.fill")
+                        .font(.system(size: 12, weight: .bold))
+                        .foregroundStyle(
+                            eval.result.status == .correct
+                                ? DomainPalette.emerald.solid
+                                : (eval.result.status == .accentWarning ? DomainPalette.amber.solid : DomainPalette.rose.solid)
+                        )
+                }
+
+                Spacer()
+
+                if combinedResult == nil {
+                    Button {
+                        applyStarterHint(for: bIdx)
+                    } label: {
+                        HStack(spacing: 3) {
+                            Image(systemName: "lightbulb.fill")
+                                .font(.system(size: 10, weight: .bold))
+                            Text("Hint")
+                                .font(AppTheme.FontStyle.micro)
+                        }
+                        .foregroundStyle(DomainPalette.amber.text)
+                        .padding(.horizontal, 8)
+                        .padding(.vertical, 4)
+                        .background(Capsule().fill(DomainPalette.amber.softBg))
+                    }
+                    .buttonStyle(.plain)
+
+                    if currentText.isEmpty && !copyableSourceText.isEmpty {
+                        Button {
+                            ensureInputsSize()
+                            userInputs[bIdx] = copyableSourceText
+                            activeBlankIndex = bIdx
+                            focusedBlank = bIdx
+                        } label: {
+                            HStack(spacing: 4) {
+                                Image(systemName: "doc.on.doc")
+                                    .font(.system(size: 10, weight: .semibold))
+                                Text("Copy prompt")
+                                    .font(AppTheme.FontStyle.micro)
+                            }
+                            .foregroundStyle(DomainPalette.blue.text)
+                            .padding(.horizontal, 8)
+                            .padding(.vertical, 4)
+                            .background(Capsule().fill(DomainPalette.blue.softBg))
+                        }
+                        .buttonStyle(.plain)
+                    } else if !currentText.isEmpty {
+                        Button {
+                            ensureInputsSize()
+                            userInputs[bIdx] = ""
+                            activeBlankIndex = bIdx
+                        } label: {
+                            Text("Clear")
+                                .font(AppTheme.FontStyle.micro)
+                                .foregroundStyle(AppTheme.danger)
+                        }
+                        .buttonStyle(.plain)
+                    }
+                }
+            }
+
+            if !isMultiBlank && (!parsedPrompt.prefix.isEmpty || !parsedPrompt.suffix.isEmpty) {
+                HStack(spacing: 6) {
+                    if !parsedPrompt.prefix.isEmpty {
+                        Text(parsedPrompt.prefix)
+                            .font(AppTheme.FontStyle.caption)
+                            .foregroundStyle(AppTheme.textMuted)
+                    }
+                    Text("___")
+                        .font(AppTheme.FontStyle.caption)
+                        .foregroundStyle(DomainPalette.blue.text)
+                    if !parsedPrompt.suffix.isEmpty {
+                        Text(parsedPrompt.suffix)
+                            .font(AppTheme.FontStyle.caption)
+                            .foregroundStyle(AppTheme.textMuted)
+                    }
+                }
+            }
+
+            TextField(
+                isMultiBlank ? "Viết lại câu (cách \(bIdx + 1))..." : "Write the transformed French sentence...",
+                text: Binding(
+                    get: { bIdx < userInputs.count ? userInputs[bIdx] : "" },
+                    set: { newVal in
+                        ensureInputsSize()
+                        userInputs[bIdx] = newVal
+                        activeBlankIndex = bIdx
+                    }
+                ),
+                axis: .vertical
+            )
+            .font(AppTheme.FontStyle.bodyMedium)
+            .foregroundStyle(AppTheme.textPrimary)
+            .lineLimit(2...5)
+            .disableAutocapitalization()
+            .autocorrectionDisabled()
+            .textFieldStyle(.plain)
+            .focused($focusedBlank, equals: bIdx)
+            .onSubmit {
+                if combinedResult == nil {
+                    if bIdx + 1 < blankCount {
+                        activeBlankIndex = bIdx + 1
+                        focusedBlank = bIdx + 1
+                    } else if canSubmit {
+                        checkAnswers()
+                    }
+                }
+            }
+            .padding(.horizontal, 12)
+            .padding(.vertical, 10)
+            .background(
+                RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                    .fill(AppTheme.inputBg)
+            )
+            .overlay(
+                RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                    .stroke(borderColor, lineWidth: (isActive || evalForBox != nil) ? 1.5 : 1)
+            )
+            .disabled(combinedResult != nil)
+        }
     }
 
     // MARK: - Word-Level Diff Highlight Card
 
-    private func wordDiffCard(_ eval: SentenceTransformEvaluation) -> some View {
+    private func wordDiffCard(_ eval: SentenceTransformEvaluation, label: String) -> some View {
         VStack(alignment: .leading, spacing: 12) {
             HStack(spacing: 6) {
                 Image(systemName: "text.magnifyingglass")
                     .font(.system(size: 13, weight: .bold))
                     .foregroundStyle(DomainPalette.indigo.solid)
-                Text("WORD-LEVEL DIFF")
+                Text(label)
                     .font(AppTheme.FontStyle.microHeader)
                     .foregroundStyle(DomainPalette.indigo.text)
                 Spacer()
@@ -371,36 +492,106 @@ struct SentenceTransformView: View {
 
     // MARK: - Actions
 
+    private func ensureInputsSize() {
+        if userInputs.count != blankCount {
+            userInputs = Array(repeating: "", count: blankCount)
+        }
+    }
+
+    /// Inserts the opening 2–3 words of the canonical rewrite as a gentle starter hint.
+    private func applyStarterHint(for bIdx: Int) {
+        ensureInputsSize()
+        guard bIdx < currentItem.blanks.count,
+              let canonical = currentItem.blanks[bIdx].accepted.first else { return }
+        let words = canonical.split(whereSeparator: { $0.isWhitespace }).map(String.init)
+        guard !words.isEmpty else { return }
+        let revealCount = min(max(2, words.count / 3), 3)
+        userInputs[bIdx] = words.prefix(revealCount).joined(separator: " ") + " "
+        activeBlankIndex = bIdx
+        focusedBlank = bIdx
+    }
+
     private func resetForCurrentItem() {
         speech.stop()
-        userInput = ""
-        evaluation = nil
+        userInputs = Array(repeating: "", count: blankCount)
+        activeBlankIndex = 0
+        blankEvaluations = []
+        combinedResult = nil
         hasAttemptedCurrentItem = false
     }
 
-    private func checkAnswer() {
-        let accepted = currentItem.blanks.first?.accepted ?? []
-        let eval = SentenceDiffEngine.evaluate(
-            userInput: userInput,
-            acceptedAnswers: accepted,
+    private func checkAnswers() {
+        ensureInputsSize()
+        let evals = SentenceDiffEngine.evaluateMultiple(
+            userInputs: userInputs,
+            blanks: currentItem.blanks,
             explanationVi: currentItem.explanationVi
         )
-        withAnimation(AppTheme.Motion.flip) {
-            evaluation = eval
+
+        let combinedStatus: GradeStatus
+        if evals.allSatisfy({ $0.result.status == .correct }) {
+            combinedStatus = .correct
+        } else if evals.allSatisfy({ $0.result.status != .incorrect }) {
+            combinedStatus = .accentWarning
+        } else {
+            combinedStatus = .incorrect
         }
+
+        let canonicalJoined = evals.map(\.bestCanonicalAnswer).joined(separator: "\n")
+        let feedback: String
+        if evals.count == 1, let single = evals.first {
+            feedback = single.result.feedbackVi
+        } else {
+            switch combinedStatus {
+            case .correct:
+                feedback = "Tuyệt vời! Bạn đã viết đúng cả \(evals.count) cách. \(currentItem.explanationVi)"
+            case .accentWarning:
+                feedback = "Đúng cấu trúc cả \(evals.count) cách, kiểm tra lại dấu tiếng Pháp! \(currentItem.explanationVi)"
+            case .incorrect:
+                let okCount = evals.filter { $0.result.status != .incorrect }.count
+                feedback = "Đúng \(okCount)/\(evals.count) câu viết lại. Đáp án chuẩn:\n\(canonicalJoined)\n\(currentItem.explanationVi)"
+            }
+        }
+
+        let finalResult = EvaluationResult(
+            status: combinedStatus,
+            canonicalAnswer: canonicalJoined,
+            feedbackVi: feedback
+        )
+
+        withAnimation(AppTheme.Motion.flip) {
+            blankEvaluations = evals
+            combinedResult = finalResult
+        }
+
         if !hasAttemptedCurrentItem {
             hasAttemptedCurrentItem = true
-            if eval.result.status != .incorrect {
+            if combinedStatus != .incorrect {
                 correctCount += 1
             }
-            onItemEvaluated(currentItem.id, currentItem.template, userInput, eval.result)
+            onItemEvaluated(
+                currentItem.id,
+                currentItem.template,
+                userInputs.joined(separator: " / "),
+                finalResult
+            )
         }
     }
 
     private func retryCurrentItem() {
         speech.stop()
         withAnimation(AppTheme.Motion.quick) {
-            evaluation = nil
+            // Keep already-correct boxes intact on multi-blank retries!
+            for i in 0..<min(userInputs.count, blankEvaluations.count) {
+                if blankEvaluations[i].result.status == .incorrect {
+                    // Preserve user text so they can edit right from the diff instead of retyping all
+                }
+            }
+            let firstWrong = blankEvaluations.firstIndex(where: { $0.result.status != .correct }) ?? 0
+            activeBlankIndex = firstWrong
+            focusedBlank = firstWrong
+            blankEvaluations = []
+            combinedResult = nil
         }
     }
 

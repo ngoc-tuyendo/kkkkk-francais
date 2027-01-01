@@ -227,6 +227,7 @@ ExerciseTypeLiteral = Literal[
     "error_correction",
     "connector_cloze",
     "free_writing",
+    "label_diagram",
 ]
 
 

@@ -409,6 +409,11 @@ final class VocabularyStore {
     }
 
     @discardableResult
+    func remove(_ entry: DictionaryEntry) -> SavedVocabWord? {
+        removeWord(wordId: SavedVocabWord.canonicalId(for: entry))
+    }
+
+    @discardableResult
     func removeWord(wordId: String) -> SavedVocabWord? {
         guard let idx = words.firstIndex(where: { $0.id == wordId }) else { return nil }
         let removed = words.remove(at: idx)

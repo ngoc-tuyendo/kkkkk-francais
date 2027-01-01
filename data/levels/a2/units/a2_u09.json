@@ -906,93 +906,138 @@
     {
       "id": "a2_u09_ex03",
       "exerciseNumber": 3,
-      "type": "error_correction",
+      "type": "categorize",
       "instructionFr": "Souligne les verbes au passé composé.",
-      "instructionVi": "Gạch chân các động từ ở thì passé composé trong đoạn văn.",
+      "instructionVi": "Phân loại các cụm động từ trong email của Brian: cụm nào chia ở thì passé composé, cụm nào ở thì hiện tại / thì khác.",
       "sourcePage": 20,
       "grammarTag": "passe_compose_identification",
       "difficulty": 2,
       "hasAudio": false,
       "payload": {
+        "categories": [
+          {
+            "id": "cat_pc",
+            "titleFr": "Passé composé",
+            "subtitleVi": "Trợ động từ avoir / être + phân từ quá khứ"
+          },
+          {
+            "id": "cat_other",
+            "titleFr": "Présent / Autre temps",
+            "subtitleVi": "Thì hiện tại, tương lai gần hoặc mệnh lệnh"
+          }
+        ],
         "items": [
           {
             "id": "a2_u09_ex03_i01",
-            "template": "Chere Camille, Comme je suis heureux de t'avoir comme correspondante, je vais pouvoir enfin ameliorer mon francais ! Cette semaine je ne travaille pas donc je me repose. Hier ___ au marche, il fait beau donc je sors beaucoup me promener.... ___ des fruits et legumes frais et ___ chez moi pour cuisiner quelque chose de bon. Au meme moment ___ le telephone : un ami ___ et ___ de diner avec lui et d'autres amis. Grace a la recette que tu ___ , ___ l'idee d'inviter tout le monde chez moi et .... ___ un bon boeuf bourguignon tous ensemble ! On ___ tes conseils et on ___ le soir. On ___ un excellent moment ! Envoie-moi d'autres recettes dans ton prochain mail, ok ? Je te dis a bientot et attends de tes nouvelles ! Grosses bises. Olivier.",
-            "blanks": [
-              {
-                "accepted": [
-                  "je suis alle",
-                  "je suis allé"
-                ]
-              },
-              {
-                "accepted": [
-                  "j'ai achete",
-                  "j'ai acheté"
-                ]
-              },
-              {
-                "accepted": [
-                  "je suis rentre",
-                  "je suis rentré"
-                ]
-              },
-              {
-                "accepted": [
-                  "j'ai entendu"
-                ]
-              },
-              {
-                "accepted": [
-                  "m'a appele",
-                  "m'a appelé"
-                ]
-              },
-              {
-                "accepted": [
-                  "m'a demande",
-                  "m'a demandé"
-                ]
-              },
-              {
-                "accepted": [
-                  "m'as envoyee",
-                  "m'as envoyée"
-                ]
-              },
-              {
-                "accepted": [
-                  "j'ai eu"
-                ]
-              },
-              {
-                "accepted": [
-                  "nous avons fait"
-                ]
-              },
-              {
-                "accepted": [
-                  "on a suivi"
-                ]
-              },
-              {
-                "accepted": [
-                  "on l'a mange",
-                  "on l'a mangé"
-                ]
-              },
-              {
-                "accepted": [
-                  "on a passe",
-                  "on a passé"
-                ]
-              }
-            ],
-            "explanationVi": "Xác định các động từ được chia ở passé composé gồm trợ động từ (avoir/être) + phân từ quá khứ."
+            "text": "Comme je suis heureux de t'avoir comme correspondante",
+            "categoryId": "cat_other",
+            "explanationVi": "« suis » là động từ être chia ở thì hiện tại (présent) đi với tính từ « heureux », không phải passé composé."
+          },
+          {
+            "id": "a2_u09_ex03_i02",
+            "text": "je vais pouvoir enfin améliorer mon français !",
+            "categoryId": "cat_other",
+            "explanationVi": "« vais pouvoir » là thì tương lai gần (futur proche: aller + infinitif)."
+          },
+          {
+            "id": "a2_u09_ex03_i03",
+            "text": "Cette semaine je ne travaille pas donc je me repose.",
+            "categoryId": "cat_other",
+            "explanationVi": "« travaille » và « me repose » đều chia ở thì hiện tại (présent)."
+          },
+          {
+            "id": "a2_u09_ex03_i04",
+            "text": "Hier je suis allé au marché",
+            "categoryId": "cat_pc",
+            "explanationVi": "« suis allé » = être (présent) + allé (participe passé của aller) → passé composé."
+          },
+          {
+            "id": "a2_u09_ex03_i05",
+            "text": "il fait beau donc je sors beaucoup me promener.",
+            "categoryId": "cat_other",
+            "explanationVi": "« fait » và « sors » chia ở thì hiện tại (présent)."
+          },
+          {
+            "id": "a2_u09_ex03_i06",
+            "text": "J'ai acheté des fruits et légumes frais",
+            "categoryId": "cat_pc",
+            "explanationVi": "« ai acheté » = avoir + acheté (acheter) → passé composé."
+          },
+          {
+            "id": "a2_u09_ex03_i07",
+            "text": "je suis rentré chez moi pour cuisiner",
+            "categoryId": "cat_pc",
+            "explanationVi": "« suis rentré » = être + rentré (rentrer) → passé composé."
+          },
+          {
+            "id": "a2_u09_ex03_i08",
+            "text": "Au même moment j'ai entendu le téléphone",
+            "categoryId": "cat_pc",
+            "explanationVi": "« ai entendu » = avoir + entendu (entendre) → passé composé."
+          },
+          {
+            "id": "a2_u09_ex03_i09",
+            "text": "un ami m'a appelé",
+            "categoryId": "cat_pc",
+            "explanationVi": "« a appelé » = avoir + appelé (appeler) → passé composé."
+          },
+          {
+            "id": "a2_u09_ex03_i10",
+            "text": "et m'a demandé de dîner avec lui",
+            "categoryId": "cat_pc",
+            "explanationVi": "« a demandé » = avoir + demandé (demander) → passé composé."
+          },
+          {
+            "id": "a2_u09_ex03_i11",
+            "text": "Grâce à la recette que tu m'as envoyée",
+            "categoryId": "cat_pc",
+            "explanationVi": "« as envoyée » = avoir + envoyée (envoyer, hợp giống cái với COD « la recette ») → passé composé."
+          },
+          {
+            "id": "a2_u09_ex03_i12",
+            "text": "j'ai eu l'idée d'inviter tout le monde chez moi",
+            "categoryId": "cat_pc",
+            "explanationVi": "« ai eu » = avoir + eu (participe passé của avoir) → passé composé."
+          },
+          {
+            "id": "a2_u09_ex03_i13",
+            "text": "nous avons fait un bon bœuf bourguignon tous ensemble !",
+            "categoryId": "cat_pc",
+            "explanationVi": "« avons fait » = avoir + fait (faire) → passé composé."
+          },
+          {
+            "id": "a2_u09_ex03_i14",
+            "text": "On a suivi tes conseils",
+            "categoryId": "cat_pc",
+            "explanationVi": "« a suivi » = avoir + suivi (suivre) → passé composé."
+          },
+          {
+            "id": "a2_u09_ex03_i15",
+            "text": "et on l'a mangé le soir.",
+            "categoryId": "cat_pc",
+            "explanationVi": "« a mangé » = avoir + mangé (manger) → passé composé."
+          },
+          {
+            "id": "a2_u09_ex03_i16",
+            "text": "On a passé un excellent moment !",
+            "categoryId": "cat_pc",
+            "explanationVi": "« a passé » = avoir + passé (passer với COD) → passé composé."
+          },
+          {
+            "id": "a2_u09_ex03_i17",
+            "text": "Envoie-moi d'autres recettes dans ton prochain mail, ok ?",
+            "categoryId": "cat_other",
+            "explanationVi": "« Envoie-moi » là thức mệnh lệnh (impératif), không phải passé composé."
+          },
+          {
+            "id": "a2_u09_ex03_i18",
+            "text": "Je te dis à bientôt et attends de tes nouvelles !",
+            "categoryId": "cat_other",
+            "explanationVi": "« dis » và « attends » đều chia ở thì hiện tại (présent)."
           }
         ]
       },
-      "points": 1
+      "points": 18
     },
     {
       "id": "a2_u09_ex04",

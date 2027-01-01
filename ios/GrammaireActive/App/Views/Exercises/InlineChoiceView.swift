@@ -20,6 +20,27 @@ struct InlineChoiceView: View {
         payload.items[index]
     }
 
+    /// Switches cleanly to vertical full-width option cards when there are 4+ choices
+    /// or any choice text is long (e.g. A1 U7 Ex 5 descriptions, full-phrase options).
+    private var useVerticalStackLayout: Bool {
+        currentItem.options.count > 3 || currentItem.options.contains(where: { $0.count > 16 })
+    }
+
+    private var renderedPromptText: String {
+        let mid: String
+        if let selectedOption {
+            mid = "« \(selectedOption) »"
+        } else {
+            mid = "___"
+        }
+        let parts = [
+            currentItem.beforeBlank.trimmingCharacters(in: .whitespaces),
+            mid,
+            currentItem.afterBlank.trimmingCharacters(in: .whitespaces)
+        ].filter { !$0.isEmpty }
+        return parts.joined(separator: " ")
+    }
+
     var body: some View {
         ResettableScrollView(trigger: index) {
             VStack(spacing: 14) {
@@ -29,7 +50,7 @@ struct InlineChoiceView: View {
                     counterText: "\(index + 1)/\(payload.items.count)"
                 )
 
-                VStack(spacing: 18) {
+                VStack(spacing: 16) {
                     if exercise.hasAudio == true,
                        (exercise.audioFile != nil || currentItem.audioTranscriptFr != nil) {
                         HStack(spacing: 8) {
@@ -60,35 +81,35 @@ struct InlineChoiceView: View {
                     }
 
                     SelectableFrenchText(
-                        text: "\(currentItem.beforeBlank)  ___  \(currentItem.afterBlank)",
+                        text: renderedPromptText,
                         fontSize: 18,
                         weight: .bold,
                         color: AppTheme.textPrimary,
                         alignment: .center
                     )
-                    .padding(.vertical, 10)
+                    .padding(.vertical, 8)
+                    .padding(.horizontal, 10)
+                    .frame(maxWidth: .infinity)
+                    .background(
+                        RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                            .fill(AppTheme.nestedBg)
+                    )
+                    .overlay(
+                        RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                            .stroke(AppTheme.border, lineWidth: 1)
+                    )
 
-                    HStack(spacing: 10) {
-                        ForEach(currentItem.options, id: \.self) { option in
-                            Button {
-                                guard evaluation == nil else { return }
-                                submit(option: option)
-                            } label: {
-                                Text(option)
-                                    .font(.system(size: 15, weight: .bold))
-                                    .frame(maxWidth: .infinity)
-                                    .frame(height: 44)
-                                    .background(
-                                        RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
-                                            .fill(optionBackground(option))
-                                    )
-                                    .foregroundStyle(optionForeground(option))
-                                    .overlay(
-                                        RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
-                                            .stroke(optionBorder(option), lineWidth: 1.5)
-                                    )
+                    if useVerticalStackLayout {
+                        VStack(spacing: 8) {
+                            ForEach(Array(currentItem.options.enumerated()), id: \.offset) { optIdx, option in
+                                verticalOptionRow(option: option, index: optIdx)
                             }
-                            .buttonStyle(.plain)
+                        }
+                    } else {
+                        HStack(spacing: 10) {
+                            ForEach(currentItem.options, id: \.self) { option in
+                                horizontalOptionButton(option: option)
+                            }
                         }
                     }
                 }
@@ -122,6 +143,85 @@ struct InlineChoiceView: View {
         .onAppear {
             playCurrentAudioIfNeeded()
         }
+    }
+
+    private func horizontalOptionButton(option: String) -> some View {
+        Button {
+            guard evaluation == nil else { return }
+            submit(option: option)
+        } label: {
+            Text(option)
+                .font(.system(size: 15, weight: .bold))
+                .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
+                .padding(.horizontal, 10)
+                .padding(.vertical, 10)
+                .frame(maxWidth: .infinity, minHeight: 44)
+                .background(
+                    RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                        .fill(optionBackground(option))
+                )
+                .foregroundStyle(optionForeground(option))
+                .overlay(
+                    RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                        .stroke(optionBorder(option), lineWidth: 1.5)
+                )
+        }
+        .buttonStyle(.plain)
+    }
+
+    private func verticalOptionRow(option: String, index optIdx: Int) -> some View {
+        let letter = String(UnicodeScalar(65 + (optIdx % 26))!)
+        let isCorrectOpt = evaluation != nil && option == currentItem.correctOption
+        let isWrongPick = evaluation != nil && option == selectedOption && option != currentItem.correctOption
+
+        return Button {
+            guard evaluation == nil else { return }
+            submit(option: option)
+        } label: {
+            HStack(alignment: .center, spacing: 10) {
+                Text(letter)
+                    .font(.system(size: 11.5, weight: .heavy).monospacedDigit())
+                    .foregroundStyle(optionForeground(option))
+                    .frame(width: 26, height: 26)
+                    .background(
+                        Circle()
+                            .fill(evaluation == nil ? AppTheme.cardBg : Color.white.opacity(0.6))
+                    )
+                    .overlay(
+                        Circle().stroke(optionBorder(option), lineWidth: 1)
+                    )
+
+                Text(option)
+                    .font(.system(size: 14.5, weight: .semibold))
+                    .multilineTextAlignment(.leading)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+
+                if isCorrectOpt {
+                    Image(systemName: "checkmark.circle.fill")
+                        .font(.system(size: 16, weight: .bold))
+                        .foregroundStyle(DomainPalette.emerald.solid)
+                } else if isWrongPick {
+                    Image(systemName: "xmark.circle.fill")
+                        .font(.system(size: 16, weight: .bold))
+                        .foregroundStyle(DomainPalette.rose.solid)
+                }
+            }
+            .padding(.horizontal, 12)
+            .padding(.vertical, 11)
+            .frame(maxWidth: .infinity, minHeight: 46, alignment: .leading)
+            .background(
+                RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                    .fill(optionBackground(option))
+            )
+            .foregroundStyle(optionForeground(option))
+            .overlay(
+                RoundedRectangle(cornerRadius: AppTheme.Radius.md, style: .continuous)
+                    .stroke(optionBorder(option), lineWidth: 1.5)
+            )
+        }
+        .buttonStyle(.plain)
     }
 
     private func playCurrentAudioIfNeeded() {
